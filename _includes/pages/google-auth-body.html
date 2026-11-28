@@ -81,34 +81,44 @@
     <div><h2>{{ t.installation.title }}</h2></div>
   </div>
 
-  <div class="code-block" data-reveal>
-    <div class="code-header">
-      <span>{{ t.installation.step1_label }}</span>
-      <button class="copy-btn" data-code="git clone https://github.com/flowmaticc/Google_auth_extractor.git&#10;cd Google_auth_extractor"><i class="fas fa-copy"></i> Copiar</button>
-    </div>
-    <pre><code>git clone https://github.com/flowmaticc/Google_auth_extractor.git
-cd Google_auth_extractor</code></pre>
-  </div>
-
   <div class="info-card">
     <p>{{ t.installation.requirements_html }}</p>
   </div>
 
   <div class="code-block" data-reveal>
     <div class="code-header">
-      <span>{{ t.installation.step2_label }}</span>
-      <button class="copy-btn" data-code="pip install customtkinter pillow pyzbar opencv-python mss"><i class="fas fa-copy"></i> Copiar</button>
+      <span>{{ t.installation.step1_label }}</span>
+      <button class="copy-btn" data-code="git clone https://github.com/flowmaticc/Google_auth_extractor.git"><i class="fas fa-copy"></i> Copiar</button>
     </div>
-    <pre><code>pip install customtkinter pillow pyzbar opencv-python mss</code></pre>
+    <pre><code>git clone https://github.com/flowmaticc/Google_auth_extractor.git</code></pre>
+  </div>
+
+  <div data-reveal style="margin:22px 0;">
+    <div class="step-content">
+      <h3>{{ t.installation.step2_label }}</h3>
+      <div class="mode-grid">
+        {% for l in t.installation.launchers %}
+        <div class="mode-card">
+          <span class="mode-icon"><i class="{{ l.icon }}"></i></span>
+          <strong>{{ l.os }}</strong>
+          <p>{{ l.text_html }}</p>
+        </div>
+        {% endfor %}
+      </div>
+      <p class="step-note">{{ t.installation.launcher_note_html }}</p>
+    </div>
   </div>
 
   <div class="info-card">
     <p>{{ t.installation.linux_note_html }}</p>
     <pre style="margin-top:10px;padding:12px 14px;border:1px solid var(--line);background:#0c0c0c;overflow-x:auto;"><code style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;"># Ubuntu / Debian
-sudo apt install libzbar0
+sudo apt install python3-venv python3-tk
 
-# macOS
-brew install zbar</code></pre>
+# Fedora
+sudo dnf install python3-tkinter
+
+# Arch
+sudo pacman -S tk</code></pre>
   </div>
 </div>
 </section>
@@ -123,17 +133,10 @@ brew install zbar</code></pre>
   <div class="code-block" data-reveal>
     <div class="code-header">
       <span>{{ t.usage.run_label }}</span>
-      <button class="copy-btn" data-code="python Google_auth_extractor.py"><i class="fas fa-copy"></i> Copiar</button>
+      <button class="copy-btn" data-code="python -m pip install -r requirements.txt&#10;python Google_auth_extractor.py"><i class="fas fa-copy"></i> Copiar</button>
     </div>
-    <pre><code>python Google_auth_extractor.py</code></pre>
-  </div>
-
-  <div class="info-card">
-    <p>{{ t.usage.windows_note_html }}</p>
-    <pre style="margin:10px 0;padding:12px 14px;border:1px solid var(--line);background:#0c0c0c;overflow-x:auto;"><code style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;">C:\Python311\python.exe Google_auth_extractor.py</code></pre>
-    <p>{{ t.usage.batch_note_html }}</p>
-    <pre style="margin-top:10px;padding:12px 14px;border:1px solid var(--line);background:#0c0c0c;overflow-x:auto;"><code style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;">python "%~dp0Google_auth_extractor.py"
-pause</code></pre>
+    <pre><code>python -m pip install -r requirements.txt
+python Google_auth_extractor.py</code></pre>
   </div>
 </div>
 </section>
@@ -202,22 +205,12 @@ pause</code></pre>
     <div><h2>{{ t.troubleshooting.title }}</h2></div>
   </div>
 
+  {% for item in t.troubleshooting.items %}
   <div class="trouble-card" data-reveal>
-    <h3><i class="fas fa-camera"></i> {{ t.troubleshooting.items[0].title }}</h3>
-    <pre><code>pip install pillow pyzbar opencv-python mss
-sudo apt install libzbar0   # Ubuntu
-brew install zbar           # macOS</code></pre>
+    <h3><i class="{{ item.icon }}"></i> {{ item.title }}</h3>
+    <p>{{ item.text_html }}</p>
   </div>
-
-  <div class="trouble-card" data-reveal>
-    <h3><i class="fab fa-python"></i> {{ t.troubleshooting.items[1].title }}</h3>
-    <pre><code>C:\Python311\python.exe -m pip install customtkinter pillow pyzbar opencv-python mss</code></pre>
-  </div>
-
-  <div class="trouble-card" data-reveal>
-    <h3><i class="fas fa-qrcode"></i> {{ t.troubleshooting.items[2].title }}</h3>
-    <p>{{ t.troubleshooting.items[2].text_html }}</p>
-  </div>
+  {% endfor %}
 </div>
 </section>
 

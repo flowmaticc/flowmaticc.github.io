@@ -162,7 +162,7 @@ google_auth:
     title_highlight: "Extractor"
     copy_es: "Exporta tus cuentas TOTP de Google Authenticator a TXT, Aegis, 2FAS o CSV."
     copy_en: "Export your Google Authenticator TOTP accounts to TXT, Aegis, 2FAS or CSV."
-    chips: ["Python 3.10+", "Windows", "macOS", "Linux", "MIT"]
+    chips: ["Python 3.9+", "Windows", "macOS", "Linux", "MIT"]
     cta_github: "Auf GitHub ansehen"
     cta_download: "ZIP herunterladen →"
 
@@ -194,17 +194,26 @@ google_auth:
   installation:
     kicker: "/ installation"
     title: "Installation."
-    step1_label: "1. Repository klonen"
-    requirements_html: '<strong>📌 Voraussetzungen:</strong> Python 3.10 oder höher. Aktivieren Sie bei der Installation unter Windows <strong>"Add Python to PATH"</strong>.'
-    step2_label: "2. Abhängigkeiten installieren"
-    linux_note_html: "<strong>🐧 Linux / macOS:</strong> Sie benötigen außerdem die native zbar-Bibliothek:"
+    step1_label: "1. ZIP herunterladen (Schaltfläche oben) oder Repository klonen"
+    requirements_html: "<strong>📌 Voraussetzungen:</strong> Python 3.9 oder höher. Aktivieren Sie unter Windows bei der Installation <strong>\"Add Python to PATH\"</strong>. Unter macOS verwenden Sie den Installer von <a href=\"https://www.python.org/downloads/macos/\" target=\"_blank\" rel=\"noopener\">python.org</a>."
+    step2_label: "2. Starter für Ihr System öffnen"
+    launchers:
+      - os: "Windows"
+        icon: "fab fa-windows"
+        text_html: "Doppelklick auf <code>ejecutar.bat</code>"
+      - os: "macOS"
+        icon: "fab fa-apple"
+        text_html: "Doppelklick auf <code>ejecutar.command</code> (beim ersten Mal: Rechtsklick → Öffnen)"
+      - os: "Linux"
+        icon: "fab fa-linux"
+        text_html: "<code>./ejecutar.sh</code> im Terminal ausführen"
+    launcher_note_html: "Beim ersten Start wird ein Ordner <code>.venv</code> angelegt und alles automatisch installiert (~1 Minute). Danach startet es sofort, ohne das System-Python zu verändern. Kein <code>pip install</code> und kein <code>zbar</code> mehr nötig."
+    linux_note_html: "<strong>🐧 Linux:</strong> Meldet der Starter, dass Tkinter oder venv fehlt, installieren Sie es:"
 
   usage:
     kicker: "/ verwendung"
     title: "So wird es ausgeführt."
-    run_label: "Ausführen"
-    windows_note_html: "<strong>💡 Windows mit mehreren Python-Versionen:</strong>"
-    batch_note_html: "Oder erstellen Sie eine Datei <code>ausfuehren.bat</code>:"
+    run_label: "Manueller Start (optional)"
 
   guide:
     kicker: "/ anleitung"
@@ -243,11 +252,9 @@ google_auth:
       - name: "customtkinter"
         text: "grafische Oberfläche"
       - name: "pillow"
-        text: "Bildverarbeitung"
-      - name: "pyzbar"
-        text: "QR-Dekodierung (primär)"
-      - name: "opencv-python"
-        text: "QR-Dekodierung (Ausweichlösung)"
+        text: "Bilder, Zwischenablage und Aufnahme"
+      - name: "opencv-python-headless"
+        text: "QR-Dekodierung ohne native Bibliotheken"
       - name: "mss"
         text: "Multi-Monitor-Erfassung"
 
@@ -257,11 +264,13 @@ google_auth:
     items:
       - icon: "fas fa-camera"
         title: "Der Bildschirmscanner funktioniert nicht"
+        text_html: "<strong>macOS:</strong> Systemeinstellungen → Datenschutz & Sicherheit → <strong>Bildschirmaufnahme</strong> → Terminal aktivieren. <strong>Linux mit Wayland:</strong> Screenshot erstellen und <strong>QR-Bild → Bild einfügen</strong> verwenden."
       - icon: "fab fa-python"
-        title: "Mehrere Python-Versionen unter Windows"
+        title: "Der Starter meldet fehlende Abhängigkeiten"
+        text_html: "Löschen Sie den Ordner <code>.venv</code> und öffnen Sie den Starter erneut."
       - icon: "fas fa-qrcode"
-        title: "Fehler beim Importieren von pyzbar unter Windows"
-        text_html: "<code>pyzbar</code> benötigt native Bibliotheken. Bei einem Fehler wird automatisch <code>opencv-python</code> als Ausweichlösung verwendet."
+        title: "Der QR-Code wird nicht erkannt"
+        text_html: "Der QR-Code muss vollständig und scharf sichtbar sein; ist er sehr klein, vergrößern Sie ihn vor der Aufnahme. Alternativ den URL-Modus verwenden."
 
   security:
     kicker: "/ sicherheit"

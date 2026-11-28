@@ -163,7 +163,7 @@ google_auth:
     title_highlight: "Extractor"
     copy_es: "Exporta tus cuentas TOTP de Google Authenticator a TXT, Aegis, 2FAS o CSV."
     copy_en: "Export your Google Authenticator TOTP accounts to TXT, Aegis, 2FAS or CSV."
-    chips: ["Python 3.10+", "Windows", "macOS", "Linux", "MIT"]
+    chips: ["Python 3.9+", "Windows", "macOS", "Linux", "MIT"]
     cta_github: "View on GitHub"
     cta_download: "Download ZIP →"
 
@@ -195,17 +195,26 @@ google_auth:
   installation:
     kicker: "/ installation"
     title: "Installation."
-    step1_label: "1. Clone the repository"
-    requirements_html: '<strong>📌 Requirements:</strong> Python 3.10 or higher. During installation on Windows, check <strong>"Add Python to PATH"</strong>.'
-    step2_label: "2. Install dependencies"
-    linux_note_html: "<strong>🐧 Linux / macOS:</strong> You also need the native zbar library:"
+    step1_label: "1. Download the ZIP (button above) or clone the repository"
+    requirements_html: "<strong>📌 Requirements:</strong> Python 3.9 or higher. On Windows, check <strong>\"Add Python to PATH\"</strong> during installation. On macOS, use the <a href=\"https://www.python.org/downloads/macos/\" target=\"_blank\" rel=\"noopener\">python.org</a> installer."
+    step2_label: "2. Open the launcher for your system"
+    launchers:
+      - os: "Windows"
+        icon: "fab fa-windows"
+        text_html: "Double-click <code>ejecutar.bat</code>"
+      - os: "macOS"
+        icon: "fab fa-apple"
+        text_html: "Double-click <code>ejecutar.command</code> (first time: right-click → Open)"
+      - os: "Linux"
+        icon: "fab fa-linux"
+        text_html: "Run <code>./ejecutar.sh</code> in a terminal"
+    launcher_note_html: "The first time it creates a <code>.venv</code> folder and installs everything automatically (~1 minute). After that it starts instantly and leaves your system Python untouched. No more <code>pip install</code> or <code>zbar</code>."
+    linux_note_html: "<strong>🐧 Linux:</strong> if the launcher reports that Tkinter or venv is missing, install them:"
 
   usage:
     kicker: "/ usage"
     title: "How to run it."
-    run_label: "Run"
-    windows_note_html: "<strong>💡 Windows with multiple Python versions:</strong>"
-    batch_note_html: "Or create a <code>run.bat</code> file:"
+    run_label: "Manual run (optional)"
 
   guide:
     kicker: "/ guide"
@@ -244,11 +253,9 @@ google_auth:
       - name: "customtkinter"
         text: "graphical interface"
       - name: "pillow"
-        text: "image reading"
-      - name: "pyzbar"
-        text: "QR decoding (primary)"
-      - name: "opencv-python"
-        text: "QR decoding (fallback)"
+        text: "images, clipboard and capture"
+      - name: "opencv-python-headless"
+        text: "QR decoding, no native libraries"
       - name: "mss"
         text: "multi-monitor capture"
 
@@ -258,11 +265,13 @@ google_auth:
     items:
       - icon: "fas fa-camera"
         title: "The screen scanner doesn't work"
+        text_html: "<strong>macOS:</strong> System Settings → Privacy & Security → <strong>Screen Recording</strong> → enable Terminal. <strong>Linux with Wayland:</strong> take a screenshot and use <strong>QR Image → Paste image</strong>."
       - icon: "fab fa-python"
-        title: "Multiple Python versions on Windows"
+        title: "The launcher says dependencies are missing"
+        text_html: "Delete the <code>.venv</code> folder and open the launcher again."
       - icon: "fas fa-qrcode"
-        title: "Error importing pyzbar on Windows"
-        text_html: "<code>pyzbar</code> requires native libraries. If it fails, <code>opencv-python</code> is used as an automatic fallback."
+        title: "The QR code is not detected"
+        text_html: "Make sure the whole QR is visible and sharp; if it is tiny, zoom in before capturing. You can also use URL mode."
 
   security:
     kicker: "/ security"

@@ -162,7 +162,7 @@ google_auth:
     title_highlight: "Extractor"
     copy_es: "Exporta tus cuentas TOTP de Google Authenticator a TXT, Aegis, 2FAS o CSV."
     copy_en: "Export your Google Authenticator TOTP accounts to TXT, Aegis, 2FAS or CSV."
-    chips: ["Python 3.10+", "Windows", "macOS", "Linux", "MIT"]
+    chips: ["Python 3.9+", "Windows", "macOS", "Linux", "MIT"]
     cta_github: "Смотреть на GitHub"
     cta_download: "Скачать ZIP →"
 
@@ -194,17 +194,26 @@ google_auth:
   installation:
     kicker: "/ установка"
     title: "Установка."
-    step1_label: "1. Клонируйте репозиторий"
-    requirements_html: '<strong>📌 Требования:</strong> Python 3.10 или выше. При установке в Windows отметьте <strong>"Add Python to PATH"</strong>.'
-    step2_label: "2. Установите зависимости"
-    linux_note_html: "<strong>🐧 Linux / macOS:</strong> Также понадобится нативная библиотека zbar:"
+    step1_label: "1. Скачайте ZIP (кнопка выше) или клонируйте репозиторий"
+    requirements_html: "<strong>📌 Требования:</strong> Python 3.9 или выше. В Windows при установке отметьте <strong>\"Add Python to PATH\"</strong>. В macOS используйте установщик с <a href=\"https://www.python.org/downloads/macos/\" target=\"_blank\" rel=\"noopener\">python.org</a>."
+    step2_label: "2. Откройте лаунчер для вашей системы"
+    launchers:
+      - os: "Windows"
+        icon: "fab fa-windows"
+        text_html: "Двойной щелчок по <code>ejecutar.bat</code>"
+      - os: "macOS"
+        icon: "fab fa-apple"
+        text_html: "Двойной щелчок по <code>ejecutar.command</code> (в первый раз: правый щелчок → Открыть)"
+      - os: "Linux"
+        icon: "fab fa-linux"
+        text_html: "Запустите <code>./ejecutar.sh</code> в терминале"
+    launcher_note_html: "При первом запуске создаётся папка <code>.venv</code> и всё устанавливается автоматически (~1 минута). Дальше запуск мгновенный, системный Python не затрагивается. <code>pip install</code> и <code>zbar</code> больше не нужны."
+    linux_note_html: "<strong>🐧 Linux:</strong> если лаунчер сообщает, что не хватает Tkinter или venv, установите их:"
 
   usage:
     kicker: "/ использование"
     title: "Как запустить."
-    run_label: "Запустить"
-    windows_note_html: "<strong>💡 Windows с несколькими версиями Python:</strong>"
-    batch_note_html: "Или создайте файл <code>run.bat</code>:"
+    run_label: "Ручной запуск (необязательно)"
 
   guide:
     kicker: "/ инструкция"
@@ -243,11 +252,9 @@ google_auth:
       - name: "customtkinter"
         text: "графический интерфейс"
       - name: "pillow"
-        text: "чтение изображений"
-      - name: "pyzbar"
-        text: "декодирование QR (основное)"
-      - name: "opencv-python"
-        text: "декодирование QR (резервное)"
+        text: "изображения, буфер обмена и захват"
+      - name: "opencv-python-headless"
+        text: "чтение QR без нативных библиотек"
       - name: "mss"
         text: "захват с нескольких мониторов"
 
@@ -257,11 +264,13 @@ google_auth:
     items:
       - icon: "fas fa-camera"
         title: "Сканер экрана не работает"
+        text_html: "<strong>macOS:</strong> Системные настройки → Конфиденциальность и безопасность → <strong>Запись экрана</strong> → включите Терминал. <strong>Linux с Wayland:</strong> сделайте снимок экрана и используйте <strong>Изображение QR → Вставить изображение</strong>."
       - icon: "fab fa-python"
-        title: "Несколько версий Python в Windows"
+        title: "Лаунчер сообщает об отсутствующих зависимостях"
+        text_html: "Удалите папку <code>.venv</code> и снова откройте лаунчер."
       - icon: "fas fa-qrcode"
-        title: "Ошибка импорта pyzbar в Windows"
-        text_html: "<code>pyzbar</code> требует нативных библиотек. В случае сбоя автоматически используется <code>opencv-python</code> в качестве резервного варианта."
+        title: "QR-код не распознаётся"
+        text_html: "QR-код должен быть виден целиком и чётко; если он очень маленький, увеличьте его перед захватом. Можно также использовать режим URL."
 
   security:
     kicker: "/ безопасность"

@@ -162,7 +162,7 @@ google_auth:
     title_highlight: "Extractor"
     copy_es: "Exporta tus cuentas TOTP de Google Authenticator a TXT, Aegis, 2FAS o CSV."
     copy_en: "Export your Google Authenticator TOTP accounts to TXT, Aegis, 2FAS or CSV."
-    chips: ["Python 3.10+", "Windows", "macOS", "Linux", "MIT"]
+    chips: ["Python 3.9+", "Windows", "macOS", "Linux", "MIT"]
     cta_github: "Voir sur GitHub"
     cta_download: "Télécharger le ZIP →"
 
@@ -194,17 +194,26 @@ google_auth:
   installation:
     kicker: "/ installation"
     title: "Installation."
-    step1_label: "1. Clonez le dépôt"
-    requirements_html: '<strong>📌 Prérequis :</strong> Python 3.10 ou supérieur. Lors de l''installation sous Windows, cochez <strong>"Add Python to PATH"</strong>.'
-    step2_label: "2. Installez les dépendances"
-    linux_note_html: "<strong>🐧 Linux / macOS :</strong> Vous avez aussi besoin de la bibliothèque native zbar :"
+    step1_label: "1. Téléchargez le ZIP (bouton ci-dessus) ou clonez le dépôt"
+    requirements_html: "<strong>📌 Prérequis :</strong> Python 3.9 ou supérieur. Sous Windows, cochez <strong>\"Add Python to PATH\"</strong> lors de l'installation. Sous macOS, utilisez l'installateur de <a href=\"https://www.python.org/downloads/macos/\" target=\"_blank\" rel=\"noopener\">python.org</a>."
+    step2_label: "2. Ouvrez le lanceur de votre système"
+    launchers:
+      - os: "Windows"
+        icon: "fab fa-windows"
+        text_html: "Double-cliquez sur <code>ejecutar.bat</code>"
+      - os: "macOS"
+        icon: "fab fa-apple"
+        text_html: "Double-cliquez sur <code>ejecutar.command</code> (la première fois : clic droit → Ouvrir)"
+      - os: "Linux"
+        icon: "fab fa-linux"
+        text_html: "Lancez <code>./ejecutar.sh</code> dans un terminal"
+    launcher_note_html: "La première fois, il crée un dossier <code>.venv</code> et installe tout automatiquement (~1 minute). Ensuite, il démarre instantanément sans toucher au Python du système. Plus besoin de <code>pip install</code> ni de <code>zbar</code>."
+    linux_note_html: "<strong>🐧 Linux :</strong> si le lanceur indique qu'il manque Tkinter ou venv, installez-les :"
 
   usage:
     kicker: "/ utilisation"
     title: "Comment l'exécuter."
-    run_label: "Exécuter"
-    windows_note_html: "<strong>💡 Windows avec plusieurs versions de Python :</strong>"
-    batch_note_html: "Ou créez un fichier <code>executer.bat</code> :"
+    run_label: "Lancement manuel (facultatif)"
 
   guide:
     kicker: "/ guide"
@@ -243,13 +252,11 @@ google_auth:
       - name: "customtkinter"
         text: "interface graphique"
       - name: "pillow"
-        text: "lecture d'images"
-      - name: "pyzbar"
-        text: "décodage QR (principal)"
-      - name: "opencv-python"
-        text: "décodage QR (secours)"
+        text: "images, presse-papiers et capture"
+      - name: "opencv-python-headless"
+        text: "lecture des QR, sans bibliothèques natives"
       - name: "mss"
-        text: "capture multi-écrans"
+        text: "capture multi-écran"
 
   troubleshooting:
     kicker: "/ aide"
@@ -257,11 +264,13 @@ google_auth:
     items:
       - icon: "fas fa-camera"
         title: "Le scanner d'écran ne fonctionne pas"
+        text_html: "<strong>macOS :</strong> Réglages Système → Confidentialité et sécurité → <strong>Enregistrement de l'écran</strong> → activez Terminal. <strong>Linux avec Wayland :</strong> faites une capture et utilisez <strong>Image QR → Coller l'image</strong>."
       - icon: "fab fa-python"
-        title: "Plusieurs versions de Python sous Windows"
+        title: "Le lanceur signale des dépendances manquantes"
+        text_html: "Supprimez le dossier <code>.venv</code> et rouvrez le lanceur."
       - icon: "fas fa-qrcode"
-        title: "Erreur lors de l'importation de pyzbar sous Windows"
-        text_html: "<code>pyzbar</code> nécessite des bibliothèques natives. En cas d'échec, <code>opencv-python</code> est utilisé automatiquement comme solution de secours."
+        title: "Le QR n'est pas détecté"
+        text_html: "Le QR doit être entier et net ; s'il est très petit, agrandissez-le avant la capture. Vous pouvez aussi utiliser le mode URL."
 
   security:
     kicker: "/ sécurité"

@@ -272,7 +272,7 @@ google_auth:
     title_highlight: "Extractor"
     copy_es: "Exporta tus cuentas TOTP de Google Authenticator a TXT, Aegis, 2FAS o CSV."
     copy_en: "Export your Google Authenticator TOTP accounts to TXT, Aegis, 2FAS or CSV."
-    chips: ["Python 3.10+", "Windows", "macOS", "Linux", "MIT"]
+    chips: ["Python 3.9+", "Windows", "macOS", "Linux", "MIT"]
     cta_github: "Ver en GitHub"
     cta_download: "Descargar ZIP →"
 
@@ -304,17 +304,26 @@ google_auth:
   installation:
     kicker: "/ instalación"
     title: "Instalación."
-    step1_label: "1. Clona el repositorio / Clone the repo"
-    requirements_html: '<strong>📌 Requisitos / Requirements:</strong> Python 3.10 o superior. Durante la instalación en Windows, marca <strong>"Add Python to PATH"</strong>.'
-    step2_label: "2. Instala las dependencias / Install dependencies"
-    linux_note_html: "<strong>🐧 Linux / macOS:</strong> También necesitas la librería nativa de zbar:"
+    step1_label: "1. Descarga el ZIP (botón de arriba) o clona el repositorio"
+    requirements_html: "<strong>📌 Requisitos / Requirements:</strong> Python 3.9 o superior. En Windows, marca <strong>\"Add Python to PATH\"</strong> al instalarlo. En macOS, usa el instalador de <a href=\"https://www.python.org/downloads/macos/\" target=\"_blank\" rel=\"noopener\">python.org</a>."
+    step2_label: "2. Abre el lanzador de tu sistema / Open the launcher"
+    launchers:
+      - os: "Windows"
+        icon: "fab fa-windows"
+        text_html: "Doble clic en <code>ejecutar.bat</code>"
+      - os: "macOS"
+        icon: "fab fa-apple"
+        text_html: "Doble clic en <code>ejecutar.command</code> (la primera vez: clic derecho → Abrir)"
+      - os: "Linux"
+        icon: "fab fa-linux"
+        text_html: "Ejecuta <code>./ejecutar.sh</code> en una terminal"
+    launcher_note_html: "La primera vez crea una carpeta <code>.venv</code> e instala todo solo (~1 minuto). Después arranca al momento y no toca el Python de tu sistema. Ya no hace falta <code>pip install</code> ni <code>zbar</code>."
+    linux_note_html: "<strong>🐧 Linux:</strong> si el lanzador avisa de que falta Tkinter o venv, instálalos:"
 
   usage:
     kicker: "/ uso"
     title: "Cómo se ejecuta."
-    run_label: "Ejecutar / Run"
-    windows_note_html: "<strong>💡 Windows con varias versiones de Python:</strong>"
-    batch_note_html: "O crea un archivo <code>ejecutar.bat</code>:"
+    run_label: "Ejecución manual (opcional) / Manual run"
 
   guide:
     kicker: "/ guía"
@@ -353,11 +362,9 @@ google_auth:
       - name: "customtkinter"
         text: "interfaz gráfica"
       - name: "pillow"
-        text: "lectura de imágenes"
-      - name: "pyzbar"
-        text: "decodificación QR (principal)"
-      - name: "opencv-python"
-        text: "decodificación QR (fallback)"
+        text: "imágenes, portapapeles y captura"
+      - name: "opencv-python-headless"
+        text: "lectura de QR, sin librerías nativas"
       - name: "mss"
         text: "captura multi-monitor"
 
@@ -367,11 +374,13 @@ google_auth:
     items:
       - icon: "fas fa-camera"
         title: "El escáner de pantalla no funciona"
+        text_html: "<strong>macOS:</strong> Ajustes del Sistema → Privacidad y seguridad → <strong>Grabación de pantalla</strong> → activa Terminal. <strong>Linux con Wayland:</strong> haz una captura y usa <strong>Imagen QR → Pegar imagen</strong>."
       - icon: "fab fa-python"
-        title: "Varias versiones de Python en Windows"
+        title: "El lanzador dice que faltan dependencias"
+        text_html: "Borra la carpeta <code>.venv</code> y vuelve a abrir el lanzador."
       - icon: "fas fa-qrcode"
-        title: "Error al importar pyzbar en Windows"
-        text_html: "<code>pyzbar</code> requiere librerías nativas. Si falla, <code>opencv-python</code> se usa como alternativa automáticamente."
+        title: "No detecta el QR"
+        text_html: "Que el QR se vea entero y nítido; si es muy pequeño, amplíalo antes de capturarlo. También puedes usar el modo URL."
 
   security:
     kicker: "/ seguridad"

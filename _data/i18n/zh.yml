@@ -160,7 +160,7 @@ google_auth:
     title_highlight: "Extractor"
     copy_es: "Exporta tus cuentas TOTP de Google Authenticator a TXT, Aegis, 2FAS o CSV."
     copy_en: "Export your Google Authenticator TOTP accounts to TXT, Aegis, 2FAS or CSV."
-    chips: ["Python 3.10+", "Windows", "macOS", "Linux", "MIT"]
+    chips: ["Python 3.9+", "Windows", "macOS", "Linux", "MIT"]
     cta_github: "在 GitHub 上查看"
     cta_download: "下载 ZIP →"
 
@@ -192,17 +192,26 @@ google_auth:
   installation:
     kicker: "/ 安装"
     title: "安装。"
-    step1_label: "1. 克隆代码仓库"
-    requirements_html: '<strong>📌 系统要求：</strong>Python 3.10 或更高版本。在 Windows 上安装时，请勾选 <strong>"Add Python to PATH"</strong>。'
-    step2_label: "2. 安装依赖项"
-    linux_note_html: "<strong>🐧 Linux / macOS：</strong>您还需要原生的 zbar 库："
+    step1_label: "1. 下载 ZIP（上方按钮）或克隆仓库"
+    requirements_html: "<strong>📌 系统要求：</strong>Python 3.9 或更高版本。在 Windows 上安装时，请勾选 <strong>\"Add Python to PATH\"</strong>。在 macOS 上，请使用 <a href=\"https://www.python.org/downloads/macos/\" target=\"_blank\" rel=\"noopener\">python.org</a> 的安装程序。"
+    step2_label: "2. 打开适合你系统的启动器"
+    launchers:
+      - os: "Windows"
+        icon: "fab fa-windows"
+        text_html: "双击 <code>ejecutar.bat</code>"
+      - os: "macOS"
+        icon: "fab fa-apple"
+        text_html: "双击 <code>ejecutar.command</code>（首次：右键 → 打开）"
+      - os: "Linux"
+        icon: "fab fa-linux"
+        text_html: "在终端中运行 <code>./ejecutar.sh</code>"
+    launcher_note_html: "首次运行会创建 <code>.venv</code> 文件夹并自动安装所有依赖（约 1 分钟）。之后即可立即启动，且不会改动系统的 Python。不再需要 <code>pip install</code> 或 <code>zbar</code>。"
+    linux_note_html: "<strong>🐧 Linux：</strong>如果启动器提示缺少 Tkinter 或 venv，请安装："
 
   usage:
     kicker: "/ 使用方法"
     title: "如何运行。"
-    run_label: "运行"
-    windows_note_html: "<strong>💡 Windows 上有多个 Python 版本时：</strong>"
-    batch_note_html: "或者创建一个 <code>run.bat</code> 文件："
+    run_label: "手动运行（可选）"
 
   guide:
     kicker: "/ 使用指南"
@@ -241,25 +250,25 @@ google_auth:
       - name: "customtkinter"
         text: "图形界面"
       - name: "pillow"
-        text: "图片读取"
-      - name: "pyzbar"
-        text: "二维码解码（主要方式）"
-      - name: "opencv-python"
-        text: "二维码解码（备用方式）"
+        text: "图像、剪贴板与截图"
+      - name: "opencv-python-headless"
+        text: "QR 解码，无需本地库"
       - name: "mss"
-        text: "多显示器截屏"
+        text: "多显示器截图"
 
   troubleshooting:
     kicker: "/ 帮助"
     title: "故障排除。"
     items:
       - icon: "fas fa-camera"
-        title: "屏幕扫描功能无法使用"
+        title: "屏幕扫描不起作用"
+        text_html: "<strong>macOS：</strong>系统设置 → 隐私与安全性 → <strong>录屏</strong> → 启用“终端”。<strong>使用 Wayland 的 Linux：</strong>先截图，再使用 <strong>QR 图片 → 粘贴图片</strong>。"
       - icon: "fab fa-python"
-        title: "Windows 上安装了多个 Python 版本"
+        title: "启动器提示缺少依赖"
+        text_html: "删除 <code>.venv</code> 文件夹，然后重新打开启动器。"
       - icon: "fas fa-qrcode"
-        title: "在 Windows 上导入 pyzbar 时出错"
-        text_html: "<code>pyzbar</code> 需要原生库支持。如果失败，系统会自动使用 <code>opencv-python</code> 作为备用方案。"
+        title: "无法识别二维码"
+        text_html: "确保二维码完整且清晰；如果太小，请先放大再截图。也可以使用 URL 模式。"
 
   security:
     kicker: "/ 安全性"
