@@ -296,11 +296,11 @@ extension:
     copy: "Vexo 的免费配套扩展。在浏览器中安装后，模板弹窗将始终精确显示在光标所在位置，适用于任何网站。"
     cta_install: "🧩 安装免费扩展"
     browsers_note: "Chrome · Edge · Brave · Opera · Vivaldi ——以及更多基于 Chromium 的浏览器"
-    preview_window_title: "FLOWMATICC · POSITION CARET"
+    preview_window_title: "VEXO · POSITION CARET"
     preview_status: "已连接 · 活跃"
     preview_site: "mail.google.com"
     preview_exclude: "🚫 排除此网站"
-    preview_toggle_label: "截取时显示红色圆圈"
+    preview_toggle_label: "截取时标记光标"
 
   how:
     kicker: "/ 工作原理"

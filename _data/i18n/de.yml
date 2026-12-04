@@ -298,11 +298,11 @@ extension:
     copy: "Kostenlose Begleiterweiterung für Vexo. Installieren Sie sie in Ihrem Browser, und das Vorlagen-Popup erscheint immer genau an der Cursorposition, auf jeder Website."
     cta_install: "🧩 Kostenlose Erweiterung installieren"
     browsers_note: "Chrome · Edge · Brave · Opera · Vivaldi — und weitere Chromium-Browser"
-    preview_window_title: "FLOWMATICC · POSITION CARET"
+    preview_window_title: "VEXO · POSITION CARET"
     preview_status: "Verbunden · aktiv"
     preview_site: "mail.google.com"
     preview_exclude: "🚫 Diese Website ausschließen"
-    preview_toggle_label: "Roten Kreis beim Erfassen anzeigen"
+    preview_toggle_label: "Cursor beim Erfassen markieren"
 
   how:
     kicker: "/ so funktioniert es"

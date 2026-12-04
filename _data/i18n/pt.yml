@@ -298,11 +298,11 @@ extension:
     copy: "Extensão complementar gratuita para o Vexo. Instale-a no seu navegador e o popup de modelos sempre aparecerá na posição exata do cursor, em qualquer site."
     cta_install: "🧩 Instalar extensão gratuita"
     browsers_note: "Chrome · Edge · Brave · Opera · Vivaldi — e outros navegadores Chromium"
-    preview_window_title: "FLOWMATICC · POSITION CARET"
+    preview_window_title: "VEXO · POSITION CARET"
     preview_status: "Conectado · ativo"
     preview_site: "mail.google.com"
     preview_exclude: "🚫 Excluir este site"
-    preview_toggle_label: "Mostrar círculo vermelho ao capturar"
+    preview_toggle_label: "Destacar o cursor ao capturar"
 
   how:
     kicker: "/ como funciona"

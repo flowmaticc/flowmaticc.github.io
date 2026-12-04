@@ -408,11 +408,11 @@ extension:
     copy: "Complemento gratuito para Vexo. Instálalo en tu navegador y el popup de plantillas aparecerá siempre en la posición exacta del cursor, en cualquier web."
     cta_install: "🧩 Instalar extensión gratis"
     browsers_note: "Chrome · Edge · Brave · Opera · Vivaldi — y más navegadores Chromium"
-    preview_window_title: "FLOWMATICC · POSITION CARET"
+    preview_window_title: "VEXO · POSITION CARET"
     preview_status: "Conectado · activo"
     preview_site: "mail.google.com"
     preview_exclude: "🚫 Excluir esta web"
-    preview_toggle_label: "Mostrar círculo rojo al capturar"
+    preview_toggle_label: "Marcar el cursor al capturarlo"
 
   how:
     kicker: "/ cómo funciona"

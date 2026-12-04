@@ -298,11 +298,11 @@ extension:
     copy: "Бесплатное дополнительное расширение для Vexo. Установите его в браузере, и всплывающее окно шаблонов всегда будет появляться точно в позиции курсора на любом сайте."
     cta_install: "🧩 Установить бесплатное расширение"
     browsers_note: "Chrome · Edge · Brave · Opera · Vivaldi — и другие браузеры на базе Chromium"
-    preview_window_title: "FLOWMATICC · POSITION CARET"
+    preview_window_title: "VEXO · POSITION CARET"
     preview_status: "Подключено · активно"
     preview_site: "mail.google.com"
     preview_exclude: "🚫 Исключить этот сайт"
-    preview_toggle_label: "Показывать красный круг при захвате"
+    preview_toggle_label: "Отмечать курсор при захвате"
 
   how:
     kicker: "/ как это работает"

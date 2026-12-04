@@ -299,11 +299,11 @@ extension:
     copy: "Free companion extension for Vexo. Install it in your browser and the template popup will always appear at the exact cursor position, on any website."
     cta_install: "🧩 Install the free extension"
     browsers_note: "Chrome · Edge · Brave · Opera · Vivaldi — and more Chromium browsers"
-    preview_window_title: "FLOWMATICC · POSITION CARET"
+    preview_window_title: "VEXO · POSITION CARET"
     preview_status: "Connected · active"
     preview_site: "mail.google.com"
     preview_exclude: "🚫 Exclude this site"
-    preview_toggle_label: "Show red circle when capturing"
+    preview_toggle_label: "Highlight the cursor when captured"
 
   how:
     kicker: "/ how it works"
