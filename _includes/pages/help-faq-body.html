@@ -1,4 +1,4 @@
-{% assign t = site.data.i18n[page.lang].help_faq %}
+{% assign t = site.data.i18n[page.lang].help_faq | default: site.data.ayuda_vexo[page.lang] %}
 
 <section class="hero hero--compact">
 <div class="container">
@@ -49,9 +49,9 @@
 
 <section class="final-cta" id="cta-final">
 <div class="container">
-  <h2>{{ site.data.i18n[page.lang].home.final_cta.title }}</h2>
-  <p>{{ site.data.i18n[page.lang].home.final_cta.text }}</p>
-  <a href="{{ site.links.app_download }}" class="cta-button" data-umami="descarga-vexo" data-umami-donde="ayuda">{{ site.data.i18n[page.lang].home.final_cta.button }}</a>
+  <h2>{{ site.data.i18n[page.lang].vexo.final_cta.title }}</h2>
+  <p>{{ site.data.i18n[page.lang].vexo.final_cta.text }}</p>
+  <a href="{{ site.links.app_download }}" class="cta-button" data-umami="descarga-vexo" data-umami-donde="ayuda">{{ site.data.i18n[page.lang].vexo.final_cta.button }}</a>
 </div>
 </section>
 

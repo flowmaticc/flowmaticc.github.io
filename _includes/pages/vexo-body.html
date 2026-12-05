@@ -273,9 +273,8 @@
     {% endfor %}
   </div>
 
-  {%- if page.lang == 'es' or page.lang == nil %}
   <p style="margin-top:26px;text-align:center;">
-    <a href="/vexo/ayuda/" style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;text-decoration:underline;text-decoration-color:rgba(202,255,51,.35);" data-umami="enlace" data-umami-donde="ayuda">
+    <a href="{{ vx }}ayuda/" style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;text-decoration:underline;text-decoration-color:rgba(202,255,51,.35);" data-umami="enlace" data-umami-donde="ayuda">
       {% if page.lang == 'en' %}More questions? See the full help center →
       {% elsif page.lang == 'fr' %}D'autres questions ? Voir le centre d'aide complet →
       {% elsif page.lang == 'de' %}Weitere Fragen? Zum vollständigen Hilfebereich →
@@ -287,7 +286,6 @@
       {% endif %}
     </a>
   </p>
-  {%- endif %}
 
 </div>
 </section>

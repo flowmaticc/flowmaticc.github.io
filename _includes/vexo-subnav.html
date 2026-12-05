@@ -6,9 +6,7 @@
     <div class="subnav-links">
       <a href="{{ vx }}extension/" class="{% if page.subseccion == 'extension' %}active{% endif %}" data-umami="menu" data-umami-donde="vexo-extension">{{ s.vexo_nav.extension }}</a>
       <a href="{{ vx_nov }}" class="{% if page.subseccion == 'novedades' %}active{% endif %}" data-umami="menu" data-umami-donde="vexo-novedades">{{ s.vexo_nav.novedades }}</a>
-      {%- if page.lang == 'es' or page.lang == nil %}
-      <a href="/vexo/ayuda/" class="{% if page.subseccion == 'ayuda' %}active{% endif %}" data-umami="menu" data-umami-donde="vexo-ayuda">{{ s.vexo_nav.ayuda }}</a>
-      {%- endif %}
+      <a href="{{ vx }}ayuda/" class="{% if page.subseccion == 'ayuda' %}active{% endif %}" data-umami="menu" data-umami-donde="vexo-ayuda">{{ s.vexo_nav.ayuda }}</a>
     </div>
     <a href="{{ site.links.app_download }}" class="subnav-cta" data-umami="descarga-vexo" data-umami-donde="subnav">↓ {{ s.vexo_nav.descargar }}</a>
   </div>

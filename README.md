@@ -8,7 +8,7 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 | Dirección | Qué es |
 |---|---|
 | `/` (+ `/en/`, `/fr/`…) | Portada: una tarjeta por herramienta (sale de `_data/herramientas.yml`) |
-| `/vexo/` | Vexo, con su subsección: `extension/` (Position Caret), `novedades/` (`/xx/vexo/changelog/` en otros idiomas) y `ayuda/` (solo español) |
+| `/vexo/` | Vexo, con su subsección: `extension/` (Position Caret), `novedades/` (`/xx/vexo/changelog/` en otros idiomas) y `ayuda/` |
 | `/utilities/bloqueador-android/` | Garbillo (español e inglés) |
 | `/utilities/google-auth/` | Google Auth Extractor |
 | `/legal/…` | Textos legales comunes |

@@ -188,7 +188,7 @@ help_faq:
       label: "Firmas de correo"
       items:
         - q: "¿Cómo creo una firma?"
-          a_html: "En <strong>Ajustes → Firmas</strong> pulsa <strong>Nueva firma</strong>. Se abre un editor en tu navegador: pega la firma que ya usas (cópiala con Ctrl+C desde tu correo o CRM) o créala desde cero con texto, imágenes, enlaces y colores. Ponle un nombre y pulsa <strong>Guardar firma</strong>."
+          a_html: "En <strong>Ajustes → Firmas</strong> pulsa <strong>Nueva firma</strong>. Se abre el editor en una ventana de Vexo: pega la firma que ya usas (cópiala con Ctrl+C desde tu correo o CRM) o créala desde cero con texto, imágenes, enlaces y colores. Ponle un nombre y pulsa <strong>Guardar firma</strong>."
         - q: "¿Cómo la pego?"
           a_html: "Igual que una plantilla: escribe el detonante y <code>firma</code> (o parte de su nombre). Las firmas aparecen como «Firma: …» en el buscador."
         - q: "¿Dónde se guardan y qué pasa con las imágenes?"
