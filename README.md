@@ -27,7 +27,7 @@ redirigen a las nuevas (`_layouts/redirect.html`): Vexo instalado y la ficha de 
 
 - `_includes/navbar-v2.html`, `footer-v2.html`: cabecera y pie de Flowmaticc. El selector de idioma lleva a la misma página en el otro idioma (`url-idioma.html`).
 - `_includes/vexo-subnav.html`: barra de Vexo (Extensión, Novedades, Ayuda, Descargar) en las páginas con `seccion: vexo`.
-- `_includes/demo-vexo.html` + `js/demo-vexo.js` + `_data/demo_vexo.yml`: demo interactiva de Vexo (escribir `/` en un correo y usar el popup, con el aspecto del popup real de `rust/vexo/src/popup.rs`). Plantillas de ejemplo en español e inglés.
+- `_includes/demo-vexo.html` + `js/demo-vexo.js` + `_data/demo_vexo.yml`: demo interactiva de Vexo (escribir `/` en un correo y usar el popup, con el aspecto del popup real de `rust/vexo/src/popup.rs`). Plantillas de ejemplo en los 8 idiomas.
 - Textos: `_data/i18n/<idioma>.yml` (`sitio:` para lo común, `vexo:` para la página de Vexo…).
 - Marca: `img/marca/` (icono y `og-flowmaticc.png`), `img/vexo/og-vexo.png`. Se generan con `_herramientas/crear_iconos.py` y `_herramientas/crear_og.py`.
 

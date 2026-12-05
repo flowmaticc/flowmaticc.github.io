@@ -1,5 +1,5 @@
 # Demo interactiva de Vexo (_includes/demo-vexo.html + js/demo-vexo.js).
-# Plantillas de ejemplo por idioma (si falta uno, se usa el inglés).
+# Plantillas de ejemplo en los 8 idiomas de la web (si falta uno, se usa el inglés).
 # tipo: docx (W) · odt (O) · txt (T) · web (P) · firma (F), como el popup real.
 # carpeta: la que sale a la derecha en el popup ("" = la carpeta principal, no se muestra).
 
@@ -74,3 +74,219 @@ en:
       tipo: txt
       carpeta: ""
       html: "<p>I'll call you in 10 minutes.</p>"
+
+fr:
+  ventana: "Nouveau message"
+  para: "À : marta@client.fr"
+  asunto: "Objet : Votre commande"
+  saludo: "Bonjour Marta,"
+  pista: "Essayez : tapez <kbd>/</kbd> et une partie du nom · <kbd>↑</kbd><kbd>↓</kbd> pour choisir · <kbd>Entrée</kbd> pour coller"
+  pista_movil: "Touchez le message et tapez <kbd>/</kbd>"
+  reiniciar: "Recommencer"
+  ahora_tu: "À vous : tapez / dans le message"
+  demo_auto: "/devis"
+  plantillas:
+    - nombre: "Bienvenue nouveau client"
+      tipo: docx
+      carpeta: Clients
+      html: "<p>Bienvenue ! À partir d’aujourd’hui, vous avez :</p><ul><li><b>Une assistance prioritaire</b> par e-mail</li><li>L’accès à votre espace client</li></ul>"
+    - nombre: "Réponse réclamation"
+      tipo: odt
+      carpeta: Clients
+      html: "<p>Désolés pour la gêne occasionnée. Nous avons examiné votre dossier et <b>il est résolu</b> : le remboursement arrivera sous 3 à 5 jours.</p>"
+    - nombre: "Devis standard"
+      tipo: docx
+      carpeta: Ventes
+      html: "<p>Voici le devis :</p><table><tr><th>Prestation</th><th>Prix</th></tr><tr><td>Installation</td><td>120 €</td></tr><tr><td>Maintenance annuelle</td><td>240 €</td></tr><tr><td><b>Total</b></td><td><b>360 €</b></td></tr></table>"
+    - nombre: "Suivi de commande"
+      tipo: web
+      carpeta: Ventes
+      html: "<p>Votre commande <b>n° 4821</b> a quitté l’entrepôt. Vous la recevrez <span style=\"color:#1a7f37\"><b>demain avant 14 h</b></span>.</p>"
+    - nombre: "Signature : Commercial"
+      tipo: firma
+      carpeta: _Signatures
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · Commercial<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Note rapide"
+      tipo: txt
+      carpeta: ""
+      html: "<p>Je vous appelle dans 10 minutes.</p>"
+
+de:
+  ventana: "Neue Nachricht"
+  para: "An: marta@kunde.de"
+  asunto: "Betreff: Ihre Bestellung"
+  saludo: "Hallo Marta,"
+  pista: "Probieren Sie: <kbd>/</kbd> und einen Teil des Namens tippen · <kbd>↑</kbd><kbd>↓</kbd> zum Wählen · <kbd>Enter</kbd> zum Einfügen"
+  pista_movil: "Tippen Sie in die Nachricht und geben Sie <kbd>/</kbd> ein"
+  reiniciar: "Zurücksetzen"
+  ahora_tu: "Jetzt Sie: tippen Sie / in die Nachricht"
+  demo_auto: "/angeb"
+  plantillas:
+    - nombre: "Willkommen Neukunde"
+      tipo: docx
+      carpeta: Kunden
+      html: "<p>Herzlich willkommen! Ab heute haben Sie:</p><ul><li><b>Bevorzugten Support</b> per E-Mail</li><li>Zugang zu Ihrem Kundenbereich</li></ul>"
+    - nombre: "Antwort Reklamation"
+      tipo: odt
+      carpeta: Kunden
+      html: "<p>Entschuldigen Sie die Unannehmlichkeiten. Wir haben Ihren Fall geprüft und <b>er ist gelöst</b>: Die Erstattung kommt in 3–5 Tagen.</p>"
+    - nombre: "Standardangebot"
+      tipo: docx
+      carpeta: Vertrieb
+      html: "<p>Hier ist das Angebot:</p><table><tr><th>Leistung</th><th>Preis</th></tr><tr><td>Installation</td><td>120 €</td></tr><tr><td>Jährliche Wartung</td><td>240 €</td></tr><tr><td><b>Gesamt</b></td><td><b>360 €</b></td></tr></table>"
+    - nombre: "Sendungsverfolgung"
+      tipo: web
+      carpeta: Vertrieb
+      html: "<p>Ihre Bestellung <b>Nr. 4821</b> hat das Lager verlassen. Sie erhalten sie <span style=\"color:#1a7f37\"><b>morgen vor 14 Uhr</b></span>.</p>"
+    - nombre: "Signatur: Vertrieb"
+      tipo: firma
+      carpeta: _Signaturen
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · Vertrieb<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Kurznotiz"
+      tipo: txt
+      carpeta: ""
+      html: "<p>Ich rufe Sie in 10 Minuten an.</p>"
+
+pt:
+  ventana: "Nova mensagem"
+  para: "Para: marta@cliente.pt"
+  asunto: "Assunto: A sua encomenda"
+  saludo: "Olá Marta,"
+  pista: "Experimente: escreva <kbd>/</kbd> e parte do nome · <kbd>↑</kbd><kbd>↓</kbd> para escolher · <kbd>Enter</kbd> para colar"
+  pista_movil: "Toque na mensagem e escreva <kbd>/</kbd>"
+  reiniciar: "Recomeçar"
+  ahora_tu: "Agora é a sua vez: escreva / na mensagem"
+  demo_auto: "/orça"
+  plantillas:
+    - nombre: "Boas-vindas cliente novo"
+      tipo: docx
+      carpeta: Clientes
+      html: "<p>Damos-lhe as boas-vindas. A partir de hoje tem:</p><ul><li><b>Suporte prioritário</b> por e-mail</li><li>Acesso à sua área de cliente</li></ul>"
+    - nombre: "Resposta a reclamação"
+      tipo: odt
+      carpeta: Clientes
+      html: "<p>Lamentamos o incómodo. Analisámos o seu caso e <b>já está resolvido</b>: o reembolso chega em 3 a 5 dias.</p>"
+    - nombre: "Orçamento padrão"
+      tipo: docx
+      carpeta: Vendas
+      html: "<p>Segue o orçamento:</p><table><tr><th>Serviço</th><th>Preço</th></tr><tr><td>Instalação</td><td>120 €</td></tr><tr><td>Manutenção anual</td><td>240 €</td></tr><tr><td><b>Total</b></td><td><b>360 €</b></td></tr></table>"
+    - nombre: "Seguimento da encomenda"
+      tipo: web
+      carpeta: Vendas
+      html: "<p>A sua encomenda <b>n.º 4821</b> já saiu do armazém. Vai recebê-la <span style=\"color:#1a7f37\"><b>amanhã antes das 14:00</b></span>.</p>"
+    - nombre: "Assinatura: Comercial"
+      tipo: firma
+      carpeta: _Assinaturas
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · Comercial<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Nota rápida"
+      tipo: txt
+      carpeta: ""
+      html: "<p>Ligo-lhe daqui a 10 minutos.</p>"
+
+it:
+  ventana: "Nuovo messaggio"
+  para: "A: marta@cliente.it"
+  asunto: "Oggetto: Il tuo ordine"
+  saludo: "Ciao Marta,"
+  pista: "Prova: scrivi <kbd>/</kbd> e parte del nome · <kbd>↑</kbd><kbd>↓</kbd> per scegliere · <kbd>Invio</kbd> per incollare"
+  pista_movil: "Tocca il messaggio e scrivi <kbd>/</kbd>"
+  reiniciar: "Ricomincia"
+  ahora_tu: "Tocca a te: scrivi / nel messaggio"
+  demo_auto: "/preven"
+  plantillas:
+    - nombre: "Benvenuto nuovo cliente"
+      tipo: docx
+      carpeta: Clienti
+      html: "<p>Benvenuto! Da oggi hai:</p><ul><li><b>Assistenza prioritaria</b> via e-mail</li><li>Accesso alla tua area clienti</li></ul>"
+    - nombre: "Risposta a reclamo"
+      tipo: odt
+      carpeta: Clienti
+      html: "<p>Ci scusiamo per il disagio. Abbiamo esaminato il tuo caso ed <b>è risolto</b>: il rimborso arriverà in 3–5 giorni.</p>"
+    - nombre: "Preventivo standard"
+      tipo: docx
+      carpeta: Vendite
+      html: "<p>Ecco il preventivo:</p><table><tr><th>Voce</th><th>Prezzo</th></tr><tr><td>Installazione</td><td>120 €</td></tr><tr><td>Manutenzione annuale</td><td>240 €</td></tr><tr><td><b>Totale</b></td><td><b>360 €</b></td></tr></table>"
+    - nombre: "Tracciamento ordine"
+      tipo: web
+      carpeta: Vendite
+      html: "<p>Il tuo ordine <b>n. 4821</b> è partito dal magazzino. Lo riceverai <span style=\"color:#1a7f37\"><b>domani entro le 14:00</b></span>.</p>"
+    - nombre: "Firma: Commerciale"
+      tipo: firma
+      carpeta: _Firme
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · Commerciale<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Nota veloce"
+      tipo: txt
+      carpeta: ""
+      html: "<p>Ti chiamo tra 10 minuti.</p>"
+
+zh:
+  ventana: "新邮件"
+  para: "收件人：marta@client.cn"
+  asunto: "主题：您的订单"
+  saludo: "Marta 您好，"
+  pista: "试试看：输入 <kbd>/</kbd> 和名称的一部分 · <kbd>↑</kbd><kbd>↓</kbd> 选择 · <kbd>Enter</kbd> 粘贴"
+  pista_movil: "点击邮件正文并输入 <kbd>/</kbd>"
+  reiniciar: "重置"
+  ahora_tu: "轮到你了：在邮件中输入 /"
+  demo_auto: "/报价"
+  plantillas:
+    - nombre: "欢迎新客户"
+      tipo: docx
+      carpeta: 客户
+      html: "<p>欢迎加入！从今天起您可以享受：</p><ul><li>邮件<b>优先支持</b></li><li>访问您的客户专区</li></ul>"
+    - nombre: "投诉回复"
+      tipo: odt
+      carpeta: 客户
+      html: "<p>给您带来不便，我们深表歉意。我们已审核您的情况，<b>问题已解决</b>：退款将在 3–5 天内到账。</p>"
+    - nombre: "标准报价"
+      tipo: docx
+      carpeta: 销售
+      html: "<p>以下是报价：</p><table><tr><th>项目</th><th>价格</th></tr><tr><td>安装</td><td>¥900</td></tr><tr><td>年度维护</td><td>¥1800</td></tr><tr><td><b>合计</b></td><td><b>¥2700</b></td></tr></table>"
+    - nombre: "订单跟踪"
+      tipo: web
+      carpeta: 销售
+      html: "<p>您的订单 <b>#4821</b> 已出库，将于<span style=\"color:#1a7f37\"><b>明天 14:00 前</b></span>送达。</p>"
+    - nombre: "签名：销售"
+      tipo: firma
+      carpeta: _签名
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · 销售<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "快速备注"
+      tipo: txt
+      carpeta: ""
+      html: "<p>我 10 分钟后给您打电话。</p>"
+
+ru:
+  ventana: "Новое письмо"
+  para: "Кому: marta@client.ru"
+  asunto: "Тема: Ваш заказ"
+  saludo: "Здравствуйте, Марта!"
+  pista: "Попробуйте: введите <kbd>/</kbd> и часть названия · <kbd>↑</kbd><kbd>↓</kbd> — выбор · <kbd>Enter</kbd> — вставить"
+  pista_movil: "Коснитесь письма и введите <kbd>/</kbd>"
+  reiniciar: "Сбросить"
+  ahora_tu: "Теперь вы: введите / в письме"
+  demo_auto: "/смет"
+  plantillas:
+    - nombre: "Приветствие нового клиента"
+      tipo: docx
+      carpeta: Клиенты
+      html: "<p>Добро пожаловать! С сегодняшнего дня у вас есть:</p><ul><li><b>Приоритетная поддержка</b> по почте</li><li>Доступ к личному кабинету</li></ul>"
+    - nombre: "Ответ на жалобу"
+      tipo: odt
+      carpeta: Клиенты
+      html: "<p>Приносим извинения за неудобства. Мы рассмотрели ваш случай, и <b>вопрос решён</b>: возврат поступит в течение 3–5 дней.</p>"
+    - nombre: "Стандартная смета"
+      tipo: docx
+      carpeta: Продажи
+      html: "<p>Отправляю смету:</p><table><tr><th>Услуга</th><th>Цена</th></tr><tr><td>Установка</td><td>120 €</td></tr><tr><td>Годовое обслуживание</td><td>240 €</td></tr><tr><td><b>Итого</b></td><td><b>360 €</b></td></tr></table>"
+    - nombre: "Отслеживание заказа"
+      tipo: web
+      carpeta: Продажи
+      html: "<p>Ваш заказ <b>№ 4821</b> отправлен со склада. Вы получите его <span style=\"color:#1a7f37\"><b>завтра до 14:00</b></span>.</p>"
+    - nombre: "Подпись: Продажи"
+      tipo: firma
+      carpeta: _Подписи
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Алекс Руис</b> · Отдел продаж<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Быстрая заметка"
+      tipo: txt
+      carpeta: ""
+      html: "<p>Перезвоню вам через 10 минут.</p>"
