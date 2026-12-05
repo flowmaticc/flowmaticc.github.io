@@ -73,8 +73,8 @@
   nombre: Garbillo
   estado: beta
   plataformas: [Android]
-  ruta: /utilities/bloqueador-android/
-  ruta_idioma: /LANG/utilities/bloqueador-android/
+  ruta: /garbillo/
+  ruta_idioma: /LANG/garbillo/
   idiomas: [es, en]
   visual:
     tipo: movil
@@ -117,8 +117,8 @@
   nombre: Google Auth Extractor
   estado: estable
   plataformas: [Windows, macOS, Linux]
-  ruta: /utilities/google-auth/
-  ruta_idioma: /LANG/utilities/google-auth/
+  ruta: /google-auth-extractor/
+  ruta_idioma: /LANG/google-auth-extractor/
   idiomas: [es, en, fr, de, pt, it, zh, ru]
   visual:
     tipo: captura

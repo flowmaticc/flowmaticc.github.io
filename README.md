@@ -9,12 +9,12 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 |---|---|
 | `/` (+ `/en/`, `/fr/`…) | Portada: una tarjeta por herramienta (sale de `_data/herramientas.yml`) |
 | `/vexo/` | Vexo, con su subsección: `extension/` (Position Caret), `novedades/` (`/xx/vexo/changelog/` en otros idiomas) y `ayuda/` |
-| `/utilities/bloqueador-android/` | Garbillo (español e inglés) |
-| `/utilities/google-auth/` | Google Auth Extractor |
+| `/garbillo/` | Garbillo (español e inglés), con `privacidad/` (`/en/garbillo/privacy/`) |
+| `/google-auth-extractor/` | Google Auth Extractor (8 idiomas) |
 | `/legal/…` | Textos legales comunes |
 | `/config/endpoints.json` | Direcciones que lee Vexo para actualizarse. **No mover nunca** |
 
-Las direcciones antiguas (`/utilities/extension/`, `/novedades/`, `/xx/changelog/`, `/ayuda/`)
+Las direcciones antiguas (`/utilities/extension/`, `/utilities/bloqueador-android/`, `/utilities/google-auth/`, `/novedades/`, `/xx/changelog/`, `/ayuda/`)
 redirigen a las nuevas (`_layouts/redirect.html`): Vexo instalado y la ficha de la Chrome Web Store las usan.
 
 ## Añadir una herramienta

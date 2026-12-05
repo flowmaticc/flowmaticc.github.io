@@ -1,0 +1,11 @@
+---
+layout: default
+design: v2
+lang: pt
+title: Google Auth Extractor · Exporte suas contas TOTP · Flowmaticc
+description: Exporte suas contas TOTP do Google Authenticator para TXT, Aegis, 2FAS ou CSV. Ferramenta gratuita e de código aberto.
+canonical: https://flowmaticc.github.io/pt/google-auth-extractor/
+extra_js: "const VERSION = '1.1';\nconst cachedVersion = localStorage.getItem('app_version');\nif (cachedVersion !== VERSION) {\n  localStorage.setItem('app_version', VERSION);\n  location.reload(true);\n}"
+seccion: google-auth
+---
+{% include pages/google-auth-body.html %}
