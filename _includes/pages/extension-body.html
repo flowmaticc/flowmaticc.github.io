@@ -23,27 +23,7 @@
   </div>
   <p style="margin-top:14px;color:var(--muted-2);font-family:'DM Mono',monospace;font-size:10px;">{{ t.hero.browsers_note }}</p>
 
-  <div class="product-window" style="max-width:380px;margin:50px auto 0;cursor:default;" data-reveal>
-    <div class="window-top">
-      <span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span>
-      <span class="window-title"><img src="/img/extension/vexo-v.png" alt="" width="14" height="14" style="vertical-align:-2px;margin-right:6px;">{{ t.hero.preview_window_title }}</span>
-    </div>
-    <div class="window-body" style="padding:16px;">
-      <div class="util-preview-row">
-        <span class="util-status-dot"></span>
-        <span style="margin-right:auto;padding-left:8px;">{{ t.hero.preview_status }}</span>
-        <span style="color:var(--muted-2);font-family:'DM Mono',monospace;font-size:9px;">v4.1.0</span>
-      </div>
-      <div class="util-preview-row">
-        <span>{{ t.hero.preview_site }}</span>
-        <span style="color:#e07a7a;font-family:'DM Mono',monospace;font-size:9px;">{{ t.hero.preview_exclude }}</span>
-      </div>
-      <div class="util-preview-row">
-        <span>{{ t.hero.preview_toggle_label }}</span>
-        <span class="util-toggle-fake"></span>
-      </div>
-    </div>
-  </div>
+  <div class="pcx-escena">{% include popup-extension.html %}</div>
 
 </div>
 </section>

@@ -1,0 +1,59 @@
+{%- comment -%}
+  El popup real de la extensión «Vexo - Position Caret» (copia de
+  Utilidades/chrome_extension/popup.html, mismas medidas y colores), con sus
+  textos (_data/extension_popup.yml). Se puede tocar: excluir/permitir la web,
+  el interruptor y quitar webs de la lista, como en la extensión.
+  include.web: dominio de ejemplo (por defecto mail.google.com).
+{%- endcomment -%}
+{%- assign ep = site.data.extension_popup -%}
+{%- assign et = ep.textos[page.lang] | default: ep.textos.en -%}
+{%- assign dominio = include.web | default: 'mail.google.com' -%}
+<div class="pcx" data-reveal>
+  <div class="pcx-cabecera">
+    <img src="/img/extension/vexo-v.png" alt="" width="30" height="30">
+    <div class="pcx-marca"><div class="pcx-h1">Vexo</div><div class="pcx-ceja">{{ et.eyebrow }}</div></div>
+    <span class="pcx-version">v{{ ep.version }}</span>
+  </div>
+  <div class="pcx-tarjeta">
+    <div class="pcx-estado"><span class="pcx-punto pcx-activo"></span><span class="pcx-estado-txt" data-activo="{{ et.estadoActivo | escape }}" data-excluida="{{ et.estadoExcluida | escape }}">{{ et.estadoActivo }}</span></div>
+  </div>
+  <div class="pcx-tarjeta">
+    <div class="pcx-etiqueta">{{ et.webActual }}</div>
+    <div class="pcx-web">{{ dominio }}</div>
+    <button type="button" class="pcx-boton pcx-principal" data-excluir="{{ et.btnExcluir | escape }}" data-permitir="{{ et.btnPermitir | escape }}">{{ et.btnExcluir }}</button>
+  </div>
+  <div class="pcx-tarjeta">
+    <div class="pcx-etiqueta">{{ et.opciones }}</div>
+    <label class="pcx-fila"><span>{{ et.circulo }}</span><span class="pcx-interruptor"><input type="checkbox"><span class="pcx-pista"></span></span></label>
+  </div>
+  <div class="pcx-tarjeta">
+    <div class="pcx-etiqueta">{{ et.excluidas }}</div>
+    <div class="pcx-lista" data-ninguna="{{ et.ninguna | escape }}" data-quitar="{{ et.quitar | escape }}"><div class="pcx-vacio">{{ et.ninguna }}</div></div>
+  </div>
+  <div class="pcx-pie">FLOWMATICC.GITHUB.IO</div>
+</div>
+<script>
+(function () {
+  var r = document.currentScript.previousElementSibling;
+  var dominio = r.querySelector(".pcx-web").textContent;
+  var boton = r.querySelector(".pcx-boton"), punto = r.querySelector(".pcx-punto"),
+      estado = r.querySelector(".pcx-estado-txt"), lista = r.querySelector(".pcx-lista");
+  var excluida = false;
+  function pintar() {
+    punto.className = "pcx-punto " + (excluida ? "pcx-excluida" : "pcx-activo");
+    estado.textContent = excluida ? estado.dataset.excluida : estado.dataset.activo;
+    boton.textContent = excluida ? boton.dataset.permitir : boton.dataset.excluir;
+    boton.className = "pcx-boton " + (excluida ? "pcx-secundario" : "pcx-principal");
+    lista.replaceChildren();
+    if (!excluida) {
+      var v = document.createElement("div"); v.className = "pcx-vacio"; v.textContent = lista.dataset.ninguna; lista.appendChild(v);
+    } else {
+      var f = document.createElement("div"), s = document.createElement("span"), b = document.createElement("button");
+      f.className = "pcx-elemento"; s.textContent = dominio; b.type = "button"; b.textContent = "×"; b.title = lista.dataset.quitar;
+      b.addEventListener("click", function () { excluida = false; pintar(); });
+      f.append(s, b); lista.appendChild(f);
+    }
+  }
+  boton.addEventListener("click", function () { excluida = !excluida; pintar(); });
+})();
+</script>

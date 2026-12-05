@@ -1,0 +1,100 @@
+# Textos del popup de la extensión (sacados de Utilidades/chrome_extension/_locales; chino → inglés,
+# la extensión no lo tiene). Para el dibujo de _includes/popup-extension.html.
+version: 4.1.0
+textos:
+  es:
+    eyebrow: / position caret
+    estadoActivo: Conectado con Vexo
+    estadoExcluida: Conectado · esta web está excluida
+    webActual: / esta web
+    btnExcluir: Excluir esta web
+    btnPermitir: Permitir esta web
+    opciones: / opciones
+    circulo: Marcar el cursor al capturarlo
+    excluidas: / webs excluidas
+    ninguna: Ninguna
+    quitar: Quitar
+  en:
+    eyebrow: / position caret
+    estadoActivo: Connected to Vexo
+    estadoExcluida: Connected · this site is excluded
+    webActual: / this site
+    btnExcluir: Exclude this site
+    btnPermitir: Allow this site
+    opciones: / options
+    circulo: Highlight the cursor when captured
+    excluidas: / excluded sites
+    ninguna: None
+    quitar: Remove
+  fr:
+    eyebrow: / position caret
+    estadoActivo: Connecté à Vexo
+    estadoExcluida: Connecté · ce site est exclu
+    webActual: / ce site
+    btnExcluir: Exclure ce site
+    btnPermitir: Autoriser ce site
+    opciones: / options
+    circulo: Marquer le curseur lors de la capture
+    excluidas: / sites exclus
+    ninguna: Aucun
+    quitar: Retirer
+  de:
+    eyebrow: / position caret
+    estadoActivo: Mit Vexo verbunden
+    estadoExcluida: Verbunden · diese Website ist ausgeschlossen
+    webActual: / diese Website
+    btnExcluir: Diese Website ausschließen
+    btnPermitir: Diese Website zulassen
+    opciones: / optionen
+    circulo: Cursor beim Erfassen markieren
+    excluidas: / ausgeschlossene websites
+    ninguna: Keine
+    quitar: Entfernen
+  it:
+    eyebrow: / position caret
+    estadoActivo: Connesso a Vexo
+    estadoExcluida: Connesso · questo sito è escluso
+    webActual: / questo sito
+    btnExcluir: Escludi questo sito
+    btnPermitir: Consenti questo sito
+    opciones: / opzioni
+    circulo: Evidenzia il cursore durante la cattura
+    excluidas: / siti esclusi
+    ninguna: Nessuno
+    quitar: Rimuovi
+  ru:
+    eyebrow: / position caret
+    estadoActivo: Подключено к Vexo
+    estadoExcluida: Подключено · этот сайт исключён
+    webActual: / этот сайт
+    btnExcluir: Исключить этот сайт
+    btnPermitir: Разрешить этот сайт
+    opciones: / параметры
+    circulo: Отмечать курсор при захвате
+    excluidas: / исключённые сайты
+    ninguna: Нет
+    quitar: Удалить
+  pt:
+    eyebrow: / position caret
+    estadoActivo: Ligado ao Vexo
+    estadoExcluida: Ligado · este site está excluído
+    webActual: / este site
+    btnExcluir: Excluir este site
+    btnPermitir: Permitir este site
+    opciones: / opções
+    circulo: Destacar o cursor ao capturar
+    excluidas: / sites excluídos
+    ninguna: Nenhum
+    quitar: Remover
+  zh:
+    eyebrow: / position caret
+    estadoActivo: Connected to Vexo
+    estadoExcluida: Connected · this site is excluded
+    webActual: / this site
+    btnExcluir: Exclude this site
+    btnPermitir: Allow this site
+    opciones: / options
+    circulo: Highlight the cursor when captured
+    excluidas: / excluded sites
+    ninguna: None
+    quitar: Remove

@@ -15,7 +15,7 @@
     <div class="nav-links-v2" id="navLinks">
       <div class="dropdown">
         <button class="dropdown-btn nav-link-v2 {% if page.seccion %}active{% endif %}">{{ s.herramientas }} <span class="dropdown-icon">▾</span></button>
-        <div class="dropdown-menu dropdown-menu--herramientas">
+        <div class="dropdown-menu dropdown-menu--herramientas dropdown-menu--right">
           {%- for h in site.data.herramientas %}
           {%- include url-herramienta.html h=h %}
           <a href="{{ url_herramienta }}" class="dropdown-item dropdown-item--herramienta {% if page.seccion == h.id %}dropdown-item--active{% endif %}" data-umami="menu" data-umami-donde="{{ h.id }}">

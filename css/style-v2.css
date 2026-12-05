@@ -1560,3 +1560,52 @@ body.video-lightbox-open { overflow: hidden; }
   .vexo-extra { grid-template-columns: 1fr; }
   .footer-cols { gap: 40px; }
 }
+
+
+/* ── Popup real de la extensión (copia de chrome_extension/popup.html) ── */
+.pcx-escena { display: flex; justify-content: center; margin: 50px auto 0; }
+.pcx {
+  width: 300px; padding: 14px; text-align: left;
+  background: #101010; color: #f4f4ef; border: 1px solid #2d2d29;
+  font-family: "Manrope", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; font-size: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .55);
+}
+.pcx * { box-sizing: border-box; }
+.pcx-cabecera { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.pcx-cabecera img { width: 30px; height: 30px; }
+.pcx-marca { flex: 1; min-width: 0; }
+.pcx-h1 { font-size: 15px; font-weight: 800; letter-spacing: -0.4px; line-height: 1.1; }
+.pcx-ceja { font-family: "DM Mono", "Cascadia Mono", Consolas, monospace; font-size: 9.5px; color: #caff33; text-transform: uppercase; letter-spacing: 1.4px; margin-top: 3px; }
+.pcx-version { font-family: "DM Mono", "Cascadia Mono", Consolas, monospace; font-size: 10px; color: #5f5f5a; }
+.pcx-tarjeta { background: #161616; border: 1px solid #2d2d29; padding: 11px 12px; margin-bottom: 8px; }
+.pcx-etiqueta { font-family: "DM Mono", "Cascadia Mono", Consolas, monospace; font-size: 9.5px; color: #898983; text-transform: uppercase; letter-spacing: 1.4px; margin-bottom: 8px; }
+.pcx-estado { display: flex; align-items: center; gap: 9px; font-weight: 600; }
+.pcx-punto { width: 8px; height: 8px; flex-shrink: 0; background: #6b6b66; }
+.pcx-punto.pcx-activo { background: #caff33; box-shadow: 0 0 8px rgba(202, 255, 51, .55); }
+.pcx-punto.pcx-excluida { background: #ffb347; }
+.pcx-web { font-family: "DM Mono", "Cascadia Mono", Consolas, monospace; font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 9px; }
+.pcx-boton { width: 100%; padding: 10px 12px; border: 0; cursor: pointer; font-family: inherit; font-size: 11px; font-weight: 800; letter-spacing: .2px; transition: filter .15s, background .15s; }
+.pcx-principal { background: #caff33; color: #111; }
+.pcx-principal:hover { filter: brightness(1.08); }
+.pcx-secundario { background: #1b1b1b; color: #f4f4ef; border: 1px solid #2d2d29; }
+.pcx-secundario:hover { background: #242422; }
+.pcx-fila { display: flex; align-items: center; justify-content: space-between; gap: 10px; cursor: pointer; }
+.pcx-interruptor { position: relative; width: 34px; height: 18px; flex-shrink: 0; }
+.pcx-interruptor input { opacity: 0; width: 0; height: 0; position: absolute; }
+.pcx-pista { position: absolute; inset: 0; background: #1b1b1b; border: 1px solid #2d2d29; transition: background .2s, border-color .2s; }
+.pcx-pista::after { content: ""; position: absolute; width: 12px; height: 12px; top: 2px; left: 2px; background: #898983; transition: transform .2s, background .2s; }
+.pcx-interruptor input:checked + .pcx-pista { background: rgba(202, 255, 51, .12); border-color: #caff33; }
+.pcx-interruptor input:checked + .pcx-pista::after { transform: translateX(16px); background: #caff33; }
+.pcx-lista { display: flex; flex-direction: column; gap: 4px; }
+.pcx-elemento { display: flex; align-items: center; justify-content: space-between; gap: 8px; background: #1b1b1b; border: 1px solid #2d2d29; padding: 5px 8px; font-family: "DM Mono", "Cascadia Mono", Consolas, monospace; font-size: 11px; }
+.pcx-elemento span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pcx-elemento button { background: none; border: 0; color: #898983; cursor: pointer; font-size: 15px; line-height: 1; padding: 0 2px; }
+.pcx-elemento button:hover { color: #ffb347; }
+.pcx-vacio { color: #5f5f5a; font-size: 11px; }
+.pcx-pie { margin-top: 10px; text-align: center; font-family: "DM Mono", "Cascadia Mono", Consolas, monospace; font-size: 9.5px; color: #5f5f5a; letter-spacing: 1px; }
+
+/* ── Chino (y japonés/coreano): sin el espaciado negativo ni la interlínea apretada de los titulares latinos ── */
+:lang(zh) .hero h1, :lang(zh) .section h2, :lang(zh) h1, :lang(zh) h2, :lang(zh) h3,
+:lang(zh) .why-lead, :lang(zh) .herramienta h3 { letter-spacing: 0; line-height: 1.18; }
+:lang(zh) .hero h1 { font-size: clamp(40px, 6.4vw, 78px); }
+:lang(zh) .hero--hub h1 { font-size: clamp(36px, 5.2vw, 64px); }
