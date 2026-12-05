@@ -19,10 +19,12 @@
       <div class="footer-col">
         <div class="footer-col-title">Flowmaticc</div>
         <a href="mailto:gestiona.optimiza@gmail.com">{{ s.contacto }}</a>
-        <a href="/legal/privacidad/">{{ s.privacidad }}</a>
-        <a href="/legal/aviso-legal/">{{ s.aviso_legal }}</a>
-        <a href="/legal/terminos/">{{ s.terminos }}</a>
-        <a href="/legal/creditos/">{{ s.creditos }}</a>
+        {%- comment -%} Textos legales en español e inglés: el resto de idiomas, a los ingleses {%- endcomment -%}
+        {%- if page.lang == 'es' or page.lang == nil -%}{%- assign lg = '/legal/' -%}{%- else -%}{%- assign lg = '/en/legal/' -%}{%- endif %}
+        <a href="{{ lg }}privacidad/">{{ s.privacidad }}</a>
+        <a href="{{ lg }}aviso-legal/">{{ s.aviso_legal }}</a>
+        <a href="{{ lg }}terminos/">{{ s.terminos }}</a>
+        <a href="{{ lg }}creditos/">{{ s.creditos }}</a>
       </div>
     </div>
 
