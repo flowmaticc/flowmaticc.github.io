@@ -1,0 +1,22 @@
+{%- comment -%}
+  Demo interactiva de Vexo: un correo donde se escribe «/» y sale el popup real.
+  include.id: identificador único · include.compacta: true en las tarjetas.
+{%- endcomment -%}
+{%- assign dv = site.data.demo_vexo[page.lang] | default: site.data.demo_vexo.en -%}
+<div class="demo-vexo{% if include.compacta %} demo-vexo--compacta{% endif %}" id="{{ include.id }}" data-auto="{{ dv.demo_auto }}" data-ahora="{{ dv.ahora_tu | escape }}">
+  <script type="application/json" class="dv-datos">{{ dv.plantillas | jsonify }}</script>
+  <div class="dv-ventana">
+    <div class="dv-barra">
+      <span class="dv-titulo">{{ dv.ventana }}</span>
+      <button type="button" class="dv-reiniciar" aria-label="{{ dv.reiniciar }}">↺ {{ dv.reiniciar }}</button>
+    </div>
+    <div class="dv-cabecera">{{ dv.para }}</div>
+    <div class="dv-cabecera">{{ dv.asunto }}</div>
+    <div class="dv-cuerpo" tabindex="0" role="textbox" aria-multiline="true" aria-label="{{ dv.pista_movil | strip_html }}">
+      <div class="dv-hoja"><div class="dv-doc"><p>{{ dv.saludo }}</p><p class="dv-linea"><span class="dv-texto"></span><span class="dv-cursor"></span></p></div></div>
+      <textarea class="dv-entrada" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-hidden="true" tabindex="-1"></textarea>
+      <div class="dv-popup" role="listbox" hidden></div>
+    </div>
+  </div>
+  <div class="dv-pista"><span class="dv-pista-pc">{{ dv.pista }}</span><span class="dv-pista-movil">{{ dv.pista_movil }}</span></div>
+</div>

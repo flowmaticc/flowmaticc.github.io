@@ -3,7 +3,7 @@
 # Та же структура, что и в _data/i18n/es.yml. Переводите только ЗНАЧЕНИЯ.
 # =====================================================================
 
-home:
+vexo:
 
   hero:
     kicker: "/ умная автоматизация"
@@ -356,3 +356,56 @@ extension:
     button: "🧩 Установить бесплатное расширение"
     footer_question: "Ещё нет Vexo?"
     footer_link: "Скачайте бесплатно →"
+
+sitio:
+  ver_video: Смотреть видео
+  herramientas: Инструменты
+  todas: Все инструменты
+  ver: Открыть
+  mas_github: Больше на GitHub
+  estados:
+    estable: Стабильная
+    beta: Бета
+    experimento: Эксперимент
+  pie: Небольшие инструменты для конкретных задач.
+  hecho: Сделано с ☕ и ИИ
+  contacto: Контакты
+  privacidad: Конфиденциальность
+  aviso_legal: Юр. информация
+  terminos: Условия
+  creditos: Благодарности
+  vexo_nav:
+    resumen: Vexo
+    extension: Расширение
+    novedades: Обновления
+    ayuda: Помощь
+    descargar: Скачать
+  hub:
+    titulo: Flowmaticc — Небольшие инструменты для конкретных задач
+    descripcion: 'Бесплатные программы и утилиты Flowmaticc: Vexo (шаблоны при наборе в Windows), Garbillo (блокировщик для Android), Google Auth Extractor и другие.'
+    kicker: / flowmaticc
+    title_pre: Небольшие инструменты
+    title_highlight: для конкретных задач.
+    copy: Бесплатные программы и утилиты, которые я делаю, чтобы облегчить себе работу. Делюсь ими — вдруг пригодятся и вам.
+    lista_kicker: / инструменты
+    lista_titulo: Что есть сейчас.
+    principios:
+    - label: 01 / бесплатно
+      text: Без рекламы, без аккаунтов и без платных версий.
+    - label: 02 / приватно
+      text: Всё остаётся на вашем компьютере или телефоне.
+    - label: 03 / как они делаются
+      text: Я делаю их с помощью ИИ и тщательно тестирую перед публикацией.
+    taller_titulo: Скоро больше
+    taller_texto: Добавляю инструменты по мере готовности. То, что ещё в мастерской, — на GitHub.
+    taller_cta: Открыть GitHub →
+  vexo_extra:
+    kicker: / всё о vexo
+    titulo: Расширение и обновления — в одном месте.
+    ext_titulo: Position Caret
+    ext_texto: 'Бесплатное расширение для Chrome, Edge и Brave. Работает только с Vexo: сообщает, где курсор на веб-странице, чтобы окно появлялось прямо там.'
+    ext_cta: О расширении →
+    nov_titulo: Обновления
+    nov_texto: Что нового в каждой версии Vexo и языковых пакетов, с датами.
+    nov_ultima: Последняя версия
+    nov_cta: Смотреть обновления →

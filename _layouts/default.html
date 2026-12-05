@@ -9,31 +9,22 @@
   <script type="application/ld+json">{{ page.faq_schema }}</script>
   {% endif %}
   <!-- Language auto-detection: only on ES root pages -->
-  {% unless page.lang == 'en' or page.lang == 'fr' or page.lang == 'de' or page.lang == 'pt' %}
+  {% unless page.lang == 'en' or page.lang == 'fr' or page.lang == 'de' or page.lang == 'pt' or page.lang == 'zh' or page.lang == 'ru' or page.lang == 'it' %}
   <script src="/js/lang-redirect.js"></script>
   {% endunless %}
 </head>
 <body>
 
-  {% if page.design == 'v2' %}
-    {% include navbar-v2.html %}
-  {% else %}
-    {% include navbar.html %}
-  {% endif %}
+  {% include navbar-v2.html %}
+  {% if page.seccion == 'vexo' %}{% include vexo-subnav.html %}{% endif %}
 
   {{ content }}
 
-  {% if page.design == 'v2' %}
-    {% include footer-v2.html %}
-  {% else %}
-    {% include footer.html %}
-  {% endif %}
+  {% include footer-v2.html %}
 
   <script src="/js/main.js?v=1.0"></script>
   <script src="/js/umami-tracking.js?v=3" defer></script>
-  {% if page.design == 'v2' %}
   <script src="/js/reveal-v2.js?v=1.0" defer></script>
-  {% endif %}
   {% if page.extra_js %}
   <script>{{ page.extra_js }}</script>
   {% endif %}

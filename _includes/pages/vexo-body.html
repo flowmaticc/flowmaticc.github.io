@@ -1,4 +1,6 @@
-{% assign t = site.data.i18n[page.lang].home %}
+{% assign t = site.data.i18n[page.lang].vexo %}
+{%- assign s = site.data.i18n[page.lang].sitio | default: site.data.i18n.es.sitio -%}
+{%- if page.lang == 'es' or page.lang == nil -%}{%- assign vx = '/vexo/' -%}{%- assign vx_nov = '/vexo/novedades/' -%}{%- else -%}{%- assign vx = '/' | append: page.lang | append: '/vexo/' -%}{%- assign vx_nov = vx | append: 'changelog/' -%}{%- endif -%}
 
 <!-- =====================================================
      SEO: datos estructurados (Liquid real → nunca texto literal)
@@ -13,7 +15,7 @@
   "description": {{ page.description | jsonify }},
   "url": "{{ site.url }}{{ page.url }}",
   "downloadUrl": "{{ site.links.app_download }}",
-  "softwareVersion": "3.0.0",
+  "softwareVersion": "4.0.0.0",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "publisher": { "@type": "Organization", "name": "Flowmaticc", "url": "{{ site.url }}" }
 }
@@ -53,21 +55,10 @@
     </div>
   </div>
 
-  <!-- PRODUCT WINDOW — vídeo real del producto -->
-  <div class="product-window" id="productWindow" role="button" tabindex="0" aria-label="{{ t.hero.video_aria_label }}">
-    <div class="window-top">
-      <span class="window-dot"></span>
-      <span class="window-dot"></span>
-      <span class="window-dot"></span>
-      <span class="window-title">{{ t.hero.video_window_title }}</span>
-      <button type="button" class="window-expand" id="videoExpandBtn" aria-label="{{ t.hero.video_aria_label }}">{{ t.hero.video_expand_label }}</button>
-    </div>
-    <div class="window-body">
-      <video autoplay loop muted playsinline class="demo-video">
-        <source src="/videos/Sistema-Macro.webm" type="video/webm">
-        {{ t.hero.video_fallback }}
-      </video>
-    </div>
+  <!-- DEMO INTERACTIVA: el popup real de Vexo en un correo de prueba -->
+  <div class="hero-demo">
+    {% include demo-vexo.html id="demo-hero" %}
+    <button type="button" class="ver-video" id="videoExpandBtn" aria-label="{{ t.hero.video_aria_label }}">▶ {{ s.ver_video }}</button>
   </div>
 
 </div>
@@ -86,12 +77,11 @@
 
 <script>
 (function () {
-  var trigger = document.getElementById('productWindow');
   var expandBtn = document.getElementById('videoExpandBtn');
   var lightbox = document.getElementById('videoLightbox');
   var closeBtn = document.getElementById('videoLightboxClose');
   var lightboxVideo = document.getElementById('videoLightboxPlayer');
-  if (!trigger || !lightbox) return;
+  if (!expandBtn || !lightbox) return;
 
   function openLightbox(e) {
     if (e) e.stopPropagation();
@@ -107,10 +97,6 @@
     lightboxVideo.pause();
   }
 
-  trigger.addEventListener('click', openLightbox);
-  trigger.addEventListener('keydown', function (e) {
-    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(); }
-  });
   expandBtn.addEventListener('click', openLightbox);
   closeBtn.addEventListener('click', closeLightbox);
 
@@ -287,8 +273,9 @@
     {% endfor %}
   </div>
 
+  {%- if page.lang == 'es' or page.lang == nil %}
   <p style="margin-top:26px;text-align:center;">
-    <a href="/ayuda/" style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;text-decoration:underline;text-decoration-color:rgba(202,255,51,.35);" data-umami="enlace" data-umami-donde="ayuda">
+    <a href="/vexo/ayuda/" style="color:var(--lime);font-family:'DM Mono',monospace;font-size:11px;text-decoration:underline;text-decoration-color:rgba(202,255,51,.35);" data-umami="enlace" data-umami-donde="ayuda">
       {% if page.lang == 'en' %}More questions? See the full help center →
       {% elsif page.lang == 'fr' %}D'autres questions ? Voir le centre d'aide complet →
       {% elsif page.lang == 'de' %}Weitere Fragen? Zum vollständigen Hilfebereich →
@@ -300,34 +287,50 @@
       {% endif %}
     </a>
   </p>
+  {%- endif %}
 
 </div>
 </section>
 
 <!-- =====================================================
-     OTRAS UTILIDADES: Garbillo (Android)
-     Textos en español en /, en inglés en el resto (la app y su página solo existen en ES/EN).
+     TODO VEXO: extensión y novedades
 ===================================================== -->
-{% assign bq_es = false %}{% if page.lang == 'es' or page.lang == nil %}{% assign bq_es = true %}{% endif %}
-<section class="section" id="bloqueador">
+<section class="section" id="todo-vexo">
 <div class="container">
   <div class="section-header">
-    <div><div class="section-kicker">{% if bq_es %}/ también de flowmaticc{% else %}/ also by flowmaticc{% endif %}</div></div>
-    <div>
-      <h2>{% if bq_es %}Garbillo: adiós a los anuncios y a los sitios peligrosos en tu Android.{% else %}Garbillo: goodbye to ads and dangerous sites on your Android.{% endif %}</h2>
-      <p class="section-intro">{% if bq_es %}Bloquea publicidad, rastreadores, phishing y estafas en todo el móvil, también dentro de las apps. Sin root, sin cuentas y sin que nada salga del teléfono. Gratis y de código abierto.{% else %}Blocks ads, trackers, phishing and scams across your whole phone, including inside apps. No root, no accounts, nothing leaves the phone. Free and open source.{% endif %}</p>
-    </div>
+    <div><div class="section-kicker">{{ s.vexo_extra.kicker }}</div></div>
+    <div><h2>{{ s.vexo_extra.titulo }}</h2></div>
   </div>
-  <div class="info-card" data-reveal>
-    <div class="util-preview-row"><span>{% if bq_es %}Filtro DNS · Protegido{% else %}DNS filter · Protected{% endif %}</span><span class="util-toggle-fake"></span></div>
-    <div class="util-preview-row"><span>{% if bq_es %}Dominios de anuncios bloqueados en tests públicos{% else %}Ad domains blocked in public tests{% endif %}</span><strong style="color:var(--lime)">96 %</strong></div>
-    <div class="util-preview-row"><span>{% if bq_es %}Batería al día{% else %}Battery per day{% endif %}</span><span>0,1–0,4 %</span><span class="util-status-dot"></span></div>
-    <div class="hero-actions" style="justify-content:flex-start;margin-top:18px">
-      <a href="{% if bq_es %}/utilities/bloqueador-android/{% else %}/en/utilities/bloqueador-android/{% endif %}" class="button-primary" data-umami="enlace" data-umami-donde="bloqueador">{% if bq_es %}Conocer Garbillo →{% else %}Discover Garbillo →{% endif %}</a>
-    </div>
+  <div class="vexo-extra">
+    <a href="{{ vx }}extension/" class="vexo-extra-card" data-reveal data-umami="enlace" data-umami-donde="vexo-extension">
+      <div class="vexo-extra-visual vexo-extra-visual--ext">
+        <img src="/img/extension/vexo-v.png" alt="" width="44" height="44">
+        <div><strong>Vexo - Position Caret</strong><span>Chrome · Edge · Brave</span></div>
+        <span class="util-status-dot"></span>
+      </div>
+      <h3>{{ s.vexo_extra.ext_titulo }}</h3>
+      <p>{{ s.vexo_extra.ext_texto }}</p>
+      <span class="vexo-extra-cta">{{ s.vexo_extra.ext_cta }}</span>
+    </a>
+    <a href="{{ vx_nov }}" class="vexo-extra-card" data-reveal data-umami="enlace" data-umami-donde="vexo-novedades">
+      <div class="vexo-extra-visual">
+        <div><span class="vexo-extra-label">{{ s.vexo_extra.nov_ultima }}</span><strong class="js-ultima-vexo">4.0.0.0</strong></div>
+      </div>
+      <h3>{{ s.vexo_extra.nov_titulo }}</h3>
+      <p>{{ s.vexo_extra.nov_texto }}</p>
+      <span class="vexo-extra-cta">{{ s.vexo_extra.nov_cta }}</span>
+    </a>
   </div>
 </div>
 </section>
+
+<script>
+// Última versión publicada (la de version.json de vexo-releases); si falla, se queda la escrita
+fetch("https://api.github.com/repos/flowmaticc/vexo-releases/releases/latest")
+  .then(r => r.ok ? r.json() : null)
+  .then(r => { if (r && r.tag_name) document.querySelectorAll(".js-ultima-vexo").forEach(e => e.textContent = r.tag_name.replace(/^v/, "")); })
+  .catch(() => {});
+</script>
 
 <!-- =====================================================
      CTA FINAL
@@ -364,3 +367,5 @@ document.querySelectorAll(".faq-question").forEach(button => {
   });
 });
 </script>
+
+<script src="/js/demo-vexo.js?v=1" defer></script>

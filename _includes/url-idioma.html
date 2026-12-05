@@ -1,0 +1,13 @@
+{%- comment -%}
+  La misma página en otro idioma (include.l): deja la dirección en `url_idioma`.
+  Si la página no existe en ese idioma (hreflang_langs), la portada de ese idioma.
+{%- endcomment -%}
+{%- if page.lang == 'es' or page.lang == nil -%}{%- assign _base = page.url -%}{%- else -%}{%- assign _base = page.url | slice: 3, 1000 -%}{%- endif -%}
+{%- assign _base = _base | replace: '/changelog/', '/novedades/' -%}
+{%- assign _hay = true -%}
+{%- if page.hreflang_langs -%}{%- unless page.hreflang_langs contains include.l -%}{%- assign _hay = false -%}{%- endunless -%}{%- endif -%}
+{%- if _hay == false -%}
+  {%- if include.l == 'es' -%}{%- assign url_idioma = '/' -%}{%- else -%}{%- assign url_idioma = '/' | append: include.l | append: '/' -%}{%- endif -%}
+{%- elsif include.l == 'es' -%}{%- assign url_idioma = _base -%}
+{%- else -%}{%- assign url_idioma = _base | replace: '/novedades/', '/changelog/' | prepend: include.l | prepend: '/' -%}
+{%- endif -%}

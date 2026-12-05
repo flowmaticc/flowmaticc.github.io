@@ -3,7 +3,7 @@
 # Structure identique à _data/i18n/es.yml. Ne traduisez que les VALEURS.
 # =====================================================================
 
-home:
+vexo:
 
   hero:
     kicker: "/ automatisation intelligente"
@@ -356,3 +356,56 @@ extension:
     button: "🧩 Installer l'extension gratuite"
     footer_question: "Vous n'avez pas encore Vexo ?"
     footer_link: "Téléchargez-le gratuitement →"
+
+sitio:
+  ver_video: Voir la vidéo
+  herramientas: Outils
+  todas: Tous les outils
+  ver: Voir
+  mas_github: Plus sur GitHub
+  estados:
+    estable: Stable
+    beta: Bêta
+    experimento: Expérience
+  pie: De petits outils pour des tâches précises.
+  hecho: Fait avec ☕ et l’IA
+  contacto: Contact
+  privacidad: Confidentialité
+  aviso_legal: Mentions légales
+  terminos: Conditions
+  creditos: Crédits
+  vexo_nav:
+    resumen: Vexo
+    extension: Extension
+    novedades: Nouveautés
+    ayuda: Aide
+    descargar: Télécharger
+  hub:
+    titulo: Flowmaticc — De petits outils pour des tâches précises
+    descripcion: 'Programmes et utilitaires gratuits de Flowmaticc : Vexo (modèles en tapant sous Windows), Garbillo (bloqueur Android), Google Auth Extractor et plus.'
+    kicker: / flowmaticc
+    title_pre: De petits outils
+    title_highlight: pour des tâches précises.
+    copy: Des programmes et utilitaires gratuits que je crée pour me simplifier le travail. Je les partage au cas où ils vous serviraient aussi.
+    lista_kicker: / outils
+    lista_titulo: Ce qu’il y a aujourd’hui.
+    principios:
+    - label: 01 / gratuits
+      text: Sans publicité, sans compte et sans version payante.
+    - label: 02 / privés
+      text: Ce que vous faites reste sur votre ordinateur ou votre téléphone.
+    - label: 03 / comment ils sont faits
+      text: Je les crée avec l’aide de l’IA et je les teste à fond avant de les publier.
+    taller_titulo: D’autres arrivent
+    taller_texto: J’ajoute des outils au fur et à mesure. Ce qui est encore en atelier est sur GitHub.
+    taller_cta: Voir GitHub →
+  vexo_extra:
+    kicker: / tout vexo
+    titulo: L’extension et les nouveautés, au même endroit.
+    ext_titulo: Position Caret
+    ext_texto: 'Extension gratuite pour Chrome, Edge et Brave. Elle ne fonctionne qu’avec Vexo : elle lui indique où se trouve le curseur sur les sites pour que la fenêtre s’affiche juste là.'
+    ext_cta: Voir l’extension →
+    nov_titulo: Nouveautés
+    nov_texto: Ce qu’apporte chaque version de Vexo et de ses langues, avec la date.
+    nov_ultima: Dernière version
+    nov_cta: Voir les nouveautés →

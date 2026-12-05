@@ -1,0 +1,87 @@
+{%- assign s = site.data.i18n[page.lang].sitio | default: site.data.i18n.es.sitio -%}
+{%- assign t = s.hub -%}
+{%- assign l = page.lang | default: 'es' -%}
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Flowmaticc",
+  "url": "{{ site.url }}",
+  "logo": "{{ site.url }}/img/marca/icono-512.png",
+  "sameAs": ["https://github.com/flowmaticc"]
+}
+</script>
+
+<section class="hero hero--hub">
+<div class="hero-decor"></div>
+<div class="container">
+  <div class="hero-kicker">{{ t.kicker }}</div>
+  <h1>{{ t.title_pre }} <span>{{ t.title_highlight }}</span></h1>
+  <div class="hero-copy hub-copy"><p>{{ t.copy }}</p></div>
+</div>
+</section>
+
+
+<section class="section section--hub" id="herramientas">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.lista_kicker }}</div></div>
+    <div><h2>{{ t.lista_titulo }}</h2></div>
+  </div>
+
+  <div class="herramientas">
+    {%- for h in site.data.herramientas %}
+    {%- include url-herramienta.html h=h %}
+    {%- assign tx = h.textos[l] | default: h.textos.en %}
+    <article class="herramienta{% if h.destacada %} herramienta--destacada{% endif %}" data-reveal>
+      <div class="herramienta-info">
+        <div class="herramienta-meta">
+          <span class="estado estado--{{ h.estado }}">{{ s.estados[h.estado] }}</span>
+          {%- for p in h.plataformas %}<span class="plataforma">{{ p }}</span>{% endfor %}
+        </div>
+        <h3><a href="{{ url_herramienta }}" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ h.nombre }}</a></h3>
+        <p class="herramienta-lema">{{ tx.lema }}</p>
+        <p class="herramienta-desc">{{ tx.desc }}</p>
+        <ul class="herramienta-puntos">{% for p in tx.puntos %}<li>{{ p }}</li>{% endfor %}</ul>
+        <div class="herramienta-acciones">
+          {%- if h.accion %}
+          <a href="{{ site.links[h.accion.url_config] }}" class="button-primary" data-umami="{{ h.accion.umami }}" data-umami-donde="hub">{{ tx.accion }} →</a>
+          <a href="{{ url_herramienta }}" class="button-secondary" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ s.ver }} {{ h.nombre }}</a>
+          {%- else %}
+          <a href="{{ url_herramienta }}" class="button-secondary" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ s.ver }} {{ h.nombre }} →</a>
+          {%- endif %}
+        </div>
+      </div>
+      <div class="herramienta-visual">{% include visual-herramienta.html h=h %}</div>
+    </article>
+    {%- endfor %}
+
+    {%- assign normales = site.data.herramientas | where_exp: "h", "h.destacada != true" %}
+    {%- assign resto = normales.size | modulo: 2 %}
+    <article class="herramienta herramienta--taller{% if resto == 0 %} herramienta--ancha{% endif %}" data-reveal>
+      <div class="herramienta-info">
+        <div class="taller-marca">/ /</div>
+        <h3>{{ t.taller_titulo }}</h3>
+        <p class="herramienta-desc">{{ t.taller_texto }}</p>
+        <div class="herramienta-acciones">
+          <a href="https://github.com/flowmaticc" target="_blank" rel="noopener" class="button-secondary" data-umami="menu" data-umami-donde="github">{{ t.taller_cta }}</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</div>
+</section>
+
+<section class="strip strip--principios">
+<div class="container strip-grid">
+  {%- for item in t.principios %}
+  <div class="strip-item">
+    <div class="strip-label">{{ item.label }}</div>
+    <div class="strip-text">{{ item.text }}</div>
+  </div>
+  {%- endfor %}
+</div>
+</section>
+
+<script src="/js/demo-vexo.js?v=1" defer></script>

@@ -1,0 +1,9 @@
+{%- comment -%} Lo que se ve de cada herramienta en su tarjeta (include.h). Siempre su aspecto real. {%- endcomment -%}
+{%- assign v = include.h.visual -%}
+{%- if v.tipo == 'demo-vexo' -%}
+  {% include demo-vexo.html id="demo-tarjeta" compacta=true %}
+{%- elsif v.tipo == 'movil' -%}
+  <div class="vis-movil"><img src="{{ v.src }}" alt="{{ include.h.nombre }}" loading="lazy" width="540" height="1105"></div>
+{%- elsif v.tipo == 'captura' -%}
+  <div class="vis-captura"><img src="{{ v.src }}" alt="{{ include.h.nombre }}" loading="lazy"></div>
+{%- endif -%}

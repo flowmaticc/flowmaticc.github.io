@@ -4,7 +4,7 @@
 # translated — do not change the keys (left side of each ":").
 # =====================================================================
 
-home:
+vexo:
 
   hero:
     kicker: "/ smart automation"
@@ -561,3 +561,56 @@ bloqueador:
     title: "Fewer ads. Fewer threats. More privacy."
     text: "Free, no accounts, and your browsing never leaves your phone."
     button: "Download Garbillo →"
+
+sitio:
+  ver_video: Watch video
+  herramientas: Tools
+  todas: All tools
+  ver: View
+  mas_github: More on GitHub
+  estados:
+    estable: Stable
+    beta: Beta
+    experimento: Experiment
+  pie: Small tools for specific jobs.
+  hecho: Made with ☕ and AI
+  contacto: Contact
+  privacidad: Privacy
+  aviso_legal: Legal notice
+  terminos: Terms
+  creditos: Credits
+  vexo_nav:
+    resumen: Vexo
+    extension: Extension
+    novedades: Changelog
+    ayuda: Help
+    descargar: Download
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / all of vexo
+    titulo: The extension and the changelog, in one place.
+    ext_titulo: Position Caret
+    ext_texto: 'Free extension for Chrome, Edge and Brave. It only works with Vexo: it tells Vexo where the cursor is on web pages so the popup shows right there.'
+    ext_cta: See the extension →
+    nov_titulo: Changelog
+    nov_texto: What each version of Vexo and its languages brings, with dates.
+    nov_ultima: Latest version
+    nov_cta: See changelog →

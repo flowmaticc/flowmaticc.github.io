@@ -1,0 +1,8 @@
+{%- comment -%}
+  Página de la herramienta include.h en el idioma de la página: deja `url_herramienta`.
+{%- endcomment -%}
+{%- assign _l = page.lang | default: 'es' -%}
+{%- if _l == 'es' -%}{%- assign url_herramienta = include.h.ruta -%}
+{%- elsif include.h.idiomas contains _l -%}{%- assign url_herramienta = include.h.ruta_idioma | replace: 'LANG', _l -%}
+{%- else -%}{%- assign url_herramienta = include.h.ruta_idioma | replace: 'LANG', 'en' -%}
+{%- endif -%}

@@ -3,7 +3,7 @@
 # 与 _data/i18n/es.yml 结构相同。只翻译"值"（冒号右边的部分）。
 # =====================================================================
 
-home:
+vexo:
 
   hero:
     kicker: "/ 智能自动化"
@@ -354,3 +354,56 @@ extension:
     button: "🧩 安装免费扩展"
     footer_question: "还没有 Vexo？"
     footer_link: "免费下载 →"
+
+sitio:
+  ver_video: 观看视频
+  herramientas: 工具
+  todas: 全部工具
+  ver: 查看
+  mas_github: GitHub 上更多
+  estados:
+    estable: 稳定版
+    beta: 测试版
+    experimento: 实验
+  pie: 为具体任务打造的小工具。
+  hecho: 用 ☕ 和 AI 制作
+  contacto: 联系
+  privacidad: 隐私政策
+  aviso_legal: 法律声明
+  terminos: 条款
+  creditos: 致谢
+  vexo_nav:
+    resumen: Vexo
+    extension: 扩展
+    novedades: 更新日志
+    ayuda: 帮助
+    descargar: 下载
+  hub:
+    titulo: Flowmaticc — 为具体任务打造的小工具
+    descripcion: Flowmaticc 的免费程序和工具：Vexo（Windows 输入即用模板）、Garbillo（Android 拦截器）、Google Auth Extractor 等。
+    kicker: / flowmaticc
+    title_pre: 小工具，
+    title_highlight: 解决具体问题。
+    copy: 我为了给自己减轻工作而做的免费程序和工具。分享出来，也许对你也有用。
+    lista_kicker: / 工具
+    lista_titulo: 现有工具。
+    principios:
+    - label: 01 / 免费
+      text: 没有广告、没有账号、没有付费版。
+    - label: 02 / 私密
+      text: 你的数据留在你的电脑或手机上。
+    - label: 03 / 如何制作
+      text: 我借助 AI 开发，并在发布前充分测试。
+    taller_titulo: 更多即将推出
+    taller_texto: 工具完成后会陆续加入。仍在开发中的项目都在 GitHub 上。
+    taller_cta: 查看 GitHub →
+  vexo_extra:
+    kicker: / 关于 vexo
+    titulo: 扩展和更新日志，都在这里。
+    ext_titulo: Position Caret
+    ext_texto: 适用于 Chrome、Edge 和 Brave 的免费扩展。仅配合 Vexo 使用：它告诉 Vexo 网页中光标的位置，让弹窗正好出现在那里。
+    ext_cta: 查看扩展 →
+    nov_titulo: 更新日志
+    nov_texto: Vexo 及其语言包每个版本的内容和日期。
+    nov_ultima: 最新版本
+    nov_cta: 查看更新日志 →

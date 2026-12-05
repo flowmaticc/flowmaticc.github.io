@@ -1387,3 +1387,176 @@ body.video-lightbox-open { overflow: hidden; }
   .hero-actions { flex-direction: column; align-items: stretch; }
   .button-primary, .button-secondary { text-align: center; }
 }
+
+
+/* =========================================================
+   FLOWMATICC 2.0 — portada de herramientas, subsección de Vexo,
+   pie nuevo y demo interactiva de Vexo (dic 2026)
+========================================================= */
+
+/* ── Menú de herramientas ─────────────────────────────── */
+.nav-v2 .dropdown-item--herramienta { display: flex; flex-direction: column; gap: 2px; min-width: 210px; }
+.nav-v2 .dropdown-item--herramienta small { color: var(--muted-2); font-family: "DM Mono", monospace; font-size: 9px; letter-spacing: .04em; }
+
+/* ── Subsección de Vexo (debajo de la cabecera) ───────── */
+.subnav {
+  position: sticky; top: 78px; z-index: 150;
+  background: rgba(16, 16, 16, .92); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.subnav-inner { display: flex; align-items: center; gap: 28px; height: 50px; }
+.subnav-marca { display: flex; align-items: center; gap: 9px; font-weight: 800; font-size: 13px; letter-spacing: -.03em; color: var(--muted); }
+.subnav-marca.active, .subnav-marca:hover { color: white; }
+.subnav-v {
+  width: 22px; height: 22px; display: grid; place-items: center;
+  border: 1px solid var(--lime); color: var(--lime);
+  font-family: "DM Mono", monospace; font-size: 11px;
+}
+.subnav-links { display: flex; gap: 22px; font-size: 11px; color: var(--muted); }
+.subnav-links a { position: relative; padding: 16px 0; transition: color .2s ease; }
+.subnav-links a:hover, .subnav-links a.active { color: white; }
+.subnav-links a.active::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: var(--lime); }
+.subnav-cta {
+  margin-left: auto; padding: 8px 13px; background: var(--lime); color: #111;
+  font-family: "DM Mono", monospace; font-size: 10px; font-weight: 500; white-space: nowrap;
+  transition: transform .2s ease;
+}
+.subnav-cta:hover { transform: translateY(-1px); }
+
+/* ── Portada ──────────────────────────────────────────── */
+.hero.hero--hub { min-height: auto; padding: 80px 0 64px; }
+.hero--hub h1 { font-size: clamp(42px, 6vw, 76px); max-width: 980px; }
+.hub-copy { max-width: 560px; font-size: 15px; }
+
+.section--hub { padding-top: 70px; }
+.herramientas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.herramienta {
+  background: var(--bg); padding: 38px 36px; display: grid; gap: 30px;
+  grid-template-rows: auto 1fr; transition: background .3s ease;
+}
+.herramienta:hover { background: #131313; }
+.herramienta--destacada { grid-column: 1 / -1; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); grid-template-rows: none; align-items: center; gap: 50px; padding: 50px 46px; }
+.herramienta-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.estado, .plataforma {
+  font-family: "DM Mono", monospace; font-size: 9px; letter-spacing: .08em; text-transform: uppercase;
+  padding: 4px 8px; border: 1px solid var(--line); color: var(--muted);
+}
+.estado--estable { border-color: rgba(202, 255, 51, .4); color: var(--lime); }
+.estado--beta { border-color: rgba(255, 184, 77, .45); color: #ffb84d; }
+.estado--experimento { border-color: rgba(147, 197, 253, .45); color: #93c5fd; }
+.herramienta h3 { margin: 0 0 8px; font-size: 30px; letter-spacing: -.05em; font-weight: 800; }
+.herramienta--destacada h3 { font-size: 44px; }
+.herramienta h3 a:hover { color: var(--lime); }
+.herramienta-lema { margin: 0 0 14px; color: var(--lime); font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
+.herramienta-desc { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.75; max-width: 520px; }
+.herramienta-puntos { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.herramienta-puntos li { color: var(--text); font-size: 11px; }
+.herramienta-puntos li::before { content: "/"; color: var(--lime); margin-right: 7px; font-family: "DM Mono", monospace; }
+.herramienta-acciones { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 10px; }
+.herramienta-visual { display: flex; justify-content: center; align-items: center; min-width: 0; }
+.herramienta:not(.herramienta--destacada) .herramienta-visual { order: -1; align-items: flex-start; height: 290px; overflow: hidden; border-bottom: 1px solid var(--line); margin: -38px -36px 0; background: radial-gradient(circle at 50% 120%, rgba(202, 255, 51, .08), transparent 60%), #121212; }
+
+.vis-movil { width: 170px; margin-top: 40px; border: 6px solid #232323; border-radius: 26px 26px 0 0; border-bottom: 0; overflow: hidden; box-shadow: 0 30px 60px rgba(0, 0, 0, .5); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.vis-movil img { display: block; width: 100%; height: auto; }
+.herramienta:hover .vis-movil { transform: translateY(-14px); }
+.vis-captura { width: 78%; margin-top: 40px; border: 1px solid var(--line); box-shadow: 0 30px 60px rgba(0, 0, 0, .5); transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.vis-captura img { display: block; width: 100%; height: auto; }
+.herramienta:hover .vis-captura { transform: translateY(-14px); }
+
+.herramienta--taller { align-content: center; border: 0; }
+.herramienta--ancha { grid-column: 1 / -1; }
+.taller-marca { font-family: "DM Mono", monospace; color: var(--lime); font-size: 26px; letter-spacing: .3em; margin-bottom: 18px; opacity: .7; }
+
+/* ── Vexo: extensión y novedades ──────────────────────── */
+.vexo-extra { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.vexo-extra-card { display: block; border: 1px solid var(--line); background: var(--surface); padding: 30px; transition: border-color .25s ease, transform .25s ease; }
+.vexo-extra-card:hover { border-color: rgba(202, 255, 51, .45); transform: translateY(-3px); }
+.vexo-extra-visual { display: flex; align-items: center; gap: 14px; padding: 18px; margin-bottom: 26px; border: 1px solid var(--line); background: var(--bg); min-height: 82px; }
+.vexo-extra-visual strong { display: block; font-size: 15px; }
+.vexo-extra-visual span { color: var(--muted); font-size: 11px; }
+.vexo-extra-visual .util-status-dot { margin-left: auto; }
+.vexo-extra-label { display: block; font-family: "DM Mono", monospace; font-size: 9px !important; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-2) !important; margin-bottom: 4px; }
+.vexo-extra-visual strong.js-ultima-vexo { font-family: "DM Mono", monospace; font-size: 24px; color: var(--lime); }
+.vexo-extra-card h3 { margin: 0 0 10px; font-size: 22px; letter-spacing: -.04em; }
+.vexo-extra-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.75; }
+.vexo-extra-cta { display: inline-block; margin-top: 20px; color: var(--lime); font-family: "DM Mono", monospace; font-size: 11px; }
+
+/* ── Pie ──────────────────────────────────────────────── */
+.footer-logo { margin-bottom: 14px; }
+.footer-brand p { margin: 0; }
+.footer-cols { display: flex; gap: 70px; flex-wrap: wrap; }
+.footer-col { display: flex; flex-direction: column; gap: 9px; font-size: 11px; color: var(--muted); }
+.footer-col a:hover { color: white; }
+.footer-col-title { font-family: "DM Mono", monospace; font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted-2); margin-bottom: 4px; }
+.footer-nota { margin-top: 30px; font-family: "DM Mono", monospace; font-size: 9px; color: var(--muted-2); }
+.footer-nota a:hover { color: var(--lime); }
+
+/* ── Demo interactiva de Vexo ─────────────────────────── */
+.hero-demo { position: relative; z-index: 5; }
+.ver-video {
+  margin-top: 12px; background: none; border: 1px solid var(--line); color: var(--muted);
+  font-family: "DM Mono", monospace; font-size: 10px; padding: 7px 11px; cursor: pointer; transition: all .2s ease;
+}
+.ver-video:hover { border-color: var(--lime); color: var(--lime); }
+
+.demo-vexo { width: 100%; max-width: 560px; }
+.dv-ventana { background: #fff; color: #202124; border: 1px solid #3a3a36; box-shadow: 30px 30px 80px rgba(0, 0, 0, .45); font-family: "Segoe UI", system-ui, sans-serif; }
+.dv-barra { display: flex; align-items: center; justify-content: space-between; background: #f2f2f2; padding: 9px 14px; font-size: 13px; font-weight: 600; }
+.dv-reiniciar { background: none; border: 0; color: #6b6b6b; font: 500 11px "Segoe UI", system-ui, sans-serif; cursor: pointer; padding: 2px 4px; }
+.dv-reiniciar:hover { color: #111; }
+.dv-cabecera { padding: 8px 14px; border-bottom: 1px solid #e8e8e8; font-size: 12.5px; color: #5f6368; }
+.dv-cuerpo { position: relative; padding: 14px 16px 0; font-size: 14px; line-height: 1.55; cursor: text; outline: none; }
+.dv-hoja { height: 250px; overflow: hidden; padding-bottom: 14px; }
+.demo-vexo--compacta .dv-hoja { height: 230px; }
+.dv-doc p { margin: 0 0 8px; min-height: 1.55em; }
+.dv-doc ul { margin: 0 0 8px; padding-left: 22px; }
+.dv-doc table { border-collapse: collapse; margin: 2px 0 10px; font-size: 13px; }
+.dv-doc th, .dv-doc td { border: 1px solid #c9c9c9; padding: 4px 12px; text-align: left; }
+.dv-doc th { background: #eef3fb; }
+.dv-firma { display: flex; gap: 10px; align-items: center; margin: 4px 0 10px; font-size: 13px; line-height: 1.4; }
+.dv-firma span { color: #6b6b6b; font-size: 12px; }
+.dv-firma .dv-firma-logo { width: 34px; height: 34px; display: grid; place-items: center; background: #caff33; color: #111; font: 16px "DM Mono", monospace; flex-shrink: 0; }
+.dv-pegado { animation: dv-pegado .7s ease; }
+@keyframes dv-pegado { from { background: rgba(0, 120, 212, .14); } to { background: transparent; } }
+.dv-cursor { display: inline-block; width: 1.5px; height: 1.15em; background: #202124; vertical-align: -.2em; margin-left: 1px; animation: dv-parpadeo 1.05s steps(1) infinite; }
+@keyframes dv-parpadeo { 50% { opacity: 0; } }
+.dv-texto { white-space: pre-wrap; }
+.dv-entrada { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; border: 0; padding: 0; resize: none; font-size: 16px; pointer-events: none; }
+
+/* El popup, como rust/vexo/src/popup.rs */
+.dv-popup {
+  position: absolute; z-index: 10; min-width: 160px; max-width: 320px; width: max-content;
+  padding: 4px 4px 2px; background: rgba(32, 32, 48, .96); border: 1px solid #3a3a52; border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .35); font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  user-select: none;
+}
+.dv-popup[hidden] { display: none; }
+.dv-fila { display: flex; align-items: center; height: 30px; margin-bottom: 2px; padding: 0 9px 0 8px; border-radius: 6px; color: #E8EAF0; font-size: 13.3px; cursor: pointer; }
+.dv-fila.dv-sel { background: #0078D4; color: #fff; }
+.dv-pastilla { width: 18px; height: 16px; display: grid; place-items: center; background: var(--c); color: #fff; font: 700 9.3px "Segoe UI", system-ui, sans-serif; flex-shrink: 0; margin-right: 6px; }
+.dv-sel .dv-pastilla { background: #1A4A8A; }
+.dv-nombre { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dv-carpeta { margin-left: auto; padding-left: 18px; color: #7A7D8E; font-size: 10.7px; white-space: nowrap; }
+.dv-sel .dv-carpeta { color: #C8D8F0; }
+
+.dv-pista { margin-top: 12px; color: var(--muted); font-family: "DM Mono", monospace; font-size: 10px; line-height: 1.8; min-height: 18px; }
+.dv-pista kbd { display: inline-block; min-width: 16px; padding: 0 4px; margin: 0 1px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; text-align: center; }
+.dv-pista-movil { display: none; }
+.dv-tu-turno .dv-pista > span { display: none !important; }
+.dv-tu-turno .dv-pista::after { content: attr(data-ahora); color: var(--lime); }
+@media (hover: none) { .dv-pista-pc { display: none; } .dv-pista-movil { display: inline; } }
+.dv-activa .dv-ventana { border-color: var(--lime); }
+
+/* ── Móvil ────────────────────────────────────────────── */
+@media (max-width: 850px) {
+  .subnav { top: 78px; }
+  .subnav-inner { gap: 16px; overflow-x: auto; }
+  .subnav-links { gap: 16px; }
+  .herramientas { grid-template-columns: 1fr; }
+  .herramienta--destacada { grid-template-columns: 1fr; padding: 34px 24px; gap: 34px; }
+  .herramienta { padding: 30px 24px; }
+  .herramienta:not(.herramienta--destacada) .herramienta-visual { margin: -30px -24px 0; }
+  .herramienta--destacada h3 { font-size: 36px; }
+  .vexo-extra { grid-template-columns: 1fr; }
+  .footer-cols { gap: 40px; }
+}

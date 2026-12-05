@@ -1,0 +1,76 @@
+# Demo interactiva de Vexo (_includes/demo-vexo.html + js/demo-vexo.js).
+# Plantillas de ejemplo por idioma (si falta uno, se usa el inglés).
+# tipo: docx (W) · odt (O) · txt (T) · web (P) · firma (F), como el popup real.
+# carpeta: la que sale a la derecha en el popup ("" = la carpeta principal, no se muestra).
+
+es:
+  ventana: "Nuevo mensaje"
+  para: "Para: marta@cliente.es"
+  asunto: "Asunto: Tu pedido"
+  saludo: "Hola Marta,"
+  pista: "Prueba: escribe <kbd>/</kbd> y parte del nombre · <kbd>↑</kbd><kbd>↓</kbd> para elegir · <kbd>Enter</kbd> para pegar"
+  pista_movil: "Toca el mensaje y escribe <kbd>/</kbd>"
+  reiniciar: "Reiniciar"
+  ahora_tu: "Ahora tú: escribe / en el mensaje"
+  demo_auto: "/presu"
+  plantillas:
+    - nombre: "Bienvenida cliente nuevo"
+      tipo: docx
+      carpeta: Clientes
+      html: "<p>Te damos la bienvenida. A partir de hoy tienes:</p><ul><li><b>Soporte prioritario</b> por correo</li><li>Acceso a tu área de cliente</li></ul>"
+    - nombre: "Respuesta reclamación"
+      tipo: odt
+      carpeta: Clientes
+      html: "<p>Sentimos las molestias. Hemos revisado tu caso y <b>ya está resuelto</b>: el reembolso llegará en 3–5 días.</p>"
+    - nombre: "Presupuesto estándar"
+      tipo: docx
+      carpeta: Ventas
+      html: "<p>Te paso el presupuesto:</p><table><tr><th>Concepto</th><th>Precio</th></tr><tr><td>Instalación</td><td>120 €</td></tr><tr><td>Mantenimiento anual</td><td>240 €</td></tr><tr><td><b>Total</b></td><td><b>360 €</b></td></tr></table>"
+    - nombre: "Seguimiento de pedido"
+      tipo: web
+      carpeta: Ventas
+      html: "<p>Tu pedido <b>#4821</b> ya ha salido del almacén. Lo recibirás <span style=\"color:#1a7f37\"><b>mañana antes de las 14:00</b></span>.</p>"
+    - nombre: "Firma: Comercial"
+      tipo: firma
+      carpeta: _Firmas
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · Comercial<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Nota rápida"
+      tipo: txt
+      carpeta: ""
+      html: "<p>Te llamo en 10 minutos.</p>"
+
+en:
+  ventana: "New message"
+  para: "To: marta@client.com"
+  asunto: "Subject: Your order"
+  saludo: "Hi Marta,"
+  pista: "Try it: type <kbd>/</kbd> and part of a name · <kbd>↑</kbd><kbd>↓</kbd> to choose · <kbd>Enter</kbd> to paste"
+  pista_movil: "Tap the message and type <kbd>/</kbd>"
+  reiniciar: "Reset"
+  ahora_tu: "Your turn: type / in the message"
+  demo_auto: "/quote"
+  plantillas:
+    - nombre: "Welcome new customer"
+      tipo: docx
+      carpeta: Customers
+      html: "<p>Welcome aboard. From today you have:</p><ul><li><b>Priority support</b> by email</li><li>Access to your customer area</li></ul>"
+    - nombre: "Complaint reply"
+      tipo: odt
+      carpeta: Customers
+      html: "<p>Sorry for the trouble. We have reviewed your case and <b>it is now solved</b>: the refund will arrive in 3–5 days.</p>"
+    - nombre: "Standard quote"
+      tipo: docx
+      carpeta: Sales
+      html: "<p>Here is the quote:</p><table><tr><th>Item</th><th>Price</th></tr><tr><td>Setup</td><td>€120</td></tr><tr><td>Yearly maintenance</td><td>€240</td></tr><tr><td><b>Total</b></td><td><b>€360</b></td></tr></table>"
+    - nombre: "Order tracking"
+      tipo: web
+      carpeta: Sales
+      html: "<p>Your order <b>#4821</b> has left the warehouse. It will arrive <span style=\"color:#1a7f37\"><b>tomorrow before 2 pm</b></span>.</p>"
+    - nombre: "Signature: Sales"
+      tipo: firma
+      carpeta: _Signatures
+      html: "<div class=\"dv-firma\"><span class=\"dv-firma-logo\">/</span><div><b>Alex Ruiz</b> · Sales<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>"
+    - nombre: "Quick note"
+      tipo: txt
+      carpeta: ""
+      html: "<p>I'll call you in 10 minutes.</p>"

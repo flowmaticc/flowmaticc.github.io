@@ -1,68 +1,36 @@
+# flowmaticc.github.io
 
-🌐 **Web:** [flowmaticc.github.io](https://flowmaticc.github.io/)  
-📥 **Descarga gratuita:** [Vexo.zip](https://github.com/flowmaticc/vexo-releases/releases/latest/download/Vexo.zip)
+Web de **Flowmaticc**: herramientas pequeñas y gratuitas para tareas concretas.
+Jekyll en GitHub Pages (rama `main` = lo publicado).
 
+## Estructura
 
-# Vexo · Expansor Inteligente de Texto
+| Dirección | Qué es |
+|---|---|
+| `/` (+ `/en/`, `/fr/`…) | Portada: una tarjeta por herramienta (sale de `_data/herramientas.yml`) |
+| `/vexo/` | Vexo, con su subsección: `extension/` (Position Caret), `novedades/` (`/xx/vexo/changelog/` en otros idiomas) y `ayuda/` (solo español) |
+| `/utilities/bloqueador-android/` | Garbillo (español e inglés) |
+| `/utilities/google-auth/` | Google Auth Extractor |
+| `/legal/…` | Textos legales comunes |
+| `/config/endpoints.json` | Direcciones que lee Vexo para actualizarse. **No mover nunca** |
 
-[![Web](https://img.shields.io/badge/web-flowmaticc.github.io-blue)](https://flowmaticc.github.io/)
-[![Windows](https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white)](#)
-[![Precio](https://img.shields.io/badge/precio-gratis-green)](#)
+Las direcciones antiguas (`/utilities/extension/`, `/novedades/`, `/xx/changelog/`, `/ayuda/`)
+redirigen a las nuevas (`_layouts/redirect.html`): Vexo instalado y la ficha de la Chrome Web Store las usan.
 
-> **Escribe `/` y elige tu plantilla.** Una herramienta de expansión de texto para Windows que pega tus plantillas de Word, ODT y TXT con formato completo en cualquier aplicación.
+## Añadir una herramienta
 
----
+1. Una entrada en `_data/herramientas.yml` (nombre, estado, plataformas, ruta, visual y textos por idioma).
+2. Su página (con `seccion: <id>` en la cabecera para que el menú la marque).
+3. La portada, el menú «Herramientas» y el pie la incluyen solos.
 
-## 🎬 Demo en acción
+## Piezas
 
-![Demostración de Vexo](/videos/demo.gif)
+- `_includes/navbar-v2.html`, `footer-v2.html`: cabecera y pie de Flowmaticc. El selector de idioma lleva a la misma página en el otro idioma (`url-idioma.html`).
+- `_includes/vexo-subnav.html`: barra de Vexo (Extensión, Novedades, Ayuda, Descargar) en las páginas con `seccion: vexo`.
+- `_includes/demo-vexo.html` + `js/demo-vexo.js` + `_data/demo_vexo.yml`: demo interactiva de Vexo (escribir `/` en un correo y usar el popup, con el aspecto del popup real de `rust/vexo/src/popup.rs`). Plantillas de ejemplo en español e inglés.
+- Textos: `_data/i18n/<idioma>.yml` (`sitio:` para lo común, `vexo:` para la página de Vexo…).
+- Marca: `img/marca/` (icono y `og-flowmaticc.png`), `img/vexo/og-vexo.png`. Se generan con `_herramientas/crear_iconos.py` y `_herramientas/crear_og.py`.
 
----
+## Probar en local
 
-## ✨ Características Principales
-
-- **⚡ Búsqueda Inteligente**: Escribe `/` seguido de lo que buscas (ej. `/factu`) y aparece un popup con todos los archivos que coinciden con tu búsqueda.
-- **🎯 Selección Rápida**: Elige la plantilla que necesitas de la lista y se pega al instante.
-- **🎨 Formato Completo**: Conserva toda la estructura de archivos DOCX, ODT y TXT: negritas, tablas, imágenes y estilos.
-- **🔒 100% Local**: Tus plantillas se almacenan en tu propio equipo. Sin nube, sin servidores y sin suscripciones.
-- **🌐 Funciona en Cualquier App**: Úsalo en Word, Outlook, Excel, Chrome, Slack, Teams o cualquier programa de Windows.
-- **✍️ Firmas de Correo**: Crea tus firmas con logos e imágenes en un editor visual o pega la que ya usas. Se pegan con su formato como cualquier plantilla.
-- **📁 Sin Migraciones**: Solo señala la carpeta donde ya tienes tus archivos. Funciona con tus documentos de siempre.
-
-## 🚀 Cómo Funciona
-
-1. **Escribe `/`** en cualquier aplicación.
-2. **Añade tu búsqueda**: Por ejemplo, `/factu`.
-3. **Aparece un popup** con una lista de todos los archivos que coinciden:
-   - Factura octubre 24 041
-   - Facturación 2026
-   - Facturas modelo p14
-4. **Selecciona el que necesitas** y el contenido se pega automáticamente con todo su formato original.
-
-## 🛠️ Tecnología
-
-- **Sistema Operativo**: Windows (compatible con Win10/11)
-- **Entorno**: Python
-- **Formatos Soportados**: DOCX, ODT, TXT
-
-## 📦 Versiones
-
-**Versión estable actual**: v3.0.0.21
-- Novedades: Visita nuestra [página de novedades](https://flowmaticc.github.io/novedades/)
-
-## 🤝 Contribuciones y Soporte
-
-Es un programa gratuito y tu opinión nos ayuda a mejorarlo:
-- **Reporta errores**: Abre un issue en [GitHub Issues](https://github.com/flowmaticc/flowmaticc.github.io/issues) con los detalles.
-- **Sugiere mejoras**: Cuéntanos tus ideas a través de Issues o correo electrónico.
-
-## 📄 Precio
-
-- **Gratis**: Todas las funciones, sin límite de plantillas.
-- **Sin registro**: No necesitas cuenta, email ni licencia que activar.
-- **Sin límite de equipos**: Instálalo en todos los ordenadores que quieras.
-
----
-
-**¿Listo para optimizar tu flujo de trabajo?**  
-[Descarga Vexo](https://flowmaticc.github.io/) gratis, sin límites y sin registro.
+Ruby + `gem install jekyll -v "~>3.10"` y, en esta carpeta, `jekyll serve` → http://127.0.0.1:4000

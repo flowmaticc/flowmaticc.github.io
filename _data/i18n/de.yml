@@ -3,7 +3,7 @@
 # Gleiche Struktur wie _data/i18n/es.yml. Nur die WERTE übersetzen.
 # =====================================================================
 
-home:
+vexo:
 
   hero:
     kicker: "/ intelligente automatisierung"
@@ -356,3 +356,56 @@ extension:
     button: "🧩 Kostenlose Erweiterung installieren"
     footer_question: "Sie haben Vexo noch nicht?"
     footer_link: "Kostenlos herunterladen →"
+
+sitio:
+  ver_video: Video ansehen
+  herramientas: Tools
+  todas: Alle Tools
+  ver: Ansehen
+  mas_github: Mehr auf GitHub
+  estados:
+    estable: Stabil
+    beta: Beta
+    experimento: Experiment
+  pie: Kleine Tools für konkrete Aufgaben.
+  hecho: Gemacht mit ☕ und KI
+  contacto: Kontakt
+  privacidad: Datenschutz
+  aviso_legal: Impressum
+  terminos: AGB
+  creditos: Danksagungen
+  vexo_nav:
+    resumen: Vexo
+    extension: Erweiterung
+    novedades: Neuigkeiten
+    ayuda: Hilfe
+    descargar: Herunterladen
+  hub:
+    titulo: Flowmaticc — Kleine Tools für konkrete Aufgaben
+    descripcion: 'Kostenlose Programme und Tools von Flowmaticc: Vexo (Vorlagen beim Tippen unter Windows), Garbillo (Android-Blocker), Google Auth Extractor und mehr.'
+    kicker: / flowmaticc
+    title_pre: Kleine Tools
+    title_highlight: für konkrete Aufgaben.
+    copy: Kostenlose Programme und Tools, die ich baue, um mir Arbeit abzunehmen. Ich teile sie, falls sie Ihnen auch helfen.
+    lista_kicker: / tools
+    lista_titulo: Was es jetzt gibt.
+    principios:
+    - label: 01 / kostenlos
+      text: Keine Werbung, kein Konto, keine Bezahlversion.
+    - label: 02 / privat
+      text: Was Sie tun, bleibt auf Ihrem Computer oder Handy.
+    - label: 03 / wie sie entstehen
+      text: Ich baue sie mit Hilfe von KI und teste sie gründlich vor der Veröffentlichung.
+    taller_titulo: Mehr kommt
+    taller_texto: Ich füge Tools hinzu, sobald sie fertig sind. Was noch in der Werkstatt ist, liegt auf GitHub.
+    taller_cta: GitHub ansehen →
+  vexo_extra:
+    kicker: / alles zu vexo
+    titulo: Erweiterung und Neuigkeiten an einem Ort.
+    ext_titulo: Position Caret
+    ext_texto: 'Kostenlose Erweiterung für Chrome, Edge und Brave. Sie funktioniert nur mit Vexo: Sie meldet, wo der Cursor auf Webseiten steht, damit das Fenster genau dort erscheint.'
+    ext_cta: Zur Erweiterung →
+    nov_titulo: Neuigkeiten
+    nov_texto: Was jede Version von Vexo und den Sprachpaketen bringt, mit Datum.
+    nov_ultima: Neueste Version
+    nov_cta: Neuigkeiten ansehen →

@@ -1,0 +1,159 @@
+# ══════════════════════════════════════════════════════════════════════
+#  CATÁLOGO DE HERRAMIENTAS DE FLOWMATICC
+#  De aquí salen las tarjetas de la portada, el menú «Herramientas» y el pie.
+#  Para publicar una herramienta nueva: añadir una entrada y crear su página.
+#
+#  id          identificador (se usa en las estadísticas: data-umami-donde)
+#  estado      estable | beta | experimento
+#  plataformas Windows, Chrome, Android, macOS, Linux, Web…
+#  ruta        página en español; ruta_idioma: la de otros idiomas (LANG se
+#              cambia por el código). idiomas: los que tiene la página (si el
+#              de la web no está, se enlaza la inglesa).
+#  visual      tipo: demo-vexo | movil | captura (ver _includes/visual-herramienta.html)
+#  accion      botón directo opcional (descarga…); url_config: clave de site.links
+#  textos      por idioma (si falta uno, se usa el inglés): lema, desc, puntos
+# ══════════════════════════════════════════════════════════════════════
+
+- id: vexo
+  nombre: Vexo
+  estado: estable
+  destacada: true
+  plataformas: [Windows, Chrome]
+  ruta: /vexo/
+  ruta_idioma: /LANG/vexo/
+  idiomas: [es, en, fr, de, pt, it, zh, ru]
+  visual:
+    tipo: demo-vexo
+  accion:
+    url_config: app_download
+    umami: descarga-vexo
+  textos:
+    es:
+      lema: "Escribe / y tu plantilla aparece."
+      desc: "Expansor de plantillas para Windows: pega tus Word, ODT, TXT y firmas con su formato en cualquier programa. Con su extensión, el popup sale junto al cursor también en el navegador."
+      puntos: ["DOCX · ODT · TXT", "Firmas de correo", "Extensión para el navegador", "100 % local"]
+      accion: "Descargar gratis"
+    en:
+      lema: "Type / and your template appears."
+      desc: "Template expander for Windows: paste your Word, ODT and TXT files and email signatures with their formatting in any program. With its extension, the popup also shows next to the cursor in your browser."
+      puntos: ["DOCX · ODT · TXT", "Email signatures", "Browser extension", "100% local"]
+      accion: "Download free"
+    fr:
+      lema: "Tapez / et votre modèle apparaît."
+      desc: "Expanseur de modèles pour Windows : collez vos Word, ODT, TXT et signatures avec leur mise en forme dans n’importe quel programme. Avec son extension, la fenêtre s’affiche aussi près du curseur dans le navigateur."
+      puntos: ["DOCX · ODT · TXT", "Signatures e-mail", "Extension navigateur", "100 % local"]
+      accion: "Télécharger gratuitement"
+    de:
+      lema: "Tippen Sie / und Ihre Vorlage erscheint."
+      desc: "Vorlagen-Expander für Windows: Fügt Word-, ODT- und TXT-Dateien und E-Mail-Signaturen mit Formatierung in jedes Programm ein. Mit der Erweiterung erscheint das Fenster auch im Browser direkt am Cursor."
+      puntos: ["DOCX · ODT · TXT", "E-Mail-Signaturen", "Browser-Erweiterung", "100 % lokal"]
+      accion: "Kostenlos herunterladen"
+    pt:
+      lema: "Escreva / e o seu modelo aparece."
+      desc: "Expansor de modelos para Windows: cola os seus Word, ODT, TXT e assinaturas com a formatação em qualquer programa. Com a extensão, a janela aparece junto ao cursor também no navegador."
+      puntos: ["DOCX · ODT · TXT", "Assinaturas de e-mail", "Extensão para o navegador", "100% local"]
+      accion: "Descarregar grátis"
+    it:
+      lema: "Scrivi / e il tuo modello appare."
+      desc: "Espansore di modelli per Windows: incolla Word, ODT, TXT e firme con la loro formattazione in qualsiasi programma. Con l’estensione, la finestra appare accanto al cursore anche nel browser."
+      puntos: ["DOCX · ODT · TXT", "Firme e-mail", "Estensione per il browser", "100% locale"]
+      accion: "Scarica gratis"
+    zh:
+      lema: "输入 /，模板立即出现。"
+      desc: "Windows 模板扩展工具：在任何程序中粘贴保留格式的 Word、ODT、TXT 文件和邮件签名。配合浏览器扩展，弹窗也会出现在网页光标旁。"
+      puntos: ["DOCX · ODT · TXT", "邮件签名", "浏览器扩展", "100% 本地"]
+      accion: "免费下载"
+    ru:
+      lema: "Введите / — и шаблон на месте."
+      desc: "Расширитель шаблонов для Windows: вставляет файлы Word, ODT, TXT и подписи с форматированием в любую программу. С расширением окно появляется рядом с курсором и в браузере."
+      puntos: ["DOCX · ODT · TXT", "Подписи писем", "Расширение для браузера", "100% локально"]
+      accion: "Скачать бесплатно"
+
+- id: garbillo
+  nombre: Garbillo
+  estado: beta
+  plataformas: [Android]
+  ruta: /utilities/bloqueador-android/
+  ruta_idioma: /LANG/utilities/bloqueador-android/
+  idiomas: [es, en]
+  visual:
+    tipo: movil
+    src: /img/bloqueador/inicio.webp
+  textos:
+    es:
+      lema: "Adiós a los anuncios y a las webs peligrosas."
+      desc: "Bloquea publicidad, rastreadores, phishing y estafas en todo el móvil, también dentro de las apps. Sin root y sin cuentas."
+      puntos: ["Sin root", "Código abierto", "Nada sale del móvil"]
+    en:
+      lema: "Goodbye ads and dangerous sites."
+      desc: "Blocks ads, trackers, phishing and scams across your whole phone, inside apps too. No root, no accounts."
+      puntos: ["No root", "Open source", "Nothing leaves the phone"]
+    fr:
+      lema: "Adieu les pubs et les sites dangereux."
+      desc: "Bloque publicités, traqueurs, hameçonnage et arnaques sur tout le téléphone, y compris dans les applis. Sans root ni compte."
+      puntos: ["Sans root", "Open source", "Rien ne quitte le téléphone"]
+    de:
+      lema: "Schluss mit Werbung und gefährlichen Seiten."
+      desc: "Blockiert Werbung, Tracker, Phishing und Betrug auf dem ganzen Handy, auch in Apps. Ohne Root, ohne Konto."
+      puntos: ["Ohne Root", "Open Source", "Nichts verlässt das Handy"]
+    pt:
+      lema: "Adeus anúncios e sites perigosos."
+      desc: "Bloqueia publicidade, rastreadores, phishing e burlas em todo o telemóvel, também dentro das apps. Sem root e sem contas."
+      puntos: ["Sem root", "Código aberto", "Nada sai do telemóvel"]
+    it:
+      lema: "Addio pubblicità e siti pericolosi."
+      desc: "Blocca pubblicità, tracker, phishing e truffe su tutto il telefono, anche dentro le app. Senza root e senza account."
+      puntos: ["Senza root", "Open source", "Nulla esce dal telefono"]
+    zh:
+      lema: "告别广告和危险网站。"
+      desc: "在整部手机（包括应用内）拦截广告、跟踪器、钓鱼和诈骗。无需 root，无需账号。"
+      puntos: ["无需 root", "开源", "数据不出手机"]
+    ru:
+      lema: "Прощайте, реклама и опасные сайты."
+      desc: "Блокирует рекламу, трекеры, фишинг и мошенничество на всём телефоне, в том числе в приложениях. Без root и без аккаунтов."
+      puntos: ["Без root", "Открытый код", "Ничего не покидает телефон"]
+
+- id: google-auth
+  nombre: Google Auth Extractor
+  estado: estable
+  plataformas: [Windows, macOS, Linux]
+  ruta: /utilities/google-auth/
+  ruta_idioma: /LANG/utilities/google-auth/
+  idiomas: [es, en, fr, de, pt, it, zh, ru]
+  visual:
+    tipo: captura
+    src: /img/google-auth-extractor/screenshot2.png
+    titulo: "Google Auth Extractor"
+  textos:
+    es:
+      lema: "Saca tus códigos 2FA de Google Authenticator."
+      desc: "Lee los QR de exportación de Google Authenticator y te da las claves para llevarlas a Aegis, 2FAS o a un archivo."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Código abierto", "Sin conexión"]
+    en:
+      lema: "Get your 2FA codes out of Google Authenticator."
+      desc: "Reads Google Authenticator export QR codes and gives you the keys to move them to Aegis, 2FAS or a file."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Open source", "Offline"]
+    fr:
+      lema: "Récupérez vos codes 2FA de Google Authenticator."
+      desc: "Lit les QR d’exportation de Google Authenticator et vous donne les clés pour les passer à Aegis, 2FAS ou dans un fichier."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Open source", "Hors ligne"]
+    de:
+      lema: "Holen Sie Ihre 2FA-Codes aus Google Authenticator."
+      desc: "Liest die Export-QR-Codes von Google Authenticator und gibt Ihnen die Schlüssel für Aegis, 2FAS oder eine Datei."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Open Source", "Offline"]
+    pt:
+      lema: "Tire os seus códigos 2FA do Google Authenticator."
+      desc: "Lê os QR de exportação do Google Authenticator e dá-lhe as chaves para as levar para o Aegis, o 2FAS ou um ficheiro."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Código aberto", "Offline"]
+    it:
+      lema: "Porta fuori i tuoi codici 2FA da Google Authenticator."
+      desc: "Legge i QR di esportazione di Google Authenticator e ti dà le chiavi per spostarle in Aegis, 2FAS o in un file."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Open source", "Offline"]
+    zh:
+      lema: "从 Google Authenticator 导出你的 2FA 验证码。"
+      desc: "读取 Google Authenticator 的导出二维码，提取密钥，可导入 Aegis、2FAS 或保存为文件。"
+      puntos: ["TXT · Aegis · 2FAS · CSV", "开源", "离线运行"]
+    ru:
+      lema: "Перенесите коды 2FA из Google Authenticator."
+      desc: "Читает QR-коды экспорта Google Authenticator и выдаёт ключи для Aegis, 2FAS или файла."
+      puntos: ["TXT · Aegis · 2FAS · CSV", "Открытый код", "Без интернета"]
