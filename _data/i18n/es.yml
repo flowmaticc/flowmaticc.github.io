@@ -23,6 +23,7 @@ vexo:
       <p>Escribe "/" + el nombre y se pega al instante. Sin copiar, sin abrir
       archivos, sin interrumpir tu flujo.</p>
     cta_download: "Descargar gratis →"
+    cta_store: "Obtener en Microsoft Store"
     video_aria_label: "Ampliar vídeo del producto"
     video_expand_label: "⤢ Ampliar"
     video_window_title: "VEXO - EXPANSOR"

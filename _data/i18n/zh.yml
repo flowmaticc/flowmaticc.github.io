@@ -14,6 +14,7 @@ vexo:
       文本扩展工具，可将您的 Word、ODT 和 TXT 模板以完整格式粘贴到任何应用程序中。</p>
       <p>输入"/"+名称即可立即粘贴。无需复制，无需打开文件，不打断您的工作流程。</p>
     cta_download: "免费下载 →"
+    cta_store: "从 Microsoft Store 获取"
     video_aria_label: "放大产品视频"
     video_expand_label: "⤢ 放大"
     video_window_title: "VEXO - EXPANSOR"

@@ -17,6 +17,7 @@ vexo:
       <p>Type "/" + the name and it pastes instantly. No copying, no opening
       files, no interrupting your flow.</p>
     cta_download: "Download for free →"
+    cta_store: "Get it from Microsoft Store"
     video_aria_label: "Expand product video"
     video_expand_label: "⤢ Expand"
     video_window_title: "VEXO - EXPANSOR"

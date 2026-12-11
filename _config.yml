@@ -5,6 +5,7 @@ title: "Flowmaticc"
 # ══════════════════════════════════════════════════════════════════════
 links:
   app_download: "https://github.com/flowmaticc/vexo-releases/releases/latest/download/Vexo.zip"
+  store:        "https://apps.microsoft.com/detail/9PM4WXKT35S1"
   extension:    "https://chromewebstore.google.com/detail/flowmaticc-position-caret/faibchhnndpnhmiepnlabiiddpbcckin"
 # ══════════════════════════════════════════════════════════════════════
 description: "Herramientas pequeñas y gratuitas para tareas concretas: Vexo, Garbillo, Google Auth Extractor y más."

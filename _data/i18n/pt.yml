@@ -16,6 +16,7 @@ vexo:
       <p>Digite "/" + o nome e ele é colado instantaneamente. Sem copiar,
       sem abrir arquivos, sem interromper seu fluxo.</p>
     cta_download: "Baixar grátis →"
+    cta_store: "Obter na Microsoft Store"
     video_aria_label: "Ampliar vídeo do produto"
     video_expand_label: "⤢ Ampliar"
     video_window_title: "VEXO - EXPANSOR"

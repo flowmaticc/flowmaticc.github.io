@@ -16,6 +16,7 @@ vexo:
       <p>Tapez "/" + le nom et il se colle instantanément. Pas de copie,
       pas d'ouverture de fichiers, aucune interruption de votre flux.</p>
     cta_download: "Télécharger gratuitement →"
+    cta_store: "Obtenir sur le Microsoft Store"
     video_aria_label: "Agrandir la vidéo du produit"
     video_expand_label: "⤢ Agrandir"
     video_window_title: "VEXO - EXPANSOR"

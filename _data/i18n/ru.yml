@@ -16,6 +16,7 @@ vexo:
       <p>Введите "/" + название, и он вставится мгновенно. Без копирования,
       без открытия файлов, без прерывания рабочего процесса.</p>
     cta_download: "Скачать бесплатно →"
+    cta_store: "Установить из Microsoft Store"
     video_aria_label: "Развернуть видео продукта"
     video_expand_label: "⤢ Развернуть"
     video_window_title: "VEXO - EXPANSOR"
