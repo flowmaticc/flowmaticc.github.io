@@ -1,0 +1,425 @@
+{% comment %}Página de QR-Flow. Misma estructura y estilos que la de Garbillo (bloqueador-body.html), sin formulario de reportes ni canal beta.{% endcomment %}
+{% assign t = site.data.i18n[page.lang].qrflow %}
+{% if page.lang == 'en' %}{% assign base = '/en' %}{% else %}{% assign base = '' %}{% endif %}
+{% assign repo = 'flowmaticc/QR-Flow' %}
+
+<section class="hero hero--compact hero--center">
+<div class="container">
+
+  <div class="breadcrumb-v2">
+    <a href="{{ base }}/">Flowmaticc</a><span>/</span><span class="current">{{ t.hero.breadcrumb_current }}</span>
+  </div>
+
+  <div class="hero-kicker">{{ t.hero.kicker }}</div>
+
+  <h1>{{ t.hero.title_pre }} <span>{{ t.hero.title_highlight }}</span></h1>
+
+  <div class="hero-copy">
+    <p>{{ t.hero.copy }}</p>
+  </div>
+
+  <div class="chip-row">
+    {% for chip in t.hero.chips %}<span class="chip">{{ chip }}</span>{% endfor %}
+  </div>
+
+  {% comment %}Obtainium: añade QR-Flow ya configurado (solo versiones estables). QR-Flow no tiene Internet y no puede avisar de versiones nuevas.{% endcomment %}
+  {% capture obtainium %}https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.flowmaticc.qrflow%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2F{{ repo | replace: '/', '%2F' }}%22%2C%22author%22%3A%22flowmaticc%22%2C%22name%22%3A%22QR-Flow%22%2C%22additionalSettings%22%3A%22%7B%5C%22includePrereleases%5C%22%3Afalse%7D%22%7D{% endcapture %}
+  <div class="bq-get">
+    <div class="hero-actions bq-get-actions">
+      <a href="https://github.com/{{ repo }}/releases/latest" class="button-primary js-apk-download" data-umami="qrflow-descarga" data-umami-donde="inicio" data-umami-tool="qr-flow">{{ t.hero.cta_download }}</a>
+      <a href="{{ obtainium }}" class="button-secondary js-obtainium" target="_blank" rel="noopener" data-mobile="{{ t.hero.cta_obtainium_mobile }}" data-umami="obtainium" data-umami-tool="qr-flow">{{ t.hero.cta_obtainium }}</a>
+      <a href="https://github.com/{{ repo }}" class="button-secondary bq-desktop-only" target="_blank" rel="noopener" data-umami="github" data-umami-donde="qr-flow" data-umami-tool="qr-flow">{{ t.hero.cta_github }}</a>
+    </div>
+    <figure class="bq-qr" aria-hidden="true">
+      <img src="/img/qr-flow/qr-{% if page.lang == 'en' %}en{% else %}es{% endif %}.svg" alt="" width="112" height="112">
+      <figcaption>{{ t.hero.qr }}</figcaption>
+    </figure>
+  </div>
+  <p class="bq-note"><span class="js-apk-version"></span>{{ t.hero.download_note }} <span class="bq-ios-note">{{ t.hero.android_only }}</span></p>
+
+</div>
+</section>
+
+<nav class="bq-index" aria-label="{{ t.nav.label }}">
+  <div class="container bq-index-inner">
+    {% for it in t.nav.items %}<a href="#{{ it[0] }}">{{ it[1] }}</a>{% endfor %}
+  </div>
+</nav>
+
+<section class="section bq-anchor" id="como-funciona">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.how.kicker }}</div></div>
+    <div><h2>{{ t.how.title }}</h2></div>
+  </div>
+  <div class="info-card" data-reveal>
+    <p>{{ t.how.text_html }}</p>
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="que-detecta">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.detects.kicker }}</div></div>
+    <div><h2>{{ t.detects.title }}</h2><p class="section-intro">{{ t.detects.intro }}</p></div>
+  </div>
+  <div class="comparison-wrapper" data-reveal>
+    <table class="comparison bq-table">
+      <thead><tr>{% for h in t.detects.headers %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in t.detects.rows %}
+        <tr><td><strong>{{ row[0] }}</strong></td><td>{{ row[1] }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="trouble-card" data-reveal>
+    <h3>{{ t.detects.limits_title }}</h3>
+    <p>{{ t.detects.limits }}</p>
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="caracteristicas">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.features.kicker }}</div></div>
+    <div><h2>{{ t.features.title }}</h2></div>
+  </div>
+  <div class="check-list">
+    {% for item in t.features.items %}<div class="check-item" data-reveal>{{ item }}</div>{% endfor %}
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="capturas">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.screenshots.kicker }}</div></div>
+    <div><h2>{{ t.screenshots.title }}</h2></div>
+  </div>
+  {% assign shots = "resultado-peligroso|incognito|codigo-llamadas|privacidad" | split: "|" %}
+  <div class="shot-grid bq-shots" data-reveal>
+    {% for s in shots %}
+    <button type="button" class="bq-shot" data-src="/img/qr-flow/{{ s }}.webp" aria-label="{{ t.screenshots.alts[forloop.index0] }}"><img src="/img/qr-flow/{{ s }}.webp" alt="{{ t.screenshots.alts[forloop.index0] }}" width="540" height="1171" loading="lazy"></button>
+    {% endfor %}
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="permisos">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.permissions.kicker }}</div></div>
+    <div><h2>{{ t.permissions.title }}</h2><p class="section-intro">{{ t.permissions.intro }}</p></div>
+  </div>
+  <div class="comparison-wrapper" data-reveal>
+    <table class="comparison bq-table">
+      <thead><tr>{% for h in t.permissions.headers %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in t.permissions.rows %}
+        <tr><td><strong>{{ row[0] }}</strong></td><td>{{ row[1] }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="trouble-card" data-reveal>
+    <h3>{{ t.permissions.not_used_title }}</h3>
+    <p>{{ t.permissions.not_used }}</p>
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="instalacion">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.install.kicker }}</div></div>
+    <div><h2>{{ t.install.title }}</h2></div>
+  </div>
+  {% for step in t.install.steps %}
+  <div class="step-card" data-reveal>
+    <div class="step-number">{{ forloop.index | prepend: "0" | slice: -2, 2 }}</div>
+    <div class="step-content">
+      <h3>{{ step.title }}</h3>
+      <p>{{ step.text_html }}</p>
+    </div>
+  </div>
+  {% endfor %}
+  <div class="info-card"><p>{{ t.install.updates_note }}</p></div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="con-garbillo">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.garbillo.kicker }}</div></div>
+    <div><h2>{{ t.garbillo.title }}</h2><p class="section-intro">{{ t.garbillo.intro }}</p></div>
+  </div>
+  <div class="comparison-wrapper" data-reveal>
+    <table class="comparison bq-table">
+      <thead><tr>{% for h in t.garbillo.headers %}<th>{{ h }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in t.garbillo.rows %}
+        <tr><td><strong>{{ row[0] }}</strong></td><td>{{ row[1] }}</td><td>{{ row[2] }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <div class="info-card" data-reveal><p>{{ t.garbillo.cta_html }}</p></div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="novedades">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.changelog.kicker }}</div></div>
+    <div><h2>{{ t.changelog.title }}</h2><p class="section-intro">{{ t.changelog.intro }}</p></div>
+  </div>
+  <div class="timeline" id="bqReleases">
+    <div class="loading"><span class="loading-symbol">/</span> {{ t.changelog.loading }}</div>
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="preguntas">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.faq.kicker }}</div></div>
+    <div><h2>{{ t.faq.title }}</h2></div>
+  </div>
+  <div class="faq">
+    {% for item in t.faq.items %}
+    <div class="faq-item" data-reveal>
+      <button class="faq-question"><span>{{ item.q }}</span><span class="faq-plus">+</span></button>
+      <div class="faq-answer"><div class="faq-answer-inner">{{ item.a_html }}</div></div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="legal">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.legal.kicker }}</div></div>
+    <div><h2>{{ t.legal.title }}</h2></div>
+  </div>
+  <div class="check-list" data-reveal>
+    {% for item in t.legal.items_html %}<div class="check-item">{{ item }}</div>{% endfor %}
+  </div>
+</div>
+</section>
+
+<section class="final-cta" id="cta-final">
+<div class="container">
+  <h2>{{ t.final_cta.title }}</h2>
+  <p>{{ t.final_cta.text }}</p>
+  <a href="https://github.com/{{ repo }}/releases/latest" class="cta-button js-apk-download" data-umami="qrflow-descarga" data-umami-donde="final">{{ t.final_cta.button }}</a>
+</div>
+</section>
+
+<!-- Visor de capturas y botón de subir -->
+<div class="bq-lightbox" id="bqLightbox" hidden>
+  <button type="button" class="bq-lightbox-close" aria-label="{{ t.nav.close }}">&#10005;</button>
+  <button type="button" class="bq-lightbox-nav bq-prev" aria-label="&lsaquo;">&lsaquo;</button>
+  <img alt="">
+  <button type="button" class="bq-lightbox-nav bq-next" aria-label="&rsaquo;">&rsaquo;</button>
+  <p class="bq-lightbox-caption"></p>
+</div>
+<button type="button" class="bq-top" id="bqTop" aria-label="{{ t.nav.top }}" title="{{ t.nav.top }}">&uarr;</button>
+
+<style>
+  .bq-index { position: sticky; top: var(--bq-nav-h, 64px); z-index: 40; background: rgba(16,16,16,.92); backdrop-filter: blur(8px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .bq-index-inner { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-top: 10px; padding-bottom: 10px; }
+  .bq-index-inner::-webkit-scrollbar { display: none; }
+  .bq-index a { flex: 0 0 auto; padding: 6px 12px; border: 1px solid var(--line); color: var(--muted); font-family: "DM Mono", monospace; font-size: 11px; text-decoration: none; white-space: nowrap; transition: border-color .2s, color .2s; }
+  .bq-index a:hover, .bq-index a.active { border-color: var(--lime); color: var(--lime); }
+  .bq-anchor { scroll-margin-top: calc(var(--bq-nav-h, 64px) + 56px); }
+  .bq-shot { padding: 0; border: 0; background: none; cursor: zoom-in; }
+  .bq-shot img { display: block; width: 100%; height: auto; }
+  .bq-lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,.92); display: flex; align-items: center; justify-content: center; padding: 48px 16px; }
+  .bq-lightbox[hidden] { display: none; }
+  .bq-lightbox img { max-height: 100%; max-width: min(92vw, 520px); border: 1px solid var(--line); border-radius: 14px; }
+  .bq-lightbox-close { position: absolute; top: 14px; right: 16px; }
+  .bq-lightbox-close, .bq-lightbox-nav { width: 42px; height: 42px; border: 1px solid var(--line); background: #111; color: #fff; font-size: 20px; cursor: pointer; }
+  .bq-lightbox-close:hover, .bq-lightbox-nav:hover { border-color: var(--lime); color: var(--lime); }
+  .bq-lightbox-nav { margin: 0 10px; flex-shrink: 0; }
+  .bq-lightbox-caption { position: absolute; bottom: 14px; left: 0; right: 0; text-align: center; color: var(--muted); font-size: 12px; }
+  .bq-top { position: fixed; right: 18px; bottom: 18px; z-index: 50; width: 44px; height: 44px; border: 1px solid var(--lime); background: #111; color: var(--lime); font-size: 18px; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .2s; }
+  .bq-top.show { opacity: 1; pointer-events: auto; }
+  @media (max-width: 600px) { .bq-lightbox-nav { position: absolute; bottom: 44px; } .bq-prev { left: 16px; } .bq-next { right: 16px; } }
+  .bq-note { margin-top: 14px; font-size: 12px; color: var(--muted-2); text-align: center; }
+  .bq-get { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 22px; margin-top: 30px; }
+  .bq-get .hero-actions { margin-top: 0; justify-content: center; max-width: 560px; }
+  .bq-qr { margin: 0; text-align: center; }
+  .bq-qr img { display: block; width: 112px; height: 112px; }
+  .bq-qr figcaption { margin-top: 6px; font-size: 11px; color: var(--muted); }
+  .bq-ios-note { display: none; }
+  .bq-touch .bq-qr { display: none; }
+  .bq-ios .bq-ios-note { display: inline; color: var(--muted); }
+  .bq-android .bq-get-actions { flex-direction: column; align-items: stretch; width: 100%; max-width: 360px; margin: 0 auto; }
+  .bq-android .bq-get-actions a { text-align: center; padding-top: 15px; padding-bottom: 15px; font-size: 13px; }
+  .bq-android .bq-desktop-only { display: none; }
+  .bq-shots { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+  .bq-shots img { border-radius: 14px; }
+  .bq-table { min-width: 0; }
+  .bq-table td, .bq-table th { vertical-align: top; }
+</style>
+
+<script src="/js/vendor/marked.min.js"></script>
+<script>
+(function () {
+  const REPO = "{{ repo }}";
+  const LOCALE = "{% if page.lang == 'en' %}en-GB{% else %}es-ES{% endif %}";
+  const T = {
+    empty: {{ t.changelog.empty_msg | jsonify }},
+    error: {{ t.changelog.error | jsonify }},
+    latest: {{ t.changelog.latest | jsonify }},
+    previous: {{ t.changelog.previous | jsonify }},
+    noNotes: {{ t.changelog.no_notes | jsonify }},
+    publishedOn: {{ t.changelog.published_on | jsonify }},
+    download: {{ t.changelog.download | jsonify }},
+    version: {{ t.hero.version_label | jsonify }},
+  };
+  const list = document.getElementById("bqReleases");
+
+  if (window.marked) {
+    marked.setOptions({ gfm: true, breaks: true, headerIds: false, mangle: false });
+    // Las notas vienen de GitHub: nada de HTML incrustado ni enlaces que no sean http(s)/mailto.
+    marked.use({ renderer: {
+      html: html => esc(html),
+      link: (href, title, text) => /^(https?:|mailto:)/i.test(href || "")
+        ? `<a href="${esc(href)}" target="_blank" rel="noopener nofollow">${text}</a>` : text,
+      image: (href, title, text) => esc(text || ""),
+    } });
+  }
+
+  const apkOf = r => (r.assets || []).find(a => /\.apk$/i.test(a.name));
+
+  // Botones según el dispositivo: en Android, descarga y Obtainium a pantalla completa; QR solo con ratón.
+  const ua = navigator.userAgent || "";
+  const root = document.documentElement;
+  if (/Android/i.test(ua)) root.classList.add("bq-android", "bq-touch");
+  else if (/iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) root.classList.add("bq-ios", "bq-touch");
+  else if (window.matchMedia && !matchMedia("(pointer: fine)").matches) root.classList.add("bq-touch");
+  if (root.classList.contains("bq-android")) {
+    document.querySelectorAll(".js-obtainium").forEach(a => { a.textContent = a.dataset.mobile; });
+  }
+  const sizeMB = bytes => (bytes / 1048576).toLocaleString(LOCALE, { maximumFractionDigits: 1 }) + " MB";
+
+  fetch(`https://api.github.com/repos/${REPO}/releases?per_page=30`, { headers: { Accept: "application/vnd.github+json" } })
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(data => {
+      const releases = data.filter(r => !r.draft && !r.prerelease)
+        .sort((a, b) => new Date(b.published_at || b.created_at) - new Date(a.published_at || a.created_at));
+      // Los botones de descarga apuntan directamente al APK más reciente.
+      const apk = releases[0] && apkOf(releases[0]);
+      if (apk) {
+        document.querySelectorAll(".js-apk-download").forEach(a => a.href = apk.browser_download_url);
+        document.querySelectorAll(".js-apk-version").forEach(s =>
+          s.textContent = `${T.version} ${releases[0].tag_name.replace(/^v/, "")} · ${sizeMB(apk.size)} · `);
+      }
+      render(releases);
+    })
+    .catch(err => {
+      list.innerHTML = `<div class="error">${T.error} <a href="https://github.com/${REPO}/releases" target="_blank" rel="noopener">GitHub Releases</a>.<br><br>${esc(err.message)}</div>`;
+    });
+
+  function render(items) {
+    if (!items.length) { list.innerHTML = `<div class="empty">${T.empty}</div>`; return; }
+    list.innerHTML = items.map((r, i) => {
+      const apk = apkOf(r);
+      // Fuera la lista automática de GitHub (Dependabot, colaboradores…): no dice nada a quien usa la app.
+      let body = (r.body || "").replace(/^Co-Authored-By:.*$/gmi, "");
+      body = body.replace(/^## What's Changed[\s\S]*$/m, "").trim();
+      return `
+      <article class="release ${i === 0 ? "latest" : ""} is-visible">
+        <div class="timeline-node">${String(i + 1).padStart(2, "0")}</div>
+        <div class="release-card">
+          <header class="release-header">
+            <div class="version">
+              <span class="version-number">${esc(r.name || r.tag_name)}</span>
+              <span class="version-date">${fmt(r.published_at || r.created_at)}</span>
+            </div>
+            <div class="status"><span class="status-dot"></span>${i === 0 ? T.latest : T.previous}</div>
+          </header>
+          <div class="release-content">
+            <div class="github-markdown">${body ? (window.marked ? marked.parse(body) : `<p>${esc(body)}</p>`) : `<p><em>${T.noNotes}</em></p>`}</div>
+            ${apk ? `<div class="downloads"><a class="download" href="${esc(apk.browser_download_url)}" target="_blank" rel="noopener">↓ ${T.download} ${esc(apk.name)}</a></div>` : ""}
+            <div class="release-footer"><span class="release-source">${T.publishedOn}</span></div>
+          </div>
+        </div>
+      </article>`;
+    }).join("");
+  }
+
+  function fmt(s) {
+    const d = new Date(s);
+    return isNaN(d) ? "" : d.toLocaleDateString(LOCALE, { day: "2-digit", month: "short", year: "numeric" }).toUpperCase();
+  }
+  function esc(v) {
+    return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+  }
+
+  // Índice: altura real del menú superior y sección activa.
+  const navbar = document.querySelector(".nav-v2");
+  if (navbar) document.documentElement.style.setProperty("--bq-nav-h", navbar.offsetHeight + "px");
+  const links = [...document.querySelectorAll(".bq-index a")];
+  const sections = links.map(a => document.getElementById(a.getAttribute("href").slice(1))).filter(Boolean);
+  const topBtn = document.getElementById("bqTop");
+  function onScroll() {
+    topBtn.classList.toggle("show", window.scrollY > 900);
+    const y = window.scrollY + (navbar ? navbar.offsetHeight : 64) + 90;
+    let current = null;
+    sections.forEach(s => { if (s.offsetTop <= y) current = s.id; });
+    links.forEach(a => {
+      const on = a.getAttribute("href") === "#" + current;
+      if (on && !a.classList.contains("active")) {
+        const bar = a.parentElement;
+        bar.scrollTo({ left: a.offsetLeft - bar.clientWidth / 2 + a.offsetWidth / 2, behavior: "smooth" });
+      }
+      a.classList.toggle("active", on);
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+  // Visor de capturas.
+  const shots = [...document.querySelectorAll(".bq-shot")];
+  const box = document.getElementById("bqLightbox");
+  const boxImg = box.querySelector("img");
+  const caption = box.querySelector(".bq-lightbox-caption");
+  let idx = 0;
+  function show(i) {
+    idx = (i + shots.length) % shots.length;
+    boxImg.src = shots[idx].dataset.src;
+    boxImg.alt = caption.textContent = shots[idx].getAttribute("aria-label");
+  }
+  function close() { box.hidden = true; document.body.style.overflow = ""; }
+  shots.forEach((b, i) => b.addEventListener("click", () => { show(i); box.hidden = false; document.body.style.overflow = "hidden"; }));
+  box.querySelector(".bq-prev").addEventListener("click", e => { e.stopPropagation(); show(idx - 1); });
+  box.querySelector(".bq-next").addEventListener("click", e => { e.stopPropagation(); show(idx + 1); });
+  box.querySelector(".bq-lightbox-close").addEventListener("click", close);
+  box.addEventListener("click", e => { if (e.target === box) close(); });
+  document.addEventListener("keydown", e => {
+    if (box.hidden) return;
+    if (e.key === "Escape") close();
+    if (e.key === "ArrowLeft") show(idx - 1);
+    if (e.key === "ArrowRight") show(idx + 1);
+  });
+
+  // Preguntas frecuentes.
+  document.querySelectorAll(".faq-question").forEach(button => {
+    button.addEventListener("click", () => {
+      const item = button.parentElement;
+      const answer = item.querySelector(".faq-answer");
+      const open = item.classList.contains("open");
+      document.querySelectorAll(".faq-item.open").forEach(o => { if (o !== item) { o.classList.remove("open"); o.querySelector(".faq-answer").style.maxHeight = null; } });
+      item.classList.toggle("open", !open);
+      answer.style.maxHeight = open ? null : answer.scrollHeight + "px";
+    });
+  });
+})();
+</script>

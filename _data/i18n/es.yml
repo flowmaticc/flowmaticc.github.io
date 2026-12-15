@@ -672,6 +672,161 @@ bloqueador:
     text: "Gratis, sin cuentas y sin que tu navegación salga de tu móvil."
     button: "Descargar Garbillo →"
 
+qrflow:
+
+  nav:
+    label: "En esta página"
+    top: "Subir arriba"
+    close: "Cerrar"
+    items:
+      - ["como-funciona", "Cómo funciona"]
+      - ["que-detecta", "Qué detecta"]
+      - ["caracteristicas", "Características"]
+      - ["capturas", "Capturas"]
+      - ["permisos", "Permisos"]
+      - ["instalacion", "Instalación"]
+      - ["con-garbillo", "Con Garbillo"]
+      - ["novedades", "Novedades"]
+      - ["preguntas", "Preguntas"]
+      - ["legal", "Legal"]
+
+  hero:
+    breadcrumb_current: "QR-Flow"
+    kicker: "/ utilidad gratuita · Android · código abierto"
+    title_pre: "QR-Flow"
+    title_highlight: "lee códigos QR sin miedo a las estafas"
+    copy: "Un lector de códigos QR y de barras que te avisa antes de abrir nada: te dice si el código parece seguro, te enseña la web real a la que lleva y bloquea lo peligroso. Sin anuncios, sin cuentas y sin permiso de Internet: nada de lo que lees sale de tu móvil."
+    chips: ["Android 7 o superior", "Sin permiso de Internet", "Avisos en 20 idiomas", "Código abierto · MIT", "Gratis y sin anuncios"]
+    cta_download: "Descargar APK →"
+    cta_github: "Ver en GitHub"
+    download_note: "Se instala fuera de Google Play (ver guía)."
+    cta_obtainium: "Añadir a Obtainium"
+    cta_obtainium_mobile: "Abrir en Obtainium"
+    version_label: "Versión"
+    qr: "Escanéalo con el móvil"
+    android_only: "QR-Flow es para móviles Android."
+
+  how:
+    kicker: "/ cómo funciona"
+    title: "Primero mira, luego abre."
+    text_html: "Cuando lees un código, QR-Flow <strong>no abre nada por su cuenta</strong>. Lo analiza en el propio móvil, sin conexión, y te enseña un recuadro <strong>verde</strong> (parece seguro), <strong>amarillo</strong> (sospechoso: te pide confirmación) o <strong>rojo</strong> (peligroso: se bloquea), con el <strong>destino real</strong> del enlace y el motivo en palabras sencillas. Está pensado para que cualquiera, también nuestros mayores, pueda leer el QR de una carta, un parquímetro o un cartel sin caer en una trampa."
+
+  detects:
+    kicker: "/ qué detecta"
+    title: "Los trucos de las estafas con QR."
+    intro: "Todo se comprueba en el móvil, sin consultar ningún servidor:"
+    headers: ["Qué", "Ejemplos"]
+    rows:
+      - ["Webs que imitan a bancos, organismos y empresas", "BBVA, Santander, CaixaBank, Correos, DGT, Agencia Tributaria, PayPal, Amazon… también cuando la marca va escondida en la ruta de la dirección."]
+      - ["Enlaces disfrazados", "«@» engañosa, letras parecidas (punycode), direcciones IP, caracteres invisibles, acortadores, redirecciones ocultas (sigue las de Google, Facebook… hasta el destino real) y alojamientos gratuitos."]
+      - ["Descargas y código", "Apps (.apk), programas (.exe) y esquemas peligrosos como <code>javascript:</code>, <code>intent:</code> o <code>data:</code>."]
+      - ["Llamadas y SMS", "Códigos que desvían tus llamadas (<code>*21*…#</code>), números de tarificación especial y SMS a números cortos de pago."]
+      - ["Redes WiFi", "Redes abiertas o con seguridad obsoleta (WEP)."]
+    limits_title: "Ninguna comprobación es perfecta"
+    limits: "QR-Flow reconoce los trucos de forma, no conoce todas las webs del mundo. Si un código te pide datos, dinero o prisa, desconfía aunque salga en verde. Con Garbillo activo, además, las webs peligrosas conocidas no llegan a cargar (ver «Con Garbillo»)."
+
+  features:
+    kicker: "/ características"
+    title: "Todo lo que incluye."
+    items:
+      - "Analizador de códigos peligrosos, sin conexión, con avisos en 20 idiomas"
+      - "Lo sospechoso pide confirmación y lo peligroso se bloquea"
+      - "Modo incógnito: no se guarda la lectura, lo copiado se borra al minuto y se bloquean las capturas"
+      - "Historial cifrado (AES-256-GCM) en el móvil, desactivable y con borrado automático (1, 7 o 30 días)"
+      - "No guarda las contraseñas WiFi que escaneas (salvo que tú lo actives)"
+      - "Lee enlaces, WiFi, contactos (vCard y MECARD), teléfonos, SMS, correos, ubicaciones, eventos y códigos de barras"
+      - "También desde fotos de la galería o compartiendo una imagen"
+      - "Toca para enfocar y zoom (1×, 2×, 4×) para códigos pequeños o lejanos"
+      - "Crea códigos QR para una web, un correo, un teléfono, tu WiFi o cualquier texto"
+      - "Ligera: unos 3 MB. Sin Google Play Services, sin anuncios, sin cuentas, sin estadísticas"
+
+  screenshots:
+    kicker: "/ capturas"
+    title: "La app en uso."
+    alts: ["Aviso rojo de un enlace que imita a un banco", "Cámara en modo incógnito", "Código que desviaría tus llamadas, bloqueado", "Ajustes de privacidad del historial"]
+
+  permissions:
+    kicker: "/ transparencia"
+    title: "Permisos: solo tres."
+    intro: "Esta es la lista completa de permisos del APK publicado. Cada versión se comprueba al publicarse: si el APK pidiera permiso de Internet, no se publica."
+    headers: ["Permiso", "Para qué se usa"]
+    rows:
+      - ["Cámara", "Leer los códigos. Las imágenes no se guardan ni salen del móvil."]
+      - ["Vibración", "Avisarte con una vibración cuando se lee un código."]
+      - ["Cambiar la conexión WiFi", "Conectarte a una red cuando lees un QR de WiFi, solo si tú pulsas «Conectar»."]
+    not_used_title: "Lo que no pide"
+    not_used: "Ni Internet, ni ubicación, contactos, micrófono, SMS o almacenamiento. Sin Internet, QR-Flow no puede enviar nada a ningún sitio aunque quisiera: los enlaces se abren en tu navegador solo cuando tú lo decides."
+
+  install:
+    kicker: "/ instalación"
+    title: "Cómo instalarla."
+    steps:
+      - title: "Descarga el APK"
+        text_html: "Pulsa <strong>Descargar APK</strong> desde el móvil. Es el archivo firmado de la última versión publicada en GitHub."
+      - title: "Permite la instalación"
+        text_html: "Android te pedirá permitir instalar apps desde tu navegador (o el gestor de archivos). Es necesario porque la app no está en Google Play."
+      - title: "Play Protect"
+        text_html: "Puede aparecer el aviso <em>«App desconocida»</em> de Google Play Protect. Pulsa <strong>Más detalles → Instalar de todas formas</strong>. Sale porque la app no está registrada en Google Play, no porque se haya detectado nada. El código es público."
+      - title: "Escanea"
+        text_html: "Abre QR-Flow, permite el uso de la cámara y apunta al código. Para leer sin dejar rastro, pulsa el <strong>ojo</strong> de la cámara o mantén pulsado el icono y elige <strong>Escanear en incógnito</strong>."
+    updates_note: "QR-Flow no tiene Internet, así que no puede avisarte de versiones nuevas. Con <strong>Obtainium</strong> (botón de arriba, ya configurado) te llegarán solas. El APK va firmado con la misma clave que Garbillo; su huella SHA-256 está en el <a href=\"https://github.com/flowmaticc/QR-Flow#instalar\" target=\"_blank\" rel=\"noopener\">repositorio</a>."
+
+  garbillo:
+    kicker: "/ mejor juntas"
+    title: "QR-Flow + Garbillo."
+    intro: "Son dos capas independientes que se complementan. Si tienes Garbillo activo, cada enlace que abres desde QR-Flow pasa también por su filtro."
+    headers: ["App", "Cuándo actúa", "Qué detecta"]
+    rows:
+      - ["QR-Flow", "Al escanear, antes de abrir", "Los trucos de forma: «@» engañosa, letras parecidas, marcas suplantadas, acortadores, descargas, códigos de llamada, SMS de pago…"]
+      - ["Garbillo", "Al abrir el enlace", "Webs concretas ya conocidas como peligrosas (cientos de miles), aunque parezcan normales."]
+    cta_html: "<a href=\"/garbillo/\">Conoce Garbillo →</a> el bloqueador de anuncios y webs peligrosas para Android."
+
+  changelog:
+    kicker: "/ novedades"
+    title: "Versiones."
+    intro: "Cada versión publicada en GitHub, con su APK."
+    loading: "Cargando versiones desde GitHub…"
+    empty_msg: "Todavía no hay versiones publicadas."
+    error: "No se pudieron cargar las versiones. Puedes verlas directamente en"
+    latest: "Última"
+    previous: "Anterior"
+    no_notes: "Sin notas para esta versión."
+    published_on: "Publicado en GitHub Releases"
+    download: "Descargar"
+
+  faq:
+    kicker: "/ preguntas frecuentes"
+    title: "Antes de instalar."
+    items:
+      - q: "¿De verdad no tiene Internet? ¿Cómo comprueba entonces los enlaces?"
+        a_html: "De verdad: el APK no pide el permiso de Internet, y cada versión se comprueba antes de publicarse. El análisis se hace con reglas dentro de la propia app (cómo está escrita la dirección, qué marca menciona, a qué dominio lleva de verdad…), sin consultar ningún servidor."
+      - q: "¿Me protege de todas las estafas?"
+        a_html: "De los trucos más habituales, sí, pero ninguna comprobación es perfecta. Una web falsa con una dirección corriente puede salir en verde. Si un código te pide datos, pagos o prisa, desconfía. Con <a href=\"/garbillo/\">Garbillo</a> activo, además, las webs peligrosas conocidas no llegan a cargar."
+      - q: "¿Qué pasa con lo que escaneo?"
+        a_html: "Se queda en tu móvil. El historial se guarda <strong>cifrado</strong>, lo puedes desactivar o hacer que se borre solo (1, 7 o 30 días), y no guarda contraseñas WiFi salvo que lo actives. En modo incógnito no se guarda nada."
+      - q: "¿Por qué no está en Google Play?"
+        a_html: "Por ahora se distribuye desde GitHub, con el código abierto y el APK firmado, como Garbillo. Por eso Play Protect avisa al instalar: es un aviso genérico para apps de fuera de la tienda. Se sigue con <strong>Más detalles → Instalar de todas formas</strong>."
+      - q: "¿Cómo me entero de las versiones nuevas?"
+        a_html: "Como la app no tiene Internet, no puede avisarte ella. Añádela a <a href=\"https://github.com/ImranR98/Obtainium\" target=\"_blank\" rel=\"noopener\">Obtainium</a> con el botón de arriba y te llegarán solas, o vuelve a esta página de vez en cuando."
+      - q: "¿Hay versión para iPhone?"
+        a_html: "No por ahora. QR-Flow es para móviles Android (7 o superior)."
+      - q: "¿Cuánto cuesta?"
+        a_html: "Nada. Es gratis, sin anuncios, sin cuentas y de código abierto (licencia MIT)."
+
+  legal:
+    kicker: "/ legal"
+    title: "Licencia y privacidad."
+    items_html:
+      - "<strong>Privacidad:</strong> la app no tiene Internet y no recoge ningún dato. Detalle completo en la <a href=\"/qr-flow/privacidad/\">política de privacidad de QR-Flow</a>."
+      - "<strong>Licencia:</strong> software libre bajo <a href=\"https://github.com/flowmaticc/QR-Flow/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">licencia MIT</a>. Puedes usarlo, estudiarlo, modificarlo y redistribuirlo."
+      - "<strong>Origen:</strong> QR-Flow parte del código de <strong>QRieux</strong>, de Emmanuel Hilson (licencia MIT). Es un proyecto independiente, sin relación con el autor original."
+      - "<strong>Sin garantía:</strong> se ofrece tal cual. Los avisos ayudan, pero la decisión de abrir un enlace es tuya."
+
+  final_cta:
+    title: "Escanea con calma."
+    text: "Gratis, sin anuncios y sin que nada de lo que lees salga de tu móvil."
+    button: "Descargar QR-Flow →"
+
 sitio:
   ver_video: Ver vídeo
   herramientas: Herramientas
@@ -697,7 +852,7 @@ sitio:
     descargar: Descargar
   hub:
     titulo: Flowmaticc — Herramientas pequeñas para tareas concretas
-    descripcion: 'Programas y utilidades gratuitas de Flowmaticc: Vexo (plantillas al escribir en Windows), Garbillo (bloqueador para Android), Google Auth Extractor y más.'
+    descripcion: 'Programas y utilidades gratuitas de Flowmaticc: Vexo (plantillas al escribir en Windows), Garbillo (bloqueador para Android), QR-Flow (lector QR seguro), Google Auth Extractor y más.'
     kicker: / flowmaticc
     title_pre: Herramientas pequeñas
     title_highlight: para tareas concretas.

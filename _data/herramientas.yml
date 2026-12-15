@@ -113,6 +113,50 @@
       desc: "Блокирует рекламу, трекеры, фишинг и мошенничество на всём телефоне, в том числе в приложениях. Без root и без аккаунтов."
       puntos: ["Без root", "Открытый код", "Ничего не покидает телефон"]
 
+- id: qr-flow
+  nombre: QR-Flow
+  estado: estable
+  plataformas: [Android]
+  ruta: /qr-flow/
+  ruta_idioma: /LANG/qr-flow/
+  idiomas: [es, en]
+  visual:
+    tipo: movil
+    src: /img/qr-flow/resultado-peligroso.webp
+  textos:
+    es:
+      lema: "Lee códigos QR sin miedo a las estafas."
+      desc: "Lector de QR y códigos de barras que te avisa antes de abrir nada: webs falsas de bancos, enlaces disfrazados, códigos que desvían tus llamadas… Sin permiso de Internet."
+      puntos: ["Sin Internet", "Código abierto", "Historial cifrado"]
+    en:
+      lema: "Scan QR codes without fear of scams."
+      desc: "QR and barcode scanner that warns you before opening anything: fake bank sites, disguised links, codes that divert your calls… No internet permission."
+      puntos: ["No internet", "Open source", "Encrypted history"]
+    fr:
+      lema: "Scannez les QR codes sans craindre les arnaques."
+      desc: "Lecteur de QR et de codes-barres qui vous avertit avant d’ouvrir quoi que ce soit : faux sites de banques, liens déguisés, codes qui détournent vos appels… Sans permission Internet."
+      puntos: ["Sans Internet", "Open source", "Historique chiffré"]
+    de:
+      lema: "QR-Codes scannen ohne Angst vor Betrug."
+      desc: "QR- und Barcode-Scanner, der Sie warnt, bevor etwas geöffnet wird: gefälschte Bankseiten, getarnte Links, Codes, die Ihre Anrufe umleiten… Ohne Internetberechtigung."
+      puntos: ["Ohne Internet", "Open Source", "Verschlüsselter Verlauf"]
+    pt:
+      lema: "Leia códigos QR sem medo de burlas."
+      desc: "Leitor de QR e códigos de barras que o avisa antes de abrir qualquer coisa: sites falsos de bancos, links disfarçados, códigos que desviam as suas chamadas… Sem permissão de Internet."
+      puntos: ["Sem Internet", "Código aberto", "Histórico cifrado"]
+    it:
+      lema: "Scansiona i QR senza paura delle truffe."
+      desc: "Lettore di QR e codici a barre che ti avvisa prima di aprire qualsiasi cosa: siti falsi di banche, link camuffati, codici che deviano le tue chiamate… Senza permesso Internet."
+      puntos: ["Senza Internet", "Open source", "Cronologia cifrata"]
+    zh:
+      lema: "扫描二维码，不怕诈骗。"
+      desc: "二维码和条形码扫描器，打开任何内容前先提醒你：仿冒银行网站、伪装链接、转接你电话的代码……无需联网权限。"
+      puntos: ["无需联网", "开源", "加密历史记录"]
+    ru:
+      lema: "Сканируйте QR-коды без страха мошенничества."
+      desc: "Сканер QR- и штрихкодов, который предупреждает до того, как что-то откроется: поддельные сайты банков, замаскированные ссылки, коды переадресации звонков… Без доступа к интернету."
+      puntos: ["Без интернета", "Открытый код", "Зашифрованная история"]
+
 - id: google-auth
   nombre: Google Auth Extractor
   estado: estable

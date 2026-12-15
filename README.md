@@ -10,6 +10,7 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 | `/` (+ `/en/`, `/fr/`…) | Portada: una tarjeta por herramienta (sale de `_data/herramientas.yml`) |
 | `/vexo/` | Vexo, con su subsección: `extension/` (Position Caret), `novedades/` (`/xx/vexo/changelog/` en otros idiomas) y `ayuda/` |
 | `/garbillo/` | Garbillo (español e inglés), con `privacidad/` (`/en/garbillo/privacy/`) |
+| `/qr-flow/` | QR-Flow, lector QR seguro (español e inglés), con `privacidad/` (`/en/qr-flow/privacy/`). Misma estructura que Garbillo (`_includes/pages/qrflow-body.html`, textos en `qrflow:`) |
 | `/google-auth-extractor/` | Google Auth Extractor (8 idiomas) |
 | `/legal/…` | Textos legales comunes |
 | `/config/endpoints.json` | Direcciones que lee Vexo para actualizarse. **No mover nunca** |

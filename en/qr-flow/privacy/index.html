@@ -1,0 +1,91 @@
+---
+layout: legal-v2
+lang: en
+hreflang_langs:
+- en
+seccion: qr-flow
+title: QR-Flow privacy policy · Flowmaticc
+---
+<div class="doc-badge">Privacy policy · QR-Flow</div>
+<h1>QR-Flow privacy policy</h1>
+<p class="meta">Last updated: 15 December 2026 · Flowmaticc · QR-Flow for Android</p>
+
+<div class="alert">
+  <strong>Summary:</strong> QR-Flow has no internet permission. It doesn't collect, send or sell any data. Everything you scan stays on your phone, and only leaves it if you share it or open it in another app.
+</div>
+
+<div class="toc">
+  <div class="toc-title">Contents</div>
+  <ol>
+    <li><a href="#controller">Controller</a></li>
+    <li><a href="#data">What data it handles and where it stays</a></li>
+    <li><a href="#connections">Internet connections</a></li>
+    <li><a href="#permissions">Permissions</a></li>
+    <li><a href="#third-parties">Third parties</a></li>
+    <li><a href="#rights">Your rights</a></li>
+    <li><a href="#license">License and warranty</a></li>
+    <li><a href="#changes">Changes to this policy</a></li>
+  </ol>
+</div>
+
+<hr class="divider">
+
+<section id="controller">
+  <h2>1. Controller</h2>
+  <p><strong>Flowmaticc</strong><br>
+  Contact: <a href="mailto:gestiona.optimiza@gmail.com">gestiona.optimiza@gmail.com</a><br>
+  Source code: <a href="https://github.com/flowmaticc/QR-Flow" target="_blank" rel="noopener">github.com/flowmaticc/QR-Flow</a></p>
+  <p>This policy covers the <strong>QR-Flow</strong> app for Android. The flowmaticc.github.io website has its own <a href="/legal/privacidad/">privacy policy</a> (in Spanish).</p>
+</section>
+
+<section id="data">
+  <h2>2. What data it handles and where it stays</h2>
+  <table>
+    <thead><tr><th>Data</th><th>Purpose</th><th>Where it's stored</th></tr></thead>
+    <tbody>
+      <tr><td>Camera image</td><td>Reading the code</td><td>In memory only, while reading. Not saved.</td></tr>
+      <tr><td>Photos you pick from the gallery or share with the app</td><td>Reading the code in them</td><td>Read on the spot; the image isn't saved.</td></tr>
+      <tr><td>Image of a code you create and share</td><td>Passing it to the app you choose</td><td>Temporary copy on the phone, cleaned up by the app.</td></tr>
+      <tr><td>History (content of scanned and created codes, date)</td><td>Letting you see a code again</td><td>Only on your phone, <strong>encrypted</strong> (AES-256-GCM, with the key in Android's secure keystore). Can be turned off, cleared or deleted automatically (1, 7 or 30 days).</td></tr>
+      <tr><td>Wi-Fi passwords in codes</td><td>Connecting to the network if you ask</td><td>Not stored in the history unless you turn that on in Settings.</td></tr>
+      <tr><td>Your settings</td><td>Running the app</td><td>Only on your phone</td></tr>
+    </tbody>
+  </table>
+  <p>In <strong>incognito mode</strong> the scan isn't saved, anything you copy is marked as sensitive and cleared from the clipboard after a minute, and screenshots are blocked. The app excludes its data from backups and device-to-device transfer.</p>
+</section>
+
+<section id="connections">
+  <h2>3. Internet connections</h2>
+  <p><strong>None.</strong> QR-Flow doesn't request Android's internet permission, so it can't connect to any server. Dangerous-code analysis uses rules inside the app. Every release is checked before publishing to make sure the APK doesn't include that permission.</p>
+  <p>When you choose to open a link, call, send an SMS or email, or share a code, it's done by the relevant app on your phone (browser, dialer…), under its own terms.</p>
+</section>
+
+<section id="permissions">
+  <h2>4. Permissions</h2>
+  <ul>
+    <li><strong>Camera</strong>: reading codes.</li>
+    <li><strong>Vibration</strong>: a short vibration when a code is read.</li>
+    <li><strong>Change Wi-Fi connection</strong>: connecting to a network when you scan a Wi-Fi QR and tap “Connect”.</li>
+  </ul>
+  <p>The app does <strong>not</strong> ask for internet, location, microphone, contacts, SMS or storage.</p>
+</section>
+
+<section id="third-parties">
+  <h2>5. Third parties</h2>
+  <p>No data is shared with anyone. The app includes no analytics, advertising or Google services. App downloads come from GitHub, which can see your IP address like any web server (see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's privacy statement</a>).</p>
+</section>
+
+<section id="rights">
+  <h2>6. Your rights</h2>
+  <p>Since we don't collect data, we hold no data about you to access, correct or delete. Local data is under your control: you can delete it from the app or by uninstalling it. For any question, write to <a href="mailto:gestiona.optimiza@gmail.com">gestiona.optimiza@gmail.com</a>. You can also contact the <a href="https://www.aepd.es" target="_blank" rel="noopener">Spanish Data Protection Agency (AEPD)</a>.</p>
+</section>
+
+<section id="license">
+  <h2>7. License and warranty</h2>
+  <p>QR-Flow is free software under the <a href="https://github.com/flowmaticc/QR-Flow/blob/main/LICENSE" target="_blank" rel="noopener">MIT license</a>, based on QRieux by Emmanuel Hilson. It is provided <strong>without any warranty</strong>: the warnings help detect dangerous codes, but no check is perfect.</p>
+</section>
+
+<section id="changes">
+  <h2>8. Changes to this policy</h2>
+  <p>If the way the app handles data changes, we'll update this page and the date above. Code changes can be reviewed publicly on GitHub.</p>
+</section>
