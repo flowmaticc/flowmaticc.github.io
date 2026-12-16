@@ -631,6 +631,10 @@ qrflow:
       - "Creates QR codes for a website, email, phone number, your Wi-Fi or any text"
       - "Lightweight: about 3 MB. No Google Play Services, no ads, no accounts, no analytics"
 
+  languages:
+    title: "Available in %n languages"
+    text: "The app follows your phone's language, security warnings included. If yours isn't listed, it shows in English."
+
   screenshots:
     kicker: "/ screenshots"
     title: "The app in use."

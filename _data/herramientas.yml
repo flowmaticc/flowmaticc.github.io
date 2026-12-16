@@ -123,6 +123,7 @@
   visual:
     tipo: movil
     src: /img/qr-flow/resultado-peligroso.webp
+    src_en: /img/qr-flow/en/resultado-peligroso.webp
   textos:
     es:
       lema: "Lee códigos QR sin miedo a las estafas."

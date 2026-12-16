@@ -740,6 +740,10 @@ qrflow:
       - "Crea códigos QR para una web, un correo, un teléfono, tu WiFi o cualquier texto"
       - "Ligera: unos 3 MB. Sin Google Play Services, sin anuncios, sin cuentas, sin estadísticas"
 
+  languages:
+    title: "Disponible en %n idiomas"
+    text: "La app usa el idioma de tu móvil, avisos de seguridad incluidos. Si tu idioma no está, aparece en inglés."
+
   screenshots:
     kicker: "/ capturas"
     title: "La app en uso."

@@ -90,6 +90,17 @@
   <div class="check-list">
     {% for item in t.features.items %}<div class="check-item" data-reveal>{{ item }}</div>{% endfor %}
   </div>
+  {% comment %}Idiomas de la app (los mismos 20 que composeApp/src/androidMain/res/values-*). código:bandera de flagcdn:nombre propio.{% endcomment %}
+  {%- assign idiomas_app = "es:es:Español|en:gb:English|ar:sa:العربية|bn:bd:বাংলা|de:de:Deutsch|fr:fr:Français|hi:in:हिन्दी|id:id:Bahasa Indonesia|it:it:Italiano|ja:jp:日本語|ko:kr:한국어|pt-BR:br:Português (Brasil)|ru:ru:Русский|sw:tz:Kiswahili|ta:lk:தமிழ்|th:th:ไทย|tr:tr:Türkçe|ur:pk:اردو|vi:vn:Tiếng Việt|zh-CN:cn:简体中文" | split: "|" -%}
+  <div class="info-card qf-langs" data-reveal>
+    <h3>{{ t.languages.title | replace: "%n", idiomas_app.size }}</h3>
+    <p>{{ t.languages.text }}</p>
+    <ul class="qf-lang-list">
+      {%- for i in idiomas_app -%}{%- assign p = i | split: ":" -%}
+      <li lang="{{ p[0] }}"><img src="https://flagcdn.com/{{ p[1] }}.svg" width="20" height="15" alt="" class="flag-icon-v2" loading="lazy"><span>{{ p[2] }}</span></li>
+      {%- endfor -%}
+    </ul>
+  </div>
 </div>
 </section>
 
@@ -100,9 +111,11 @@
     <div><h2>{{ t.screenshots.title }}</h2></div>
   </div>
   {% assign shots = "resultado-peligroso|incognito|codigo-llamadas|privacidad" | split: "|" %}
+  {% comment %}Capturas en español solo en la página en español; el resto de idiomas ve las de inglés.{% endcomment %}
+  {% if page.lang == 'es' %}{% assign shots_dir = '/img/qr-flow/' %}{% else %}{% assign shots_dir = '/img/qr-flow/en/' %}{% endif %}
   <div class="shot-grid bq-shots" data-reveal>
     {% for s in shots %}
-    <button type="button" class="bq-shot" data-src="/img/qr-flow/{{ s }}.webp" aria-label="{{ t.screenshots.alts[forloop.index0] }}"><img src="/img/qr-flow/{{ s }}.webp" alt="{{ t.screenshots.alts[forloop.index0] }}" width="540" height="1171" loading="lazy"></button>
+    <button type="button" class="bq-shot" data-src="{{ shots_dir }}{{ s }}.webp" aria-label="{{ t.screenshots.alts[forloop.index0] }}"><img src="{{ shots_dir }}{{ s }}.webp" alt="{{ t.screenshots.alts[forloop.index0] }}" width="540" height="1171" loading="lazy"></button>
     {% endfor %}
   </div>
 </div>
@@ -264,6 +277,11 @@
   .bq-shots { grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
   .bq-shots img { border-radius: 14px; }
   .bq-table { min-width: 0; }
+  .qf-langs { margin-top: 28px; }
+  .qf-langs h3 { margin-bottom: 6px; }
+  .qf-lang-list { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .qf-lang-list li { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  .qf-lang-list li:hover { border-color: var(--lime); color: #fff; }
   .bq-table td, .bq-table th { vertical-align: top; }
 </style>
 
