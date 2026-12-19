@@ -1,12 +1,19 @@
+---
+layout: null
+# Jekyll rellena la lista: los idiomas de Vexo en _data/herramientas.yml (incluye los de toda la web)
+---
 /**
  * lang-redirect.js
  * Auto-detects browser language and redirects to the matching version.
- * Only runs on the root ES pages (not /en/, /fr/, /de/, /pt/).
+ * Only runs on the ES pages (the other languages live under /<code>/).
  * Respects user choice: if they manually navigated, don't redirect again.
  */
 (function () {
   // Supported language prefixes
-  const SUPPORTED = ['en', 'fr', 'de', 'pt', 'zh', 'ru', 'it'];
+  {%- assign _vexo = site.data.herramientas | where: 'id', 'vexo' | first %}
+  const SUPPORTED = {{ _vexo.idiomas | jsonify }}.filter(l => l !== 'es');
+  // Códigos del navegador que no coinciden con los de la web
+  const ALIAS = { no: 'nb', nn: 'nb', tl: 'fil' };
 
   // Don't redirect if already on a language-prefixed path
   const path = window.location.pathname;
@@ -18,7 +25,8 @@
   if (chosen) return;
 
   // Get browser language (e.g. "fr-FR" → "fr")
-  const browserLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase().split('-')[0];
+  let browserLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase().split('-')[0];
+  browserLang = ALIAS[browserLang] || browserLang;
 
   // Spanish is default — no redirect needed
   if (browserLang === 'es') return;

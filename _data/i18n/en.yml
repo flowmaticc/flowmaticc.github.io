@@ -5,6 +5,7 @@
 # =====================================================================
 
 vexo:
+  mas_ayuda: More questions? See the full help center →
 
   hero:
     kicker: "/ smart automation"
@@ -723,6 +724,7 @@ qrflow:
     button: "Download QR-Flow →"
 
 sitio:
+  buscar_idioma: Search language
   ver_video: Watch video
   herramientas: Tools
   todas: All tools

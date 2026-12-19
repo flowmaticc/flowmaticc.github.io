@@ -4,7 +4,7 @@
 <div class="container">
 
   <div class="breadcrumb-v2">
-    <a href="{% if page.lang == 'es' %}/{% else %}/{{ page.lang }}/{% endif %}">Flowmaticc</a><span>/</span><a href="{% if page.lang == 'es' %}/vexo/{% else %}/{{ page.lang }}/vexo/{% endif %}">Vexo</a><span>/</span><span class="current">{{ t.hero.breadcrumb_current }}</span>
+    {%- include inicio.html -%}<a href="{{ url_inicio }}">Flowmaticc</a><span>/</span><a href="{% if page.lang == 'es' %}/vexo/{% else %}/{{ page.lang }}/vexo/{% endif %}">Vexo</a><span>/</span><span class="current">{{ t.hero.breadcrumb_current }}</span>
   </div>
 
   <div class="chip-row" style="margin-top:0;margin-bottom:22px;">

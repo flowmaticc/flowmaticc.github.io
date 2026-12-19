@@ -4,6 +4,7 @@
 # =====================================================================
 
 vexo:
+  mas_ayuda: 还有其他问题？查看完整帮助中心 →
 
   hero:
     kicker: "/ 智能自动化"
@@ -357,6 +358,7 @@ extension:
     footer_link: "免费下载 →"
 
 sitio:
+  buscar_idioma: 搜索语言
   ver_video: 观看视频
   herramientas: 工具
   todas: 全部工具

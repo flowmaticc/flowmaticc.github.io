@@ -11,6 +11,7 @@
 # =====================================================================
 
 vexo:
+  mas_ayuda: ¿Más dudas? Consulta el centro de ayuda completo →
 
   hero:
     kicker: "/ automatización inteligente"
@@ -219,9 +220,9 @@ help_faq:
       label: "Idiomas"
       items:
         - q: "¿En qué idiomas está disponible la interfaz del programa?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский (ruso), y además valenciano y catalán. Puedes cambiar el idioma de la interfaz desde Ajustes en cualquier momento."
-        - q: "La web está también en chino, ¿el programa también?"
-          a_html: "Por ahora no — el programa todavía no incluye el paquete de chino. Si lo necesitas, contáctanos para que sepamos que hay demanda real y podamos priorizarlo."
+          a_html: "En 63 idiomas: del español, el inglés, el francés o el alemán al japonés, el coreano, el chino, el hindi o el tailandés, y también en catalán y valenciano. La primera vez, Vexo se abre en el idioma de tu Windows, y puedes cambiarlo en Ajustes cuando quieras: escribe unas letras en la lista de idiomas para encontrar el tuyo."
+        - q: "Mi idioma no está. ¿Lo añadiréis?"
+          a_html: "Los idiomas que se escriben de derecha a izquierda (árabe, hebreo, persa, urdu y pastún) están en camino: antes hay que adaptar la interfaz a ese sentido de escritura. Si echas en falta otro idioma, contáctanos para que sepamos que hay demanda."
 
     - id: "rendimiento"
       label: "Multi-monitor y pantalla"
@@ -832,6 +833,7 @@ qrflow:
     button: "Descargar QR-Flow →"
 
 sitio:
+  buscar_idioma: Buscar idioma
   ver_video: Ver vídeo
   herramientas: Herramientas
   todas: Todas las herramientas

@@ -82,9 +82,9 @@ en:
       label: "Languages"
       items:
         - q: "Which languages is the program's interface available in?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский (Russian), plus Valencian and Catalan. You can change the interface language in Settings at any time."
-        - q: "The website is also in Chinese — is the program?"
-          a_html: "Not yet — the program doesn't include a Chinese language pack. If you need it, contact us so we know there is real demand and can prioritise it."
+          a_html: "In 63 languages: from Spanish, English, French or German to Japanese, Korean, Chinese, Hindi or Thai, plus Catalan and Valencian. The first time, Vexo opens in your Windows language, and you can change it in Settings at any time: type a few letters in the language list to find yours."
+        - q: "My language isn't there. Will it be added?"
+          a_html: "Right-to-left languages (Arabic, Hebrew, Persian, Urdu and Pashto) are on the way: the interface first has to be adapted to that writing direction. If you miss any other language, contact us so we know there is demand."
     - id: "rendimiento"
       label: "Multiple monitors and display"
       items:
@@ -172,9 +172,9 @@ fr:
       label: "Langues"
       items:
         - q: "Dans quelles langues l’interface du programme est-elle disponible ?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский (russe), ainsi que le valencien et le catalan. Vous pouvez changer la langue dans les Réglages à tout moment."
-        - q: "Le site existe aussi en chinois, et le programme ?"
-          a_html: "Pas encore — le programme n’inclut pas de pack chinois. Si vous en avez besoin, contactez-nous pour que nous sachions qu’il y a une vraie demande."
+          a_html: "En 63 langues : de l’espagnol, l’anglais, le français ou l’allemand au japonais, au coréen, au chinois, au hindi ou au thaï, sans oublier le catalan et le valencien. La première fois, Vexo s’ouvre dans la langue de votre Windows, et vous pouvez la changer à tout moment dans les Réglages : tapez quelques lettres dans la liste des langues pour trouver la vôtre."
+        - q: "Ma langue n’y est pas. Sera-t-elle ajoutée ?"
+          a_html: "Les langues qui s’écrivent de droite à gauche (arabe, hébreu, persan, ourdou et pachto) sont en préparation : il faut d’abord adapter l’interface à ce sens d’écriture. S’il vous manque une autre langue, contactez-nous pour que nous sachions qu’il y a une demande."
     - id: "rendimiento"
       label: "Plusieurs écrans et affichage"
       items:
@@ -262,9 +262,9 @@ de:
       label: "Sprachen"
       items:
         - q: "In welchen Sprachen gibt es die Programmoberfläche?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский (Russisch) sowie Valencianisch und Katalanisch. Die Sprache lässt sich jederzeit in den Einstellungen ändern."
-        - q: "Die Website gibt es auch auf Chinesisch — das Programm auch?"
-          a_html: "Noch nicht — das Programm enthält kein chinesisches Sprachpaket. Wenn Sie es brauchen, schreiben Sie uns, damit wir den Bedarf sehen."
+          a_html: "In 63 Sprachen: von Spanisch, Englisch, Französisch oder Deutsch bis Japanisch, Koreanisch, Chinesisch, Hindi oder Thai, dazu Katalanisch und Valencianisch. Beim ersten Start öffnet sich Vexo in der Sprache Ihres Windows, und Sie können sie jederzeit in den Einstellungen ändern: Tippen Sie ein paar Buchstaben in die Sprachliste, um Ihre zu finden."
+        - q: "Meine Sprache fehlt. Kommt sie noch?"
+          a_html: "Sprachen, die von rechts nach links geschrieben werden (Arabisch, Hebräisch, Persisch, Urdu und Paschtu), sind in Arbeit: Dafür muss die Oberfläche erst an diese Schreibrichtung angepasst werden. Wenn Ihnen eine andere Sprache fehlt, schreiben Sie uns, damit wir den Bedarf sehen."
     - id: "rendimiento"
       label: "Mehrere Monitore und Anzeige"
       items:
@@ -352,9 +352,9 @@ pt:
       label: "Idiomas"
       items:
         - q: "Em que idiomas está a interface do programa?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский (russo), além de valenciano e catalão. Pode mudar o idioma nas Definições a qualquer momento."
-        - q: "O site também está em chinês, e o programa?"
-          a_html: "Ainda não — o programa não inclui o pacote de chinês. Se precisar, contacte-nos para sabermos que há procura."
+          a_html: "Em 63 idiomas: do espanhol, inglês, francês ou alemão ao japonês, coreano, chinês, hindi ou tailandês, além de catalão e valenciano. Na primeira vez, o Vexo abre no idioma do seu Windows, e você pode mudá-lo nas Definições a qualquer momento: digite algumas letras na lista de idiomas para encontrar o seu."
+        - q: "Meu idioma não está na lista. Vai ser adicionado?"
+          a_html: "Os idiomas escritos da direita para a esquerda (árabe, hebraico, persa, urdu e pashto) estão a caminho: antes é preciso adaptar a interface a esse sentido de escrita. Se sentir falta de outro idioma, fale conosco para sabermos que há procura."
     - id: "rendimiento"
       label: "Vários monitores e ecrã"
       items:
@@ -442,9 +442,9 @@ it:
       label: "Lingue"
       items:
         - q: "In quali lingue è disponibile l’interfaccia del programma?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский (russo), oltre a valenciano e catalano. Puoi cambiare lingua dalle Impostazioni in qualsiasi momento."
-        - q: "Il sito è anche in cinese, e il programma?"
-          a_html: "Non ancora — il programma non include il pacchetto cinese. Se ti serve, contattaci così sappiamo che c’è una domanda reale."
+          a_html: "In 63 lingue: dallo spagnolo, l’inglese, il francese o il tedesco al giapponese, al coreano, al cinese, all’hindi o al thailandese, oltre a catalano e valenciano. La prima volta Vexo si apre nella lingua del tuo Windows, e puoi cambiarla dalle Impostazioni in qualsiasi momento: scrivi qualche lettera nell’elenco delle lingue per trovare la tua."
+        - q: "La mia lingua non c’è. Verrà aggiunta?"
+          a_html: "Le lingue che si scrivono da destra a sinistra (arabo, ebraico, persiano, urdu e pashto) sono in arrivo: prima bisogna adattare l’interfaccia a quel senso di scrittura. Se ti manca un’altra lingua, contattaci così sappiamo che c’è richiesta."
     - id: "rendimiento"
       label: "Più monitor e schermo"
       items:
@@ -532,9 +532,9 @@ zh:
       label: "语言"
       items:
         - q: "程序界面支持哪些语言？"
-          a_html: "Español、English、Français、Deutsch、Italiano、Português、Русский（俄语），以及瓦伦西亚语和加泰罗尼亚语。可以随时在设置中更改界面语言。"
-        - q: "网站有中文版，程序也有吗？"
-          a_html: "暂时没有——程序还没有中文语言包。如果你需要，请联系我们，让我们知道有真实需求并优先安排。"
+          a_html: "支持 63 种语言：从西班牙语、英语、法语、德语，到日语、韩语、中文、印地语和泰语，还包括加泰罗尼亚语和瓦伦西亚语。首次启动时，Vexo 会使用你的 Windows 语言；之后可以随时在设置中更改：在语言列表中输入几个字母即可找到你的语言。"
+        - q: "我的语言不在列表中，以后会添加吗？"
+          a_html: "从右向左书写的语言（阿拉伯语、希伯来语、波斯语、乌尔都语和普什图语）正在准备中：需要先让界面适配这种书写方向。如果你需要其他语言，请联系我们，让我们知道有这方面的需求。"
     - id: "rendimiento"
       label: "多显示器和显示"
       items:
@@ -622,9 +622,9 @@ ru:
       label: "Языки"
       items:
         - q: "На каких языках доступен интерфейс программы?"
-          a_html: "Español, English, Français, Deutsch, Italiano, Português, Русский, а также валенсийский и каталанский. Язык можно сменить в Настройках в любой момент."
-        - q: "Сайт есть на китайском, а программа?"
-          a_html: "Пока нет — в программе ещё нет китайского языкового пакета. Если он вам нужен, напишите нам, чтобы мы знали о реальном спросе."
+          a_html: "На 63 языках: от испанского, английского, французского и немецкого до японского, корейского, китайского, хинди и тайского, а также на каталанском и валенсийском. При первом запуске Vexo открывается на языке вашей Windows, а сменить его можно в Настройках в любой момент: введите несколько букв в списке языков, чтобы найти свой."
+        - q: "Моего языка нет. Его добавят?"
+          a_html: "Языки с письмом справа налево (арабский, иврит, персидский, урду и пушту) уже в работе: сначала нужно адаптировать интерфейс к такому направлению письма. Если вам не хватает другого языка, напишите нам, чтобы мы знали о спросе."
     - id: "rendimiento"
       label: "Несколько мониторов и экран"
       items:
