@@ -21,7 +21,7 @@
   plataformas: [Windows, Chrome]
   ruta: /vexo/
   ruta_idioma: /LANG/vexo/
-  idiomas: [es, en, fr, de, pt, it, zh, ru, nl]
+  idiomas: [es, en, fr, de, pt, it, zh, ru, cs, da, nl, fi, hu, nb, pl, ro, sk, sv]
   visual:
     tipo: demo-vexo
   accion:

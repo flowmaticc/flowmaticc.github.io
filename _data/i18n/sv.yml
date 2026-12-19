@@ -1,0 +1,429 @@
+# Swedish (sv): GENERADO por _herramientas/idiomas_web.py desde idiomas_store/web/sv.json. No editar a mano.
+sitio:
+  buscar_idioma: Sök språk
+  ver_video: Se video
+  herramientas: Verktyg
+  todas: Alla verktyg
+  ver: Visa
+  mas_github: Mer på GitHub
+  estados:
+    estable: Stabil
+    beta: Beta
+    experimento: Experiment
+  pie: Små verktyg för konkreta uppgifter.
+  hecho: Gjort med ☕ och AI
+  contacto: Kontakt
+  privacidad: Integritet
+  aviso_legal: Juridisk information
+  terminos: Villkor
+  creditos: Tack till
+  vexo_nav:
+    resumen: Vexo
+    extension: Tillägg
+    novedades: Nyheter
+    ayuda: Hjälp
+    descargar: Ladda ner
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / allt om vexo
+    titulo: Tillägget och nyheterna, på ett ställe.
+    ext_titulo: Position Caret
+    ext_texto: 'Gratis tillägg för Chrome, Edge och Brave. Fungerar bara med Vexo: det talar om för Vexo var markören står på webbsidor, så att popupen visas just där.'
+    ext_cta: Se tillägget →
+    nov_titulo: Nyheter
+    nov_texto: Vad varje version av Vexo och dess språk innehåller, med datum.
+    nov_ultima: Senaste versionen
+    nov_cta: Se nyheterna →
+vexo:
+  mas_ayuda: Fler frågor? Se hela hjälpcentret →
+  hero:
+    kicker: / smart automatisering
+    title_pre: Skriv /
+    title_highlight: och mallen dyker upp.
+    copy_html: <p><strong>Vexo</strong> är textexpandern för Windows som klistrar in dina Word-, ODT- och TXT-mallar med full formatering i vilket program som helst.</p> <p>Skriv "/" + namnet så klistras det in direkt. Ingen kopiering, inga filer att öppna, inget avbrott i arbetet.</p>
+    cta_download: Ladda ner gratis →
+    cta_store: Hämta från Microsoft Store
+    video_aria_label: Förstora produktvideon
+    video_expand_label: ⤢ Förstora
+    video_window_title: VEXO - EXPANSOR
+    video_close_label: Stäng
+    video_fallback: Din webbläsare har inte stöd för HTML5-video.
+  strip:
+  - label: 01 / snabbhet
+    text: Skriv och klistra in. Inga menyer, inga extra steg.
+  - label: 02 / formatering
+    text: DOCX, ODT och TXT med formateringen kvar.
+  - label: 03 / integritet
+    text: Dina filer stannar på din dator.
+  product:
+    kicker: / produkt
+    title: Gjord för ditt sätt att arbeta.
+    intro: Inga avbrott, inga extra steg. Bara skriv och klistra in.
+    features:
+    - number: '01'
+      title: Direkt
+      text_html: Skriv <strong>/namn</strong> så dyker mallen upp direkt. Inga menyer, inga extra klick.
+    - number: '02'
+      title: Full formatering
+      text_html: DOCX, ODT och TXT med fetstil, tabeller, bilder och format. All formatering bevaras.
+    - number: '03'
+      title: 100 % lokalt
+      text_html: Dina mallar stannar på din dator. Inget tvångsmoln, inga servrar, inga abonnemang.
+  why:
+    kicker: / skillnaden
+    title: Här skriver du bara.
+    lead_muted: Andra textexpanderare tvingar dig att memorera.
+    lead_highlight: Vexo hittar filen åt dig.
+    diagram:
+      step1: Skriv /namn
+      step2: Filtrerar i realtid
+      step3: Klistrar in med formatering
+    items:
+    - title: Inga förkortningar att memorera
+      text_html: 'De flesta textexpanderare tvingar dig att hitta på en unik förkortning för varje mall. Med 50 mallar blir det 50 koder som inte får upprepas, och en månad senare minns du inte vilken som var vilken. Med Vexo skriver du <code>/</code> och valfri del av namnet: <code>/offert</code> filtrerar direkt allt som matchar. Inga koder som <code>/off2024v3slut</code> att lära sig utantill.'
+    - title: Full Word-formatering
+      text_html: Klistrar in med fetstil, tabeller, bilder och format intakta. Traditionella textexpanderare arbetar oftast med ren text, och ingen av dem hanterar DOCX eller ODT på riktigt.
+    - title: Inget konto, inget tvångsmoln
+      text_html: 'Många textexpanderare kräver ett konto och sparar dina mallar på sina servrar. Dina filer är dina: de stannar i din mapp, på din dator.'
+    - title: Fungerar i alla program
+      text_html: Outlook, Word, CRM, webbplatser, chatt och alla Windows-program där du kan skriva, utan undantag.
+    - title: Klart på 2 minuter
+      text_html: Installera, välj din mapp och börja arbeta. Ingen teknisk konfiguration, inga filer att redigera för hand.
+    - title: Synka utan inlåsning
+      text_html: 'Lägg mappen i OneDrive, Dropbox eller Google Drive så synkas den av sig själv. Dina dokument förblir vanliga .docx-filer: byter du program någon gång förlorar du ingenting.'
+    - title: E-postsignaturer med bilder
+      text_html: 'Skapa dina signaturer med logotyper och bilder i en visuell redigerare, eller klistra in den du redan använder i din e-post eller ditt CRM. De visas i sökningen som «Firma: …» och klistras in med sin formatering i Gmail, Outlook eller ditt ärendesystem.'
+  comparison:
+    kicker: / jämförelse
+    title: Det som gör Vexo annorlunda.
+    headers:
+    - Funktion
+    - Vexo
+    - Expanderare med förkortningar
+    - Webbläsarexpanderare
+    - Tekniska verktyg
+    rows:
+    - label: Inga förkortningar att memorera
+      cells:
+      - ✓
+      - ✕
+      - ✕
+      - ✕
+    - label: Full DOCX/ODT-formatering
+      cells:
+      - ✓
+      - ✕ ren text
+      - ✕
+      - ✕
+    - label: Inget obligatoriskt konto
+      cells:
+      - ✓
+      - ⚠ beror på
+      - ✕
+      - ✓
+    - label: Fungerar i skrivbordsprogram
+      cells:
+      - ✓
+      - ✓
+      - ✕ bara webbläsare
+      - ✓
+    - label: Ingen inlärningströskel
+      cells:
+      - ✓
+      - ⚠ komplext
+      - ✓
+      - ✕ kräver kod
+    - label: Dina filer, din mapp
+      cells:
+      - ✓
+      - ⚠ eget format
+      - ✕ moln
+      - ✓
+    - label: Gratis, utan begränsningar
+      cells:
+      - ✓
+      - ⚠ begränsat
+      - ⚠ begränsat
+      - ✓ gratis
+  faq:
+    kicker: / vanliga frågor
+    title: Innan du börjar.
+    items:
+    - q: Fungerar Vexo med Microsoft Word och Outlook?
+      a_html: 'Ja. Vexo fungerar i alla Windows-program där du kan skriva: Microsoft Word, Outlook, Excel, Google Chrome, Firefox, Slack, Teams, webbaserade CRM och alla andra program. Det är inte beroende av Word: det arbetar på operativsystemsnivå.'
+    - q: Kan jag använda mina befintliga .docx- och .odt-mallar?
+      a_html: 'Ja. Välj bara mappen där du har dina .docx-, .odt- eller .txt-filer så hittar Vexo dem automatiskt. Du behöver inte konvertera eller importera dem: dina Word-filer förblir vanliga Word-filer.'
+    - q: 'Behålls all formatering vid inklistring: fetstil, tabeller, bilder?'
+      a_html: 'Ja, det är den stora fördelen jämfört med andra textexpanderare. Vexo klistrar in DOCX- eller ODT-innehåll med all formatering intakt: fetstil, kursiv, tabeller, listor, inbäddade bilder och styckeformat. Klassiska expanderare klistrar bara in ren text.'
+    - q: Laddas mina mallar upp till någon server eller något moln?
+      a_html: 'Nej. Vexo körs 100 % lokalt: dina filer lämnar aldrig din dator. Det finns inget användarkonto och ingen egen server. Vill du synka mellan datorer lägger du bara mappen i OneDrive, Dropbox eller Google Drive.'
+    - q: Vad kostar det?
+      a_html: Ingenting. Vexo är gratis, med alla funktioner och utan gräns för antalet mallar. Inget konto, inget kreditkort och ingen licens att aktivera.
+    - q: Vilka Windows-versioner stöds?
+      a_html: 'Vexo fungerar med Windows 10 och Windows 11 (64 bitar). Det kräver inte Microsoft Office: det fungerar med alla program i systemet. Det finns ingen version för macOS eller Linux just nu.'
+    - q: Hur skiljer det sig från AutoHotkey eller andra expanderare som Espanso?
+      a_html: AutoHotkey kräver att du skriver skript och är inte gjort för icke-tekniska användare. Espanso och andra expanderare hanterar ren text eller markdown men klistrar inte in DOCX-filer med full formatering. Vexo är gjort för den som arbetar med riktiga Word-dokument och vill klistra in dem i vilket program som helst utan att öppna Word.
+    - q: Kan jag installera det på flera datorer?
+      a_html: Ja, på så många du vill. Det finns inga aktiveringar och ingen gräns för antalet enheter. Vill du dela samma mallar mellan dem lägger du mappen i OneDrive, Dropbox eller Google Drive.
+    - q: Kan jag spara mina e-postsignaturer med logotyper och bilder?
+      a_html: Ja. Under Inställningar → Signaturer skapar du dina signaturer i en visuell redigerare eller klistrar in den du redan använder (kopiera den med Ctrl+C från din e-post eller ditt CRM). Bilderna sparas med signaturen, så de är inte beroende av någon länk. Skriv utlösartecknet och «firma» för att klistra in den i vilket program som helst.
+  final_cta:
+    title: Redo att arbeta snabbare?
+    text: 'Ladda ner Vexo gratis: alla funktioner, inga begränsningar, ingen registrering.'
+    button: Ladda ner Vexo →
+novedades:
+  locale: sv-SE
+  hero:
+    kicker: / versionshistorik
+    title_pre: Nytt i
+    title_highlight: Vexo.
+    copy: Alla publicerade uppdateringar, förbättringar och rättelser, hämtade automatiskt från GitHub Releases.
+  toolbar:
+    label: HELA HISTORIKEN
+    switch_app: Program
+    switch_lang: Språkpaket
+    github_state: GITHUB · AKTUELL
+  timeline:
+    loading: Hämtar uppdateringar från GitHub…
+    empty_message: Det finns inga versioner publicerade på GitHub än.
+    error_title: Det gick inte att läsa in nyheterna.
+    error_http: GitHub svarade med HTTP %s
+    error_link_text: Du kan se historiken direkt på
+    error_link_label: GitHub Releases
+    latest_badge: SENASTE VERSIONEN
+    previous_badge: TIDIGARE VERSION
+    no_notes: Inga anteckningar för den här versionen.
+    published_on: Publicerad på GitHub
+  final_cta:
+    title: Redo att arbeta snabbare?
+    text: 'Ladda ner Vexo gratis: alla funktioner, inga begränsningar, ingen registrering.'
+    button: Ladda ner Vexo →
+extension:
+  hero:
+    breadcrumb_utilities: Verktyg
+    breadcrumb_current: Position Caret
+    pill_free: Gratis
+    pill_type: Webbläsartillägg
+    title_pre: Popupen visas
+    title_highlight: precis där du skriver.
+    copy: Gratis kompletterande tillägg för Vexo. Installera det i webbläsaren så visas mallpopupen alltid exakt vid markören, på vilken webbplats som helst.
+    cta_install: 🧩 Installera det gratis tillägget
+    browsers_note: Chrome · Edge · Brave · Opera · Vivaldi och fler Chromium-webbläsare
+    preview_window_title: VEXO · POSITION CARET
+    preview_status: Ansluten · aktiv
+    preview_site: mail.google.com
+    preview_exclude: 🚫 Undanta den här webbplatsen
+    preview_toggle_label: Markera markören när den fångas
+  how:
+    kicker: / så fungerar det
+    title: Några steg och klart.
+    intro: Ingen konfiguration, inga konton.
+    steps:
+    - number: '01'
+      title: Installera tillägget
+      text: Ett klick i Chrome Web Store. Det aktiveras automatiskt i alla webbläsare som stöds.
+    - number: '02'
+      title: Öppna Vexo
+      text: Tillägget ansluter till skrivbordsprogrammet av sig självt. Ikonen blir grön.
+    - number: '03'
+      title: Skriv och klart
+      text: Skriv ditt utlösartecken på en webbplats så visas popupen precis där markören står.
+    - number: '04'
+      title: Styr per webbplats
+      text: Undanta valfri webbplats med ett klick från popupen. Tillägget kommer ihåg dina inställningar.
+  compat:
+    kicker: / kompatibilitet
+    title: Alla Chromium-webbläsare.
+    browsers:
+    - Chrome
+    - Edge
+    - Brave
+    - Opera
+    - Opera GX
+    - Vivaldi
+    - Arc
+    - Yandex
+    - Thorium
+    - Ungoogled
+  features:
+    kicker: / ingår
+    title: Vad det gör för dig.
+    items:
+    - icon: 🎯
+      title: Exakt markörposition
+      text: Popupen visas precis under där du skriver, i vilken webbredigerare som helst.
+    - icon: 🚫
+      title: Undanta webbplatser med ett klick
+      text: Vill du inte att det ska fungera på en viss webbplats? Stäng av det direkt från webbläsarikonen.
+    - icon: 🔌
+      title: Automatisk anslutning
+      text: Ansluter till Vexo av sig självt. Om programmet stängs och öppnas igen ansluter det på nytt utan att du rör något.
+    - icon: 🔒
+      title: 100 % lokalt och privat
+      text: Skickar ingenting till internet. Det skickar bara koordinater till ditt skrivbordsprogram över en lokal anslutning.
+    - icon: ⚡
+      title: Ingen märkbar belastning
+      text: Agerar bara när det ser utlösartecknet. Ingen ständig kontroll, ingen påverkan på webbläsaren.
+    - icon: 🆓
+      title: Helt gratis
+      text: Ingen reklam, inga användningsgränser, inget konto. Installera och det fungerar.
+  final_cta:
+    title: Har du redan Vexo?
+    text: Lägg till tillägget så fungerar popupen perfekt på alla webbplatser.
+    button: 🧩 Installera det gratis tillägget
+    footer_question: Har du inte Vexo än?
+    footer_link: Ladda ner det gratis →
+help_faq:
+  seo:
+    title: Hjälp och vanliga frågor · Vexo
+    description: 'Svar om hur Vexo fungerar: utlösartecken, formatering, synkning i molnet, webbläsartillägg, språk och mer.'
+  hero:
+    kicker: / hjälp
+    title_pre: Dina frågor,
+    title_highlight: besvarade.
+    copy: Vanliga frågor om hur Vexo fungerar, ordnade efter ämne. Vi fyller på efter hand.
+  categories:
+  - id: primeros-pasos
+    label: Kom igång
+    items:
+    - q: Behöver jag installera något mer än programmet?
+      a_html: 'Nej. Vexo är fristående: det behöver varken Microsoft Office, .NET eller någon annan komponent. Ladda ner ZIP-filen, packa upp den och starta programmet.'
+    - q: Var sparas mina mallar och inställningar?
+      a_html: Mallarna ligger i den mapp du väljer (som standard en mapp <code>Plantillas</code> bredvid programmet). Inställningar och preferenser sparas separat, i din Windows-användarmapp, så att de inte försvinner om du flyttar eller installerar om programmet.
+    - q: Ligger programmet i aktivitetsfältet hela tiden?
+      a_html: Du kan minimera det till meddelandefältet så att det inte är i vägen och fortsätter köras i bakgrunden, redo för när du skriver utlösartecknet.
+    - q: Om jag råkar öppna programmet två gånger, körs det då två gånger?
+      a_html: Nej. Vexo ser att det redan är öppet och tar bara fram det befintliga fönstret i stället för att öppna en andra kopia.
+  - id: detonante
+    label: Utlösartecknet och popupen
+    items:
+    - q: Kan jag byta utlösartecknet "/" mot ett annat tecken?
+      a_html: Ja. "/" är standard, men du kan ändra det under Inställningar till vad du vill.
+    - q: Kan jag använda ett eget utlösartecken för varje mallmapp?
+      a_html: Ja, du kan ställa in egna utlösartecken per mapp. Praktiskt om du har flera uppsättningar mallar (till exempel en för kundtjänst och en för försäljning) och vill skilja dem åt medan du skriver.
+    - q: Hur fungerar filtret medan jag skriver?
+      a_html: 'Så fort du skriver utlösartecknet öppnas en popup med listan över mallar. Därefter filtrerar varje bokstav du skriver listan i realtid efter filnamnet: du behöver inte skriva hela namnet eller börja från början.'
+    - q: Kan jag tillfälligt undanta en mapp från detektorn?
+      a_html: Ja, du kan undanta en mapp tillfälligt så att detektorn hoppar över den utan att inställningarna försvinner. Praktiskt om du vill slippa förslag från den mappen ett tag.
+  - id: formato
+    label: Formatering och mallar
+    items:
+    - q: Vilka filformat kan jag använda som mallar?
+      a_html: DOCX, ODT och TXT. DOCX och ODT behåller all formatering vid inklistring (fetstil, tabeller, bilder, format); TXT-filer klistras in som text och, om du väljer ett eget teckensnitt under <strong>Inställningar → Format</strong>, med det teckensnittet, den storleken och den färgen.
+    - q: Försvinner något av originalformateringen vid inklistring?
+      a_html: 'Det ska det inte: hela poängen med programmet är att DOCX/ODT kommer fram med samma formatering som originalfilen: fetstil, kursiv, tabeller, listor, inbäddade bilder och styckeformat.'
+    - q: Kan mina mallar innehålla bilder?
+      a_html: Ja, bilder som är inbäddade i DOCX- eller ODT-filen klistras in tillsammans med resten av innehållet.
+  - id: precio
+    label: Pris och användning
+    items:
+    - q: Kostar det något eller finns det begränsningar?
+      a_html: Nej. Vexo är gratis, med alla funktioner aktiverade och utan gräns för antalet mallar. Det finns ingen provperiod, inget konto och ingen licens att aktivera.
+    - q: Kan jag använda det på flera datorer?
+      a_html: Ja, på så många du vill, utan att aktivera något. Vill du ha samma mallar överallt lägger du mappen i OneDrive, Dropbox eller Google Drive.
+    - q: Behöver jag internetanslutning för att använda programmet?
+      a_html: Nej. Programmet fungerar offline. Det ansluter bara, när det finns internet, för att se om det finns en ny version av programmet eller språken.
+  - id: firmas
+    label: E-postsignaturer
+    items:
+    - q: Hur skapar jag en signatur?
+      a_html: 'Under <strong>Inställningar → Signaturer</strong> klickar du på <strong>Ny signatur</strong>. Redigeraren öppnas i ett Vexo-fönster: klistra in den signatur du redan använder (kopiera den med Ctrl+C från din e-post eller ditt CRM) eller bygg den från grunden med text, bilder, länkar och färger. Ge den ett namn och klicka på <strong>Spara signaturen</strong>.'
+    - q: Hur klistrar jag in den?
+      a_html: 'Precis som en mall: skriv utlösartecknet och <code>firma</code> (eller en del av namnet). Signaturerna visas i sökningen som «Firma: …».'
+    - q: Var sparas de, och bilderna?
+      a_html: 'I mappen <code>_Firmas</code> i din mallmapp, så att de synkas om du använder OneDrive, Dropbox eller Google Drive. Bilderna sparas bredvid signaturen och bäddas in när den klistras in: de är inte beroende av någon extern länk.'
+    - q: När jag klistrar in den får jag tomma rader som jag inte ville ha
+      a_html: Det som klistras in är exakt det du ser i redigeraren. Öppna signaturen med <strong>Redigera</strong>, ta bort de överflödiga tomma raderna och spara den igen.
+  - id: nube
+    label: Synkning i molnet
+    items:
+    - q: Upptäcker det OneDrive, Dropbox eller Google Drive automatiskt?
+      a_html: Ja. Programmet ser om något av de här tre programmen är installerat och kan föreslå att du sparar mallmappen där, så att den synkas av sig själv mellan dina datorer.
+    - q: Om jag synkar med molnet, går mina mallar då via Vexos servrar?
+      a_html: Nej. Synkningen sköts direkt av den molntjänst du väljer (OneDrive, Dropbox eller Google Drive) i din egen mapp. Vexo laddar inte upp eller vidarebefordrar det innehållet till någon egen server.
+  - id: extension
+    label: Webbläsartillägg (Position Caret)
+    items:
+    - q: Jag har redan programmet installerat. Vad är tillägget till för?
+      a_html: 'Programmet fungerar redan på egen hand i de flesta skrivbordsprogram. Tillägget gör det mer exakt i webbläsaren: det talar om för programmet exakt var markören står på webbsidan, så att popupen visas just där i stället för på en ungefärlig plats.'
+    - q: Om jag stänger och öppnar programmet igen, måste jag ansluta tillägget på nytt för hand?
+      a_html: 'Nej, tillägget försöker automatiskt ansluta igen med några sekunders mellanrum tills det lyckas: du behöver inte göra något.'
+    - q: Fungerar det med flera flikar eller webbläsarprofiler öppna samtidigt?
+      a_html: Ja, tillägget hanterar flera webbläsare/profiler anslutna samtidigt och prioriterar automatiskt den vars fönster har fokus.
+  - id: idiomas
+    label: Språk
+    items:
+    - q: Vilka språk finns programmets gränssnitt på?
+      a_html: 'På 63 språk: från spanska, engelska, franska eller tyska till japanska, koreanska, kinesiska, hindi eller thai, och även katalanska och valencianska. Första gången öppnas Vexo på ditt Windows-språk, och du kan när som helst byta under Inställningar: skriv några bokstäver i språklistan för att hitta ditt.'
+    - q: Mitt språk finns inte. Kommer det att läggas till?
+      a_html: 'Språk som skrivs från höger till vänster (arabiska, hebreiska, persiska, urdu och pashto) är på väg: först måste gränssnittet anpassas till den skrivriktningen. Saknar du något annat språk, kontakta oss så att vi vet att det finns efterfrågan.'
+  - id: rendimiento
+    label: Flera skärmar och visning
+    items:
+    - q: Fungerar det med flera skärmar med olika skalning/DPI?
+      a_html: Ja, programmet tar hänsyn till varje skärms DPI för sig (per-monitor DPI aware), så att popupen visas på rätt ställe även om till exempel en skärm har 100 % och en annan 150 % skalning.
+demo:
+  ventana: Nytt meddelande
+  para: 'Till: marta@kund.se'
+  asunto: 'Ämne: Din beställning'
+  saludo: Hej Marta,
+  pista: 'Prova: skriv <kbd>/</kbd> och en del av ett namn · <kbd>↑</kbd><kbd>↓</kbd> för att välja · <kbd>Enter</kbd> för att klistra in'
+  pista_movil: Tryck på meddelandet och skriv <kbd>/</kbd>
+  reiniciar: Börja om
+  ahora_tu: 'Din tur: skriv / i meddelandet'
+  demo_auto: /offert
+  plantillas:
+  - nombre: Välkommen, ny kund
+    tipo: docx
+    carpeta: Kunder
+    html: <p>Välkommen. Från och med i dag har du:</p><ul><li><b>Prioriterad support</b> via e-post</li><li>Tillgång till ditt kundområde</li></ul>
+  - nombre: Svar på reklamation
+    tipo: odt
+    carpeta: Kunder
+    html: '<p>Vi ber om ursäkt för besväret. Vi har gått igenom ditt ärende och <b>det är nu löst</b>: återbetalningen kommer inom 3–5 dagar.</p>'
+  - nombre: Standardoffert
+    tipo: docx
+    carpeta: Försäljning
+    html: <p>Här är offerten:</p><table><tr><th>Post</th><th>Pris</th></tr><tr><td>Installation</td><td>1 400 kr</td></tr><tr><td>Årligt underhåll</td><td>2 800 kr</td></tr><tr><td><b>Totalt</b></td><td><b>4 200 kr</b></td></tr></table>
+  - nombre: Spårning av beställning
+    tipo: web
+    carpeta: Försäljning
+    html: <p>Din beställning <b>#4821</b> har lämnat lagret. Den kommer <span style="color:#1a7f37"><b>i morgon före kl. 14</b></span>.</p>
+  - nombre: 'Signatur: Försäljning'
+    tipo: firma
+    carpeta: _Signaturer
+    html: <div class="dv-firma"><span class="dv-firma-logo">/</span><div><b>Alex Ruiz</b> · Försäljning<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>
+  - nombre: Snabbanteckning
+    tipo: txt
+    carpeta: ''
+    html: <p>Jag ringer dig om 10 minuter.</p>
+popup:
+  eyebrow: / position caret
+  estadoActivo: Ansluten till Vexo
+  estadoExcluida: Ansluten · den här webbplatsen är undantagen
+  webActual: / den här webbplatsen
+  btnExcluir: Undanta den här webbplatsen
+  btnPermitir: Tillåt den här webbplatsen
+  opciones: / alternativ
+  circulo: Markera markören när den fångas
+  excluidas: / undantagna webbplatser
+  ninguna: Inga
+  quitar: Ta bort

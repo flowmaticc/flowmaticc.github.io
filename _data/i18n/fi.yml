@@ -1,0 +1,429 @@
+# Finnish (fi): GENERADO por _herramientas/idiomas_web.py desde idiomas_store/web/fi.json. No editar a mano.
+sitio:
+  buscar_idioma: Hae kieltä
+  ver_video: Katso video
+  herramientas: Työkalut
+  todas: Kaikki työkalut
+  ver: Näytä
+  mas_github: Lisää GitHubissa
+  estados:
+    estable: Vakaa
+    beta: Beta
+    experimento: Kokeilu
+  pie: Pieniä työkaluja tiettyihin tehtäviin.
+  hecho: Tehty ☕:n ja tekoälyn avulla
+  contacto: Yhteystiedot
+  privacidad: Tietosuoja
+  aviso_legal: Oikeudelliset tiedot
+  terminos: Ehdot
+  creditos: Kiitokset
+  vexo_nav:
+    resumen: Vexo
+    extension: Laajennus
+    novedades: Uutta
+    ayuda: Ohje
+    descargar: Lataa
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / kaikki vexosta
+    titulo: Laajennus ja uutuudet samassa paikassa.
+    ext_titulo: Position Caret
+    ext_texto: 'Ilmainen laajennus Chromeen, Edgeen ja Braveen. Toimii vain Vexon kanssa: se kertoo Vexolle, missä kohdistin on verkkosivulla, jotta ponnahdusikkuna näkyy juuri siinä.'
+    ext_cta: Katso laajennus →
+    nov_titulo: Uutta
+    nov_texto: Mitä kukin Vexon ja sen kielten versio tuo, päivämäärineen.
+    nov_ultima: Uusin versio
+    nov_cta: Katso uutuudet →
+vexo:
+  mas_ayuda: Lisää kysymyksiä? Katso koko ohjekeskus →
+  hero:
+    kicker: / älykäs automaatio
+    title_pre: Kirjoita /
+    title_highlight: ja mallisi ilmestyy.
+    copy_html: <p><strong>Vexo</strong> on Windowsin tekstinlaajennin, joka liittää Word-, ODT- ja TXT-mallisi täysin muotoiltuina mihin tahansa sovellukseen.</p> <p>Kirjoita "/" + nimi, niin se liitetään heti. Ei kopiointia, ei tiedostojen avaamista, ei keskeytyksiä.</p>
+    cta_download: Lataa ilmaiseksi →
+    cta_store: Hanki Microsoft Storesta
+    video_aria_label: Suurenna tuotevideo
+    video_expand_label: ⤢ Suurenna
+    video_window_title: VEXO - EXPANSOR
+    video_close_label: Sulje
+    video_fallback: Selaimesi ei tue HTML5-videota.
+  strip:
+  - label: 01 / nopeus
+    text: Kirjoita ja liitä. Ei valikoita, ei ylimääräisiä vaiheita.
+  - label: 02 / muotoilu
+    text: DOCX, ODT ja TXT muotoilu säilyttäen.
+  - label: 03 / yksityisyys
+    text: Tiedostosi pysyvät tietokoneellasi.
+  product:
+    kicker: / tuote
+    title: Suunniteltu sinun työtapaasi varten.
+    intro: Ei keskeytyksiä, ei ylimääräisiä vaiheita. Kirjoita ja liitä.
+    features:
+    - number: '01'
+      title: Heti
+      text_html: Kirjoita <strong>/nimi</strong>, niin mallisi ilmestyy heti. Ei valikoita, ei ylimääräisiä napsautuksia.
+    - number: '02'
+      title: Täysi muotoilu
+      text_html: DOCX, ODT ja TXT lihavointeineen, taulukoineen, kuvineen ja tyyleineen. Kaikki muotoilu säilyy.
+    - number: '03'
+      title: 100 % paikallinen
+      text_html: Mallisi pysyvät tietokoneellasi. Ei pakollista pilveä, ei palvelimia, ei tilausta.
+  why:
+    kicker: / ero
+    title: Täällä vain kirjoitat.
+    lead_muted: Muut tekstinlaajentimet pakottavat opettelemaan ulkoa.
+    lead_highlight: Vexo löytää tiedoston puolestasi.
+    diagram:
+      step1: Kirjoita /nimi
+      step2: Suodattaa reaaliajassa
+      step3: Liittää muotoiltuna
+    items:
+    - title: Ei ulkoa opeteltavia lyhenteitä
+      text_html: 'Useimmat tekstinlaajentimet pakottavat keksimään jokaiselle mallille oman lyhenteen. 50 mallia tarkoittaa 50 koodia, jotka eivät saa toistua, ja kuukauden päästä et enää muista, mikä oli mikäkin. Vexossa kirjoitat <code>/</code> ja minkä tahansa osan nimestä: <code>/tarjous</code> suodattaa heti kaiken, mikä täsmää. Ei koodeja kuten <code>/trj2024v3lopullinen</code> muistettavaksi.'
+    - title: Täysi Word-muotoilu
+      text_html: Liittää lihavoinnit, taulukot, kuvat ja tyylit ennallaan. Perinteiset tekstinlaajentimet käsittelevät yleensä vain pelkkää tekstiä, eikä mikään niistä osaa DOCX- tai ODT-tiedostoja kunnolla.
+    - title: Ei tiliä, ei pakollista pilveä
+      text_html: 'Monet tekstinlaajentimet vaativat tilin ja tallentavat mallisi omille palvelimilleen. Tiedostosi ovat sinun: ne pysyvät kansiossasi, tietokoneellasi.'
+    - title: Toimii kaikissa sovelluksissa
+      text_html: Outlook, Word, CRM, verkkosivut, chat ja mikä tahansa Windows-sovellus, johon voi kirjoittaa, ilman poikkeuksia.
+    - title: Valmis 2 minuutissa
+      text_html: Asenna, valitse kansiosi ja ala tehdä töitä. Ei teknisiä asetuksia, ei käsin muokattavia tiedostoja.
+    - title: Synkronointi ilman lukitusta
+      text_html: 'Siirrä kansiosi OneDriveen, Dropboxiin tai Google Driveen, niin se synkronoituu itsestään. Asiakirjasi ovat edelleen tavallisia .docx-tiedostoja: jos joskus vaihdat sovellusta, et menetä mitään.'
+    - title: Sähköpostin allekirjoitukset kuvineen
+      text_html: 'Luo allekirjoituksesi logoineen ja kuvineen visuaalisessa editorissa tai liitä se, jota jo käytät sähköpostissasi tai CRM:ssäsi. Ne näkyvät haussa muodossa «Firma: …» ja liitetään muotoiltuina Gmailiin, Outlookiin tai tikettijärjestelmääsi.'
+  comparison:
+    kicker: / vertailu
+    title: Mikä tekee Vexosta erilaisen.
+    headers:
+    - Ominaisuus
+    - Vexo
+    - Lyhenteisiin perustuvat laajentimet
+    - Selainlaajentimet
+    - Tekniset työkalut
+    rows:
+    - label: Ei ulkoa opeteltavia lyhenteitä
+      cells:
+      - ✓
+      - ✕
+      - ✕
+      - ✕
+    - label: Täysi DOCX/ODT-muotoilu
+      cells:
+      - ✓
+      - ✕ pelkkä teksti
+      - ✕
+      - ✕
+    - label: Ei pakollista tiliä
+      cells:
+      - ✓
+      - ⚠ riippuu
+      - ✕
+      - ✓
+    - label: Toimii työpöytäsovelluksissa
+      cells:
+      - ✓
+      - ✓
+      - ✕ vain selain
+      - ✓
+    - label: Ei opettelua
+      cells:
+      - ✓
+      - ⚠ monimutkainen
+      - ✓
+      - ✕ vaatii koodia
+    - label: Omat tiedostot, oma kansio
+      cells:
+      - ✓
+      - ⚠ oma muoto
+      - ✕ pilvi
+      - ✓
+    - label: Ilmainen, ilman rajoituksia
+      cells:
+      - ✓
+      - ⚠ rajoitettu
+      - ⚠ rajoitettu
+      - ✓ ilmainen
+  faq:
+    kicker: / usein kysyttyä
+    title: Ennen kuin aloitat.
+    items:
+    - q: Toimiiko Vexo Microsoft Wordin ja Outlookin kanssa?
+      a_html: 'Kyllä. Vexo toimii missä tahansa Windows-sovelluksessa, johon voi kirjoittaa: Microsoft Word, Outlook, Excel, Google Chrome, Firefox, Slack, Teams, selainpohjaiset CRM:t ja kaikki muut ohjelmat. Se ei ole riippuvainen Wordista: se toimii käyttöjärjestelmän tasolla.'
+    - q: Voinko käyttää olemassa olevia .docx- ja .odt-mallejani?
+      a_html: 'Kyllä. Valitse vain kansio, jossa .docx-, .odt- tai .txt-tiedostosi ovat, niin Vexo löytää ne automaattisesti. Niitä ei tarvitse muuntaa tai tuoda: Word-tiedostosi pysyvät tavallisina Word-tiedostoina.'
+    - q: 'Säilyykö muotoilu liitettäessä: lihavoinnit, taulukot, kuvat?'
+      a_html: 'Kyllä, se on suurin etu muihin tekstinlaajentimiin verrattuna. Vexo liittää DOCX- tai ODT-sisällön kaikki muotoilut ennallaan: lihavoinnit, kursiivit, taulukot, luettelot, upotetut kuvat ja kappaletyylit. Perinteiset laajentimet liittävät vain pelkkää tekstiä.'
+    - q: Ladataanko mallini jollekin palvelimelle tai pilveen?
+      a_html: 'Ei. Vexo toimii 100 % paikallisesti: tiedostosi eivät koskaan poistu tietokoneeltasi. Käyttäjätiliä tai omaa palvelinta ei ole. Jos haluat synkronoida tietokoneiden välillä, siirrä kansio OneDriveen, Dropboxiin tai Google Driveen.'
+    - q: Paljonko se maksaa?
+      a_html: Ei mitään. Vexo on ilmainen, kaikkine ominaisuuksineen ja ilman mallirajoitusta. Ei tiliä, ei luottokorttia eikä aktivoitavaa lisenssiä.
+    - q: Mitä Windows-versioita tuetaan?
+      a_html: 'Vexo toimii Windows 10:ssä ja Windows 11:ssä (64-bittinen). Se ei vaadi Microsoft Officea: se toimii kaikkien järjestelmän sovellusten kanssa. macOS- tai Linux-versiota ei tällä hetkellä ole.'
+    - q: Miten se eroaa AutoHotkeysta tai muista laajentimista, kuten Espansosta?
+      a_html: AutoHotkey vaatii skriptien kirjoittamista, eikä se sovi muille kuin teknisille käyttäjille. Espanso ja muut laajentimet käsittelevät pelkkää tekstiä tai markdownia, mutta eivät liitä DOCX-tiedostoja täysin muotoiltuina. Vexo on tehty ihmisille, jotka työskentelevät oikeiden Word-asiakirjojen kanssa ja haluavat liittää ne mihin tahansa sovellukseen avaamatta Wordia.
+    - q: Voinko asentaa sen useaan tietokoneeseen?
+      a_html: Kyllä, niin moneen kuin haluat. Aktivointeja tai laiterajaa ei ole. Jos haluat käyttää samoja malleja kaikissa, siirrä kansio OneDriveen, Dropboxiin tai Google Driveen.
+    - q: Voinko tallentaa sähköpostin allekirjoitukseni logoineen ja kuvineen?
+      a_html: Kyllä. Kohdassa Asetukset → Allekirjoitukset luot allekirjoituksesi visuaalisessa editorissa tai liität sen, jota jo käytät (kopioi se Ctrl+C:llä sähköpostistasi tai CRM:stäsi). Kuvat tallennetaan allekirjoituksen mukana, joten ne eivät ole riippuvaisia mistään linkistä. Kirjoita laukaisinmerkki ja «firma» liittääksesi sen mihin tahansa sovellukseen.
+  final_cta:
+    title: Valmiina työskentelemään nopeammin?
+    text: 'Lataa Vexo ilmaiseksi: kaikki ominaisuudet, ei rajoituksia, ei rekisteröitymistä.'
+    button: Lataa Vexo →
+novedades:
+  locale: fi-FI
+  hero:
+    kicker: / versiohistoria
+    title_pre: Uutta
+    title_highlight: Vexossa.
+    copy: Jokainen julkaistu päivitys, parannus ja korjaus, haettu automaattisesti GitHub Releasesista.
+  toolbar:
+    label: KOKO HISTORIA
+    switch_app: Sovellus
+    switch_lang: Kielipaketti
+    github_state: GITHUB · AJAN TASALLA
+  timeline:
+    loading: Ladataan päivityksiä GitHubista…
+    empty_message: GitHubissa ei ole vielä julkaistuja versioita.
+    error_title: Uutuuksia ei voitu ladata.
+    error_http: GitHub vastasi HTTP %s
+    error_link_text: 'Voit katsoa historian suoraan täältä:'
+    error_link_label: GitHub Releases
+    latest_badge: UUSIN VERSIO
+    previous_badge: EDELLINEN VERSIO
+    no_notes: Tälle versiolle ei ole muistiinpanoja.
+    published_on: Julkaistu GitHubissa
+  final_cta:
+    title: Valmiina työskentelemään nopeammin?
+    text: 'Lataa Vexo ilmaiseksi: kaikki ominaisuudet, ei rajoituksia, ei rekisteröitymistä.'
+    button: Lataa Vexo →
+extension:
+  hero:
+    breadcrumb_utilities: Apuohjelmat
+    breadcrumb_current: Position Caret
+    pill_free: Ilmainen
+    pill_type: Selainlaajennus
+    title_pre: Ponnahdusikkuna näkyy
+    title_highlight: juuri siinä, missä kirjoitat.
+    copy: Ilmainen Vexon kumppanilaajennus. Asenna se selaimeesi, niin mallien ponnahdusikkuna näkyy aina täsmälleen kohdistimen kohdalla, millä tahansa verkkosivulla.
+    cta_install: 🧩 Asenna ilmainen laajennus
+    browsers_note: Chrome · Edge · Brave · Opera · Vivaldi ja muut Chromium-selaimet
+    preview_window_title: VEXO · POSITION CARET
+    preview_status: Yhdistetty · käytössä
+    preview_site: mail.google.com
+    preview_exclude: 🚫 Ohita tämä sivusto
+    preview_toggle_label: Korosta kohdistin, kun se tunnistetaan
+  how:
+    kicker: / näin se toimii
+    title: Muutama vaihe, ja valmista.
+    intro: Ei asetuksia, ei tilejä.
+    steps:
+    - number: '01'
+      title: Asenna laajennus
+      text: Yksi napsautus Chrome Web Storessa. Se otetaan automaattisesti käyttöön kaikissa tuetuissa selaimissa.
+    - number: '02'
+      title: Avaa Vexo
+      text: Laajennus yhdistää itse työpöytäsovellukseen. Kuvake muuttuu vihreäksi.
+    - number: '03'
+      title: Kirjoita, ja se on siinä
+      text: Kirjoita laukaisinmerkkisi millä tahansa sivustolla, niin ponnahdusikkuna näkyy juuri kohdistimen kohdalla.
+    - number: '04'
+      title: Säädä sivustokohtaisesti
+      text: Ohita mikä tahansa sivusto yhdellä napsautuksella ponnahdusikkunasta. Laajennus muistaa valintasi.
+  compat:
+    kicker: / yhteensopivuus
+    title: Mikä tahansa Chromium-selain.
+    browsers:
+    - Chrome
+    - Edge
+    - Brave
+    - Opera
+    - Opera GX
+    - Vivaldi
+    - Arc
+    - Yandex
+    - Thorium
+    - Ungoogled
+  features:
+    kicker: / sisältää
+    title: Mitä se tekee puolestasi.
+    items:
+    - icon: 🎯
+      title: Tarkka kohdistimen sijainti
+      text: Ponnahdusikkuna näkyy heti kirjoituskohdan alla, missä tahansa verkkoeditorissa.
+    - icon: 🚫
+      title: Ohita sivustoja yhdellä napsautuksella
+      text: Etkö halua sen toimivan tietyllä sivustolla? Poista se käytöstä heti selaimen kuvakkeesta.
+    - icon: 🔌
+      title: Automaattinen yhteys
+      text: Se yhdistää Vexoon itse. Jos sovellus suljetaan ja avataan uudelleen, se yhdistää uudelleen ilman, että sinun tarvitsee tehdä mitään.
+    - icon: 🔒
+      title: 100 % paikallinen ja yksityinen
+      text: Ei lähetä mitään internetiin. Se välittää vain koordinaatit työpöytäsovellukseesi paikallisen yhteyden kautta.
+    - icon: ⚡
+      title: Ei huomattavaa kuormitusta
+      text: Toimii vain, kun se havaitsee laukaisinmerkin. Ei jatkuvaa tarkkailua, ei vaikutusta selaimeen.
+    - icon: 🆓
+      title: Täysin ilmainen
+      text: Ei mainoksia, ei käyttörajoja, ei tiliä. Asenna, niin se toimii.
+  final_cta:
+    title: Onko sinulla jo Vexo?
+    text: Lisää laajennus, niin ponnahdusikkuna toimii täydellisesti millä tahansa sivustolla.
+    button: 🧩 Asenna ilmainen laajennus
+    footer_question: Eikö sinulla vielä ole Vexoa?
+    footer_link: Lataa se ilmaiseksi →
+help_faq:
+  seo:
+    title: Ohje ja usein kysyttyä · Vexo
+    description: 'Vastauksia siihen, miten Vexo toimii: laukaisinmerkki, muotoilu, pilvisynkronointi, selainlaajennus, kielet ja muuta.'
+  hero:
+    kicker: / ohje
+    title_pre: Kysymyksesi,
+    title_highlight: vastattuina.
+    copy: Usein kysyttyä siitä, miten Vexo toimii, aiheittain ryhmiteltynä. Lisäämme kysymyksiä jatkuvasti.
+  categories:
+  - id: primeros-pasos
+    label: Aloittaminen
+    items:
+    - q: Pitääkö minun asentaa jotain muuta kuin ohjelma?
+      a_html: 'Ei. Vexo on itsenäinen: se ei tarvitse Microsoft Officea, .NET:iä eikä muita osia. Lataa ZIP, pura se ja käynnistä ohjelma.'
+    - q: Missä mallini ja asetukseni säilytetään?
+      a_html: Mallit ovat valitsemassasi kansiossa (oletuksena ohjelman vieressä oleva kansio <code>Plantillas</code>). Asetukset ja valinnat tallennetaan erikseen Windowsin käyttäjäkansioosi, joten ne eivät katoa, jos siirrät ohjelmaa tai asennat sen uudelleen.
+    - q: Onko ohjelma koko ajan tehtäväpalkissa?
+      a_html: Voit pienentää sen ilmaisinalueelle, jolloin se ei ole tiellä ja toimii taustalla valmiina siihen, kun kirjoitat laukaisinmerkin.
+    - q: Jos avaan ohjelman vahingossa kahdesti, käynnistyykö se kahdesti?
+      a_html: Ei. Vexo huomaa, että se on jo auki, ja tuo vain olemassa olevan ikkunan esiin toisen kopion avaamisen sijaan.
+  - id: detonante
+    label: Laukaisinmerkki ja ponnahdusikkuna
+    items:
+    - q: Voinko vaihtaa laukaisinmerkin "/" toiseen merkkiin?
+      a_html: Kyllä. "/" on oletus, mutta voit vaihtaa sen Asetuksista mieleiseksesi.
+    - q: Voinko käyttää eri laukaisinmerkkiä kullekin mallikansiolle?
+      a_html: Kyllä, voit määrittää kansiokohtaisia laukaisinmerkkejä. Hyödyllistä, jos hallitset useita mallisarjoja (esimerkiksi yhtä asiakaspalvelua ja toista myyntiä varten) ja haluat erottaa ne kirjoittaessasi.
+    - q: Miten suodatus toimii kirjoittaessani?
+      a_html: 'Heti kun kirjoitat laukaisinmerkin, avautuu ponnahdusikkuna, jossa on luettelo malleista. Siitä eteenpäin jokainen kirjoittamasi kirjain suodattaa luetteloa reaaliajassa tiedostonimen mukaan: koko nimeä ei tarvitse kirjoittaa eikä aloittaa alusta.'
+    - q: Voinko jättää kansion tilapäisesti tunnistimen ulkopuolelle?
+      a_html: Kyllä, voit ohittaa kansion tilapäisesti, jolloin tunnistin jättää sen huomiotta menettämättä sen asetuksia. Hyödyllistä, jos haluat hetkeksi lopettaa ehdotukset siitä kansiosta.
+  - id: formato
+    label: Muotoilu ja mallit
+    items:
+    - q: Mitä tiedostomuotoja voin käyttää malleina?
+      a_html: DOCX, ODT ja TXT. DOCX ja ODT säilyttävät koko muotoilunsa liitettäessä (lihavoinnit, taulukot, kuvat, tyylit); TXT-tiedostot liitetään tekstinä ja, jos valitset oman fontin kohdassa <strong>Asetukset → Muotoilu</strong>, sillä fontilla, koolla ja värillä.
+    - q: Katoaako alkuperäisestä muotoilusta jotain liitettäessä?
+      a_html: 'Ei pitäisi: koko ohjelman ajatus on, että DOCX/ODT saapuu samalla muotoilulla kuin alkuperäinen tiedosto: lihavoinnit, kursiivit, taulukot, luettelot, upotetut kuvat ja kappaletyylit.'
+    - q: Voivatko mallini sisältää kuvia?
+      a_html: Kyllä, DOCX- tai ODT-tiedostoon upotetut kuvat liitetään muun sisällön mukana.
+  - id: precio
+    label: Hinta ja käyttö
+    items:
+    - q: Maksaako se jotain tai onko siinä rajoituksia?
+      a_html: Ei. Vexo on ilmainen, kaikki ominaisuudet käytössä ja ilman mallirajoitusta. Ei kokeilujaksoa, tiliä eikä aktivoitavaa lisenssiä.
+    - q: Voinko käyttää sitä useassa tietokoneessa?
+      a_html: Kyllä, niin monessa kuin haluat, aktivoimatta mitään. Jos haluat samat mallit kaikkialle, siirrä kansio OneDriveen, Dropboxiin tai Google Driveen.
+    - q: Tarvitsenko internetyhteyden ohjelman käyttöön?
+      a_html: Et. Ohjelma toimii ilman yhteyttä. Se muodostaa yhteyden vain, kun internet on käytettävissä, tarkistaakseen, onko ohjelmasta tai kielistä uutta versiota.
+  - id: firmas
+    label: Sähköpostin allekirjoitukset
+    items:
+    - q: Miten luon allekirjoituksen?
+      a_html: 'Valitse <strong>Asetukset → Allekirjoitukset</strong> ja napsauta <strong>Uusi allekirjoitus</strong>. Editori avautuu Vexo-ikkunaan: liitä allekirjoitus, jota jo käytät (kopioi se Ctrl+C:llä sähköpostistasi tai CRM:stäsi), tai rakenna se alusta tekstillä, kuvilla, linkeillä ja väreillä. Anna sille nimi ja napsauta <strong>Tallenna allekirjoitus</strong>.'
+    - q: Miten liitän sen?
+      a_html: 'Kuten mallin: kirjoita laukaisinmerkki ja <code>firma</code> (tai osa nimestä). Allekirjoitukset näkyvät haussa muodossa «Firma: …».'
+    - q: Missä ne säilytetään, ja entä kuvat?
+      a_html: 'Mallikansiosi sisällä olevassa kansiossa <code>_Firmas</code>, joten ne synkronoituvat, jos käytät OneDrivea, Dropboxia tai Google Drivea. Kuvat tallennetaan allekirjoituksen viereen ja upotetaan liitettäessä: ne eivät ole riippuvaisia mistään ulkoisesta linkistä.'
+    - q: Liittäessäni saan tyhjiä rivejä, joita en halunnut
+      a_html: Liitetään täsmälleen se, mitä näet editorissa. Avaa allekirjoitus valinnalla <strong>Muokkaa</strong>, poista ylimääräiset tyhjät rivit ja tallenna se uudelleen.
+  - id: nube
+    label: Pilvisynkronointi
+    items:
+    - q: Tunnistaako se OneDriven, Dropboxin tai Google Driven automaattisesti?
+      a_html: Kyllä. Ohjelma huomaa, onko jokin näistä kolmesta sovelluksesta asennettu, ja voi ehdottaa mallikansion tallentamista sinne, jolloin se synkronoituu itsestään tietokoneidesi välillä.
+    - q: Jos synkronoin pilveen, kulkevatko mallini Vexon palvelimien kautta?
+      a_html: Eivät. Synkronoinnin hoitaa suoraan valitsemasi pilvipalvelu (OneDrive, Dropbox tai Google Drive) omassa kansiossasi. Vexo ei lataa eikä välitä sisältöä millekään omalle palvelimelleen.
+  - id: extension
+    label: Selainlaajennus (Position Caret)
+    items:
+    - q: Ohjelma on jo asennettuna. Mihin laajennusta tarvitaan?
+      a_html: 'Ohjelma toimii jo itsessään useimmissa työpöytäsovelluksissa. Laajennus tekee siitä tarkemman selaimessa: se kertoo ohjelmalle kohdistimen tarkan sijainnin verkkosivulla, jotta ponnahdusikkuna näkyy juuri siinä eikä likimääräisessä kohdassa.'
+    - q: Jos suljen ohjelman ja avaan sen uudelleen, pitääkö laajennus yhdistää käsin?
+      a_html: 'Ei, laajennus yrittää yhdistää automaattisesti uudelleen muutaman sekunnin välein, kunnes yhteys palaa: sinun ei tarvitse tehdä mitään.'
+    - q: Toimiiko se, kun useita välilehtiä tai selainprofiileja on auki samanaikaisesti?
+      a_html: Kyllä, laajennus tukee useita samanaikaisesti yhdistettyjä selaimia/profiileja ja antaa automaattisesti etusijan sille, jonka ikkuna on aktiivisena.
+  - id: idiomas
+    label: Kielet
+    items:
+    - q: Millä kielillä ohjelman käyttöliittymä on saatavilla?
+      a_html: '63 kielellä: espanjasta, englannista, ranskasta tai saksasta japaniin, koreaan, kiinaan, hindiin tai thaihin, sekä katalaaniksi ja valencianiksi. Ensimmäisellä kerralla Vexo avautuu Windowsisi kielellä, ja voit vaihtaa sen milloin tahansa Asetuksista: kirjoita kieliluetteloon muutama kirjain löytääksesi omasi.'
+    - q: Kieleni puuttuu. Lisätäänkö se?
+      a_html: 'Oikealta vasemmalle kirjoitettavat kielet (arabia, heprea, persia, urdu ja paštu) ovat tulossa: ensin käyttöliittymä on sovitettava tähän kirjoitussuuntaan. Jos kaipaat jotain muuta kieltä, ota meihin yhteyttä, jotta tiedämme, että sille on kysyntää.'
+  - id: rendimiento
+    label: Useat näytöt ja näyttö
+    items:
+    - q: Toimiiko se useilla näytöillä, joilla on eri skaalaus/DPI?
+      a_html: Kyllä, ohjelma huomioi kunkin näytön DPI:n erikseen (per-monitor DPI aware), joten ponnahdusikkuna näkyy oikeassa kohdassa, vaikka esimerkiksi yksi näyttö olisi 100 %:n ja toinen 150 %:n skaalauksella.
+demo:
+  ventana: Uusi viesti
+  para: 'Vastaanottaja: marta@asiakas.fi'
+  asunto: 'Aihe: Tilauksesi'
+  saludo: Hei Marta,
+  pista: 'Kokeile: kirjoita <kbd>/</kbd> ja osa nimestä · <kbd>↑</kbd><kbd>↓</kbd> valitaksesi · <kbd>Enter</kbd> liittääksesi'
+  pista_movil: Napauta viestiä ja kirjoita <kbd>/</kbd>
+  reiniciar: Alusta
+  ahora_tu: 'Sinun vuorosi: kirjoita / viestiin'
+  demo_auto: /tarjous
+  plantillas:
+  - nombre: Tervetuloa, uusi asiakas
+    tipo: docx
+    carpeta: Asiakkaat
+    html: <p>Tervetuloa. Tästä päivästä lähtien sinulla on:</p><ul><li><b>Ensisijainen tuki</b> sähköpostitse</li><li>Pääsy asiakasalueellesi</li></ul>
+  - nombre: Vastaus reklamaatioon
+    tipo: odt
+    carpeta: Asiakkaat
+    html: '<p>Pahoittelemme vaivaa. Olemme käyneet asiasi läpi ja <b>se on nyt ratkaistu</b>: hyvitys saapuu 3–5 päivässä.</p>'
+  - nombre: Vakiotarjous
+    tipo: docx
+    carpeta: Myynti
+    html: <p>Tässä tarjous:</p><table><tr><th>Kohta</th><th>Hinta</th></tr><tr><td>Käyttöönotto</td><td>120 €</td></tr><tr><td>Vuosihuolto</td><td>240 €</td></tr><tr><td><b>Yhteensä</b></td><td><b>360 €</b></td></tr></table>
+  - nombre: Tilauksen seuranta
+    tipo: web
+    carpeta: Myynti
+    html: <p>Tilauksesi <b>#4821</b> on lähtenyt varastosta. Se saapuu <span style="color:#1a7f37"><b>huomenna ennen klo 14</b></span>.</p>
+  - nombre: 'Allekirjoitus: Myynti'
+    tipo: firma
+    carpeta: _Allekirjoitukset
+    html: <div class="dv-firma"><span class="dv-firma-logo">/</span><div><b>Alex Ruiz</b> · Myynti<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>
+  - nombre: Pikamuistiinpano
+    tipo: txt
+    carpeta: ''
+    html: <p>Soitan sinulle 10 minuutin päästä.</p>
+popup:
+  eyebrow: / position caret
+  estadoActivo: Yhdistetty Vexoon
+  estadoExcluida: Yhdistetty · tämä sivusto on ohitettu
+  webActual: / tämä sivusto
+  btnExcluir: Ohita tämä sivusto
+  btnPermitir: Salli tämä sivusto
+  opciones: / asetukset
+  circulo: Korosta kohdistin, kun se tunnistetaan
+  excluidas: / ohitetut sivustot
+  ninguna: Ei yhtään
+  quitar: Poista
