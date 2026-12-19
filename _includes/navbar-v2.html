@@ -39,7 +39,8 @@
           <input type="search" class="lang-buscar" placeholder="{{ s.buscar_idioma | default: 'Search language' }}" aria-label="{{ s.buscar_idioma | default: 'Search language' }}" autocomplete="off" spellcheck="false">
           <div class="lang-lista">
           {%- assign _vexo = site.data.herramientas | where: 'id', 'vexo' | first -%}
-          {%- for i in site.data.idiomas_web %}{%- unless _vexo.idiomas contains i.c %}{% continue %}{% endunless %}{%- include url-idioma.html l=i.c %}
+          {%- comment -%} Solo los idiomas en los que existe esta página (url-idioma.html deja _hay) {%- endcomment -%}
+          {%- for i in site.data.idiomas_web %}{%- include url-idioma.html l=i.c %}{%- unless _hay %}{% continue %}{% endunless %}
           <a href="{{ url_idioma }}" lang="{{ i.c }}" data-buscar="{{ i.n | downcase }} {{ i.e | downcase }} {{ i.c }}" data-umami="idioma" data-umami-donde="{{ i.c }}" class="dropdown-item {% if i.c == actual %}dropdown-item--active{% endif %}" onclick="sessionStorage.setItem('lang_chosen','manual')"><span class="lang-codigo">{{ i.c | upcase }}</span> {{ i.n }}</a>
           {%- endfor %}
           </div>
