@@ -1,13 +1,22 @@
 {%- comment -%}
   La misma página en otro idioma (include.l): deja la dirección en `url_idioma`.
-  Si la página no existe en ese idioma (hreflang_langs), la portada de ese idioma.
+  Una página existe en un idioma si lo dice su hreflang_langs; si no lo dice, las de Vexo
+  (seccion: vexo) existen en los idiomas de Vexo en _data/herramientas.yml y las demás en los «completos».
+  Si no existe: la portada de ese idioma, o su página de Vexo si el idioma solo tiene Vexo.
 {%- endcomment -%}
-{%- if page.lang == 'es' or page.lang == nil -%}{%- assign _base = page.url -%}{%- else -%}{%- assign _base = page.url | slice: 3, 1000 -%}{%- endif -%}
+{%- assign _act = page.lang | default: 'es' -%}
+{%- if _act == 'es' -%}{%- assign _base = page.url -%}{%- else -%}{%- assign _n = _act.size | plus: 1 -%}{%- assign _base = page.url | slice: _n, 1000 -%}{%- endif -%}
 {%- assign _base = _base | replace: '/changelog/', '/novedades/' -%}
-{%- assign _hay = true -%}
-{%- if page.hreflang_langs -%}{%- unless page.hreflang_langs contains include.l -%}{%- assign _hay = false -%}{%- endunless -%}{%- endif -%}
+{%- assign _completos = site.data.idiomas_web | where: 'completo', true | map: 'c' -%}
+{%- assign _vexo = site.data.herramientas | where: 'id', 'vexo' | first -%}
+{%- if page.hreflang_langs -%}{%- if page.hreflang_langs contains include.l -%}{%- assign _hay = true -%}{%- else -%}{%- assign _hay = false -%}{%- endif -%}
+{%- elsif page.seccion == 'vexo' and _vexo.idiomas contains include.l -%}{%- assign _hay = true -%}
+{%- elsif _completos contains include.l -%}{%- assign _hay = true -%}
+{%- else -%}{%- assign _hay = false -%}{%- endif -%}
 {%- if _hay == false -%}
-  {%- if include.l == 'es' -%}{%- assign url_idioma = '/' -%}{%- else -%}{%- assign url_idioma = '/' | append: include.l | append: '/' -%}{%- endif -%}
+  {%- if include.l == 'es' -%}{%- assign url_idioma = '/' -%}
+  {%- elsif _completos contains include.l -%}{%- assign url_idioma = '/' | append: include.l | append: '/' -%}
+  {%- else -%}{%- assign url_idioma = '/' | append: include.l | append: '/vexo/' -%}{%- endif -%}
 {%- elsif include.l == 'es' -%}{%- assign url_idioma = _base -%}
 {%- else -%}{%- assign url_idioma = _base | replace: '/novedades/', '/changelog/' | prepend: include.l | prepend: '/' -%}
 {%- endif -%}

@@ -1,0 +1,57 @@
+# Idiomas de la web. completo: true = toda la web; false = solo las páginas de Vexo
+# (el resto lleva a la versión en inglés). Los genera y comprueba _herramientas/idiomas_web.py.
+# c: código (carpeta /c/) · n: nombre en su idioma · e: en inglés (para el buscador) · l: og:locale
+- { c: es, n: "Español", e: Spanish, l: es_ES, completo: true }
+- { c: en, n: "English", e: English, l: en_US, completo: true }
+- { c: fr, n: "Français", e: French, l: fr_FR, completo: true }
+- { c: de, n: "Deutsch", e: German, l: de_DE, completo: true }
+- { c: pt, n: "Português", e: Portuguese, l: pt_BR, completo: true }
+- { c: it, n: "Italiano", e: Italian, l: it_IT, completo: true }
+- { c: zh, n: "中文", e: Chinese, l: zh_CN, completo: true }
+- { c: ru, n: "Русский", e: Russian, l: ru_RU, completo: true }
+- { c: sq, n: "Shqip", e: Albanian, l: sq_AL, completo: false }
+- { c: hy, n: "Հայերեն", e: Armenian, l: hy_AM, completo: false }
+- { c: az, n: "Azərbaycanca", e: Azerbaijani, l: az_AZ, completo: false }
+- { c: bn, n: "বাংলা", e: Bengali, l: bn_BD, completo: false }
+- { c: bs, n: "Bosanski", e: Bosnian, l: bs_BA, completo: false }
+- { c: bg, n: "Български", e: Bulgarian, l: bg_BG, completo: false }
+- { c: my, n: "မြန်မာ", e: Burmese, l: my_MM, completo: false }
+- { c: hr, n: "Hrvatski", e: Croatian, l: hr_HR, completo: false }
+- { c: cs, n: "Čeština", e: Czech, l: cs_CZ, completo: false }
+- { c: da, n: "Dansk", e: Danish, l: da_DK, completo: false }
+- { c: nl, n: "Nederlands", e: Dutch, l: nl_NL, completo: false }
+- { c: et, n: "Eesti", e: Estonian, l: et_EE, completo: false }
+- { c: fil, n: "Filipino", e: Filipino, l: fil_PH, completo: false }
+- { c: fi, n: "Suomi", e: Finnish, l: fi_FI, completo: false }
+- { c: ka, n: "ქართული", e: Georgian, l: ka_GE, completo: false }
+- { c: el, n: "Ελληνικά", e: Greek, l: el_GR, completo: false }
+- { c: hi, n: "हिन्दी", e: Hindi, l: hi_IN, completo: false }
+- { c: hu, n: "Magyar", e: Hungarian, l: hu_HU, completo: false }
+- { c: id, n: "Bahasa Indonesia", e: Indonesian, l: id_ID, completo: false }
+- { c: ja, n: "日本語", e: Japanese, l: ja_JP, completo: false }
+- { c: kk, n: "Қазақша", e: Kazakh, l: kk_KZ, completo: false }
+- { c: km, n: "ខ្មែរ", e: Khmer, l: km_KH, completo: false }
+- { c: ko, n: "한국어", e: Korean, l: ko_KR, completo: false }
+- { c: ky, n: "Кыргызча", e: Kyrgyz, l: ky_KG, completo: false }
+- { c: lo, n: "ລາວ", e: Lao, l: lo_LA, completo: false }
+- { c: lv, n: "Latviešu", e: Latvian, l: lv_LV, completo: false }
+- { c: lt, n: "Lietuvių", e: Lithuanian, l: lt_LT, completo: false }
+- { c: mk, n: "Македонски", e: Macedonian, l: mk_MK, completo: false }
+- { c: ms, n: "Bahasa Melayu", e: Malay, l: ms_MY, completo: false }
+- { c: mr, n: "मराठी", e: Marathi, l: mr_IN, completo: false }
+- { c: nb, n: "Norsk bokmål", e: Norwegian, l: nb_NO, completo: false }
+- { c: pl, n: "Polski", e: Polish, l: pl_PL, completo: false }
+- { c: ro, n: "Română", e: Romanian, l: ro_RO, completo: false }
+- { c: sr, n: "Srpski", e: Serbian, l: sr_RS, completo: false }
+- { c: si, n: "සිංහල", e: Sinhala, l: si_LK, completo: false }
+- { c: sk, n: "Slovenčina", e: Slovak, l: sk_SK, completo: false }
+- { c: sl, n: "Slovenščina", e: Slovenian, l: sl_SI, completo: false }
+- { c: sv, n: "Svenska", e: Swedish, l: sv_SE, completo: false }
+- { c: tg, n: "Тоҷикӣ", e: Tajik, l: tg_TJ, completo: false }
+- { c: ta, n: "தமிழ்", e: Tamil, l: ta_IN, completo: false }
+- { c: te, n: "తెలుగు", e: Telugu, l: te_IN, completo: false }
+- { c: th, n: "ไทย", e: Thai, l: th_TH, completo: false }
+- { c: tr, n: "Türkçe", e: Turkish, l: tr_TR, completo: false }
+- { c: uk, n: "Українська", e: Ukrainian, l: uk_UA, completo: false }
+- { c: uz, n: "Oʻzbekcha", e: Uzbek, l: uz_UZ, completo: false }
+- { c: vi, n: "Tiếng Việt", e: Vietnamese, l: vi_VN, completo: false }

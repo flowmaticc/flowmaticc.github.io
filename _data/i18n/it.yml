@@ -4,6 +4,7 @@
 # =====================================================================
 
 vexo:
+  mas_ayuda: Altre domande? Vai al centro assistenza completo →
 
   hero:
     kicker: "/ automazione intelligente"
@@ -359,6 +360,7 @@ extension:
     footer_link: "Scaricalo gratis →"
 
 sitio:
+  buscar_idioma: Cerca lingua
   ver_video: Guarda il video
   herramientas: Strumenti
   todas: Tutti gli strumenti

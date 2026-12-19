@@ -2,7 +2,7 @@
   Demo interactiva de Vexo: un correo donde se escribe «/» y sale el popup real.
   include.id: identificador único · include.compacta: true en las tarjetas.
 {%- endcomment -%}
-{%- assign dv = site.data.demo_vexo[page.lang] | default: site.data.demo_vexo.en -%}
+{%- assign dv = site.data.demo_vexo[page.lang] | default: site.data.i18n[page.lang].demo | default: site.data.demo_vexo.en -%}
 <div class="demo-vexo{% if include.compacta %} demo-vexo--compacta{% endif %}" id="{{ include.id }}" data-auto="{{ dv.demo_auto }}" data-ahora="{{ dv.ahora_tu | escape }}">
   <script type="application/json" class="dv-datos">{{ dv.plantillas | jsonify }}</script>
   <div class="dv-ventana">

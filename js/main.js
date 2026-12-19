@@ -220,3 +220,32 @@ inputs.forEach(input => {
 });
 
 console.log('Flowmaticc — Página cargada correctamente');
+
+// Buscador del selector de idioma: filtra por nombre nativo, nombre en inglés o código,
+// sin distinguir mayúsculas ni tildes. Enter abre el primero que queda.
+(function () {
+    const sinTildes = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    document.querySelectorAll('.lang-buscar').forEach(input => {
+        const lista = input.parentElement.querySelector('.lang-lista');
+        if (!lista) return;
+        const items = Array.from(lista.querySelectorAll('a'));
+        items.forEach(a => { a.dataset.buscarN = sinTildes(a.dataset.buscar || a.textContent); });
+        const vacio = document.createElement('div');
+        vacio.className = 'lang-vacio'; vacio.textContent = '—'; vacio.hidden = true;
+        lista.appendChild(vacio);
+        input.addEventListener('input', () => {
+            const q = sinTildes(input.value.trim());
+            let n = 0;
+            items.forEach(a => { const si = !q || a.dataset.buscarN.includes(q); a.hidden = !si; if (si) n++; });
+            vacio.hidden = n > 0;
+        });
+        input.addEventListener('keydown', e => {
+            if (e.key === 'Enter') {
+                const primero = items.find(a => !a.hidden);
+                if (primero) { e.preventDefault(); primero.click(); }
+            } else if (e.key === 'Escape') { input.value = ''; input.dispatchEvent(new Event('input')); input.blur(); }
+        });
+        // En el móvil el menú se abre con un toque: que el toque en el buscador no lo cierre
+        input.addEventListener('click', e => e.stopPropagation());
+    });
+})();

@@ -3,7 +3,7 @@
   <div class="container footer-v2-grid">
 
     <div class="footer-brand">
-      <a href="{% if page.lang == 'es' or page.lang == nil %}/{% else %}/{{ page.lang }}/{% endif %}" class="logo-v2 footer-logo"><span class="logo-mark">/</span>Flowmaticc</a>
+      {%- include inicio.html -%}<a href="{{ url_inicio }}" class="logo-v2 footer-logo"><span class="logo-mark">/</span>Flowmaticc</a>
       <p>{{ s.pie }}<br>© <span id="footer-year-v2"></span> · {{ s.hecho }}</p>
     </div>
 

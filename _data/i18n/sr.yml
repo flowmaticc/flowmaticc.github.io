@@ -1,0 +1,429 @@
+# Serbian (sr): GENERADO por _herramientas/idiomas_web.py desde idiomas_store/web/sr.json. No editar a mano.
+sitio:
+  buscar_idioma: Traži jezik
+  ver_video: Pogledaj video
+  herramientas: Alati
+  todas: Svi alati
+  ver: Pogledaj
+  mas_github: Više na GitHubu
+  estados:
+    estable: Stabilno
+    beta: Beta
+    experimento: Eksperiment
+  pie: Mali alati za konkretne zadatke.
+  hecho: Napravljeno uz ☕ i AI
+  contacto: Kontakt
+  privacidad: Privatnost
+  aviso_legal: Pravne napomene
+  terminos: Uslovi
+  creditos: Zahvale
+  vexo_nav:
+    resumen: Vexo
+    extension: Proširenje
+    novedades: Novosti
+    ayuda: Pomoć
+    descargar: Preuzmi
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / sve o vexu
+    titulo: Proširenje i novosti na jednom mestu.
+    ext_titulo: Position Caret
+    ext_texto: 'Besplatno proširenje za Chrome, Edge i Brave. Radi samo s Vexom: govori Vexu gde je kursor na web stranici, da bi se iskačući prozor pojavio baš tu.'
+    ext_cta: Pogledaj proširenje →
+    nov_titulo: Novosti
+    nov_texto: Šta donosi svaka verzija Vexa i njegovih jezika, s datumima.
+    nov_ultima: Najnovija verzija
+    nov_cta: Pogledaj novosti →
+vexo:
+  mas_ayuda: Još pitanja? Pogledaj ceo centar za pomoć →
+  hero:
+    kicker: / pametna automatizacija
+    title_pre: Ukucaj /
+    title_highlight: i šablon se pojavi.
+    copy_html: <p><strong>Vexo</strong> je proširivač teksta za Windows koji tvoje Word, ODT i TXT šablone lepi s potpunim formatiranjem u bilo koju aplikaciju.</p> <p>Ukucaj "/" + naziv i odmah se nalepi. Bez kopiranja, bez otvaranja fajlova, bez prekidanja rada.</p>
+    cta_download: Preuzmi besplatno →
+    cta_store: Preuzmi iz Microsoft Storea
+    video_aria_label: Uvećaj video o proizvodu
+    video_expand_label: ⤢ Uvećaj
+    video_window_title: VEXO - EXPANSOR
+    video_close_label: Zatvori
+    video_fallback: Tvoj pregledač ne podržava HTML5 video.
+  strip:
+  - label: 01 / brzina
+    text: Ukucaj i nalepi. Bez menija, bez dodatnih koraka.
+  - label: 02 / format
+    text: DOCX, ODT i TXT sa sačuvanim formatiranjem.
+  - label: 03 / privatnost
+    text: Tvoji fajlovi ostaju na tvom računaru.
+  product:
+    kicker: / proizvod
+    title: Osmišljen za tvoj način rada.
+    intro: Bez prekida, bez dodatnih koraka. Samo ukucaj i nalepi.
+    features:
+    - number: '01'
+      title: Odmah
+      text_html: Ukucaj <strong>/naziv</strong> i šablon se odmah pojavi. Bez menija, bez dodatnih klikova.
+    - number: '02'
+      title: Potpuno formatiranje
+      text_html: DOCX, ODT i TXT s podebljanim tekstom, tabelama, slikama i stilovima. Sve formatiranje ostaje sačuvano.
+    - number: '03'
+      title: 100 % lokalno
+      text_html: Tvoji šabloni ostaju na tvom računaru. Bez obaveznog oblaka, bez servera, bez pretplate.
+  why:
+    kicker: / razlika
+    title: Ovde samo kucaš.
+    lead_muted: Drugi proširivači teksta teraju te da pamtiš.
+    lead_highlight: Vexo pronalazi fajl umesto tebe.
+    diagram:
+      step1: Ukucaj /naziv
+      step2: Filtrira u stvarnom vremenu
+      step3: Lepi s formatiranjem
+    items:
+    - title: Bez skraćenica za pamćenje
+      text_html: 'Većina proširivača teksta tera te da za svaki šablon izmisliš jedinstvenu skraćenicu. Uz 50 šablona to je 50 kodova koji se ne smiju ponavljati, a za mesec dana više se ne sećaš koji je bio koji. U Vexu ukucaš <code>/</code> i bilo koji dio naziva: <code>/ponuda</code> odmah filtrira sve što odgovara. Nema kodova poput <code>/pon2024v3konacno</code> za pamćenje.'
+    - title: Potpuno Word formatiranje
+      text_html: Lepi s netaknutim podebljanim tekstom, tabelama, slikama i stilovima. Tradicionalni proširivači teksta obično rade s običnim tekstom i nijedan zapravo ne podržava DOCX ni ODT.
+    - title: Bez računa, bez obaveznog oblaka
+      text_html: 'Mnogi proširivači teksta traže račun i čuvaju tvoje šablone na svojim serverima. Tvoji fajlovi su tvoji: ostaju u tvom folderu, na tvom računaru.'
+    - title: Radi u svakoj aplikaciji
+      text_html: Outlook, Word, CRM, web stranice, chat i bilo koja aplikacija u Windowsu u kojoj možeš kucati, bez izuzetka.
+    - title: Spremno za 2 minute
+      text_html: Instaliraj, izaberi folder i počni raditi. Bez tehničkog podešavanja, bez ručnog uređivanja fajlova.
+    - title: Sinhronizacija bez vezivanja
+      text_html: 'Folder možeš staviti u OneDrive, Dropbox ili Google Drive i sam će se sinhronizovati. Tvoji dokumenti ostaju obični .docx fajlovi: ako jednom promeniš aplikaciju, ništa ne gubiš.'
+    - title: Potpisi e-pošte sa slikama
+      text_html: 'Napravi potpise s logotipima i slikama u vizuelnom uređivaču ili nalepi onaj koji već koristiš u e-pošti ili CRM-u. U pretrazi se prikazuju kao «Firma: …» i lepe se s formatiranjem u Gmail, Outlook ili tvoj sistem za prijave.'
+  comparison:
+    kicker: / poređenje
+    title: Po čemu je Vexo drugačiji.
+    headers:
+    - Funkcija
+    - Vexo
+    - Proširivači sa skraćenicama
+    - Proširivači u pregledaču
+    - Tehnički alati
+    rows:
+    - label: Bez skraćenica za pamćenje
+      cells:
+      - ✓
+      - ✕
+      - ✕
+      - ✕
+    - label: Potpuno DOCX/ODT formatiranje
+      cells:
+      - ✓
+      - ✕ običan tekst
+      - ✕
+      - ✕
+    - label: Bez obaveznog računa
+      cells:
+      - ✓
+      - ⚠ zavisi
+      - ✕
+      - ✓
+    - label: Radi u desktop aplikacijama
+      cells:
+      - ✓
+      - ✓
+      - ✕ samo pregledač
+      - ✓
+    - label: Bez učenja
+      cells:
+      - ✓
+      - ⚠ složeno
+      - ✓
+      - ✕ traži kod
+    - label: Tvoji fajlovi, tvoj folder
+      cells:
+      - ✓
+      - ⚠ sopstveni format
+      - ✕ oblak
+      - ✓
+    - label: Besplatno, bez ograničenja
+      cells:
+      - ✓
+      - ⚠ ograničeno
+      - ⚠ ograničeno
+      - ✓ besplatno
+  faq:
+    kicker: / česta pitanja
+    title: Pre nego što počneš.
+    items:
+    - q: Radi li Vexo s Microsoft Wordom i Outlookom?
+      a_html: 'Da. Vexo radi u svakoj aplikaciji u Windowsu u kojoj možeš kucati: Microsoft Word, Outlook, Excel, Google Chrome, Firefox, Slack, Teams, web CRM-ovi i bilo koji drugi program. Ne zavisi od Worda: radi na nivou operativnog sistema.'
+    - q: Mogu li koristiti svoje postojeće .docx i .odt šablone?
+      a_html: 'Da. Samo izaberi folder u kom držiš .docx, .odt ili .txt fajlove i Vexo ih automatski pronalazi. Ne moraš da ih pretvarati ni uvoziti: tvoji Word fajlovi ostaju obični Word fajlovi.'
+    - q: 'Zadržava li potpuno formatiranje pri lepljenju: podebljano, tabele, slike?'
+      a_html: 'Da, to je glavna prednost u odnosu na druge proširivače teksta. Vexo lepi sadržaj DOCX ili ODT s netaknutim formatiranjem: podebljano, kurziv, tabele, liste, ugrađene slike i stilovi pasusa. Klasični proširivači lepe samo običan tekst.'
+    - q: Šalju li se moji šabloni na neki server ili u oblak?
+      a_html: 'Ne. Vexo radi 100 % lokalno: tvoji fajlovi nikad ne napuštaju računar. Nema korisničkog računa ni sopstvenog servera. Ako želiš sinhronizaciju između računara, samo stavi folder u OneDrive, Dropbox ili Google Drive.'
+    - q: Koliko košta?
+      a_html: Ništa. Vexo je besplatan, sa svim funkcijama i bez ograničenja broja šablona. Bez računa, bez kreditne kartice i bez licence za aktivaciju.
+    - q: Koje verzije Windowsa su podržane?
+      a_html: 'Vexo radi na Windowsu 10 i Windowsu 11 (64-bitnim). Ne traži Microsoft Office: radi sa svim aplikacijama u sistemu. Zasad nema verzije za macOS ni Linux.'
+    - q: Po čemu se razlikuje od AutoHotkeyja ili drugih proširivača poput Espansa?
+      a_html: AutoHotkey traži pisanje skripti i nije za netehničke korisnike. Espanso i drugi proširivači rade s običnim tekstom ili markdownom, ali ne lepe DOCX fajlove s potpunim formatiranjem. Vexo je napravljen za ljude koji rade sa stvarnim Word dokumentima i žele ih lepiti u bilo koju aplikaciju bez otvaranja Worda.
+    - q: Mogu li ga instalirati na više računara?
+      a_html: Da, na koliko god želiš. Nema aktivacija ni ograničenja broja uređaja. Ako želiš iste šablone na svima, stavi folder u OneDrive, Dropbox ili Google Drive.
+    - q: Mogu li sačuvati potpise e-pošte s logotipima i slikama?
+      a_html: Da. U Podešavanja → Potpisi praviš potpise u vizuelnom uređivaču ili lepiš onaj koji već koristiš (kopiraj ga s Ctrl+C iz e-pošte ili CRM-a). Slike se čuvaju zajedno s potpisom pa ne zavise ni od kakvog linka. Ukucaj znak okidača i «firma» da ga nalepiš u bilo koju aplikaciju.
+  final_cta:
+    title: Spreman za brži rad?
+    text: 'Preuzmi Vexo besplatno: sve funkcije, bez ograničenja, bez registracije.'
+    button: Preuzmi Vexo →
+novedades:
+  locale: sr-RS
+  hero:
+    kicker: / istorija verzija
+    title_pre: Šta je novo u
+    title_highlight: Vexu.
+    copy: Svako objavljeno ažuriranje, poboljšanje i ispravka, automatski preuzeto s GitHub Releasesa.
+  toolbar:
+    label: CELA ISTORIJA
+    switch_app: Aplikacija
+    switch_lang: Jezički paket
+    github_state: GITHUB · AŽURNO
+  timeline:
+    loading: Učitavanje ažuriranja s GitHuba…
+    empty_message: Na GitHubu još nema objavljenih verzija.
+    error_title: Novosti se nisu mogle učitati.
+    error_http: GitHub je odgovorio kodom HTTP %s
+    error_link_text: Istoriju možeš videti direktno na
+    error_link_label: GitHub Releases
+    latest_badge: NAJNOVIJA VERZIJA
+    previous_badge: PRETHODNA VERZIJA
+    no_notes: Nema beleški za ovu verziju.
+    published_on: Objavljeno na GitHubu
+  final_cta:
+    title: Spreman za brži rad?
+    text: 'Preuzmi Vexo besplatno: sve funkcije, bez ograničenja, bez registracije.'
+    button: Preuzmi Vexo →
+extension:
+  hero:
+    breadcrumb_utilities: Pomoćni programi
+    breadcrumb_current: Position Caret
+    pill_free: Besplatno
+    pill_type: Proširenje pregledača
+    title_pre: Iskačući prozor se pojavljuje
+    title_highlight: tačno tamo gde kucaš.
+    copy: Besplatno prateće proširenje za Vexo. Instaliraj ga u pregledač i iskačući prozor sa šablonima uvek će se pojaviti tačno uz kursor, na bilo kojoj web stranici.
+    cta_install: 🧩 Instaliraj besplatno proširenje
+    browsers_note: Chrome · Edge · Brave · Opera · Vivaldi i drugi Chromium pregledači
+    preview_window_title: VEXO · POSITION CARET
+    preview_status: Povezano · aktivno
+    preview_site: mail.google.com
+    preview_exclude: 🚫 Isključi ovu stranicu
+    preview_toggle_label: Istakni kursor kad se uhvati
+  how:
+    kicker: / kako radi
+    title: Nekoliko koraka i gotovo.
+    intro: Bez podešavanja, bez računa.
+    steps:
+    - number: '01'
+      title: Instaliraj proširenje
+      text: Jedan klik u Chrome Web Storeu. Automatski se uključuje u svim podržanim pregledačima.
+    - number: '02'
+      title: Otvori Vexo
+      text: Proširenje se samo povezuje s aplikacijom na računaru. Ikona postaje zelena.
+    - number: '03'
+      title: Kucaj i gotovo
+      text: Ukucaj svoj znak okidača na bilo kojoj stranici i iskačući prozor se pojavi tačno tamo gde je kursor.
+    - number: '04'
+      title: Upravljaj po stranici
+      text: Isključi bilo koju stranicu jednim klikom iz iskačućeg prozora. Proširenje pamti tvoja podešavanja.
+  compat:
+    kicker: / kompatibilnost
+    title: Bilo koji Chromium pregledač.
+    browsers:
+    - Chrome
+    - Edge
+    - Brave
+    - Opera
+    - Opera GX
+    - Vivaldi
+    - Arc
+    - Yandex
+    - Thorium
+    - Ungoogled
+  features:
+    kicker: / uključuje
+    title: Šta radi za tebe.
+    items:
+    - icon: 🎯
+      title: Tačan položaj kursora
+      text: Iskačući prozor se pojavljuje odmah ispod mesta gde kucaš, u bilo kom web uređivaču.
+    - icon: 🚫
+      title: Isključivanje stranica jednim klikom
+      text: Ne želiš da radi na nekoj stranici? Isključi ga odmah s ikone pregledača.
+    - icon: 🔌
+      title: Automatsko povezivanje
+      text: Samo se povezuje s Vexom. Ako se aplikacija zatvori i ponovo otvori, ponovo se poveže bez tvoje intervencije.
+    - icon: 🔒
+      title: 100 % lokalno i privatno
+      text: Ništa ne šalje na internet. Samo prosleđuje koordinate aplikaciji na računaru putem lokalne veze.
+    - icon: ⚡
+      title: Bez primetnog opterećenja
+      text: Deluje samo kad otkrije znak okidača. Bez stalnog proveravanja, bez uticaja na pregledač.
+    - icon: 🆓
+      title: Potpuno besplatno
+      text: Bez reklama, bez ograničenja korišćenja, bez računa. Instaliraj i radi.
+  final_cta:
+    title: Već imaš Vexo?
+    text: Dodaj proširenje i iskačući prozor će savršeno raditi na svakoj stranici.
+    button: 🧩 Instaliraj besplatno proširenje
+    footer_question: Još nemaš Vexo?
+    footer_link: Preuzmi ga besplatno →
+help_faq:
+  seo:
+    title: Pomoć i česta pitanja · Vexo
+    description: 'Odgovori o tome kako Vexo radi: znak okidača, formatiranje, sinhronizacija u oblaku, proširenje pregledača, jezici i drugo.'
+  hero:
+    kicker: / pomoć
+    title_pre: Tvoja pitanja,
+    title_highlight: s odgovorima.
+    copy: Česta pitanja o tome kako Vexo radi, grupisana po temama. Dodavaćemo još.
+  categories:
+  - id: primeros-pasos
+    label: Prvi koraci
+    items:
+    - q: Da li treba da instaliram još nešto osim programa?
+      a_html: 'Ne. Vexo je samostalan: ne treba mu Microsoft Office, .NET ni bilo koja druga komponenta. Preuzmi ZIP, raspakuj ga i pokreni program.'
+    - q: Gde se čuvaju moji šabloni i podešavanja?
+      a_html: Šabloni su u folderu koji izabereš (podrazumevano u folderu <code>Plantillas</code> pored programa). Podešavanja i preferencije čuvaju se odvojeno, u tvom korisničkom folderu u Windowsu, pa se ne gube ako premestiš ili ponovo instaliraš program.
+    - q: Je li program stalno na traci zadataka?
+      a_html: Možeš ga minimizirati u područje obaveštenja da ne smeta i da radi u pozadini, spreman za trenutak kad ukucaš znak okidača.
+    - q: Ako slučajno dvaput otvorim program, radi li dvaput?
+      a_html: Ne. Vexo prepoznaje da je već otvoren i samo dovodi postojeći prozor u prvi plan, umesto da otvori drugu kopiju.
+  - id: detonante
+    label: Znak okidača i iskačući prozor
+    items:
+    - q: Mogu li znak okidača "/" zameniti drugim simbolom?
+      a_html: Da. "/" je podrazumevani, ali u Podešavanjima ga možeš promeniti u šta god želiš.
+    - q: Mogu li koristiti drugi znak okidača za svaki folder sa šablonima?
+      a_html: Da, možeš postaviti sopstvene znakove okidača po folderu. Korisno ako imaš više skupova šablona (npr. jedan za korisničku podršku i drugi za prodaju) i želiš ih razlikovati dok kucaš.
+    - q: Kako radi filtriranje dok kucam?
+      a_html: 'Čim ukucaš znak okidača, otvara se iskačući prozor s listom šablona. Od tada svako ukucano slovo filtrira listu u stvarnom vremenu prema nazivu fajla: ne moraš ukucati ceo naziv ni krenuti od početka.'
+    - q: Mogu li privremeno isključiti folder iz detektora?
+      a_html: Da, folder možeš privremeno isključiti da ga detektor zanemaruje bez gubitka njegovih podešavanja. Korisno ako neko vreme ne želiš predloge iz tog foldera.
+  - id: formato
+    label: Formatiranje i šabloni
+    items:
+    - q: Koje formate fajlova mogu koristiti kao šablone?
+      a_html: DOCX, ODT i TXT. DOCX i ODT pri lepljenju zadržavaju potpuno formatiranje (podebljano, tabele, slike, stilovi); TXT fajlovi se lepe kao tekst i, ako izabereš sopstveni font u <strong>Podešavanja → Format</strong>, s tim fontom, veličinom i bojom.
+    - q: Gubi li se išta od izvornog formatiranja pri lepljenju?
+      a_html: 'Ne bi trebalo: cela poenta programa je da DOCX/ODT stigne s istim formatiranjem kao izvorni fajl: podebljano, kurziv, tabele, liste, ugrađene slike i stilovi pasusa.'
+    - q: Mogu li moji šabloni sadržavati slike?
+      a_html: Da, slike ugrađene u DOCX ili ODT lepe se zajedno s ostatkom sadržaja.
+  - id: precio
+    label: Cena i korišćenje
+    items:
+    - q: Košta li išta ili ima ograničenja?
+      a_html: Ne. Vexo je besplatan, sa svim funkcijama uključenim i bez ograničenja broja šablona. Nema probnog perioda, računa ni licence za aktivaciju.
+    - q: Mogu li ga koristiti na više računara?
+      a_html: Da, na koliko god želiš, bez aktiviranja ičega. Ako želiš iste šablone svugde, stavi folder u OneDrive, Dropbox ili Google Drive.
+    - q: Da li mi treba internet veza za korišćenje programa?
+      a_html: Ne. Program radi bez interneta. Povezuje se samo kad ima interneta, da proveri postoji li nova verzija programa ili jezika.
+  - id: firmas
+    label: Potpisi e-pošte
+    items:
+    - q: Kako napraviti potpis?
+      a_html: 'U <strong>Podešavanja → Potpisi</strong> klikni <strong>Novi potpis</strong>. Uređivač se otvara u prozoru Vexa: nalepi potpis koji već koristiš (kopiraj ga s Ctrl+C iz e-pošte ili CRM-a) ili ga napravi od nule s tekstom, slikama, linkovima i bojama. Daj mu naziv i klikni <strong>Sačuvaj potpis</strong>.'
+    - q: Kako ga nalepiti?
+      a_html: 'Kao i šablon: ukucaj znak okidača i <code>firma</code> (ili dio naziva). Potpisi se u pretrazi prikazuju kao «Firma: …».'
+    - q: Gde se čuvaju i šta je sa slikama?
+      a_html: 'U folderu <code>_Firmas</code> unutar foldera sa šablonima, pa se sinhronizuju ako koristiš OneDrive, Dropbox ili Google Drive. Slike se čuvaju pored potpisa i ugrađuju pri lepljenju: ne zavise ni od kakvog vanjskog linka.'
+    - q: Pri lepljenju dobijam prazne redove koje nisam želeo
+      a_html: Lepi se tačno ono što vidiš u uređivaču. Otvori potpis pomoću <strong>Uredi</strong>, izbriši suvišne prazne redove i ponovo ga sačuvaj.
+  - id: nube
+    label: Sinhronizacija u oblaku
+    items:
+    - q: Prepoznaje li automatski OneDrive, Dropbox ili Google Drive?
+      a_html: Da. Program prepoznaje je li instalirana neka od te tri aplikacije i može predložiti da tu čuvaš folder sa šablonima, kako bi se sam sinhronizovao između tvojih računara.
+    - q: Ako sinhronizujem s oblakom, prolaze li moji šabloni kroz Vexove servere?
+      a_html: Ne. Sinhronizaciju direktno obavlja usluga u oblaku koju izabereš (OneDrive, Dropbox ili Google Drive), u tvom sopstvenom folderu. Vexo taj sadržaj ne šalje niti prosleđuje ni na kakav sopstveni server.
+  - id: extension
+    label: Proširenje pregledača (Position Caret)
+    items:
+    - q: Program već imam instaliran. Čemu služi proširenje?
+      a_html: 'Sam program već radi u većini desktop aplikacija. Proširenje ga čini preciznijim u pregledaču: programu javlja tačan položaj kursora na web stranici, pa se iskačući prozor pojavljuje baš tu, a ne na približnom mestu.'
+    - q: Ako zatvorim i ponovo otvorim program, moram li proširenje ponovo povezati ručno?
+      a_html: 'Ne, proširenje svakih nekoliko sekundi automatski pokušava ponovo da se poveže dok ne uspe: ne moraš ništa raditi.'
+    - q: Radi li s više kartica ili profila pregledača otvorenih istovremeno?
+      a_html: Da, proširenje podržava više pregledača/profila povezanih istovremeno i automatski daje prednost onome čiji je prozor aktivan.
+  - id: idiomas
+    label: Jezici
+    items:
+    - q: Na kojim jezicima je dostupan interfejs programa?
+      a_html: 'Na 63 jezika: od španskog, engleskog, francuskog ili nemačkog do japanskog, korejskog, kineskog, hindskog ili tajlandskog, a tu su i katalonski i valencijski. Prvi put Vexo se otvara na jeziku tvog Windowsa, a u Podešavanjima ga možeš promeniti kad god želiš: ukucaj nekoliko slova u listu jezika da pronađeš svoj.'
+    - q: Mog jezika nema. Hoće li biti dodan?
+      a_html: 'Jezici koji se pišu zdesna nalevo (arapski, hebrejski, perzijski, urdu i paštunski) su na putu: prvo treba prilagoditi interfejs tom smeru pisanja. Ako ti nedostaje neki drugi jezik, javi nam se da znamo da postoji potražnja.'
+  - id: rendimiento
+    label: Više monitora i prikaz
+    items:
+    - q: Radi li s više monitora s različitim skaliranjem/DPI-jem?
+      a_html: Da, program uzima u obzir DPI svakog monitora posebno (per-monitor DPI aware), pa se iskačući prozor pojavljuje na pravom mestu čak i ako je, na primer, jedan monitor na 100 %, a drugi na 150 % skaliranja.
+demo:
+  ventana: Nova poruka
+  para: 'Za: marta@klijent.rs'
+  asunto: 'Predmet: Tvoja narudžba'
+  saludo: Zdravo, Marta,
+  pista: 'Isprobaj: ukucaj <kbd>/</kbd> i dio naziva · <kbd>↑</kbd><kbd>↓</kbd> za izbor · <kbd>Enter</kbd> za lepljenje'
+  pista_movil: Dodirni poruku i ukucaj <kbd>/</kbd>
+  reiniciar: Ispočetka
+  ahora_tu: 'Tvoj red: ukucaj / u poruku'
+  demo_auto: /ponuda
+  plantillas:
+  - nombre: Dobrodošlica novom klijentu
+    tipo: docx
+    carpeta: Klijenti
+    html: <p>Dobro došli. Od danas imate:</p><ul><li><b>Prioritetnu podršku</b> e-poštom</li><li>Pristup korisničkom području</li></ul>
+  - nombre: Odgovor na reklamaciju
+    tipo: odt
+    carpeta: Klijenti
+    html: '<p>Izvinjavamo se zbog neprijatnosti. Pregledali smo vaš slučaj i <b>rešen je</b>: povrat novca stiže za 3–5 dana.</p>'
+  - nombre: Standardna ponuda
+    tipo: docx
+    carpeta: Prodaja
+    html: <p>Šaljemo ponudu:</p><table><tr><th>Stavka</th><th>Cena</th></tr><tr><td>Podešavanje</td><td>14.000 din.</td></tr><tr><td>Godišnje održavanje</td><td>28.000 din.</td></tr><tr><td><b>Ukupno</b></td><td><b>42.000 din.</b></td></tr></table>
+  - nombre: Praćenje narudžbe
+    tipo: web
+    carpeta: Prodaja
+    html: <p>Vaša narudžba <b>#4821</b> napustila je skladište. Stiže <span style="color:#1a7f37"><b>sutra pre 14 sati</b></span>.</p>
+  - nombre: 'Potpis: Prodaja'
+    tipo: firma
+    carpeta: _Potpisi
+    html: <div class="dv-firma"><span class="dv-firma-logo">/</span><div><b>Alex Ruiz</b> · Prodaja<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>
+  - nombre: Brza beleška
+    tipo: txt
+    carpeta: ''
+    html: <p>Pozvaću vas za 10 minuta.</p>
+popup:
+  eyebrow: / position caret
+  estadoActivo: Povezano s Vexom
+  estadoExcluida: Povezano · ova stranica je isključena
+  webActual: / ova stranica
+  btnExcluir: Isključi ovu stranicu
+  btnPermitir: Dozvoli ovu stranicu
+  opciones: / opcije
+  circulo: Istakni kursor kad se uhvati
+  excluidas: / isključene stranice
+  ninguna: Nijedna
+  quitar: Ukloni

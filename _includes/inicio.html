@@ -1,0 +1,9 @@
+{%- comment -%}
+  Portada de Flowmaticc en el idioma de la página: deja `url_inicio`. Los idiomas que solo
+  tienen las páginas de Vexo (completo: false en _data/idiomas_web.yml) llevan a la inglesa.
+{%- endcomment -%}
+{%- assign _l = page.lang | default: 'es' -%}
+{%- assign _completos = site.data.idiomas_web | where: 'completo', true | map: 'c' -%}
+{%- if _l == 'es' -%}{%- assign url_inicio = '/' -%}
+{%- elsif _completos contains _l -%}{%- assign url_inicio = '/' | append: _l | append: '/' -%}
+{%- else -%}{%- assign url_inicio = '/en/' -%}{%- endif -%}

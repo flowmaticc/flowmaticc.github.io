@@ -9,9 +9,9 @@
   <script type="application/ld+json">{{ page.faq_schema }}</script>
   {% endif %}
   <!-- Language auto-detection: only on ES root pages -->
-  {% unless page.lang == 'en' or page.lang == 'fr' or page.lang == 'de' or page.lang == 'pt' or page.lang == 'zh' or page.lang == 'ru' or page.lang == 'it' %}
+  {% if page.lang == 'es' or page.lang == nil %}
   <script src="/js/lang-redirect.js"></script>
-  {% endunless %}
+  {% endif %}
 </head>
 <body>
 

@@ -6,7 +6,7 @@
   include.web: dominio de ejemplo (por defecto mail.google.com).
 {%- endcomment -%}
 {%- assign ep = site.data.extension_popup -%}
-{%- assign et = ep.textos[page.lang] | default: ep.textos.en -%}
+{%- assign et = ep.textos[page.lang] | default: site.data.i18n[page.lang].popup | default: ep.textos.en -%}
 {%- assign dominio = include.web | default: 'mail.google.com' -%}
 <div class="pcx" data-reveal>
   <div class="pcx-cabecera">
