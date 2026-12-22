@@ -9,7 +9,7 @@
 #  ruta        página en español; ruta_idioma: la de otros idiomas (LANG se
 #              cambia por el código). idiomas: los que tiene la página (si el
 #              de la web no está, se enlaza la inglesa).
-#  visual      tipo: demo-vexo | movil | captura (ver _includes/visual-herramienta.html)
+#  visual      tipo: demo-vexo | movil | captura | pendiente (sin imágenes aún) (ver _includes/visual-herramienta.html)
 #  accion      botón directo opcional (descarga…); url_config: clave de site.links
 #  textos      por idioma (si falta uno, se usa el inglés): lema, desc, puntos
 # ══════════════════════════════════════════════════════════════════════
@@ -157,6 +157,27 @@
       lema: "Сканируйте QR-коды без страха мошенничества."
       desc: "Сканер QR- и штрихкодов, который предупреждает до того, как что-то откроется: поддельные сайты банков, замаскированные ссылки, коды переадресации звонков… Без доступа к интернету."
       puntos: ["Без интернета", "Открытый код", "Зашифрованная история"]
+
+- id: mobile-login
+  nombre: MobileLogin
+  estado: beta
+  plataformas: [Linux, Android]
+  ruta: /mobile-login/
+  ruta_idioma: /LANG/mobile-login/
+  idiomas: [es, en]
+  visual:
+    # Sin capturas todavía. Cuando las haya: tipo: movil, src: /img/mobile-login/….webp
+    tipo: pendiente
+    icono: /img/mobile-login/icono.svg
+  textos:
+    es:
+      lema: "Entra en Linux con la huella de tu móvil."
+      desc: "Inicia sesión, desbloquea la pantalla o aprueba sudo desde tu móvil Android, por la red local. Sin cuentas ni nube, y la contraseña sigue funcionando."
+      puntos: ["GNOME · sudo · SSH", "Sin nube", "Código abierto"]
+    en:
+      lema: "Sign in to Linux with your phone’s fingerprint."
+      desc: "Log in, unlock the screen or approve sudo from your Android phone over your local network. No accounts, no cloud, and your password keeps working."
+      puntos: ["GNOME · sudo · SSH", "No cloud", "Open source"]
 
 - id: google-auth
   nombre: Google Auth Extractor

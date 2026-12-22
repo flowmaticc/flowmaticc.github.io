@@ -6,6 +6,8 @@
   {%- comment -%} src_en: la misma captura en inglés, para todas las páginas que no están en español. {%- endcomment -%}
   {%- assign _src = v.src -%}{%- if v.src_en and page.lang and page.lang != 'es' -%}{%- assign _src = v.src_en -%}{%- endif -%}
   <div class="vis-movil"><img src="{{ _src }}" alt="{{ include.h.nombre }}" loading="lazy" width="540" height="1105"></div>
+{%- elsif v.tipo == 'pendiente' -%}
+  <div class="vis-movil vis-pendiente"><img src="{{ v.icono }}" alt="" width="72" height="72"><span>{% if page.lang == 'es' or page.lang == nil %}Imágenes próximamente{% else %}Images coming soon{% endif %}</span></div>
 {%- elsif v.tipo == 'captura' -%}
   <div class="vis-captura"><img src="{{ v.src }}" alt="{{ include.h.nombre }}" loading="lazy"></div>
 {%- endif -%}

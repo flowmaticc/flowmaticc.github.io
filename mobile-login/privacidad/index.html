@@ -1,0 +1,89 @@
+---
+layout: legal-v2
+lang: es
+hreflang_langs:
+- es
+- en
+seccion: mobile-login
+title: Política de privacidad de MobileLogin · Flowmaticc
+---
+<div class="doc-badge">Política de privacidad · MobileLogin</div>
+<h1>Política de privacidad de MobileLogin</h1>
+<p class="meta">Última actualización: 22 de diciembre de 2026 · Flowmaticc · MobileLogin para Linux y Android</p>
+
+<div class="alert">
+  <strong>Resumen:</strong> MobileLogin no tiene cuentas, nube ni estadísticas. El móvil habla directamente con tu PC por la red local y ningún dato tuyo llega a Flowmaticc.
+</div>
+
+<div class="toc">
+  <div class="toc-title">Contenido</div>
+  <ol>
+    <li><a href="#responsable">Responsable</a></li>
+    <li><a href="#movil">Qué guarda el móvil</a></li>
+    <li><a href="#pc">Qué guarda el PC</a></li>
+    <li><a href="#conexiones">Conexiones de red</a></li>
+    <li><a href="#permisos">Permisos de la app</a></li>
+    <li><a href="#terceros">Terceros</a></li>
+    <li><a href="#derechos">Tus derechos</a></li>
+    <li><a href="#cambios">Cambios en esta política</a></li>
+  </ol>
+</div>
+
+<hr class="divider">
+
+<section id="responsable">
+  <h2>1. Responsable</h2>
+  <p><strong>Flowmaticc</strong><br>Contacto: <a href="mailto:gestiona.optimiza@gmail.com">gestiona.optimiza@gmail.com</a><br>Código fuente: <a href="https://github.com/flowmaticc/mobilelogin" target="_blank" rel="noopener">github.com/flowmaticc/mobilelogin</a></p>
+  <p>Esta política se refiere a <strong>MobileLogin</strong> (programa para Linux y app para Android). La web tiene su propia <a href="/legal/privacidad/">política de privacidad</a>.</p>
+</section>
+
+<section id="movil">
+  <h2>2. Qué guarda el móvil</h2>
+  <ul>
+    <li>Las claves de cada PC vinculado, en Android Keystore. No salen del hardware.</li>
+    <li>Los datos de cada vínculo: identificadores, nombre del PC y de usuario, dirección en la red, puerto y huella del certificado.</li>
+    <li>La huella dactilar la gestiona Android: la app no la ve ni la guarda.</li>
+  </ul>
+  <p>La app excluye sus datos de las copias de seguridad de Android.</p>
+</section>
+
+<section id="pc">
+  <h2>3. Qué guarda el PC</h2>
+  <p>Las claves públicas, el nombre del móvil (fabricante y modelo), su certificado de atestación, el usuario asociado y un registro de solicitudes y actividad. Todo queda en tu PC. El registro se limpia periódicamente y <code>sudo apt purge mobilelogin</code> borra los móviles vinculados.</p>
+</section>
+
+<section id="conexiones">
+  <h2>4. Conexiones de red</h2>
+  <ul>
+    <li><strong>Móvil y PC</strong>: red local, cifrado con TLS 1.3. El PC se anuncia en esa red por mDNS.</li>
+    <li><strong>Internet</strong>: el instalador y el actualizador del PC descargan de GitHub, que ve tu dirección IP como cualquier servidor (<a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">declaración de privacidad de GitHub</a>). Las actualizaciones automáticas se desactivan con <code>AUTO_UPDATE=no</code> en <code>/etc/mobilelogin/update.conf</code>.</li>
+    <li><strong>Actualización de la app</strong>: el móvil la descarga desde tu PC.</li>
+  </ul>
+</section>
+
+<section id="permisos">
+  <h2>5. Permisos de la app</h2>
+  <ul>
+    <li><strong>Internet, estado de la red y red local</strong>: conectarse con tu PC.</li>
+    <li><strong>Cámara</strong>: escanear el QR de vinculación.</li>
+    <li><strong>Biometría</strong>: aprobar con la huella.</li>
+    <li><strong>Notificaciones y pantalla completa</strong>: avisarte de una solicitud.</li>
+    <li><strong>Segundo plano, inicio con el móvil y batería</strong>: mantener la conexión.</li>
+    <li><strong>Instalar paquetes</strong>: actualizar la propia app.</li>
+  </ul>
+</section>
+
+<section id="terceros">
+  <h2>6. Terceros</h2>
+  <p>No se comparte ningún dato con nadie. La app no incluye analítica, publicidad ni servicios de Google.</p>
+</section>
+
+<section id="derechos">
+  <h2>7. Tus derechos</h2>
+  <p>No tenemos datos tuyos que consultar, corregir o borrar: los controlas tú en tus equipos. Para cualquier consulta, escribe a <a href="mailto:gestiona.optimiza@gmail.com">gestiona.optimiza@gmail.com</a>. También puedes dirigirte a la <a href="https://www.aepd.es" target="_blank" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
+</section>
+
+<section id="cambios">
+  <h2>8. Cambios en esta política</h2>
+  <p>Si cambia la forma de tratar datos, actualizaremos esta página y la fecha de arriba.</p>
+</section>

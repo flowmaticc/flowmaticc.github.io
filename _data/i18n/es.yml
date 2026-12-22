@@ -832,6 +832,142 @@ qrflow:
     text: "Gratis, sin anuncios y sin que nada de lo que lees salga de tu móvil."
     button: "Descargar QR-Flow →"
 
+mobilelogin:
+
+  nav:
+    label: "En esta página"
+    top: "Subir arriba"
+    close: "Cerrar"
+    items:
+      - ["como-funciona", "Cómo funciona"]
+      - ["donde", "Dónde usarlo"]
+      - ["caracteristicas", "Características"]
+      - ["capturas", "Capturas"]
+      - ["seguridad", "Seguridad"]
+      - ["instalacion", "Instalación"]
+      - ["novedades", "Novedades"]
+      - ["preguntas", "Preguntas"]
+      - ["legal", "Legal"]
+
+  hero:
+    breadcrumb_current: "MobileLogin"
+    kicker: "/ utilidad gratuita · Linux + Android · código abierto"
+    title_pre: "MobileLogin"
+    title_highlight: "entra en Linux con la huella de tu móvil"
+    copy: "Al iniciar sesión o desbloquear GNOME, tu móvil Android te avisa: pones la huella y entras. El móvil habla directamente con tu PC por la red local, sin cuentas, sin nube y sin servicios de Google. La contraseña no se guarda en ningún sitio y sigue funcionando."
+    chips: ["Beta", "Android 10 o superior con huella", "Ubuntu, Debian, Fedora, RHEL y openSUSE", "Código abierto · Apache-2.0", "Gratis"]
+    cta_install: "Instalar en el PC →"
+    cta_download: "Descargar APK"
+    cta_github: "Ver en GitHub"
+    download_note: "La app se instala fuera de Google Play. De momento, la app y el programa del PC están solo en español."
+    version_label: "Versión"
+    qr: "Escanéalo para bajar la app"
+
+  how:
+    kicker: "/ cómo funciona"
+    title: "Pones la huella y entras."
+    text_html: "Al vincular, escaneas un QR que muestra tu PC y el móvil crea sus claves en el <strong>hardware seguro de Android</strong>. Después, cada vez que GDM pide la contraseña, el PC envía al móvil una solicitud de un solo uso con un <strong>código de 6 cifras</strong> que ves en las dos pantallas. La huella firma esa solicitud, el PC la comprueba y GNOME te deja entrar. Mientras tanto puedes escribir la contraseña como siempre."
+
+  places:
+    kicker: "/ dónde usarlo"
+    title: "Tú eliges en qué sitios."
+    intro: "Cada uno se activa por separado desde la app del PC o la terminal:"
+    headers: ["Sitio", "Cómo funciona"]
+    rows:
+      - ["Inicio de sesión y bloqueo de pantalla", "Te llega un aviso al móvil. Escribes la contraseña o apruebas con la huella, lo que llegue antes."]
+      - ["sudo", "Si el móvil está conectado, espera tu aprobación hasta 20 segundos. Si no, pide la contraseña."]
+      - ["Ventanas de administrador", "Instalar programas o cambiar ajustes del sistema: igual que sudo."]
+      - ["SSH", "Entradas por SSH con contraseña. Con clave pública, SSH no pasa por esta comprobación."]
+    note_title: "Modo estricto: contraseña y móvil"
+    note: "En sudo, las ventanas de administrador y SSH puedes exigir las dos cosas. En ese caso, sin el móvil no se entra por ese sitio. La pantalla de inicio nunca lo exige, para que siempre puedas recuperar el equipo."
+
+  features:
+    kicker: "/ características"
+    title: "Todo lo que incluye."
+    items:
+      - "Aprobación con huella en el móvil, con código de 6 cifras en ambas pantallas"
+      - "Conexión directa por la red local, cifrada con TLS 1.3 y con el certificado fijado en el QR"
+      - "Sin cuentas, sin nube, sin servicios de Google y sin anuncios"
+      - "La app del móvil no usa datos móviles y apenas consume batería"
+      - "Redes de confianza: el PC puede atender al móvil solo en tu red de casa"
+      - "También funciona en servidores sin escritorio, todo desde la terminal"
+      - "Actualizaciones automáticas y firmadas, en el PC y en el móvil"
+      - "Al desactivarlo o desinstalarlo, el sistema queda como estaba"
+
+  screenshots:
+    kicker: "/ capturas"
+    title: "La app en uso."
+    pending: "Imágenes próximamente."
+    alts: []
+
+  security:
+    kicker: "/ seguridad"
+    title: "La clave no sale del móvil."
+    intro: "Lo importante, en resumen:"
+    headers: ["Qué", "Cómo se protege"]
+    rows:
+      - ["Tu contraseña", "No se guarda en ningún sitio y sigue funcionando (salvo donde elijas «Contraseña y móvil»)."]
+      - ["Las claves del móvil", "Se crean en Android Keystore (en StrongBox si existe). Aprobar exige la huella cada vez y la clave se invalida si cambian las huellas."]
+      - ["Lo que guarda el PC", "Solo claves públicas, ningún secreto que dé acceso."]
+      - ["Solicitudes", "Una firma repetida, caducada, de otra solicitud o de un móvil revocado se rechaza."]
+      - ["Móvil apagado o fallo del servicio", "Entras con la contraseña (fuera del modo estricto)."]
+    limits_title: "Límites conocidos"
+    limits: "Al entrar con el móvil, el llavero de GNOME queda bloqueado hasta que uses la contraseña. Quien sea root en el PC puede saltarse PAM, como con cualquier método de inicio de sesión. La revisión de seguridad es interna: no hay auditoría externa independiente."
+
+  install:
+    kicker: "/ instalación"
+    title: "Un comando en el PC y un QR en el móvil."
+    steps:
+      - title: "Instala en el PC"
+        text_html: "Ubuntu, Debian, Fedora, RHEL u openSUSE, con escritorio GNOME o en servidor. El instalador comprueba la firma del paquete. Si prefieres verificarlo todo antes de ejecutar nada, sigue la <a href=\"https://github.com/flowmaticc/mobilelogin#instalación-verificada\" target=\"_blank\" rel=\"noopener\">instalación verificada</a>."
+        code: "curl -fsSL https://raw.githubusercontent.com/flowmaticc/mobilelogin/main/install.sh | bash"
+      - title: "Instala la app en el móvil"
+        text_html: "Escanea el QR de arriba o el que muestra la app del PC, y permite instalar la APK."
+      - title: "Vincula y elige dónde usarlo"
+        text_html: "En el PC abre <strong>«Inicio de sesión con el móvil»</strong>, pulsa <strong>Añadir móvil</strong> y escanea el QR con la app. Después activa los sitios que quieras en <strong>«Dónde usar el móvil»</strong>."
+    updates_note: "Se actualiza solo: el PC busca versiones nuevas en GitHub y comprueba la firma, y el móvil descarga la app desde tu PC por la red local."
+
+  changelog:
+    kicker: "/ novedades"
+    title: "Versiones publicadas."
+    intro: "Se leen directamente de GitHub."
+    loading: "Cargando versiones…"
+    empty_msg: "Todavía no hay versiones publicadas."
+    error: "No se han podido cargar las versiones. Míralas en"
+    latest: "Última"
+    previous: "Anterior"
+    no_notes: "Sin notas."
+    published_on: "Publicado en GitHub Releases"
+    download: "Descargar"
+
+  faq:
+    kicker: "/ preguntas"
+    title: "Preguntas frecuentes."
+    items:
+      - q: "¿Y si pierdo el móvil o no tiene batería?"
+        a_html: "Entras con tu contraseña. La pantalla de inicio nunca exige el móvil. Si usabas el modo estricto, quítalo o revoca el móvil desde la app del PC o la terminal."
+      - q: "¿Necesita Internet?"
+        a_html: "Para iniciar sesión, no: el móvil y el PC se hablan por la red local. Internet solo se usa para instalar y para las actualizaciones del PC, que se pueden desactivar."
+      - q: "¿Mi huella se envía al PC?"
+        a_html: "No. Android comprueba la huella dentro del móvil y solo permite firmar la solicitud."
+      - q: "¿Funciona con KDE o en Arch?"
+        a_html: "El inicio de sesión gráfico está pensado para GNOME (GDM). Arch y otras distribuciones aún no tienen paquete."
+      - q: "¿Cómo lo desinstalo?"
+        a_html: "Con <code>sudo apt remove mobilelogin</code> o <code>sudo dnf remove mobilelogin</code>. La configuración de inicio de sesión vuelve a ser la de antes."
+
+  legal:
+    kicker: "/ legal"
+    title: "Licencia y privacidad."
+    items_html:
+      - "Software libre bajo la <a href=\"https://github.com/flowmaticc/mobilelogin/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener\">licencia Apache-2.0</a>, sin garantía."
+      - "<a href=\"/mobile-login/privacidad/\">Política de privacidad de MobileLogin</a>"
+      - "<a href=\"https://github.com/flowmaticc/mobilelogin/security/policy\" target=\"_blank\" rel=\"noopener\">Cómo informar de un problema de seguridad</a>"
+
+  final_cta:
+    title: "Deja de teclear la contraseña."
+    text: "Gratis, en tu red local y sin cuentas."
+    button: "Ver cómo instalarlo →"
+
 sitio:
   buscar_idioma: Buscar idioma
   ver_video: Ver vídeo
@@ -858,7 +994,7 @@ sitio:
     descargar: Descargar
   hub:
     titulo: Flowmaticc — Herramientas pequeñas para tareas concretas
-    descripcion: 'Programas y utilidades gratuitas de Flowmaticc: Vexo (plantillas al escribir en Windows), Garbillo (bloqueador para Android), QR-Flow (lector QR seguro), Google Auth Extractor y más.'
+    descripcion: 'Programas y utilidades gratuitas de Flowmaticc: Vexo (plantillas al escribir en Windows), Garbillo (bloqueador para Android), QR-Flow (lector QR seguro), MobileLogin (entrar en Linux con la huella), Google Auth Extractor y más.'
     kicker: / flowmaticc
     title_pre: Herramientas pequeñas
     title_highlight: para tareas concretas.
