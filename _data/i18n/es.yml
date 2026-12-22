@@ -840,6 +840,7 @@ mobilelogin:
     close: "Cerrar"
     items:
       - ["como-funciona", "Cómo funciona"]
+      - ["aplicaciones", "Las dos apps"]
       - ["donde", "Dónde usarlo"]
       - ["caracteristicas", "Características"]
       - ["capturas", "Capturas"]
@@ -856,8 +857,9 @@ mobilelogin:
     title_highlight: "entra en Linux con la huella de tu móvil"
     copy: "Al iniciar sesión o desbloquear GNOME, tu móvil Android te avisa: pones la huella y entras. El móvil habla directamente con tu PC por la red local, sin cuentas, sin nube y sin servicios de Google. La contraseña no se guarda en ningún sitio y sigue funcionando."
     chips: ["Beta", "Android 10 o superior con huella", "Ubuntu, Debian, Fedora, RHEL y openSUSE", "Código abierto · Apache-2.0", "Gratis"]
-    cta_install: "Instalar en el PC →"
-    cta_download: "Descargar APK"
+    cta_deb: "PC: descargar .deb →"
+    cta_rpm: "PC: descargar .rpm"
+    cta_download: "Android: descargar APK"
     cta_github: "Ver en GitHub"
     download_note: "La app se instala fuera de Google Play. De momento, la app y el programa del PC están solo en español."
     version_label: "Versión"
@@ -867,6 +869,29 @@ mobilelogin:
     kicker: "/ cómo funciona"
     title: "Pones la huella y entras."
     text_html: "Al vincular, escaneas un QR que muestra tu PC y el móvil crea sus claves en el <strong>hardware seguro de Android</strong>. Después, cada vez que GDM pide la contraseña, el PC envía al móvil una solicitud de un solo uso con un <strong>código de 6 cifras</strong> que ves en las dos pantallas. La huella firma esa solicitud, el PC la comprueba y GNOME te deja entrar. Mientras tanto puedes escribir la contraseña como siempre."
+
+  apps:
+    kicker: "/ las dos apps"
+    title: "Una en el PC y otra en el móvil."
+    intro: "La del PC viene dentro del paquete de MobileLogin. La del móvil se descarga con un QR que muestra la propia app de escritorio."
+    items:
+      - name: "Aplicación de escritorio (Linux)"
+        text: "Se llama «Inicio de sesión con el móvil» y desde ella se configura todo."
+        points:
+          - "Añadir y quitar móviles, y ver cuáles están conectados"
+          - "Elegir dónde usar el móvil: inicio de sesión, sudo, ventanas de administrador y SSH"
+          - "Redes de confianza"
+          - "Actividad reciente"
+          - "Estado del servicio y búsqueda de actualizaciones"
+          - "QR para descargar la app de Android"
+      - name: "App de Android"
+        text: "Aprueba los accesos con tu huella y controla tus PC."
+        points:
+          - "Aprobar o rechazar cada solicitud"
+          - "Varios PC vinculados"
+          - "Bloquear la pantalla, cerrar la sesión, reiniciar o apagar, siempre con huella (reiniciar y apagar, solo administradores)"
+          - "Actividad de cada PC"
+          - "Se actualiza desde tu PC"
 
   places:
     kicker: "/ dónde usarlo"
@@ -899,6 +924,9 @@ mobilelogin:
     title: "La app en uso."
     pending: "Imágenes próximamente."
     alts: []
+    desktop: "Aplicación de escritorio"
+    phone: "App de Android"
+    alts_pc: []
 
   security:
     kicker: "/ seguridad"
@@ -919,7 +947,7 @@ mobilelogin:
     title: "Un comando en el PC y un QR en el móvil."
     steps:
       - title: "Instala en el PC"
-        text_html: "Ubuntu, Debian, Fedora, RHEL u openSUSE, con escritorio GNOME o en servidor. El instalador comprueba la firma del paquete. Si prefieres verificarlo todo antes de ejecutar nada, sigue la <a href=\"https://github.com/flowmaticc/mobilelogin#instalación-verificada\" target=\"_blank\" rel=\"noopener\">instalación verificada</a>."
+        text_html: "Ubuntu, Debian, Fedora, RHEL u openSUSE (64 bits, x86), con escritorio GNOME o en servidor. Este comando comprueba la firma, instala el servicio y la aplicación de escritorio. Si descargas el .deb o el .rpm a mano, la firma no se comprueba sola. Si prefieres verificarlo todo antes de ejecutar nada, sigue la <a href=\"https://github.com/flowmaticc/mobilelogin#instalación-verificada\" target=\"_blank\" rel=\"noopener\">instalación verificada</a>."
         code: "curl -fsSL https://raw.githubusercontent.com/flowmaticc/mobilelogin/main/install.sh | bash"
       - title: "Instala la app en el móvil"
         text_html: "Escanea el QR de arriba o el que muestra la app del PC, y permite instalar la APK."

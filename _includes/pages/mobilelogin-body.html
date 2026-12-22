@@ -1,5 +1,5 @@
 {% comment %}Página de MobileLogin. Misma estructura y estilos que la de QR-Flow (qrflow-body.html).
-Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres (separados por |) en «shots».{% endcomment %}
+Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres (separados por |) en «shots_pc» (app de escritorio, apaisadas) y «shots» (app de Android, verticales), con sus textos en screenshots.alts_pc y screenshots.alts.{% endcomment %}
 {% assign t = site.data.i18n[page.lang].mobilelogin %}
 {% if page.lang == 'en' %}{% assign base = '/en' %}{% else %}{% assign base = '' %}{% endif %}
 {% assign repo = 'flowmaticc/mobilelogin' %}
@@ -25,7 +25,8 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
 
   <div class="bq-get">
     <div class="hero-actions bq-get-actions">
-      <a href="#instalacion" class="button-primary" data-umami="enlace" data-umami-donde="mobilelogin-instalar">{{ t.hero.cta_install }}</a>
+      <a href="https://github.com/{{ repo }}/releases/latest/download/mobilelogin_amd64.deb" class="button-primary" data-umami="mobilelogin-descarga" data-umami-donde="inicio-deb" data-umami-tool="mobile-login">{{ t.hero.cta_deb }}</a>
+      <a href="https://github.com/{{ repo }}/releases/latest/download/mobilelogin_x86_64.rpm" class="button-secondary" data-umami="mobilelogin-descarga" data-umami-donde="inicio-rpm" data-umami-tool="mobile-login">{{ t.hero.cta_rpm }}</a>
       <a href="https://github.com/{{ repo }}/releases/latest/download/MobileLogin.apk" class="button-secondary js-apk-download" data-umami="mobilelogin-descarga" data-umami-donde="inicio" data-umami-tool="mobile-login">{{ t.hero.cta_download }}</a>
       <a href="https://github.com/{{ repo }}" class="button-secondary bq-desktop-only" target="_blank" rel="noopener" data-umami="github" data-umami-donde="mobile-login" data-umami-tool="mobile-login">{{ t.hero.cta_github }}</a>
     </div>
@@ -53,6 +54,24 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
   </div>
   <div class="info-card" data-reveal>
     <p>{{ t.how.text_html }}</p>
+  </div>
+</div>
+</section>
+
+<section class="section bq-anchor" id="aplicaciones">
+<div class="container">
+  <div class="section-header">
+    <div><div class="section-kicker">{{ t.apps.kicker }}</div></div>
+    <div><h2>{{ t.apps.title }}</h2><p class="section-intro">{{ t.apps.intro }}</p></div>
+  </div>
+  <div class="ml-apps">
+    {% for app in t.apps.items %}
+    <div class="info-card" data-reveal>
+      <h3>{{ app.name }}</h3>
+      <p>{{ app.text }}</p>
+      <ul>{% for p in app.points %}<li>{{ p }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
   </div>
 </div>
 </section>
@@ -98,9 +117,21 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
     <div><div class="section-kicker">{{ t.screenshots.kicker }}</div></div>
     <div><h2>{{ t.screenshots.title }}</h2></div>
   </div>
+  {% assign shots_pc = "" | split: "|" %}
   {% assign shots = "" | split: "|" %}
+  <h3 class="ml-grupo">{{ t.screenshots.desktop }}</h3>
+  {% if shots_pc.size > 0 %}
+  <div class="shot-grid bq-shots ml-shots-pc" data-reveal>
+    {% for s in shots_pc %}
+    <button type="button" class="bq-shot" data-src="/img/mobile-login/{{ s }}.webp" aria-label="{{ t.screenshots.alts_pc[forloop.index0] }}"><img src="/img/mobile-login/{{ s }}.webp" alt="{{ t.screenshots.alts_pc[forloop.index0] }}" loading="lazy"></button>
+    {% endfor %}
+  </div>
+  {% else %}
+  <div class="info-card ml-pendiente" data-reveal><img src="/img/mobile-login/icono.svg" alt="" width="64" height="64"><p>{{ t.screenshots.pending }}</p></div>
+  {% endif %}
+  <h3 class="ml-grupo">{{ t.screenshots.phone }}</h3>
   {% if shots.size > 0 %}
-  <div class="shot-grid bq-shots" data-reveal>
+  <div class="shot-grid bq-shots " data-reveal>
     {% for s in shots %}
     <button type="button" class="bq-shot" data-src="/img/mobile-login/{{ s }}.webp" aria-label="{{ t.screenshots.alts[forloop.index0] }}"><img src="/img/mobile-login/{{ s }}.webp" alt="{{ t.screenshots.alts[forloop.index0] }}" loading="lazy"></button>
     {% endfor %}
@@ -256,6 +287,11 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
   .bq-table td, .bq-table th { vertical-align: top; }
   .ml-code { margin: 12px 0 0; padding: 12px 14px; border: 1px solid var(--line); background: #0b0b0b; font-family: "DM Mono", monospace; font-size: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
   .ml-pendiente { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; border-style: dashed; }
+  .ml-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .ml-apps .info-card { margin: 0; }
+  .ml-apps ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+  .ml-grupo { margin: 26px 0 12px; }
+  .ml-shots-pc { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 </style>
 
 <script src="/js/vendor/marked.min.js"></script>
@@ -320,7 +356,7 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
   function render(items) {
     if (!items.length) { list.innerHTML = `<div class="empty">${T.empty}</div>`; return; }
     list.innerHTML = items.map((r, i) => {
-      const apk = apkOf(r);
+      const files = [/\.deb$/i, /\.rpm$/i, /\.apk$/i].map(re => (r.assets || []).find(a => re.test(a.name))).filter(Boolean);
       // Fuera la lista automática de GitHub (Dependabot, colaboradores…): no dice nada a quien usa la app.
       let body = (r.body || "").replace(/^Co-Authored-By:.*$/gmi, "");
       body = body.replace(/^## What's Changed[\s\S]*$/m, "").trim();
@@ -337,7 +373,7 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
           </header>
           <div class="release-content">
             <div class="github-markdown">${body ? (window.marked ? marked.parse(body) : `<p>${esc(body)}</p>`) : `<p><em>${T.noNotes}</em></p>`}</div>
-            ${apk ? `<div class="downloads"><a class="download" href="${esc(apk.browser_download_url)}" target="_blank" rel="noopener">↓ ${T.download} ${esc(apk.name)}</a></div>` : ""}
+            ${files.length ? `<div class="downloads">${files.map(f => `<a class="download" href="${esc(f.browser_download_url)}" target="_blank" rel="noopener">↓ ${T.download} ${esc(f.name)}</a>`).join("")}</div>` : ""}
             <div class="release-footer"><span class="release-source">${T.publishedOn}</span></div>
           </div>
         </div>

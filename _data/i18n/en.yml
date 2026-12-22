@@ -731,6 +731,7 @@ mobilelogin:
     close: "Close"
     items:
       - ["como-funciona", "How it works"]
+      - ["aplicaciones", "The two apps"]
       - ["donde", "Where to use it"]
       - ["caracteristicas", "Features"]
       - ["capturas", "Screenshots"]
@@ -747,8 +748,9 @@ mobilelogin:
     title_highlight: "sign in to Linux with your phone’s fingerprint"
     copy: "When you log in or unlock GNOME, your Android phone asks you: touch the sensor and you're in. The phone talks directly to your PC over the local network, with no accounts, no cloud and no Google services. Your password isn't stored anywhere and keeps working."
     chips: ["Beta", "Android 10 or later with fingerprint", "Ubuntu, Debian, Fedora, RHEL and openSUSE", "Open source · Apache-2.0", "Free"]
-    cta_install: "Install on your PC →"
-    cta_download: "Download APK"
+    cta_deb: "PC: download .deb →"
+    cta_rpm: "PC: download .rpm"
+    cta_download: "Android: download APK"
     cta_github: "View on GitHub"
     download_note: "The app is installed outside Google Play. For now, the app and the PC program are in Spanish only."
     version_label: "Version"
@@ -758,6 +760,29 @@ mobilelogin:
     kicker: "/ how it works"
     title: "Touch the sensor and you're in."
     text_html: "To pair, you scan a QR code shown by your PC and the phone creates its keys in <strong>Android's secure hardware</strong>. From then on, every time GDM asks for your password, the PC sends the phone a single-use request with a <strong>6-digit code</strong> shown on both screens. Your fingerprint signs that request, the PC verifies it and GNOME lets you in. You can still type your password at any point."
+
+  apps:
+    kicker: "/ the two apps"
+    title: "One on your PC, one on your phone."
+    intro: "The PC one comes inside the MobileLogin package. You get the phone one from a QR code shown by the desktop app."
+    items:
+      - name: "Desktop app (Linux)"
+        text: "Called «Inicio de sesión con el móvil» (sign in with your phone). Everything is set up from here."
+        points:
+          - "Add and remove phones, and see which are connected"
+          - "Choose where to use the phone: login, sudo, administrator dialogs and SSH"
+          - "Trusted networks"
+          - "Recent activity"
+          - "Service status and update check"
+          - "QR code to download the Android app"
+      - name: "Android app"
+        text: "Approve sign-ins with your fingerprint and control your PCs."
+        points:
+          - "Approve or reject each request"
+          - "Several paired PCs"
+          - "Lock the screen, log out, restart or shut down, always with your fingerprint (restart and shut down: administrators only)"
+          - "Activity for each PC"
+          - "Updates from your PC"
 
   places:
     kicker: "/ where to use it"
@@ -790,6 +815,9 @@ mobilelogin:
     title: "The app in use."
     pending: "Images coming soon."
     alts: []
+    desktop: "Desktop app"
+    phone: "Android app"
+    alts_pc: []
 
   security:
     kicker: "/ security"
@@ -810,7 +838,7 @@ mobilelogin:
     title: "One command on the PC, one QR on the phone."
     steps:
       - title: "Install on the PC"
-        text_html: "Ubuntu, Debian, Fedora, RHEL or openSUSE, with GNOME desktop or as a server. The installer checks the package signature. To verify everything before running anything, follow the <a href=\"https://github.com/flowmaticc/mobilelogin#instalación-verificada\" target=\"_blank\" rel=\"noopener\">verified installation</a> (in Spanish)."
+        text_html: "Ubuntu, Debian, Fedora, RHEL or openSUSE (64-bit x86), with GNOME desktop or as a server. This command checks the signature and installs the service and the desktop app. If you download the .deb or .rpm by hand, the signature is not checked for you. To verify everything before running anything, follow the <a href=\"https://github.com/flowmaticc/mobilelogin#instalación-verificada\" target=\"_blank\" rel=\"noopener\">verified installation</a> (in Spanish)."
         code: "curl -fsSL https://raw.githubusercontent.com/flowmaticc/mobilelogin/main/install.sh | bash"
       - title: "Install the phone app"
         text_html: "Scan the QR code above or the one shown by the PC app, and allow the APK to be installed."
