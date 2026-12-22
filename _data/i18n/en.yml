@@ -821,7 +821,7 @@ mobilelogin:
   changelog:
     kicker: "/ releases"
     title: "Published versions."
-    intro: "Loaded straight from GitHub (notes may be in Spanish)."
+    intro: "What's new in each version."
     loading: "Loading releases…"
     empty_msg: "No releases published yet."
     error: "Couldn't load the releases. See them on"

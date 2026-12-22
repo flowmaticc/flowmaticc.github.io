@@ -930,7 +930,7 @@ mobilelogin:
   changelog:
     kicker: "/ novedades"
     title: "Versiones publicadas."
-    intro: "Se leen directamente de GitHub."
+    intro: "Qué trae cada versión."
     loading: "Cargando versiones…"
     empty_msg: "Todavía no hay versiones publicadas."
     error: "No se han podido cargar las versiones. Míralas en"

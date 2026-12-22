@@ -274,6 +274,8 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
     version: {{ t.hero.version_label | jsonify }},
   };
   const list = document.getElementById("bqReleases");
+  const NOTES = {{ site.data.mobilelogin_versiones | jsonify }};
+  const LANG = "{% if page.lang == 'en' %}en{% else %}es{% endif %}";
 
   if (window.marked) {
     marked.setOptions({ gfm: true, breaks: true, headerIds: false, mangle: false });
@@ -322,7 +324,7 @@ Capturas pendientes: dejar los .webp en img/mobile-login/ y escribir sus nombres
     list.innerHTML = items.map((r, i) => {
       const apk = apkOf(r);
       // Fuera la lista automática de GitHub (Dependabot, colaboradores…): no dice nada a quien usa la app.
-      let body = (r.body || "").replace(/^Co-Authored-By:.*$/gmi, "");
+      let body = (NOTES[r.tag_name] && NOTES[r.tag_name][LANG]) || (r.body || "").replace(/^Co-Authored-By:.*$/gmi, "");
       body = body.replace(/^## What's Changed[\s\S]*$/m, "").trim();
       return `
       <article class="release ${i === 0 ? "latest" : ""} is-visible">
