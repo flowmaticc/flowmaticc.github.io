@@ -3,12 +3,12 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 {%- comment -%}
-  Todas las páginas salvo las redirecciones y las que piden no aparecer (sitemap: false).
+  Todas las páginas salvo las redirecciones, las legales (llevan noindex) y las que piden no aparecer (sitemap: false).
   Los idiomas de cada página van en su <head> (hreflang), no hace falta repetirlos aquí.
 {%- endcomment %}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- for p in site.html_pages %}
-{%- if p.layout == 'redirect' or p.sitemap == false or p.url contains 'google0b89' %}{% continue %}{% endif %}
+{%- if p.layout == 'redirect' or p.layout == 'legal-v2' or p.sitemap == false or p.url contains 'google0b89' %}{% continue %}{% endif %}
   <url>
     <loc>{{ site.url }}{{ p.url | replace: 'index.html', '' }}</loc>
     <lastmod>{{ site.time | date: '%Y-%m-%d' }}</lastmod>
