@@ -1,0 +1,429 @@
+# Filipino (fil): GENERADO por _herramientas/idiomas_web.py desde idiomas_store/web/fil.json. No editar a mano.
+sitio:
+  buscar_idioma: Maghanap ng wika
+  ver_video: Panoorin ang video
+  herramientas: Mga tool
+  todas: Lahat ng tool
+  ver: Tingnan
+  mas_github: Higit pa sa GitHub
+  estados:
+    estable: Stable
+    beta: Beta
+    experimento: Eksperimento
+  pie: Maliliit na tool para sa mga partikular na gawain.
+  hecho: Ginawa gamit ang ☕ at AI
+  contacto: Makipag-ugnayan
+  privacidad: Privacy
+  aviso_legal: Legal na paunawa
+  terminos: Mga tuntunin
+  creditos: Mga kredito
+  vexo_nav:
+    resumen: Vexo
+    extension: Extension
+    novedades: Talaan ng pagbabago
+    ayuda: Tulong
+    descargar: I-download
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), MobileLogin (fingerprint sign-in for Linux), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / lahat tungkol sa vexo
+    titulo: Ang extension at talaan ng pagbabago, sa iisang lugar.
+    ext_titulo: Position Caret
+    ext_texto: 'Libreng extension para sa Chrome, Edge at Brave. Gumagana lang kasama ng Vexo: sinasabi nito sa Vexo kung nasaan ang cursor sa mga web page para doon mismo lumabas ang popup.'
+    ext_cta: Tingnan ang extension →
+    nov_titulo: Talaan ng pagbabago
+    nov_texto: Ang hatid ng bawat bersyon ng Vexo at ng mga language pack nito, kasama ang petsa.
+    nov_ultima: Pinakabagong bersyon
+    nov_cta: Tingnan ang mga pagbabago →
+vexo:
+  mas_ayuda: May iba pang tanong? Tingnan ang buong help center →
+  hero:
+    kicker: / matalinong automation
+    title_pre: I-type ang /
+    title_highlight: at lalabas ang template mo.
+    copy_html: <p>Ang <strong>Vexo</strong> ay text expander sa Windows na nagpe-paste ng iyong mga template na Word, ODT at TXT nang buo ang format sa kahit anong application.</p> <p>I-type ang "/" + pangalan at agad itong mape-paste. Walang pagkopya, walang pagbubukas ng file, walang abala.</p>
+    cta_download: I-download nang libre →
+    cta_store: Kunin sa Microsoft Store
+    video_aria_label: Palakihin ang video ng produkto
+    video_expand_label: ⤢ Palakihin
+    video_window_title: VEXO - EXPANSOR
+    video_close_label: Isara
+    video_fallback: Hindi sinusuportahan ng browser mo ang HTML5 video.
+  strip:
+  - label: 01 / bilis
+    text: Mag-type at mag-paste. Walang menu, walang dagdag na hakbang.
+  - label: 02 / format
+    text: DOCX, ODT at TXT na buo ang format.
+  - label: 03 / privacy
+    text: Nananatili ang mga file mo sa computer mo.
+  product:
+    kicker: / produkto
+    title: Dinisenyo para sa daloy ng trabaho mo.
+    intro: Walang istorbo, walang dagdag na hakbang. Mag-type lang at mag-paste.
+    features:
+    - number: '01'
+      title: Agad-agad
+      text_html: I-type ang <strong>/pangalan</strong> at agad lalabas ang template. Walang menu, walang dagdag na click.
+    - number: '02'
+      title: Buong format
+      text_html: DOCX, ODT at TXT na may bold, mga table, larawan at estilo. Napapanatili ang lahat ng format.
+    - number: '03'
+      title: 100% lokal
+      text_html: Nananatili ang mga template sa computer mo. Walang sapilitang cloud, server o subscription.
+  why:
+    kicker: / ang pagkakaiba
+    title: Dito, magta-type ka lang.
+    lead_muted: Pinapasaulo ka ng ibang text expander.
+    lead_highlight: Hinahanap ng Vexo ang file para sa iyo.
+    diagram:
+      step1: I-type ang /pangalan
+      step2: Nagsasala nang real time
+      step3: Nagpe-paste na may format
+    items:
+    - title: Walang daglat na kailangang isaulo
+      text_html: 'Karamihan ng text expander ay pinag-iimbento ka ng natatanging daglat para sa bawat template — ang 50 template ay 50 code na hindi puwedeng maulit, at makalipas ang isang buwan hindi mo na maalala kung alin ang alin. Sa Vexo, i-type ang <code>/</code> at kahit anong bahagi ng pangalan: agad sinasala ng <code>/quote</code> ang lahat ng tumutugma. Walang code gaya ng <code>/qt2024v3final</code> na isasaulo.'
+    - title: Buong format ng Word
+      text_html: Nagpe-paste na buo ang bold, mga table, larawan at estilo. Karaniwang plain text lang ang kaya ng mga tradisyonal na expander — wala sa kanila ang tunay na humahawak ng DOCX o ODT.
+    - title: Walang account, walang sapilitang cloud
+      text_html: 'Maraming text expander ang humihingi ng account at itinatago ang mga template sa sarili nilang server. Sa iyo ang mga file mo: nasa folder mo, sa computer mo.'
+    - title: Gumagana sa kahit anong app
+      text_html: Outlook, Word, CRM, mga website, chat at anumang Windows application na puwede kang mag-type — walang eksepsyon.
+    - title: Handa sa loob ng 2 minuto
+      text_html: I-install, ituro ang folder mo at magsimula nang magtrabaho. Walang teknikal na setup o manu-manong pag-edit ng file.
+    - title: Sync na walang pagkakakulong
+      text_html: Maaari mong ituro ang folder sa OneDrive, Dropbox o Google Drive at kusa itong magsi-sync. Ordinaryong .docx pa rin ang mga dokumento mo — kapag lumipat ka ng app, wala kang mawawala.
+    - title: Mga lagda sa email na may larawan
+      text_html: 'Gumawa ng lagda na may logo at larawan sa visual editor, o i-paste ang ginagamit mo na sa email o CRM. Lumalabas sila sa paghahanap bilang «Firma: …» at nape-paste na may format sa Gmail, Outlook o ticketing system mo.'
+  comparison:
+    kicker: / paghahambing
+    title: Ano ang kakaiba sa Vexo.
+    headers:
+    - Tampok
+    - Vexo
+    - Mga expander na batay sa daglat
+    - Mga expander sa browser
+    - Mga teknikal na tool
+    rows:
+    - label: Walang daglat na isasaulo
+      cells:
+      - ✓
+      - ✕
+      - ✕
+      - ✕
+    - label: Buong format ng DOCX / ODT
+      cells:
+      - ✓
+      - ✕ plain text
+      - ✕
+      - ✕
+    - label: Walang sapilitang account
+      cells:
+      - ✓
+      - ⚠ depende
+      - ✕
+      - ✓
+    - label: Gumagana sa mga desktop app
+      cells:
+      - ✓
+      - ✓
+      - ✕ browser lang
+      - ✓
+    - label: Walang pag-aaralan
+      cells:
+      - ✓
+      - ⚠ komplikado
+      - ✓
+      - ✕ kailangan ng code
+    - label: Mga file mo, folder mo
+      cells:
+      - ✓
+      - ⚠ sariling format
+      - ✕ cloud
+      - ✓
+    - label: Libre, walang limitasyon
+      cells:
+      - ✓
+      - ⚠ limitado
+      - ⚠ limitado
+      - ✓ libre
+  faq:
+    kicker: / mga madalas itanong
+    title: Bago ka magsimula.
+    items:
+    - q: Gumagana ba ang Vexo sa Microsoft Word at Outlook?
+      a_html: 'Oo. Gumagana ang Vexo sa anumang Windows application na puwede kang mag-type: Microsoft Word, Outlook, Excel, Google Chrome, Firefox, Slack, Teams, mga web CRM at iba pang programa. Hindi ito nakadepende sa Word — sa antas ng operating system ito gumagana.'
+    - q: Magagamit ko ba ang mga dati kong template na .docx at .odt?
+      a_html: Oo. Ituro lang ang folder na may mga file na .docx, .odt o .txt at kusa itong matutukoy ng Vexo. Walang kailangang i-convert o i-import — ordinaryong Word file pa rin ang mga ito.
+    - q: Napapanatili ba ang buong format — bold, table, larawan — kapag nag-paste?
+      a_html: 'Oo, ito ang pangunahing bentahe kumpara sa iba. Pine-paste ng Vexo ang laman ng DOCX o ODT nang buo ang format: bold, italic, mga table, listahan, naka-embed na larawan at estilo ng talata. Plain text lang ang pine-paste ng mga klasikong expander.'
+    - q: Ina-upload ba sa server o cloud ang mga template ko?
+      a_html: Hindi. 100% lokal ang Vexo — hindi umaalis sa computer ang mga file mo. Walang user account o sariling server. Kung gusto ng sync sa pagitan ng mga computer, ituro lang ang folder sa OneDrive, Dropbox o Google Drive.
+    - q: Magkano ito?
+      a_html: Wala. Libre ang Vexo, kumpleto ang feature at walang limitasyon sa template. Walang account, credit card o lisensyang ia-activate.
+    - q: Aling mga bersyon ng Windows ang suportado?
+      a_html: Tugma ang Vexo sa Windows 10 at Windows 11 (64-bit). Hindi kailangan ang Microsoft Office — gumagana sa anumang application sa system. Wala pang bersyon para sa macOS o Linux.
+    - q: Ano ang pinagkaiba nito sa AutoHotkey o sa expander gaya ng Espanso?
+      a_html: Kailangan ng pagsulat ng script sa AutoHotkey — hindi ito para sa hindi teknikal. Plain text o markdown ang hawak ng Espanso at iba pa, pero hindi nagpe-paste ng DOCX na buo ang format. Para ang Vexo sa mga gumagamit ng totoong dokumentong Word na gustong i-paste ito sa kahit anong app nang hindi binubuksan ang Word.
+    - q: Puwede ba itong i-install sa maraming computer?
+      a_html: Oo, gaano man karami. Walang activation at limitasyon sa device. Para pare-pareho ang template, ituro ang folder sa OneDrive, Dropbox o Google Drive.
+    - q: Mase-save ko ba ang mga lagda sa email na may logo at larawan?
+      a_html: Oo. Sa «Mga Setting → Mga lagda», gumawa ng lagda sa visual editor o i-paste ang ginagamit mo na (kopyahin gamit ang Ctrl+C mula sa email o CRM). Kasamang nase-save ang mga larawan kaya hindi umaasa sa link. I-type ang trigger at «firma» para i-paste sa kahit anong app.
+  final_cta:
+    title: Handa ka na bang bumilis sa trabaho?
+    text: 'I-download ang Vexo nang libre: kumpleto, walang limitasyon, walang pagpaparehistro.'
+    button: I-download ang Vexo →
+novedades:
+  locale: fil-PH
+  hero:
+    kicker: / kasaysayan ng bersyon
+    title_pre: Ano ang bago sa
+    title_highlight: Vexo.
+    copy: Lahat ng nailabas na update, pagpapahusay at ayos — kusang ginagawa mula sa GitHub Releases.
+  toolbar:
+    label: BUONG TALAAN NG PAGBABAGO
+    switch_app: App
+    switch_lang: Language pack
+    github_state: GITHUB · NAPAPANAHON
+  timeline:
+    loading: Kinukuha ang mga update mula sa GitHub…
+    empty_message: Wala pang nailalabas na release sa GitHub.
+    error_title: Hindi ma-load ang talaan ng pagbabago.
+    error_http: Sumagot ang GitHub ng HTTP %s
+    error_link_text: Makikita mo ang kasaysayan nang direkta sa
+    error_link_label: GitHub Releases
+    latest_badge: PINAKABAGONG BERSYON
+    previous_badge: NAKARAANG BERSYON
+    no_notes: Walang tala para sa bersyong ito.
+    published_on: Inilathala sa GitHub
+  final_cta:
+    title: Handa ka na bang bumilis sa trabaho?
+    text: 'I-download ang Vexo nang libre: kumpleto, walang limitasyon, walang pagpaparehistro.'
+    button: I-download ang Vexo →
+extension:
+  hero:
+    breadcrumb_utilities: Mga utility
+    breadcrumb_current: Position Caret
+    pill_free: Libre
+    pill_type: Extension ng browser
+    title_pre: Lumalabas ang popup
+    title_highlight: mismo kung saan ka nagta-type.
+    copy: Libreng kasamang extension ng Vexo. I-install sa browser at laging lalabas ang popup ng template sa mismong puwesto ng cursor, sa anumang website.
+    cta_install: 🧩 I-install ang libreng extension
+    browsers_note: Chrome · Edge · Brave · Opera · Vivaldi — at iba pang Chromium browser
+    preview_window_title: VEXO · POSITION CARET
+    preview_status: Nakakonekta · aktibo
+    preview_site: mail.google.com
+    preview_exclude: 🚫 Huwag isama ang site na ito
+    preview_toggle_label: I-highlight ang cursor kapag nakuha
+  how:
+    kicker: / paano gumagana
+    title: Tatlong hakbang at tapos na.
+    intro: Walang setup, walang account.
+    steps:
+    - number: '01'
+      title: I-install ang extension
+      text: Isang click mula sa Chrome Web Store. Kusang gumagana sa lahat ng suportadong browser.
+    - number: '02'
+      title: Buksan ang Vexo
+      text: Kusang kumokonekta ang extension sa desktop app. Magiging berde ang icon.
+    - number: '03'
+      title: Mag-type lang
+      text: I-type ang trigger sa kahit anong website at lalabas ang popup mismo sa cursor.
+    - number: '04'
+      title: Kontrolin bawat site
+      text: Alisin ang anumang website sa isang click mula sa popup ng extension. Tinatandaan nito ang pinili mo.
+  compat:
+    kicker: / pagiging tugma
+    title: Anumang Chromium browser.
+    browsers:
+    - Chrome
+    - Edge
+    - Brave
+    - Opera
+    - Opera GX
+    - Vivaldi
+    - Arc
+    - Yandex
+    - Thorium
+    - Ungoogled
+  features:
+    kicker: / kasama
+    title: Ang ginagawa nito para sa iyo.
+    items:
+    - icon: 🎯
+      title: Eksaktong puwesto ng cursor
+      text: Lumalabas ang popup sa mismong ilalim ng tina-type mo, sa anumang web editor.
+    - icon: 🚫
+      title: Alisin ang site sa isang click
+      text: Ayaw mo itong gumana sa isang site? Patayin agad mula sa icon sa browser.
+    - icon: 🔌
+      title: Awtomatikong koneksyon
+      text: Kusang kumokonekta sa Vexo. Kapag isinara at binuksan muli ang app, muli itong kumokonekta nang wala kang ginagalaw.
+    - icon: 🔒
+      title: 100% lokal at pribado
+      text: Walang ipinapadala sa internet. Coordinates lang ang ipinapasa sa desktop app sa lokal na koneksyon.
+    - icon: ⚡
+      title: Walang ramdam na bigat
+      text: Kumikilos lang kapag natukoy ang trigger. Walang tuloy-tuloy na pagsusuri, walang epekto sa browser.
+    - icon: 🆓
+      title: Ganap na libre
+      text: Walang ad, limitasyon o account. I-install at gumagana na.
+  final_cta:
+    title: May Vexo ka na?
+    text: Idagdag ang extension at gagana nang maayos ang popup sa kahit anong website.
+    button: 🧩 I-install ang libreng extension
+    footer_question: Wala ka pang Vexo?
+    footer_link: I-download nang libre →
+help_faq:
+  seo:
+    title: Tulong at FAQ · Vexo
+    description: 'Mga sagot kung paano gumagana ang Vexo: trigger, format, cloud sync, extension ng browser, mga wika at iba pa.'
+  hero:
+    kicker: / tulong
+    title_pre: Ang mga tanong mo,
+    title_highlight: sinagot.
+    copy: Mga madalas itanong tungkol sa Vexo, nakagrupo ayon sa paksa. Patuloy naming daragdagan.
+  categories:
+  - id: primeros-pasos
+    label: Pagsisimula
+    items:
+    - q: May kailangan ba akong i-install bukod sa programa?
+      a_html: Wala. Sapat na ang Vexo — hindi kailangan ng Microsoft Office, .NET o iba pang bahagi. I-download ang ZIP, i-unzip at patakbuhin ang programa.
+    - q: Saan nakalagay ang mga template at setting ko?
+      a_html: Nasa folder na pinili mo ang mga template (bilang default, folder na <code>Plantillas</code> sa tabi ng programa). Hiwalay na nakatago ang mga setting sa iyong Windows user folder, kaya hindi nawawala kahit ilipat o i-reinstall ang programa.
+    - q: Lagi bang nasa taskbar ang programa?
+      a_html: Maaari mo itong i-minimise sa system tray para hindi nakaharang at tumatakbo sa likod, handa kapag tinype mo ang trigger.
+    - q: Kung aksidente kong buksan nang dalawang beses, dalawa ba ang tatakbo?
+      a_html: Hindi. Natutukoy ng Vexo na bukas na ito at inilalabas lang ang dating window.
+  - id: detonante
+    label: Ang trigger at ang popup
+    items:
+    - q: Mapapalitan ko ba ng ibang simbolo ang trigger na "/"?
+      a_html: Oo. "/" ang default, pero mababago mo sa Mga Setting sa anumang gusto mo.
+    - q: Puwede bang iba ang trigger ng bawat folder ng template?
+      a_html: Oo, maaaring magtakda ng trigger bawat folder — kapaki-pakinabang kung marami kang set ng template (halimbawa isa sa customer service at isa sa sales) at gusto mong magkahiwalay habang nagta-type.
+    - q: Paano gumagana ang pagsala habang nagta-type?
+      a_html: Pagka-type ng trigger, bubukas ang popup na may listahan ng template. Mula roon, bawat letra ay sumasala sa listahan ayon sa pangalan ng file nang real time — hindi kailangang buuin ang pangalan o magsimula sa umpisa.
+    - q: Puwede bang pansamantalang alisin ang isang folder sa detector?
+      a_html: Oo, maaari itong alisin pansamantala nang hindi binubura ang configuration — kapaki-pakinabang kung ayaw mo muna ng mungkahi mula roon.
+  - id: formato
+    label: Format at mga template
+    items:
+    - q: Anong format ng file ang magagamit na template?
+      a_html: DOCX, ODT at TXT. Napapanatili ng DOCX at ODT ang buong format kapag pine-paste (bold, table, larawan, estilo); pine-paste bilang teksto ang TXT at, kung pipili ka ng sariling font sa <strong>Mga Setting → Format</strong>, gamit ang font, laki at kulay na iyon.
+    - q: May nawawala ba sa orihinal na format kapag nag-paste?
+      a_html: 'Hindi dapat — iyon ang buong punto: dumarating ang DOCX/ODT na kapareho ng format ng orihinal: bold, italic, table, listahan, naka-embed na larawan at estilo ng talata.'
+    - q: Puwede bang may larawan ang mga template?
+      a_html: Oo, pine-paste kasama ng ibang laman ang mga larawang naka-embed sa DOCX o ODT.
+  - id: precio
+    label: Presyo at paggamit
+    items:
+    - q: May bayad ba o limitasyon?
+      a_html: Wala. Libre ang Vexo, bukas ang lahat ng feature at walang limitasyon sa template. Walang trial, account o lisensya.
+    - q: Magagamit ko ba sa maraming computer?
+      a_html: Oo, gaano man karami, walang ia-activate. Kung gusto mong pareho ang template saanman, ituro ang folder sa OneDrive, Dropbox o Google Drive.
+    - q: Kailangan ba ng internet para magamit ang programa?
+      a_html: Hindi. Gumagana ito offline. Kumokonekta lang, kapag may internet, para tingnan kung may bagong bersyon ng programa o wika.
+  - id: firmas
+    label: Mga lagda sa email
+    items:
+    - q: Paano gumawa ng lagda?
+      a_html: 'Sa <strong>Mga Setting → Mga lagda</strong>, i-click ang <strong>Bagong lagda</strong>. Magbubukas ang editor sa window ng Vexo: i-paste ang lagdang ginagamit mo (kopyahin gamit ang Ctrl+C mula sa email o CRM) o buuin mula sa simula gamit ang teksto, larawan, link at kulay. Pangalanan ito at i-click ang <strong>I-save ang lagda</strong>.'
+    - q: Paano ko ito ipe-paste?
+      a_html: 'Gaya ng template: i-type ang trigger at <code>firma</code> (o bahagi ng pangalan). Lumalabas ang mga lagda sa paghahanap bilang «Firma: …».'
+    - q: Saan naka-save, at paano ang mga larawan?
+      a_html: 'Sa folder na <code>_Firmas</code> sa loob ng folder ng template, kaya nagsi-sync kung gumagamit ka ng OneDrive, Dropbox o Google Drive. Katabi ng lagda ang mga larawan at ini-embed kapag pine-paste: hindi umaasa sa panlabas na link.'
+    - q: May lumalabas na blangkong linya na ayaw ko
+      a_html: Pine-paste nang eksakto ang nakikita mo sa editor. Buksan ang lagda gamit ang <strong>I-edit</strong>, burahin ang sobrang blangkong linya at i-save muli.
+  - id: nube
+    label: Cloud sync
+    items:
+    - q: Kusa ba nitong natutukoy ang OneDrive, Dropbox o Google Drive?
+      a_html: Oo. Natutukoy ng programa kung naka-install ang alinman sa tatlo at maaaring imungkahing doon ilagay ang folder ng template para kusang mag-sync sa mga computer mo.
+    - q: Kung magsi-sync sa cloud, dadaan ba sa server ng Vexo ang mga template?
+      a_html: Hindi. Ang napili mong cloud service (OneDrive, Dropbox o Google Drive) ang direktang humahawak ng sync sa sarili mong folder — hindi ina-upload o ipinapasa ng Vexo ang laman sa sarili nitong server.
+  - id: extension
+    label: Extension ng browser (Position Caret)
+    items:
+    - q: Naka-install na ang programa — para saan ang extension?
+      a_html: 'Gumagana na ang programa sa karamihan ng desktop app. Pinapatumpak ito ng extension sa browser: sinasabi ang eksaktong puwesto ng cursor sa page para doon lumabas ang popup, hindi sa tantiya.'
+    - q: Kung isara ko at buksan muli ang programa, kailangan bang ikonekta ulit ang extension?
+      a_html: Hindi, kusang sumusubok muli ang extension kada ilang segundo hanggang makakonekta — wala kang kailangang gawin.
+    - q: Gumagana ba ito sa maraming tab o profile nang sabay?
+      a_html: Oo, sinusuportahan ng extension ang maraming browser/profile nang sabay at kusang inuuna ang may focus.
+  - id: idiomas
+    label: Mga wika
+    items:
+    - q: Sa anong mga wika available ang interface?
+      a_html: 'Sa 63 wika: mula Espanyol, Ingles, Pranses o Aleman hanggang Japanese, Korean, Chinese, Hindi o Thai, pati Catalan at Valencian. Sa unang bukas, nasa wika ng Windows mo ang Vexo at mababago mo sa Mga Setting anumang oras: mag-type ng ilang letra sa listahan para mahanap ang iyo.'
+    - q: Wala ang wika ko. Idadagdag ba?
+      a_html: 'Paparating ang mga wikang mula kanan pakaliwa (Arabic, Hebrew, Persian, Urdu at Pashto): kailangan munang iakma ang interface sa direksyong iyon. Kung may iba kang hinahanap, sabihan kami para malaman naming may naghahanap.'
+  - id: rendimiento
+    label: Maraming monitor at display
+    items:
+    - q: Gumagana ba sa maraming monitor na magkaiba ang scaling/DPI?
+      a_html: Oo, isinasaalang-alang ng programa ang DPI ng bawat monitor (per-monitor DPI aware), kaya tama ang lugar ng popup kahit 100% ang isang monitor at 150% ang isa.
+demo:
+  ventana: Bagong mensahe
+  para: 'Para kay: marta@client.com'
+  asunto: 'Paksa: Ang order mo'
+  saludo: Hi Marta,
+  pista: 'Subukan: i-type ang <kbd>/</kbd> at bahagi ng pangalan · <kbd>↑</kbd><kbd>↓</kbd> para pumili · <kbd>Enter</kbd> para i-paste'
+  pista_movil: I-tap ang mensahe at i-type ang <kbd>/</kbd>
+  reiniciar: I-reset
+  ahora_tu: 'Ikaw naman: i-type ang / sa mensahe'
+  demo_auto: /quote
+  plantillas:
+  - nombre: Pagbati sa bagong customer
+    tipo: docx
+    carpeta: Mga customer
+    html: <p>Maligayang pagdating. Simula ngayon mayroon kang:</p><ul><li><b>Priority support</b> sa email</li><li>Access sa customer area mo</li></ul>
+  - nombre: Tugon sa reklamo
+    tipo: odt
+    carpeta: Mga customer
+    html: '<p>Paumanhin sa abala. Sinuri namin ang kaso mo at <b>nalutas na ito</b>: darating ang refund sa loob ng 3–5 araw.</p>'
+  - nombre: Karaniwang quote
+    tipo: docx
+    carpeta: Benta
+    html: <p>Narito ang quote:</p><table><tr><th>Item</th><th>Presyo</th></tr><tr><td>Setup</td><td>€120</td></tr><tr><td>Taunang maintenance</td><td>€240</td></tr><tr><td><b>Kabuuan</b></td><td><b>€360</b></td></tr></table>
+  - nombre: Pagsubaybay sa order
+    tipo: web
+    carpeta: Benta
+    html: <p>Umalis na sa bodega ang order mong <b>#4821</b>. Darating ito <span style="color:#1a7f37"><b>bukas bago mag-2 ng hapon</b></span>.</p>
+  - nombre: 'Lagda: Benta'
+    tipo: firma
+    carpeta: _Lagda
+    html: <div class="dv-firma"><span class="dv-firma-logo">/</span><div><b>Alex Ruiz</b> · Benta<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>
+  - nombre: Maikling paalala
+    tipo: txt
+    carpeta: ''
+    html: <p>Tatawagan kita sa loob ng 10 minuto.</p>
+popup:
+  eyebrow: / position caret
+  estadoActivo: Nakakonekta sa Vexo
+  estadoExcluida: Nakakonekta · hindi kasama ang site na ito
+  webActual: / site na ito
+  btnExcluir: Huwag isama ang site na ito
+  btnPermitir: Payagan ang site na ito
+  opciones: / mga opsyon
+  circulo: I-highlight ang cursor kapag nakuha
+  excluidas: / mga hindi kasamang site
+  ninguna: Wala
+  quitar: Alisin

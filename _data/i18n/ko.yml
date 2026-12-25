@@ -1,0 +1,429 @@
+# Korean (ko): GENERADO por _herramientas/idiomas_web.py desde idiomas_store/web/ko.json. No editar a mano.
+sitio:
+  buscar_idioma: 언어 검색
+  ver_video: 동영상 보기
+  herramientas: 도구
+  todas: 모든 도구
+  ver: 보기
+  mas_github: GitHub에서 더 보기
+  estados:
+    estable: 안정 버전
+    beta: 베타
+    experimento: 실험
+  pie: 특정 작업을 위한 작은 도구들.
+  hecho: ☕와 AI로 만들었습니다
+  contacto: 문의
+  privacidad: 개인정보
+  aviso_legal: 법적 고지
+  terminos: 약관
+  creditos: 크레딧
+  vexo_nav:
+    resumen: Vexo
+    extension: 확장 프로그램
+    novedades: 변경 내역
+    ayuda: 도움말
+    descargar: 다운로드
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), MobileLogin (fingerprint sign-in for Linux), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / vexo의 모든 것
+    titulo: 확장 프로그램과 변경 내역을 한곳에서.
+    ext_titulo: Position Caret
+    ext_texto: Chrome, Edge, Brave용 무료 확장 프로그램입니다. Vexo와만 작동하며, 웹 페이지에서 커서 위치를 Vexo에 알려 팝업이 바로 그 자리에 뜨게 합니다.
+    ext_cta: 확장 프로그램 보기 →
+    nov_titulo: 변경 내역
+    nov_texto: Vexo와 언어 팩의 각 버전에 담긴 내용을 날짜와 함께.
+    nov_ultima: 최신 버전
+    nov_cta: 변경 내역 보기 →
+vexo:
+  mas_ayuda: 다른 질문이 있나요? 전체 도움말 센터 보기 →
+  hero:
+    kicker: / 똑똑한 자동화
+    title_pre: / 를 입력하면
+    title_highlight: 템플릿이 나타납니다.
+    copy_html: <p><strong>Vexo</strong>는 Word, ODT, TXT 템플릿을 서식 그대로 어떤 프로그램에든 붙여 넣는 Windows용 텍스트 확장기입니다.</p> <p>"/" + 이름을 입력하면 바로 붙여 넣어집니다. 복사도, 파일 열기도, 작업 중단도 없습니다.</p>
+    cta_download: 무료 다운로드 →
+    cta_store: Microsoft Store에서 받기
+    video_aria_label: 제품 동영상 확대
+    video_expand_label: ⤢ 확대
+    video_window_title: VEXO - EXPANSOR
+    video_close_label: 닫기
+    video_fallback: 브라우저가 HTML5 동영상을 지원하지 않습니다.
+  strip:
+  - label: 01 / 속도
+    text: 입력하고 붙여 넣으세요. 메뉴도, 추가 단계도 없습니다.
+  - label: 02 / 서식
+    text: 서식이 그대로인 DOCX, ODT, TXT.
+  - label: 03 / 개인정보
+    text: 파일은 내 컴퓨터에 남습니다.
+  product:
+    kicker: / 제품
+    title: 업무 흐름에 맞춰 설계.
+    intro: 방해도, 추가 단계도 없이. 입력하고 붙여 넣기만 하세요.
+    features:
+    - number: '01'
+      title: 즉시
+      text_html: <strong>/이름</strong>을 입력하면 템플릿이 바로 나타납니다. 메뉴도, 추가 클릭도 없습니다.
+    - number: '02'
+      title: 완전한 서식
+      text_html: 굵게, 표, 이미지, 스타일이 있는 DOCX, ODT, TXT. 모든 서식이 유지됩니다.
+    - number: '03'
+      title: 100% 로컬
+      text_html: 템플릿은 내 컴퓨터에 있습니다. 필수 클라우드도, 서버도, 구독도 없습니다.
+  why:
+    kicker: / 차이점
+    title: 여기서는 입력만 하면 됩니다.
+    lead_muted: 다른 확장기는 외우게 만듭니다.
+    lead_highlight: Vexo는 파일을 대신 찾아 줍니다.
+    diagram:
+      step1: /이름 입력
+      step2: 실시간 필터링
+      step3: 서식 그대로 붙여 넣기
+    items:
+    - title: 외울 약어 없음
+      text_html: 대부분의 텍스트 확장기는 템플릿마다 고유한 약어를 만들게 합니다. 템플릿 50개면 겹치지 않는 코드 50개가 필요하고, 한 달 뒤에는 뭐가 뭔지 기억나지 않습니다. Vexo에서는 <code>/</code>와 이름의 아무 부분이나 입력하세요. <code>/견적</code>을 치면 일치하는 것이 바로 걸러집니다. <code>/gj2024v3final</code> 같은 코드를 외울 필요가 없습니다.
+    - title: 완전한 Word 서식
+      text_html: 굵게, 표, 이미지, 스타일이 그대로 붙여 넣어집니다. 기존 확장기는 대개 일반 텍스트만 다루며 DOCX나 ODT를 제대로 처리하지 못합니다.
+    - title: 계정 없음, 필수 클라우드 없음
+      text_html: 많은 텍스트 확장기는 계정을 요구하고 템플릿을 자사 서버에 저장합니다. 내 파일은 내 것입니다. 내 컴퓨터의 내 폴더에 남습니다.
+    - title: 모든 프로그램에서 작동
+      text_html: Outlook, Word, CRM, 웹사이트, 채팅 등 입력할 수 있는 모든 Windows 프로그램에서, 예외 없이.
+    - title: 2분이면 준비 완료
+      text_html: 설치하고 폴더를 지정하면 바로 시작합니다. 기술 설정도, 파일 수동 편집도 필요 없습니다.
+    - title: 종속 없는 동기화
+      text_html: 폴더를 OneDrive, Dropbox, Google Drive로 지정하면 알아서 동기화됩니다. 문서는 일반 .docx 파일 그대로라서 프로그램을 바꿔도 잃는 것이 없습니다.
+    - title: 이미지가 있는 이메일 서명
+      text_html: '비주얼 편집기에서 로고와 이미지가 있는 서명을 만들거나, 이메일이나 CRM에서 쓰던 서명을 붙여 넣으세요. 검색에 «Firma: …»로 표시되며 Gmail, Outlook, 티켓 시스템에 서식 그대로 붙여 넣어집니다.'
+  comparison:
+    kicker: / 비교
+    title: Vexo가 다른 점.
+    headers:
+    - 기능
+    - Vexo
+    - 약어 기반 확장기
+    - 브라우저 확장기
+    - 기술용 도구
+    rows:
+    - label: 외울 약어 없음
+      cells:
+      - ✓
+      - ✕
+      - ✕
+      - ✕
+    - label: 완전한 DOCX / ODT 서식
+      cells:
+      - ✓
+      - ✕ 일반 텍스트
+      - ✕
+      - ✕
+    - label: 계정 필수 아님
+      cells:
+      - ✓
+      - ⚠ 제품에 따라 다름
+      - ✕
+      - ✓
+    - label: 데스크톱 앱에서 작동
+      cells:
+      - ✓
+      - ✓
+      - ✕ 브라우저만
+      - ✓
+    - label: 학습 불필요
+      cells:
+      - ✓
+      - ⚠ 복잡함
+      - ✓
+      - ✕ 코드 필요
+    - label: 내 파일, 내 폴더
+      cells:
+      - ✓
+      - ⚠ 독점 형식
+      - ✕ 클라우드
+      - ✓
+    - label: 무료, 무제한
+      cells:
+      - ✓
+      - ⚠ 제한적
+      - ⚠ 제한적
+      - ✓ 무료
+  faq:
+    kicker: / 자주 묻는 질문
+    title: 시작하기 전에.
+    items:
+    - q: Vexo는 Microsoft Word와 Outlook에서 작동하나요?
+      a_html: '네. Vexo는 입력할 수 있는 모든 Windows 프로그램에서 작동합니다: Microsoft Word, Outlook, Excel, Google Chrome, Firefox, Slack, Teams, 웹 CRM 등. Word에 의존하지 않고 운영 체제 수준에서 동작합니다.'
+    - q: 기존 .docx, .odt 템플릿을 사용할 수 있나요?
+      a_html: 네. .docx, .odt, .txt 파일이 있는 폴더만 지정하면 Vexo가 자동으로 인식합니다. 변환이나 가져오기가 필요 없으며 Word 파일은 그대로 일반 Word 파일입니다.
+    - q: 붙여 넣을 때 굵게, 표, 이미지 같은 서식이 유지되나요?
+      a_html: 네, 이것이 다른 확장기와의 가장 큰 차이입니다. Vexo는 DOCX나 ODT 내용을 굵게, 기울임, 표, 목록, 삽입 이미지, 단락 스타일까지 그대로 붙여 넣습니다. 기존 확장기는 일반 텍스트만 붙여 넣습니다.
+    - q: 템플릿이 서버나 클라우드에 업로드되나요?
+      a_html: 아니요. Vexo는 100% 로컬에서 실행되며 파일이 컴퓨터 밖으로 나가지 않습니다. 사용자 계정도 전용 서버도 없습니다. 컴퓨터 간 동기화를 원하면 폴더를 OneDrive, Dropbox, Google Drive로 지정하세요.
+    - q: 가격은 얼마인가요?
+      a_html: 없습니다. Vexo는 모든 기능을 템플릿 수 제한 없이 무료로 제공합니다. 계정, 신용카드, 라이선스 활성화가 필요 없습니다.
+    - q: 어떤 Windows 버전을 지원하나요?
+      a_html: Windows 10과 Windows 11(64비트)을 지원합니다. Microsoft Office가 필요 없으며 시스템의 모든 프로그램에서 작동합니다. 아직 macOS나 Linux 버전은 없습니다.
+    - q: AutoHotkey나 Espanso 같은 확장기와 무엇이 다른가요?
+      a_html: AutoHotkey는 스크립트를 작성해야 해서 비기술 사용자에게 맞지 않습니다. Espanso 등은 일반 텍스트나 마크다운을 다루지만 DOCX를 서식 그대로 붙여 넣지 못합니다. Vexo는 실제 Word 문서로 일하면서 Word를 열지 않고 어떤 프로그램에든 붙여 넣고 싶은 사람을 위해 만들었습니다.
+    - q: 여러 컴퓨터에 설치할 수 있나요?
+      a_html: 네, 원하는 만큼 가능합니다. 활성화도 기기 제한도 없습니다. 같은 템플릿을 공유하려면 폴더를 OneDrive, Dropbox, Google Drive로 지정하세요.
+    - q: 로고와 이미지가 있는 이메일 서명을 저장할 수 있나요?
+      a_html: 네. «설정 → 서명»에서 비주얼 편집기로 만들거나 쓰던 서명을 붙여 넣습니다(이메일이나 CRM에서 Ctrl+C로 복사). 이미지는 서명과 함께 저장되어 링크에 의존하지 않습니다. 트리거와 «firma»를 입력하면 어떤 프로그램에든 붙여 넣을 수 있습니다.
+  final_cta:
+    title: 더 빠르게 일할 준비가 되셨나요?
+    text: 'Vexo를 무료로 다운로드하세요: 모든 기능, 무제한, 가입 없음.'
+    button: Vexo 다운로드 →
+novedades:
+  locale: ko-KR
+  hero:
+    kicker: / 버전 기록
+    title_pre: '새로운 기능:'
+    title_highlight: Vexo.
+    copy: 게시된 모든 업데이트, 개선, 수정 — GitHub Releases에서 자동 생성됩니다.
+  toolbar:
+    label: 전체 변경 내역
+    switch_app: 프로그램
+    switch_lang: 언어 팩
+    github_state: GITHUB · 최신
+  timeline:
+    loading: GitHub에서 업데이트를 불러오는 중…
+    empty_message: GitHub에 아직 게시된 릴리스가 없습니다.
+    error_title: 변경 내역을 불러올 수 없습니다.
+    error_http: 'GitHub 응답: HTTP %s'
+    error_link_text: '여기에서 직접 기록을 볼 수 있습니다:'
+    error_link_label: GitHub Releases
+    latest_badge: 최신 버전
+    previous_badge: 이전 버전
+    no_notes: 이 버전에는 설명이 없습니다.
+    published_on: GitHub에 게시됨
+  final_cta:
+    title: 더 빠르게 일할 준비가 되셨나요?
+    text: 'Vexo를 무료로 다운로드하세요: 모든 기능, 무제한, 가입 없음.'
+    button: Vexo 다운로드 →
+extension:
+  hero:
+    breadcrumb_utilities: 유틸리티
+    breadcrumb_current: Position Caret
+    pill_free: 무료
+    pill_type: 브라우저 확장 프로그램
+    title_pre: 팝업이 나타납니다
+    title_highlight: 입력하는 바로 그 자리에.
+    copy: Vexo를 위한 무료 보조 확장 프로그램입니다. 브라우저에 설치하면 어떤 웹사이트에서든 템플릿 팝업이 커서 위치에 정확히 뜹니다.
+    cta_install: 🧩 무료 확장 프로그램 설치
+    browsers_note: Chrome · Edge · Brave · Opera · Vivaldi 등 Chromium 브라우저
+    preview_window_title: VEXO · POSITION CARET
+    preview_status: 연결됨 · 작동 중
+    preview_site: mail.google.com
+    preview_exclude: 🚫 이 사이트 제외
+    preview_toggle_label: 감지하면 커서 강조
+  how:
+    kicker: / 작동 방식
+    title: 세 단계면 끝.
+    intro: 설정도, 계정도 없이.
+    steps:
+    - number: '01'
+      title: 확장 프로그램 설치
+      text: Chrome Web Store에서 한 번 클릭. 지원하는 모든 브라우저에서 자동으로 켜집니다.
+    - number: '02'
+      title: Vexo 열기
+      text: 확장 프로그램이 데스크톱 프로그램에 스스로 연결됩니다. 아이콘이 초록색이 됩니다.
+    - number: '03'
+      title: 입력하면 끝
+      text: 어떤 사이트에서든 트리거를 입력하면 커서 위치에 팝업이 뜹니다.
+    - number: '04'
+      title: 사이트별 제어
+      text: 확장 프로그램 팝업에서 한 번 클릭으로 사이트를 제외하세요. 선택이 저장됩니다.
+  compat:
+    kicker: / 호환성
+    title: 모든 Chromium 브라우저.
+    browsers:
+    - Chrome
+    - Edge
+    - Brave
+    - Opera
+    - Opera GX
+    - Vivaldi
+    - Arc
+    - Yandex
+    - Thorium
+    - Ungoogled
+  features:
+    kicker: / 포함 기능
+    title: 무엇을 해 주는지.
+    items:
+    - icon: 🎯
+      title: 정확한 커서 위치
+      text: 어떤 웹 편집기에서든 입력하는 곳 바로 아래에 팝업이 뜹니다.
+    - icon: 🚫
+      title: 한 번 클릭으로 사이트 제외
+      text: 특정 사이트에서 작동하지 않게 하려면 브라우저 아이콘에서 바로 끄세요.
+    - icon: 🔌
+      title: 자동 연결
+      text: Vexo에 스스로 연결됩니다. 프로그램을 닫았다 열어도 아무것도 할 필요 없이 다시 연결됩니다.
+    - icon: 🔒
+      title: 100% 로컬, 비공개
+      text: 인터넷으로 아무것도 보내지 않습니다. 로컬 연결로 좌표만 프로그램에 전달합니다.
+    - icon: ⚡
+      title: 부담 없는 가벼움
+      text: 트리거를 감지할 때만 동작합니다. 계속 확인하지 않아 브라우저에 영향이 없습니다.
+    - icon: 🆓
+      title: 완전 무료
+      text: 광고, 제한, 계정 없음. 설치하면 바로 작동합니다.
+  final_cta:
+    title: 이미 Vexo가 있나요?
+    text: 확장 프로그램을 추가하면 팝업이 모든 웹사이트에서 완벽하게 작동합니다.
+    button: 🧩 무료 확장 프로그램 설치
+    footer_question: 아직 Vexo가 없나요?
+    footer_link: 무료 다운로드 →
+help_faq:
+  seo:
+    title: 도움말 및 자주 묻는 질문 · Vexo
+    description: 'Vexo 작동 방식에 관한 답변: 트리거, 서식, 클라우드 동기화, 브라우저 확장 프로그램, 언어 등.'
+  hero:
+    kicker: / 도움말
+    title_pre: 궁금한 점에
+    title_highlight: 답해 드립니다.
+    copy: Vexo의 작동 방식에 관한 자주 묻는 질문을 주제별로 모았습니다. 계속 추가하겠습니다.
+  categories:
+  - id: primeros-pasos
+    label: 시작하기
+    items:
+    - q: 프로그램 외에 설치해야 할 것이 있나요?
+      a_html: 아니요. Vexo는 독립 실행형이라 Microsoft Office, .NET 등이 필요 없습니다. ZIP을 내려받아 압축을 풀고 실행하세요.
+    - q: 템플릿과 설정은 어디에 저장되나요?
+      a_html: 템플릿은 선택한 폴더에 있습니다(기본값은 프로그램 옆의 <code>Plantillas</code> 폴더). 설정은 Windows 사용자 폴더에 따로 저장되어 프로그램을 옮기거나 다시 설치해도 남습니다.
+    - q: 프로그램이 작업 표시줄에 계속 있나요?
+      a_html: 방해되지 않게 시스템 트레이로 최소화할 수 있으며, 백그라운드에서 트리거 입력을 기다립니다.
+    - q: 실수로 두 번 열면 두 개가 실행되나요?
+      a_html: 아니요. Vexo는 이미 실행 중임을 감지해 새로 열지 않고 기존 창을 앞으로 가져옵니다.
+  - id: detonante
+    label: 트리거와 팝업
+    items:
+    - q: '"/" 트리거를 다른 기호로 바꿀 수 있나요?'
+      a_html: 네. "/"는 기본값이며 설정에서 원하는 것으로 바꿀 수 있습니다.
+    - q: 템플릿 폴더마다 다른 트리거를 쓸 수 있나요?
+      a_html: 네, 폴더별로 지정할 수 있습니다. 예를 들어 고객 응대용과 영업용처럼 여러 템플릿 묶음을 관리하며 입력할 때 구분하고 싶다면 유용합니다.
+    - q: 입력할 때 필터는 어떻게 작동하나요?
+      a_html: 트리거를 입력하는 즉시 템플릿 목록 팝업이 열립니다. 이후 글자를 칠 때마다 파일 이름으로 목록이 실시간으로 걸러집니다. 전체 이름이나 처음부터 입력할 필요가 없습니다.
+    - q: 폴더를 감지에서 잠시 제외할 수 있나요?
+      a_html: 네, 설정을 지우지 않고 잠시 제외할 수 있습니다. 한동안 그 폴더의 제안을 보고 싶지 않을 때 유용합니다.
+  - id: formato
+    label: 서식과 템플릿
+    items:
+    - q: 템플릿으로 쓸 수 있는 파일 형식은?
+      a_html: DOCX, ODT, TXT입니다. DOCX와 ODT는 붙여 넣을 때 서식(굵게, 표, 이미지, 스타일)이 유지되고, TXT는 텍스트로 붙여 넣어지며 <strong>설정 → 서식</strong>에서 글꼴을 직접 고르면 그 글꼴, 크기, 색으로 붙여 넣어집니다.
+    - q: 붙여 넣으면 원본 서식 일부가 사라지나요?
+      a_html: '그래서는 안 됩니다. 그것이 이 프로그램의 핵심입니다. DOCX/ODT는 원본과 같은 서식으로 전달됩니다: 굵게, 기울임, 표, 목록, 삽입 이미지, 단락 스타일.'
+    - q: 템플릿에 이미지를 넣을 수 있나요?
+      a_html: 네, DOCX나 ODT에 삽입한 이미지는 나머지 내용과 함께 붙여 넣어집니다.
+  - id: precio
+    label: 가격과 사용
+    items:
+    - q: 유료이거나 제한이 있나요?
+      a_html: 아니요. Vexo는 무료이며 모든 기능이 켜져 있고 템플릿 수 제한이 없습니다. 체험 기간, 계정, 라이선스가 없습니다.
+    - q: 여러 컴퓨터에서 쓸 수 있나요?
+      a_html: 네, 원하는 만큼, 활성화 없이 가능합니다. 어디서나 같은 템플릿을 원하면 폴더를 OneDrive, Dropbox, Google Drive로 지정하세요.
+    - q: 사용하려면 인터넷이 필요한가요?
+      a_html: 아니요. 오프라인에서 작동합니다. 인터넷이 있을 때 프로그램이나 언어의 새 버전을 확인할 때만 연결합니다.
+  - id: firmas
+    label: 이메일 서명
+    items:
+    - q: 서명은 어떻게 만드나요?
+      a_html: <strong>설정 → 서명</strong>에서 <strong>새 서명</strong>을 누르세요. Vexo 창에 편집기가 열립니다. 쓰던 서명을 붙여 넣거나(이메일이나 CRM에서 Ctrl+C로 복사) 텍스트, 이미지, 링크, 색으로 새로 만드세요. 이름을 정하고 <strong>서명 저장</strong>을 누르세요.
+    - q: 어떻게 붙여 넣나요?
+      a_html: '템플릿처럼 트리거와 <code>firma</code>(또는 이름 일부)를 입력하세요. 서명은 검색에 «Firma: …»로 표시됩니다.'
+    - q: 어디에 저장되며 이미지는 어떻게 되나요?
+      a_html: 템플릿 폴더 안의 <code>_Firmas</code> 폴더에 저장되므로 OneDrive, Dropbox, Google Drive를 쓰면 동기화됩니다. 이미지는 서명 옆에 저장되고 붙여 넣을 때 삽입되어 외부 링크에 의존하지 않습니다.
+    - q: 붙여 넣으면 원치 않는 빈 줄이 생깁니다
+      a_html: 편집기에 보이는 그대로 붙여 넣어집니다. <strong>편집</strong>으로 서명을 열고 남는 빈 줄을 지운 뒤 다시 저장하세요.
+  - id: nube
+    label: 클라우드 동기화
+    items:
+    - q: OneDrive, Dropbox, Google Drive를 자동으로 감지하나요?
+      a_html: 네. 셋 중 설치된 것이 있는지 감지하고, 컴퓨터 간에 알아서 동기화되도록 템플릿 폴더를 그곳에 두라고 제안할 수 있습니다.
+    - q: 클라우드로 동기화하면 템플릿이 Vexo 서버를 거치나요?
+      a_html: 아니요. 동기화는 선택한 서비스(OneDrive, Dropbox, Google Drive)가 내 폴더에서 직접 처리합니다. Vexo는 그 내용을 자체 서버에 올리거나 중계하지 않습니다.
+  - id: extension
+    label: 브라우저 확장 프로그램(Position Caret)
+    items:
+    - q: 프로그램은 설치했는데, 확장 프로그램은 왜 필요한가요?
+      a_html: 프로그램만으로도 대부분의 데스크톱 앱에서 작동합니다. 확장 프로그램은 브라우저에서 더 정확하게 만들어 줍니다. 페이지의 정확한 커서 위치를 알려 팝업이 추정이 아닌 그 자리에 뜹니다.
+    - q: 프로그램을 닫았다 열면 확장 프로그램을 직접 다시 연결해야 하나요?
+      a_html: 아니요, 확장 프로그램이 몇 초마다 자동으로 다시 시도하므로 아무것도 할 필요가 없습니다.
+    - q: 여러 탭이나 브라우저 프로필에서 동시에 작동하나요?
+      a_html: 네, 여러 브라우저와 프로필의 동시 연결을 지원하며 포커스가 있는 창을 자동으로 우선합니다.
+  - id: idiomas
+    label: 언어
+    items:
+    - q: 프로그램 화면은 어떤 언어를 지원하나요?
+      a_html: 63개 언어입니다. 스페인어, 영어, 프랑스어, 독일어부터 일본어, 한국어, 중국어, 힌디어, 태국어까지, 카탈루냐어와 발렌시아어도 있습니다. 처음에는 Windows 언어로 열리며 설정에서 언제든 바꿀 수 있습니다. 언어 목록에 몇 글자를 입력해 찾으세요.
+    - q: 제 언어가 없습니다. 추가되나요?
+      a_html: 오른쪽에서 왼쪽으로 쓰는 언어(아랍어, 히브리어, 페르시아어, 우르두어, 파슈토어)는 준비 중입니다. 먼저 화면을 그 방향에 맞춰야 합니다. 다른 언어가 필요하면 수요를 알 수 있게 알려 주세요.
+  - id: rendimiento
+    label: 여러 모니터와 화면
+    items:
+    - q: 배율/DPI가 다른 여러 모니터에서 작동하나요?
+      a_html: 네, 모니터마다 DPI를 따로 고려하므로(per-monitor DPI aware) 예를 들어 한쪽이 100%, 다른 쪽이 150%여도 팝업이 올바른 위치에 뜹니다.
+demo:
+  ventana: 새 메시지
+  para: '받는 사람: marta@client.com'
+  asunto: '제목: 주문 안내'
+  saludo: 마르타 님, 안녕하세요.
+  pista: '해 보세요: <kbd>/</kbd>와 이름 일부 입력 · <kbd>↑</kbd><kbd>↓</kbd>로 선택 · <kbd>Enter</kbd>로 붙여 넣기'
+  pista_movil: 메시지를 누르고 <kbd>/</kbd>를 입력하세요
+  reiniciar: 초기화
+  ahora_tu: '직접 해 보세요: 메시지에 / 입력'
+  demo_auto: /견적
+  plantillas:
+  - nombre: 신규 고객 환영
+    tipo: docx
+    carpeta: 고객
+    html: <p>환영합니다. 오늘부터 다음을 이용하실 수 있습니다:</p><ul><li>이메일 <b>우선 지원</b></li><li>고객 전용 공간</li></ul>
+  - nombre: 불만 접수 답변
+    tipo: odt
+    carpeta: 고객
+    html: '<p>불편을 드려 죄송합니다. 확인 결과 <b>문제가 해결되었습니다</b>: 환불은 3~5일 내에 입금됩니다.</p>'
+  - nombre: 표준 견적서
+    tipo: docx
+    carpeta: 영업
+    html: <p>견적 안내드립니다:</p><table><tr><th>항목</th><th>가격</th></tr><tr><td>설치</td><td>120 €</td></tr><tr><td>연간 유지보수</td><td>240 €</td></tr><tr><td><b>합계</b></td><td><b>360 €</b></td></tr></table>
+  - nombre: 주문 배송 조회
+    tipo: web
+    carpeta: 영업
+    html: <p>주문 <b>#4821</b>이 창고에서 출고되었습니다. <span style="color:#1a7f37"><b>내일 14:00 전</b></span>에 도착합니다.</p>
+  - nombre: '서명: 영업'
+    tipo: firma
+    carpeta: _서명
+    html: <div class="dv-firma"><span class="dv-firma-logo">/</span><div><b>Alex Ruiz</b> · 영업<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>
+  - nombre: 짧은 메모
+    tipo: txt
+    carpeta: ''
+    html: <p>10분 뒤에 전화드리겠습니다.</p>
+popup:
+  eyebrow: / position caret
+  estadoActivo: Vexo에 연결됨
+  estadoExcluida: 연결됨 · 이 사이트는 제외됨
+  webActual: / 이 사이트
+  btnExcluir: 이 사이트 제외
+  btnPermitir: 이 사이트 허용
+  opciones: / 옵션
+  circulo: 감지하면 커서 강조
+  excluidas: / 제외한 사이트
+  ninguna: 없음
+  quitar: 삭제
