@@ -25,7 +25,7 @@ sitio:
     descargar: Atsisiųsti
   hub:
     titulo: Flowmaticc — Small tools for specific jobs
-    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), Google Auth Extractor and more.'
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), MobileLogin (fingerprint sign-in for Linux), Google Auth Extractor and more.'
     kicker: / flowmaticc
     title_pre: Small tools
     title_highlight: for specific jobs.

@@ -1,0 +1,429 @@
+# Azerbaijani (az): GENERADO por _herramientas/idiomas_web.py desde idiomas_store/web/az.json. No editar a mano.
+sitio:
+  buscar_idioma: Dil axtar
+  ver_video: Videoya bax
+  herramientas: Alətlər
+  todas: Bütün alətlər
+  ver: Bax
+  mas_github: GitHub-da daha çox
+  estados:
+    estable: Stabil
+    beta: Beta
+    experimento: Eksperiment
+  pie: Konkret işlər üçün kiçik alətlər.
+  hecho: ☕ və süni intellektlə hazırlanıb
+  contacto: Əlaqə
+  privacidad: Məxfilik
+  aviso_legal: Hüquqi məlumat
+  terminos: Şərtlər
+  creditos: Təşəkkürlər
+  vexo_nav:
+    resumen: Vexo
+    extension: Genişləndirmə
+    novedades: Dəyişikliklər siyahısı
+    ayuda: Kömək
+    descargar: Yüklə
+  hub:
+    titulo: Flowmaticc — Small tools for specific jobs
+    descripcion: 'Free programs and utilities by Flowmaticc: Vexo (templates as you type on Windows), Garbillo (Android blocker), QR-Flow (safe QR scanner), MobileLogin (fingerprint sign-in for Linux), Google Auth Extractor and more.'
+    kicker: / flowmaticc
+    title_pre: Small tools
+    title_highlight: for specific jobs.
+    copy: Free programs and utilities I build to take work off my plate. I share them in case they help you too.
+    lista_kicker: / tools
+    lista_titulo: What's here now.
+    principios:
+    - label: 01 / free
+      text: No ads, no accounts and no paid versions.
+    - label: 02 / private
+      text: What you do stays on your computer or phone.
+    - label: 03 / how they're made
+      text: I build them with the help of AI and test them thoroughly before release.
+    taller_titulo: More on the way
+    taller_texto: I add tools as I finish them. What's still in the workshop is on GitHub.
+    taller_cta: See GitHub →
+  vexo_extra:
+    kicker: / vexo haqqında hər şey
+    titulo: Genişləndirmə və dəyişikliklər siyahısı bir yerdə.
+    ext_titulo: Position Caret
+    ext_texto: 'Chrome, Edge və Brave üçün pulsuz genişləndirmə. Yalnız Vexo ilə işləyir: veb-səhifələrdə kursorun harada olduğunu Vexo-ya bildirir ki, pəncərə məhz orada açılsın.'
+    ext_cta: Genişləndirməyə bax →
+    nov_titulo: Dəyişikliklər siyahısı
+    nov_texto: Vexo-nun və dil paketlərinin hər versiyasının gətirdikləri, tarixləri ilə.
+    nov_ultima: Son versiya
+    nov_cta: Dəyişikliklər siyahısına bax →
+vexo:
+  mas_ayuda: Başqa sualınız var? Tam kömək mərkəzinə baxın →
+  hero:
+    kicker: / ağıllı avtomatlaşdırma
+    title_pre: / yazın
+    title_highlight: və şablonunuz görünsün.
+    copy_html: <p><strong>Vexo</strong> — Word, ODT və TXT şablonlarınızı tam formatı ilə istənilən proqrama yapışdıran Windows mətn genişləndiricisidir.</p> <p>"/" + adını yazın, dərhal yapışdırılsın. Kopyalamadan, fayl açmadan, işinizi kəsmədən.</p>
+    cta_download: Pulsuz yüklə →
+    cta_store: Microsoft Store-dan əldə edin
+    video_aria_label: Məhsul videosunu böyüt
+    video_expand_label: ⤢ Böyüt
+    video_window_title: VEXO - EXPANSOR
+    video_close_label: Bağla
+    video_fallback: Brauzeriniz HTML5 videonu dəstəkləmir.
+  strip:
+  - label: 01 / sürət
+    text: Yazın və yapışdırın. Menyusuz, artıq addımsız.
+  - label: 02 / format
+    text: Formatı saxlanılan DOCX, ODT və TXT.
+  - label: 03 / məxfilik
+    text: Fayllarınız kompüterinizdə qalır.
+  product:
+    kicker: / məhsul
+    title: İş axınınız üçün hazırlanıb.
+    intro: Fasiləsiz, artıq addımsız. Sadəcə yazın və yapışdırın.
+    features:
+    - number: '01'
+      title: Dərhal
+      text_html: <strong>/ad</strong> yazın, şablon dərhal görünsün. Menyusuz, artıq kliksiz.
+    - number: '02'
+      title: Tam formatlama
+      text_html: Qalın yazı, cədvəl, şəkil və üslubları ilə DOCX, ODT və TXT. Bütün formatlama saxlanılır.
+    - number: '03'
+      title: 100% lokal
+      text_html: Şablonlarınız kompüterinizdə qalır. Məcburi bulud, server və abunə yoxdur.
+  why:
+    kicker: / fərq
+    title: Burada sadəcə yazırsınız.
+    lead_muted: Başqa genişləndiricilər əzbərləməyə məcbur edir.
+    lead_highlight: Vexo faylı sizin yerinizə tapır.
+    diagram:
+      step1: /ad yazın
+      step2: Real vaxtda süzür
+      step3: Formatı ilə yapışdırır
+    items:
+    - title: Əzbərlənəcək qısaltma yoxdur
+      text_html: 'Əksər genişləndiricilər hər şablon üçün unikal qısaltma uydurmağa məcbur edir — 50 şablon təkrarlanmayan 50 kod deməkdir və bir ay sonra hansının hansı olduğunu xatırlamırsınız. Vexo-da <code>/</code> və adın istənilən hissəsini yazırsınız: <code>/təklif</code> uyğun gələn hər şeyi dərhal süzür. <code>/tk2024v3son</code> kimi kodları əzbərləmək lazım deyil.'
+    - title: Tam Word formatlaması
+      text_html: Qalın yazı, cədvəl, şəkil və üslublar pozulmadan yapışdırılır. Ənənəvi genişləndiricilər adətən sadə mətnlə işləyir — heç biri DOCX və ya ODT-ni həqiqətən emal etmir.
+    - title: Hesabsız, məcburi buludsuz
+      text_html: 'Bir çox genişləndirici hesab açmağı tələb edir və şablonlarınızı öz serverlərində saxlayır. Fayllarınız sizindir: qovluğunuzda, kompüterinizdə qalır.'
+    - title: İstənilən proqramda işləyir
+      text_html: Outlook, Word, CRM, veb-saytlar, çat və yazı yaza bildiyiniz istənilən Windows proqramı — istisnasız.
+    - title: 2 dəqiqəyə hazır
+      text_html: Quraşdırın, qovluğunuzu göstərin və işə başlayın. Texniki sazlama və faylları əllə redaktə etmək lazım deyil.
+    - title: Asılılıqsız sinxronizasiya
+      text_html: Qovluğu OneDrive, Dropbox və ya Google Drive-a yönəldə bilərsiniz, o özü sinxronlaşır. Sənədləriniz adi .docx faylları olaraq qalır — proqramı dəyişsəniz, heç nə itirməzsiniz.
+    - title: Şəkilli e-poçt imzaları
+      text_html: 'Loqo və şəkilli imzaları vizual redaktorda yaradın və ya e-poçtda, yaxud CRM-də istifadə etdiyinizi yapışdırın. Axtarışda «Firma: …» kimi görünür və formatı ilə Gmail, Outlook və ya müraciət sisteminizə yapışdırılır.'
+  comparison:
+    kicker: / müqayisə
+    title: Vexo nə ilə fərqlənir.
+    headers:
+    - Xüsusiyyət
+    - Vexo
+    - Qısaltmaya əsaslanan genişləndiricilər
+    - Brauzer genişləndiriciləri
+    - Texniki alətlər
+    rows:
+    - label: Əzbərlənəcək qısaltma yoxdur
+      cells:
+      - ✓
+      - ✕
+      - ✕
+      - ✕
+    - label: Tam DOCX / ODT formatlaması
+      cells:
+      - ✓
+      - ✕ sadə mətn
+      - ✕
+      - ✕
+    - label: Məcburi hesab yoxdur
+      cells:
+      - ✓
+      - ⚠ asılıdır
+      - ✕
+      - ✓
+    - label: Masaüstü proqramlarda işləyir
+      cells:
+      - ✓
+      - ✓
+      - ✕ yalnız brauzer
+      - ✓
+    - label: Öyrənmək lazım deyil
+      cells:
+      - ✓
+      - ⚠ mürəkkəb
+      - ✓
+      - ✕ kod tələb edir
+    - label: Fayllarınız, qovluğunuz
+      cells:
+      - ✓
+      - ⚠ qapalı format
+      - ✕ bulud
+      - ✓
+    - label: Pulsuz və limitsiz
+      cells:
+      - ✓
+      - ⚠ məhdud
+      - ⚠ məhdud
+      - ✓ pulsuz
+  faq:
+    kicker: / tez-tez verilən suallar
+    title: Başlamazdan əvvəl.
+    items:
+    - q: Vexo Microsoft Word və Outlook ilə işləyirmi?
+      a_html: 'Bəli. Vexo yazı yaza bildiyiniz istənilən Windows proqramında işləyir: Microsoft Word, Outlook, Excel, Google Chrome, Firefox, Slack, Teams, veb CRM-lər və digər proqramlar. Word-dən asılı deyil — əməliyyat sistemi səviyyəsində işləyir.'
+    - q: Mövcud .docx və .odt şablonlarımdan istifadə edə bilərəmmi?
+      a_html: Bəli. Sadəcə .docx, .odt və ya .txt fayllarınızın olduğu qovluğu göstərin, Vexo onları avtomatik tapır. Çevirmək və ya idxal etmək lazım deyil — Word fayllarınız adi Word faylları olaraq qalır.
+    - q: Yapışdırarkən tam formatlama — qalın, cədvəl, şəkil — saxlanılırmı?
+      a_html: 'Bəli, bu digər genişləndiricilərdən əsas üstünlükdür. Vexo DOCX və ya ODT məzmununu bütün formatı ilə yapışdırır: qalın, kursiv, cədvəllər, siyahılar, daxil edilmiş şəkillər və abzas üslubları. Klassik genişləndiricilər yalnız sadə mətn yapışdırır.'
+    - q: Şablonlarım serverə və ya buluda yüklənirmi?
+      a_html: Xeyr. Vexo tamamilə lokal işləyir — fayllarınız kompüterdən çıxmır. İstifadəçi hesabı və ya xüsusi server yoxdur. Kompüterlər arasında sinxronizasiya istəyirsinizsə, qovluğu OneDrive, Dropbox və ya Google Drive-a yönəldin.
+    - q: Qiyməti nə qədərdir?
+      a_html: Heç nə. Vexo pulsuzdur, bütün funksiyalarla və şablon sayına limit olmadan. Hesab, bank kartı və ya aktivləşdirmə lisenziyası lazım deyil.
+    - q: Hansı Windows versiyaları dəstəklənir?
+      a_html: Vexo Windows 10 və Windows 11 (64 bit) ilə uyğundur. Microsoft Office tələb etmir — sistemdəki istənilən proqramla işləyir. Hələlik macOS və ya Linux versiyası yoxdur.
+    - q: AutoHotkey və ya Espanso kimi genişləndiricilərdən nə ilə fərqlənir?
+      a_html: AutoHotkey skript yazmağı tələb edir — texniki olmayan istifadəçilər üçün deyil. Espanso və digərləri sadə mətn və ya markdown ilə işləyir, lakin DOCX fayllarını tam formatı ilə yapışdırmır. Vexo real Word sənədləri ilə işləyən və onları Word açmadan istənilən proqrama yapışdırmaq istəyənlər üçündür.
+    - q: Bir neçə kompüterə quraşdıra bilərəmmi?
+      a_html: Bəli, istədiyiniz qədər. Aktivləşdirmə və cihaz limiti yoxdur. Hər yerdə eyni şablonlar üçün qovluğu OneDrive, Dropbox və ya Google Drive-a yönəldin.
+    - q: Loqo və şəkilli e-poçt imzalarımı saxlaya bilərəmmi?
+      a_html: Bəli. «Parametrlər → İmzalar» bölməsində vizual redaktorda imza yaradır və ya istifadə etdiyinizi yapışdırırsınız (e-poçtdan və ya CRM-dən Ctrl+C ilə kopyalayın). Şəkillər imza ilə birlikdə saxlanılır, keçidlərdən asılı deyil. İstənilən proqrama yapışdırmaq üçün tətikləyicini və «firma» yazın.
+  final_cta:
+    title: Daha sürətli işləməyə hazırsınız?
+    text: 'Vexo-nu pulsuz yükləyin: bütün funksiyalar, limitsiz, qeydiyyatsız.'
+    button: Vexo-nu yüklə →
+novedades:
+  locale: az-AZ
+  hero:
+    kicker: / versiya tarixçəsi
+    title_pre: 'Yeniliklər:'
+    title_highlight: Vexo.
+    copy: Dərc edilmiş bütün yeniləmə, təkmilləşdirmə və düzəlişlər — GitHub Releases-dən avtomatik yaradılır.
+  toolbar:
+    label: TAM DƏYİŞİKLİKLƏR SİYAHISI
+    switch_app: Proqram
+    switch_lang: Dil paketi
+    github_state: GITHUB · AKTUAL
+  timeline:
+    loading: Yeniləmələr GitHub-dan yüklənir…
+    empty_message: GitHub-da hələ dərc edilmiş buraxılış yoxdur.
+    error_title: Dəyişikliklər siyahısı yüklənmədi.
+    error_http: GitHub HTTP %s ilə cavab verdi
+    error_link_text: 'Tarixçəni birbaşa burada görə bilərsiniz:'
+    error_link_label: GitHub Releases
+    latest_badge: SON VERSİYA
+    previous_badge: ƏVVƏLKİ VERSİYA
+    no_notes: Bu versiya üçün qeyd yoxdur.
+    published_on: GitHub-da dərc edilib
+  final_cta:
+    title: Daha sürətli işləməyə hazırsınız?
+    text: 'Vexo-nu pulsuz yükləyin: bütün funksiyalar, limitsiz, qeydiyyatsız.'
+    button: Vexo-nu yüklə →
+extension:
+  hero:
+    breadcrumb_utilities: Köməkçi proqramlar
+    breadcrumb_current: Position Caret
+    pill_free: Pulsuz
+    pill_type: Brauzer genişləndirməsi
+    title_pre: Pəncərə açılır
+    title_highlight: məhz yazdığınız yerdə.
+    copy: Vexo üçün pulsuz köməkçi genişləndirmə. Brauzerinizə quraşdırın, şablon pəncərəsi istənilən saytda həmişə dəqiq kursorun yanında açılsın.
+    cta_install: 🧩 Pulsuz genişləndirməni quraşdır
+    browsers_note: Chrome · Edge · Brave · Opera · Vivaldi — və digər Chromium brauzerləri
+    preview_window_title: VEXO · POSITION CARET
+    preview_status: Qoşulub · aktiv
+    preview_site: mail.google.com
+    preview_exclude: 🚫 Bu saytı istisna et
+    preview_toggle_label: Tutulanda kursoru vurğula
+  how:
+    kicker: / necə işləyir
+    title: Üç addım, vəssalam.
+    intro: Sazlamasız, hesabsız.
+    steps:
+    - number: '01'
+      title: Genişləndirməni quraşdırın
+      text: Chrome Web Store-dan bir klik. Dəstəklənən bütün brauzerlərdə avtomatik aktivləşir.
+    - number: '02'
+      title: Vexo-nu açın
+      text: Genişləndirmə masaüstü proqramına özü qoşulur. İşarə yaşıl olur.
+    - number: '03'
+      title: Yazın, hazırdır
+      text: İstənilən saytda tətikləyicinizi yazın, pəncərə məhz kursorun olduğu yerdə açılır.
+    - number: '04'
+      title: Sayt üzrə idarə
+      text: İstənilən saytı genişləndirmə pəncərəsindən bir kliklə istisna edin. Seçiminizi yadda saxlayır.
+  compat:
+    kicker: / uyğunluq
+    title: İstənilən Chromium brauzeri.
+    browsers:
+    - Chrome
+    - Edge
+    - Brave
+    - Opera
+    - Opera GX
+    - Vivaldi
+    - Arc
+    - Yandex
+    - Thorium
+    - Ungoogled
+  features:
+    kicker: / daxildir
+    title: Sizin üçün nə edir.
+    items:
+    - icon: 🎯
+      title: Dəqiq kursor mövqeyi
+      text: Pəncərə istənilən veb redaktorda yazdığınız yerin düz altında açılır.
+    - icon: 🚫
+      title: Saytları bir kliklə istisna etmək
+      text: Müəyyən saytda işləməsini istəmirsiniz? Brauzerdəki işarədən dərhal söndürün.
+    - icon: 🔌
+      title: Avtomatik qoşulma
+      text: Vexo-ya özü qoşulur. Proqram bağlanıb yenidən açılsa, heç nəyə toxunmadan yenidən qoşulur.
+    - icon: 🔒
+      title: 100% lokal və məxfi
+      text: İnternetə heç nə göndərmir. Yalnız koordinatları lokal əlaqə ilə masaüstü proqramınıza ötürür.
+    - icon: ⚡
+      title: Hiss edilən yük yoxdur
+      text: Yalnız tətikləyicini aşkar edəndə işə düşür. Daimi yoxlama və brauzerə təsir yoxdur.
+    - icon: 🆓
+      title: Tamamilə pulsuz
+      text: Reklamsız, limitsiz, hesabsız. Quraşdırın, işləsin.
+  final_cta:
+    title: Artıq Vexo-nuz var?
+    text: Genişləndirməni əlavə edin, pəncərə istənilən saytda mükəmməl işləyəcək.
+    button: 🧩 Pulsuz genişləndirməni quraşdır
+    footer_question: Hələ Vexo-nuz yoxdur?
+    footer_link: Pulsuz yükləyin →
+help_faq:
+  seo:
+    title: Kömək və suallar · Vexo
+    description: 'Vexo-nun işi haqqında cavablar: tətikləyici, formatlama, bulud sinxronizasiyası, brauzer genişləndirməsi, dillər və s.'
+  hero:
+    kicker: / kömək
+    title_pre: Suallarınız,
+    title_highlight: cavabları ilə.
+    copy: Vexo-nun necə işlədiyinə dair mövzular üzrə qruplaşdırılmış tez-tez verilən suallar. Əlavə etməyə davam edəcəyik.
+  categories:
+  - id: primeros-pasos
+    label: İlk addımlar
+    items:
+    - q: Proqramdan başqa nəsə quraşdırmalıyam?
+      a_html: Xeyr. Vexo müstəqildir — Microsoft Office, .NET və ya başqa komponent tələb etmir. ZIP faylını yükləyin, açın və proqramı işə salın.
+    - q: Şablonlarım və parametrlərim harada saxlanılır?
+      a_html: Şablonlar seçdiyiniz qovluqdadır (standart olaraq proqramın yanındakı <code>Plantillas</code> qovluğu). Parametrlər Windows istifadəçi qovluğunuzda ayrıca saxlanılır, proqramı köçürsəniz və ya yenidən quraşdırsanız itmir.
+    - q: Proqram daim tapşırıqlar panelində qalır?
+      a_html: Mane olmasın deyə onu sistem treyinə yığa bilərsiniz; fonda işləyib tətikləyicini gözləyir.
+    - q: Proqramı səhvən iki dəfə açsam, iki dəfə işləyəcək?
+      a_html: Xeyr. Vexo artıq açıq olduğunu aşkar edir və ikinci nüsxə açmaq əvəzinə mövcud pəncərəni önə gətirir.
+  - id: detonante
+    label: Tətikləyici və pəncərə
+    items:
+    - q: '"/" tətikləyicisini başqa simvolla dəyişə bilərəmmi?'
+      a_html: Bəli. "/" standart simvoldur, lakin parametrlərdə istədiyinizlə dəyişə bilərsiniz.
+    - q: Hər şablon qovluğu üçün fərqli tətikləyici işlədə bilərəmmi?
+      a_html: Bəli, hər qovluq üçün ayrıca tətikləyici təyin edə bilərsiniz — bir neçə şablon dəstiniz varsa (məsələn, biri müştəri xidməti, digəri satış üçün) və yazarkən fərqləndirmək istəyirsinizsə, faydalıdır.
+    - q: Yazarkən süzgəc necə işləyir?
+      a_html: Tətikləyicini yazan kimi şablonların siyahısı olan pəncərə açılır. Sonra yazdığınız hər hərf siyahını fayl adına görə real vaxtda süzür — adı tam və ya əvvəldən yazmaq lazım deyil.
+    - q: Qovluğu detektordan müvəqqəti çıxara bilərəmmi?
+      a_html: Bəli, parametrlərini silmədən qovluğu müvəqqəti istisna edə bilərsiniz — bir müddət ondan təklif istəmirsinizsə, faydalıdır.
+  - id: formato
+    label: Formatlama və şablonlar
+    items:
+    - q: Hansı fayl formatlarını şablon kimi istifadə edə bilərəm?
+      a_html: DOCX, ODT və TXT. DOCX və ODT yapışdırılanda tam formatını saxlayır (qalın, cədvəl, şəkil, üslub); TXT faylları mətn kimi yapışdırılır və <strong>Parametrlər → Format</strong> bölməsində öz şriftinizi seçsəniz, həmin şrift, ölçü və rənglə.
+    - q: Yapışdırarkən ilkin formatdan nəsə itirmi?
+      a_html: 'İtməməlidir — proqramın məqsədi budur: DOCX/ODT orijinal fayldakı formatla çatır: qalın, kursiv, cədvəllər, siyahılar, daxil edilmiş şəkillər və abzas üslubları.'
+    - q: Şablonlarda şəkil ola bilərmi?
+      a_html: Bəli, DOCX və ya ODT-yə daxil edilmiş şəkillər qalan məzmunla birlikdə yapışdırılır.
+  - id: precio
+    label: Qiymət və istifadə
+    items:
+    - q: Pulludur və ya məhdudiyyəti var?
+      a_html: Xeyr. Vexo pulsuzdur, bütün funksiyalar açıqdır və şablon sayına limit yoxdur. Sınaq müddəti, hesab və ya lisenziya yoxdur.
+    - q: Bir neçə kompüterdə istifadə edə bilərəmmi?
+      a_html: Bəli, heç nə aktivləşdirmədən istədiyiniz qədər. Hər yerdə eyni şablonları istəyirsinizsə, qovluğu OneDrive, Dropbox və ya Google Drive-a yönəldin.
+    - q: Proqramdan istifadə üçün internet lazımdır?
+      a_html: Xeyr. Proqram oflayn işləyir. Yalnız internet olanda proqramın və ya dillərin yeni versiyasını yoxlamaq üçün qoşulur.
+  - id: firmas
+    label: E-poçt imzaları
+    items:
+    - q: İmzanı necə yaradım?
+      a_html: '<strong>Parametrlər → İmzalar</strong> bölməsində <strong>Yeni imza</strong> düyməsini basın. Redaktor Vexo pəncərəsində açılır: istifadə etdiyiniz imzanı yapışdırın (e-poçtdan və ya CRM-dən Ctrl+C ilə kopyalayıb) və ya mətn, şəkil, keçid və rənglərlə sıfırdan qurun. Ad verin və <strong>İmzanı yadda saxla</strong> düyməsini basın.'
+    - q: Onu necə yapışdırım?
+      a_html: 'Şablon kimi: tətikləyicini və <code>firma</code> (və ya adının bir hissəsini) yazın. İmzalar axtarışda «Firma: …» kimi görünür.'
+    - q: Onlar harada saxlanılır, şəkillər necə olur?
+      a_html: 'Şablon qovluğunun içindəki <code>_Firmas</code> qovluğunda; OneDrive, Dropbox və ya Google Drive istifadə edirsinizsə, sinxronlaşır. Şəkillər imzanın yanında saxlanılır və yapışdırılanda daxil edilir: xarici keçidlərdən asılı deyil.'
+    - q: Yapışdıranda istəmədiyim boş sətirlər çıxır
+      a_html: Redaktorda nə görürsünüzsə, o yapışdırılır. İmzanı <strong>Redaktə et</strong> ilə açın, artıq boş sətirləri silin və yenidən yadda saxlayın.
+  - id: nube
+    label: Bulud sinxronizasiyası
+    items:
+    - q: OneDrive, Dropbox və ya Google Drive-ı avtomatik aşkar edir?
+      a_html: Bəli. Proqram bu üçündən birinin quraşdırılıb-quraşdırılmadığını aşkar edir və şablon qovluğunu orada saxlamağı təklif edə bilər ki, kompüterləriniz arasında özü sinxronlaşsın.
+    - q: Buludla sinxronlaşdırsam, şablonlarım Vexo serverlərindən keçir?
+      a_html: Xeyr. Sinxronizasiyanı seçdiyiniz xidmət (OneDrive, Dropbox və ya Google Drive) birbaşa öz qovluğunuzda edir — Vexo bu məzmunu öz serverinə yükləmir və ötürmür.
+  - id: extension
+    label: Brauzer genişləndirməsi (Position Caret)
+    items:
+    - q: Proqram artıq quraşdırılıb — genişləndirmə nəyə lazımdır?
+      a_html: 'Proqram özü əksər masaüstü proqramlarda işləyir. Genişləndirmə onu brauzerdə daha dəqiq edir: kursorun səhifədəki dəqiq yerini bildirir ki, pəncərə təxmini deyil, məhz orada açılsın.'
+    - q: Proqramı bağlayıb açsam, genişləndirməni əllə qoşmalıyam?
+      a_html: Xeyr, genişləndirmə qoşulana qədər bir neçə saniyədən bir özü təkrar cəhd edir — heç nə etməyə ehtiyac yoxdur.
+    - q: Eyni anda bir neçə tab və ya brauzer profili ilə işləyir?
+      a_html: Bəli, genişləndirmə bir neçə qoşulmuş brauzer və profili dəstəkləyir və fokusdakı pəncərəyə avtomatik üstünlük verir.
+  - id: idiomas
+    label: Dillər
+    items:
+    - q: Proqramın interfeysi hansı dillərdə mövcuddur?
+      a_html: '63 dildə: ispan, ingilis, fransız və ya alman dilindən yapon, koreya, çin, hind və tay dilinə qədər, həmçinin katalan və valensiya dillərində. Vexo ilk dəfə Windows dilinizdə açılır və onu parametrlərdə istənilən vaxt dəyişə bilərsiniz: öz dilinizi tapmaq üçün siyahıya bir neçə hərf yazın.'
+    - q: Mənim dilim yoxdur. Əlavə olunacaq?
+      a_html: 'Sağdan sola yazılan dillər (ərəb, ivrit, fars, urdu və puştu) yoldadır: əvvəlcə interfeys həmin yazı istiqamətinə uyğunlaşdırılmalıdır. Başqa dil çatışmırsa, tələbat olduğunu bilməyimiz üçün bizə yazın.'
+  - id: rendimiento
+    label: Bir neçə monitor və ekran
+    items:
+    - q: Fərqli miqyas/DPI olan bir neçə monitorla işləyir?
+      a_html: Bəli, proqram hər monitorun DPI-sini ayrıca nəzərə alır (per-monitor DPI aware), ona görə, məsələn, bir monitor 100%, digəri 150% olsa da, pəncərə düzgün yerdə açılır.
+demo:
+  ventana: Yeni mesaj
+  para: 'Kimə: marta@client.com'
+  asunto: 'Mövzu: Sifarişiniz'
+  saludo: Salam Marta,
+  pista: 'Sınayın: <kbd>/</kbd> və adın bir hissəsini yazın · seçmək üçün <kbd>↑</kbd><kbd>↓</kbd> · yapışdırmaq üçün <kbd>Enter</kbd>'
+  pista_movil: Mesaja toxunun və <kbd>/</kbd> yazın
+  reiniciar: Sıfırla
+  ahora_tu: 'Növbə sizdədir: mesajda / yazın'
+  demo_auto: /təklif
+  plantillas:
+  - nombre: Yeni müştərini qarşılama
+    tipo: docx
+    carpeta: Müştərilər
+    html: <p>Xoş gəlmisiniz. Bu gündən sizdə:</p><ul><li>E-poçtla <b>üstün dəstək</b></li><li>Müştəri kabinetinə giriş</li></ul>
+  - nombre: Şikayətə cavab
+    tipo: odt
+    carpeta: Müştərilər
+    html: '<p>Narahatlığa görə üzr istəyirik. Vəziyyətinizi araşdırdıq və <b>problem həll edildi</b>: məbləğ 3–5 gün ərzində qaytarılacaq.</p>'
+  - nombre: Standart təklif
+    tipo: docx
+    carpeta: Satış
+    html: <p>Təklifimiz:</p><table><tr><th>Ad</th><th>Qiymət</th></tr><tr><td>Quraşdırma</td><td>120 €</td></tr><tr><td>İllik xidmət</td><td>240 €</td></tr><tr><td><b>Cəmi</b></td><td><b>360 €</b></td></tr></table>
+  - nombre: Sifarişin izlənməsi
+    tipo: web
+    carpeta: Satış
+    html: <p><b>#4821</b> sifarişiniz anbardan çıxdı. O, <span style="color:#1a7f37"><b>sabah saat 14:00-dək</b></span> çatacaq.</p>
+  - nombre: 'İmza: Satış'
+    tipo: firma
+    carpeta: _İmzalar
+    html: <div class="dv-firma"><span class="dv-firma-logo">/</span><div><b>Alex Ruiz</b> · Satış<br><span>Flowmaticc · flowmaticc.github.io</span></div></div>
+  - nombre: Qısa qeyd
+    tipo: txt
+    carpeta: ''
+    html: <p>10 dəqiqəyə zəng edəcəyəm.</p>
+popup:
+  eyebrow: / position caret
+  estadoActivo: Vexo-ya qoşulub
+  estadoExcluida: Qoşulub · bu sayt istisna edilib
+  webActual: / bu sayt
+  btnExcluir: Bu saytı istisna et
+  btnPermitir: Bu sayta icazə ver
+  opciones: / seçimlər
+  circulo: Tutulanda kursoru vurğula
+  excluidas: / istisna edilən saytlar
+  ninguna: Yoxdur
+  quitar: Sil
