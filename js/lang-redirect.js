@@ -1,68 +1,66 @@
 ---
 layout: null
-# Jekyll rellena la lista: los idiomas de Vexo en _data/herramientas.yml (incluye los de toda la web)
+# Jekyll rellena los textos: _data/aviso_idioma.yml
 ---
 /**
  * lang-redirect.js
- * Auto-detects browser language and redirects to the matching version.
- * Only runs on the ES pages (the other languages live under /<code>/).
- * Respects user choice: if they manually navigated, don't redirect again.
+ * En las páginas en español, si el navegador está en otro idioma muestra un aviso
+ * descartable con un enlace a esta misma página en ese idioma. No redirige: así
+ * buscadores, IA y personas ven la dirección que han pedido.
+ * (El nombre del archivo se conserva de cuando redirigía.)
  */
 (function () {
-  // Supported language prefixes
-  {%- assign _vexo = site.data.herramientas | where: 'id', 'vexo' | first %}
-  const SUPPORTED = {{ _vexo.idiomas | jsonify }}.filter(l => l !== 'es');
+  const TEXTOS = {{ site.data.aviso_idioma | jsonify }};
   // Códigos del navegador que no coinciden con los de la web
   const ALIAS = { no: 'nb', nn: 'nb', tl: 'fil' };
+  const CERRADO = 'lang_aviso_cerrado';
 
-  // Don't redirect if already on a language-prefixed path
-  const path = window.location.pathname;
-  const onLangPath = SUPPORTED.some(l => path.startsWith('/' + l + '/') || path === '/' + l);
-  if (onLangPath) return;
+  // El almacenamiento puede estar bloqueado: el aviso sale igualmente
+  try {
+    if (localStorage.getItem(CERRADO)) return;                      // ya lo descartó
+    if (sessionStorage.getItem('lang_chosen') === 'manual') return; // ya eligió idioma
+  } catch (e) {}
 
-  // Don't redirect if the user already made a manual language choice
-  const chosen = sessionStorage.getItem('lang_chosen');
-  if (chosen) return;
+  let idioma = (navigator.language || 'es').toLowerCase().split('-')[0];
+  idioma = ALIAS[idioma] || idioma;
+  if (idioma === 'es' || !TEXTOS[idioma]) return;
 
-  // Get browser language (e.g. "fr-FR" → "fr")
-  let browserLang = (navigator.language || navigator.userLanguage || 'es').toLowerCase().split('-')[0];
-  browserLang = ALIAS[browserLang] || browserLang;
+  // Las direcciones salen de los hreflang de la página: solo hay enlace si la traducción
+  // existe. Si no existe en el idioma del navegador, se ofrece la inglesa.
+  const alterna = l => document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
+  let enlace = alterna(idioma);
+  if (!enlace) { idioma = 'en'; enlace = alterna(idioma); }
+  if (!enlace) return;
 
-  // Spanish is default — no redirect needed
-  if (browserLang === 'es') return;
+  const texto = TEXTOS[idioma];
+  const aviso = document.createElement('div');
+  aviso.className = 'aviso-idioma';
+  aviso.lang = idioma;
+  aviso.setAttribute('role', 'region');
+  aviso.setAttribute('aria-label', texto.ver);
+  aviso.setAttribute('data-nosnippet', '');   // que no salga en los extractos de los buscadores
 
-  // Find a supported match
-  let match = SUPPORTED.find(l => l === browserLang);
-  if (!match) return; // Unknown language → stay on ES (fallback)
+  const ir = document.createElement('a');
+  // Ruta relativa al sitio, para que funcione también en local
+  ir.href = new URL(enlace.href).pathname + location.search + location.hash;
+  ir.hreflang = idioma;
+  ir.textContent = texto.ver + ' →';
+  ir.setAttribute('data-umami', 'idioma');
+  ir.setAttribute('data-umami-donde', 'aviso-' + idioma);
+  ir.addEventListener('click', () => {
+    try { sessionStorage.setItem('lang_chosen', 'manual'); } catch (e) {}
+  });
 
-  // Pages that only exist in some languages declare them in <meta name="available-langs">.
-  // If the browser language isn't one of them, use English when available; otherwise stay.
-  const meta = document.querySelector('meta[name="available-langs"]');
-  if (meta) {
-    const available = meta.content.split(',').map(s => s.trim());
-    if (!available.includes(match)) {
-      if (!available.includes('en')) return;
-      match = 'en';
-    }
-  }
+  const cerrar = document.createElement('button');
+  cerrar.type = 'button';
+  cerrar.textContent = '×';
+  cerrar.setAttribute('aria-label', texto.cerrar);
+  cerrar.title = texto.cerrar;
+  cerrar.addEventListener('click', () => {
+    try { localStorage.setItem(CERRADO, '1'); } catch (e) {}
+    aviso.remove();
+  });
 
-  // Build target URL preserving the current path suffix
-  // e.g. /novedades/ → /en/changelog/  (special mapping)
-  let targetPath = '/' + match + path;
-
-  // Special path mappings ES → other lang
-  if (match === 'en') {
-    targetPath = targetPath.replace('/novedades/', '/changelog/');
-  } else {
-    // fr/de/pt also use /changelog/
-    targetPath = targetPath.replace('/novedades/', '/changelog/');
-  }
-
-  // Las estadísticas (visitas.js) no cuentan la página de la que se redirige
-  window.__vexoRedirigiendo = true;
-
-  // Mark as auto-redirected so we don't loop
-  sessionStorage.setItem('lang_chosen', 'auto');
-
-  window.location.replace(targetPath);
+  aviso.append(ir, cerrar);
+  document.body.appendChild(aviso);
 })();

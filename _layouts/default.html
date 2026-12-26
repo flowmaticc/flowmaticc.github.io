@@ -8,9 +8,9 @@
   {% if page.faq_schema %}
   <script type="application/ld+json">{{ page.faq_schema }}</script>
   {% endif %}
-  <!-- Language auto-detection: only on ES root pages -->
+  <!-- Aviso «ver en tu idioma»: solo en las páginas en español -->
   {% if page.lang == 'es' or page.lang == nil %}
-  <script src="/js/lang-redirect.js"></script>
+  <script src="/js/lang-redirect.js?v=2" defer></script>
   {% endif %}
 </head>
 <body>

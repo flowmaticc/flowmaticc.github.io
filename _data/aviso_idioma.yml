@@ -1,0 +1,56 @@
+# Aviso «ver en tu idioma» de las páginas en español (js/lang-redirect.js).
+# Cada texto va en SU idioma. ver: el enlace · cerrar: el botón de descartar.
+# Si falta un idioma de Vexo, no se le muestra el aviso.
+en:  { ver: "View this page in English", cerrar: "Close" }
+fr:  { ver: "Voir cette page en français", cerrar: "Fermer" }
+de:  { ver: "Diese Seite auf Deutsch ansehen", cerrar: "Schließen" }
+pt:  { ver: "Ver esta página em português", cerrar: "Fechar" }
+it:  { ver: "Vedi questa pagina in italiano", cerrar: "Chiudi" }
+zh:  { ver: "查看本页面的中文版", cerrar: "关闭" }
+ru:  { ver: "Открыть эту страницу на русском", cerrar: "Закрыть" }
+sq:  { ver: "Shiko këtë faqe në shqip", cerrar: "Mbyll" }
+hy:  { ver: "Դիտել այս էջը հայերեն", cerrar: "Փակել" }
+az:  { ver: "Bu səhifəyə Azərbaycan dilində bax", cerrar: "Bağla" }
+bn:  { ver: "এই পৃষ্ঠাটি বাংলায় দেখুন", cerrar: "বন্ধ করুন" }
+bs:  { ver: "Pogledajte ovu stranicu na bosanskom", cerrar: "Zatvori" }
+bg:  { ver: "Вижте тази страница на български", cerrar: "Затвори" }
+my:  { ver: "ဤစာမျက်နှာကို မြန်မာဘာသာဖြင့် ကြည့်ရန်", cerrar: "ပိတ်ရန်" }
+hr:  { ver: "Pogledajte ovu stranicu na hrvatskom", cerrar: "Zatvori" }
+cs:  { ver: "Zobrazit tuto stránku v češtině", cerrar: "Zavřít" }
+da:  { ver: "Se denne side på dansk", cerrar: "Luk" }
+nl:  { ver: "Bekijk deze pagina in het Nederlands", cerrar: "Sluiten" }
+et:  { ver: "Vaata seda lehte eesti keeles", cerrar: "Sulge" }
+fil: { ver: "Tingnan ang page na ito sa Filipino", cerrar: "Isara" }
+fi:  { ver: "Näytä tämä sivu suomeksi", cerrar: "Sulje" }
+ka:  { ver: "ამ გვერდის ქართულად ნახვა", cerrar: "დახურვა" }
+el:  { ver: "Δείτε αυτή τη σελίδα στα ελληνικά", cerrar: "Κλείσιμο" }
+hi:  { ver: "यह पेज हिन्दी में देखें", cerrar: "बंद करें" }
+hu:  { ver: "Az oldal megtekintése magyarul", cerrar: "Bezárás" }
+id:  { ver: "Lihat halaman ini dalam bahasa Indonesia", cerrar: "Tutup" }
+ja:  { ver: "このページを日本語で見る", cerrar: "閉じる" }
+kk:  { ver: "Бұл бетті қазақ тілінде көру", cerrar: "Жабу" }
+km:  { ver: "មើលទំព័រនេះជាភាសាខ្មែរ", cerrar: "បិទ" }
+ko:  { ver: "이 페이지를 한국어로 보기", cerrar: "닫기" }
+ky:  { ver: "Бул баракты кыргыз тилинде көрүү", cerrar: "Жабуу" }
+lo:  { ver: "ເບິ່ງໜ້ານີ້ເປັນພາສາລາວ", cerrar: "ປິດ" }
+lv:  { ver: "Skatīt šo lapu latviešu valodā", cerrar: "Aizvērt" }
+lt:  { ver: "Žiūrėti šį puslapį lietuvių kalba", cerrar: "Uždaryti" }
+mk:  { ver: "Видете ја оваа страница на македонски", cerrar: "Затвори" }
+ms:  { ver: "Lihat halaman ini dalam bahasa Melayu", cerrar: "Tutup" }
+mr:  { ver: "हे पान मराठीत पहा", cerrar: "बंद करा" }
+nb:  { ver: "Se denne siden på norsk", cerrar: "Lukk" }
+pl:  { ver: "Zobacz tę stronę po polsku", cerrar: "Zamknij" }
+ro:  { ver: "Vezi această pagină în română", cerrar: "Închide" }
+sr:  { ver: "Погледајте ову страницу на српском", cerrar: "Затвори" }
+si:  { ver: "මෙම පිටුව සිංහලෙන් බලන්න", cerrar: "වසන්න" }
+sk:  { ver: "Zobraziť túto stránku v slovenčine", cerrar: "Zavrieť" }
+sl:  { ver: "Oglejte si to stran v slovenščini", cerrar: "Zapri" }
+sv:  { ver: "Visa den här sidan på svenska", cerrar: "Stäng" }
+tg:  { ver: "Ин саҳифаро бо забони тоҷикӣ бинед", cerrar: "Пӯшидан" }
+ta:  { ver: "இந்தப் பக்கத்தைத் தமிழில் பார்க்கவும்", cerrar: "மூடு" }
+te:  { ver: "ఈ పేజీని తెలుగులో చూడండి", cerrar: "మూసివేయి" }
+th:  { ver: "ดูหน้านี้เป็นภาษาไทย", cerrar: "ปิด" }
+tr:  { ver: "Bu sayfayı Türkçe görüntüle", cerrar: "Kapat" }
+uk:  { ver: "Переглянути цю сторінку українською", cerrar: "Закрити" }
+uz:  { ver: "Bu sahifani o‘zbek tilida ko‘rish", cerrar: "Yopish" }
+vi:  { ver: "Xem trang này bằng tiếng Việt", cerrar: "Đóng" }
