@@ -78,9 +78,9 @@ vexo:
     headers: ["Característica", "Vexo", "Expansores com abreviações", "Expansores de navegador", "Ferramentas técnicas"]
     rows:
       - label: "Sem abreviações para memorizar"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "Formatação DOCX / ODT completa"
-        cells: ["✓", "✕ texto simples", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "Sem conta obrigatória"
         cells: ["✓", "⚠ depende", "✕", "✓"]
       - label: "Funciona em aplicativos desktop"
@@ -90,7 +90,7 @@ vexo:
       - label: "Seus arquivos, sua pasta"
         cells: ["✓", "⚠ formato próprio", "✕ nuvem", "✓"]
       - label: "Grátis e sem limites"
-        cells: ["✓", "⚠ limitado", "⚠ limitado", "✓ grátis"]
+        cells: ["✓", "⚠ depende", "⚠ limitado", "✓ grátis"]
 
   faq:
     kicker: "/ perguntas frequentes"
@@ -109,7 +109,7 @@ vexo:
       - q: "Quais versões do Windows são compatíveis?"
         a_html: "O Vexo é compatível com Windows 10 e Windows 11 (64 bits). Não requer o Microsoft Office — funciona com qualquer aplicativo do sistema. Não há versão para macOS nem Linux no momento."
       - q: "Qual a diferença em relação ao AutoHotkey ou outros expansores como o Espanso?"
-        a_html: "O AutoHotkey exige escrever scripts — não é para usuários não técnicos. O Espanso e outros expansores lidam com texto simples ou markdown, mas não colam arquivos DOCX com formatação completa. O Vexo foi criado para quem trabalha com documentos Word reais e quer colá-los em qualquer aplicativo sem abrir o Word."
+        a_html: "O AutoHotkey exige escrever scripts — não é para usuários não técnicos. O Espanso e outros expansores lidam com texto simples ou markdown/HTML, mas não colam arquivos DOCX com formatação completa. O Vexo foi criado para quem trabalha com documentos Word reais e quer colá-los em qualquer aplicativo sem abrir o Word."
       - q: "Posso instalá-lo em vários computadores?"
         a_html: "Sim, em quantos quiser. Não há ativações nem limite de dispositivos. Para ter os mesmos modelos em todos, aponte a pasta para o OneDrive, Dropbox ou Google Drive."
       - q: "Posso salvar minhas assinaturas de e-mail com logos e imagens?"

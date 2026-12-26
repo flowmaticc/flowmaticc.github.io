@@ -76,9 +76,9 @@ vexo:
     headers: ["特性", "Vexo", "缩写型扩展工具", "浏览器扩展工具", "技术工具"]
     rows:
       - label: "无需记忆缩写代码"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "完整的 DOCX / ODT 格式"
-        cells: ["✓", "✕ 纯文本", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "无需强制账户"
         cells: ["✓", "⚠ 视情况而定", "✕", "✓"]
       - label: "支持桌面应用程序"
@@ -88,7 +88,7 @@ vexo:
       - label: "您的文件，您的文件夹"
         cells: ["✓", "⚠ 专有格式", "✕ 云端", "✓"]
       - label: "免费且无限制"
-        cells: ["✓", "⚠ 有限制", "⚠ 有限制", "✓ 免费"]
+        cells: ["✓", "⚠ 视情况而定", "⚠ 有限制", "✓ 免费"]
 
   faq:
     kicker: "/ 常见问题"
@@ -107,7 +107,7 @@ vexo:
       - q: "支持哪些 Windows 版本？"
         a_html: "Vexo 兼容 Windows 10 和 Windows 11（64位）。无需安装 Microsoft Office——可与系统中任何应用程序配合使用。目前暂无 macOS 或 Linux 版本。"
       - q: "它与 AutoHotkey 或 Espanso 等其他扩展工具有何不同？"
-        a_html: "AutoHotkey 需要编写脚本——不适合非技术用户。Espanso 和其他扩展工具处理纯文本或 Markdown，但无法粘贴带完整格式的 DOCX 文件。Vexo 专为需要处理真实 Word 文档、并希望在任何应用中粘贴而无需打开 Word 的用户设计。"
+        a_html: "AutoHotkey 需要编写脚本——不适合非技术用户。Espanso 和其他扩展工具处理纯文本或 Markdown/HTML，但无法粘贴带完整格式的 DOCX 文件。Vexo 专为需要处理真实 Word 文档、并希望在任何应用中粘贴而无需打开 Word 的用户设计。"
       - q: "可以安装在多台电脑上吗？"
         a_html: "可以，数量不限。无需激活，也没有设备数量限制。如需在各台电脑上使用相同模板，只需将文件夹放在 OneDrive、Dropbox 或 Google Drive 中。"
       - q: "我可以保存带徽标和图片的邮件签名吗？"

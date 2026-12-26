@@ -124,13 +124,13 @@ vexo:
     - label: Ingen forkortelser å pugge
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Full DOCX/ODT-formatering
       cells:
       - ✓
-      - ✕ ren tekst
+      - ✕
       - ✕
       - ✕
     - label: Ingen tvungen konto
@@ -160,7 +160,7 @@ vexo:
     - label: Gratis, uten begrensninger
       cells:
       - ✓
-      - ⚠ begrenset
+      - ⚠ kommer an på
       - ⚠ begrenset
       - ✓ gratis
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Hvilke Windows-versjoner støttes?
       a_html: 'Vexo virker med Windows 10 og Windows 11 (64-bit). Det krever ikke Microsoft Office: det virker med alle programmer på systemet. Det finnes ingen versjon for macOS eller Linux for øyeblikket.'
     - q: Hvordan skiller det seg fra AutoHotkey eller andre utvidere som Espanso?
-      a_html: AutoHotkey krever at du skriver skript og er ikke laget for ikke-tekniske brukere. Espanso og andre utvidere håndterer ren tekst eller markdown, men limer ikke inn DOCX-filer med full formatering. Vexo er laget for folk som jobber med ekte Word-dokumenter og vil lime dem inn i hvilket som helst program uten å åpne Word.
+      a_html: AutoHotkey krever at du skriver skript og er ikke laget for ikke-tekniske brukere. Espanso og andre utvidere håndterer ren tekst eller markdown/HTML, men limer ikke inn DOCX-filer med full formatering. Vexo er laget for folk som jobber med ekte Word-dokumenter og vil lime dem inn i hvilket som helst program uten å åpne Word.
     - q: Kan jeg installere det på flere datamaskiner?
       a_html: Ja, på så mange du vil. Det er ingen aktiveringer og ingen grense for antall enheter. Vil du dele de samme malene mellom dem, legger du mappen i OneDrive, Dropbox eller Google Drive.
     - q: Kan jeg lagre e-postsignaturene mine med logoer og bilder?

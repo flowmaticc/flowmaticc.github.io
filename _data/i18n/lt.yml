@@ -124,13 +124,13 @@ vexo:
     - label: Jokių santrumpų, kurias reikia įsiminti
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Visas DOCX/ODT formatavimas
       cells:
       - ✓
-      - ✕ paprastas tekstas
+      - ✕
       - ✕
       - ✕
     - label: Paskyra neprivaloma
@@ -160,7 +160,7 @@ vexo:
     - label: Nemokamai, be apribojimų
       cells:
       - ✓
-      - ⚠ ribota
+      - ⚠ priklauso
       - ⚠ ribota
       - ✓ nemokamai
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Kurios „Windows“ versijos palaikomos?
       a_html: 'Vexo veikia „Windows 10“ ir „Windows 11“ (64 bitų). Jam nereikia „Microsoft Office“: jis veikia su bet kuria sistemos programa. Šiuo metu nėra versijos „macOS“ ar „Linux“.'
     - q: Kuo jis skiriasi nuo „AutoHotkey“ ar kitų plėtiklių, pavyzdžiui, „Espanso“?
-      a_html: „AutoHotkey“ reikalauja rašyti scenarijus ir netinka netechniniams naudotojams. „Espanso“ ir kiti plėtikliai dirba su paprastu tekstu ar „markdown“, bet neįklijuoja DOCX failų su visu formatavimu. Vexo sukurtas žmonėms, kurie dirba su tikrais Word dokumentais ir nori juos įklijuoti į bet kurią programą neatidarydami Word.
+      a_html: „AutoHotkey“ reikalauja rašyti scenarijus ir netinka netechniniams naudotojams. „Espanso“ ir kiti plėtikliai dirba su paprastu tekstu ar „markdown/HTML“, bet neįklijuoja DOCX failų su visu formatavimu. Vexo sukurtas žmonėms, kurie dirba su tikrais Word dokumentais ir nori juos įklijuoti į bet kurią programą neatidarydami Word.
     - q: Ar galiu jį įdiegti keliuose kompiuteriuose?
       a_html: Taip, tiek, kiek norite. Nėra aktyvinimų ir įrenginių skaičiaus apribojimo. Kad visuose naudotumėte tuos pačius šablonus, laikykite aplanką „OneDrive“, „Dropbox“ ar „Google Drive“.
     - q: Ar galiu išsaugoti el. pašto parašus su logotipais ir paveikslėliais?

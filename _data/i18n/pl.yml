@@ -124,13 +124,13 @@ vexo:
     - label: Bez skrótów do zapamiętania
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Pełne formatowanie DOCX/ODT
       cells:
       - ✓
-      - ✕ zwykły tekst
+      - ✕
       - ✕
       - ✕
     - label: Bez obowiązkowego konta
@@ -160,7 +160,7 @@ vexo:
     - label: Za darmo, bez limitów
       cells:
       - ✓
-      - ⚠ ograniczone
+      - ⚠ zależy
       - ⚠ ograniczone
       - ✓ za darmo
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Które wersje Windows są obsługiwane?
       a_html: 'Vexo działa w Windows 10 i Windows 11 (64-bit). Nie wymaga Microsoft Office: działa z każdym programem w systemie. Na razie nie ma wersji na macOS ani Linuksa.'
     - q: Czym różni się od AutoHotkey czy innych ekspanderów, jak Espanso?
-      a_html: AutoHotkey wymaga pisania skryptów i nie jest dla osób nietechnicznych. Espanso i inne ekspandery obsługują zwykły tekst lub markdown, ale nie wklejają plików DOCX z pełnym formatowaniem. Vexo powstał dla osób, które pracują z prawdziwymi dokumentami Word i chcą wklejać je w dowolnym programie bez otwierania Worda.
+      a_html: AutoHotkey wymaga pisania skryptów i nie jest dla osób nietechnicznych. Espanso i inne ekspandery obsługują zwykły tekst lub markdown/HTML, ale nie wklejają plików DOCX z pełnym formatowaniem. Vexo powstał dla osób, które pracują z prawdziwymi dokumentami Word i chcą wklejać je w dowolnym programie bez otwierania Worda.
     - q: Czy mogę zainstalować go na kilku komputerach?
       a_html: Tak, na ilu tylko chcesz. Nie ma aktywacji ani limitu urządzeń. Żeby korzystać z tych samych szablonów wszędzie, umieść folder w OneDrive, Dropbox lub Google Drive.
     - q: Czy mogę zapisać podpisy e-mail z logo i obrazami?

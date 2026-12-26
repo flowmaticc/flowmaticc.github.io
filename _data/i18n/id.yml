@@ -124,13 +124,13 @@ vexo:
     - label: Tak perlu menghafal singkatan
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Format DOCX / ODT lengkap
       cells:
       - ✓
-      - ✕ teks polos
+      - ✕
       - ✕
       - ✕
     - label: Tanpa akun wajib
@@ -160,7 +160,7 @@ vexo:
     - label: Gratis, tanpa batas
       cells:
       - ✓
-      - ⚠ terbatas
+      - ⚠ tergantung
       - ⚠ terbatas
       - ✓ gratis
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Versi Windows apa yang didukung?
       a_html: Vexo kompatibel dengan Windows 10 dan Windows 11 (64-bit). Tidak memerlukan Microsoft Office — bekerja dengan aplikasi apa pun di sistem. Saat ini belum ada versi macOS atau Linux.
     - q: Apa bedanya dengan AutoHotkey atau expander lain seperti Espanso?
-      a_html: AutoHotkey mengharuskan menulis skrip — bukan untuk pengguna nonteknis. Espanso dan expander lain menangani teks polos atau markdown, tetapi tidak menempelkan berkas DOCX dengan format lengkap. Vexo dibuat untuk orang yang bekerja dengan dokumen Word sungguhan dan ingin menempelkannya ke aplikasi apa pun tanpa membuka Word.
+      a_html: AutoHotkey mengharuskan menulis skrip — bukan untuk pengguna nonteknis. Espanso dan expander lain menangani teks polos atau markdown/HTML, tetapi tidak menempelkan berkas DOCX dengan format lengkap. Vexo dibuat untuk orang yang bekerja dengan dokumen Word sungguhan dan ingin menempelkannya ke aplikasi apa pun tanpa membuka Word.
     - q: Bisakah dipasang di beberapa komputer?
       a_html: Ya, sebanyak yang Anda mau. Tanpa aktivasi dan batas perangkat. Untuk berbagi templat yang sama, arahkan folder ke OneDrive, Dropbox, atau Google Drive.
     - q: Bisakah saya menyimpan tanda tangan email dengan logo dan gambar?

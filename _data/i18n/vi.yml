@@ -124,13 +124,13 @@ vexo:
     - label: Không cần nhớ chữ viết tắt
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Đầy đủ định dạng DOCX / ODT
       cells:
       - ✓
-      - ✕ văn bản thuần
+      - ✕
       - ✕
       - ✕
     - label: Không bắt buộc tài khoản
@@ -160,7 +160,7 @@ vexo:
     - label: Miễn phí, không giới hạn
       cells:
       - ✓
-      - ⚠ hạn chế
+      - ⚠ tùy
       - ⚠ hạn chế
       - ✓ miễn phí
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Hỗ trợ phiên bản Windows nào?
       a_html: Vexo tương thích Windows 10 và Windows 11 (64 bit). Không cần Microsoft Office — chạy với mọi ứng dụng trong hệ thống. Hiện chưa có bản cho macOS hay Linux.
     - q: Khác gì AutoHotkey hay công cụ như Espanso?
-      a_html: AutoHotkey đòi hỏi viết kịch bản — không dành cho người không chuyên. Espanso và các công cụ khác xử lý văn bản thuần hoặc markdown, nhưng không dán được tệp DOCX đầy đủ định dạng. Vexo dành cho người làm việc với tài liệu Word thật và muốn dán chúng vào mọi ứng dụng mà không cần mở Word.
+      a_html: AutoHotkey đòi hỏi viết kịch bản — không dành cho người không chuyên. Espanso và các công cụ khác xử lý văn bản thuần hoặc markdown/HTML, nhưng không dán được tệp DOCX đầy đủ định dạng. Vexo dành cho người làm việc với tài liệu Word thật và muốn dán chúng vào mọi ứng dụng mà không cần mở Word.
     - q: Cài trên nhiều máy được không?
       a_html: Được, bao nhiêu máy cũng được. Không kích hoạt, không giới hạn thiết bị. Để dùng chung mẫu, trỏ thư mục vào OneDrive, Dropbox hoặc Google Drive.
     - q: Tôi lưu được chữ ký email có logo và hình không?

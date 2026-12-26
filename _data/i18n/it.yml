@@ -78,9 +78,9 @@ vexo:
     headers: ["Caratteristica", "Vexo", "Espansori con abbreviazioni", "Espansori da browser", "Strumenti tecnici"]
     rows:
       - label: "Nessuna abbreviazione da memorizzare"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "Formattazione DOCX / ODT completa"
-        cells: ["✓", "✕ testo semplice", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "Nessun account obbligatorio"
         cells: ["✓", "⚠ dipende", "✕", "✓"]
       - label: "Funziona in app desktop"
@@ -90,7 +90,7 @@ vexo:
       - label: "I tuoi file, la tua cartella"
         cells: ["✓", "⚠ formato proprietario", "✕ cloud", "✓"]
       - label: "Gratis e senza limiti"
-        cells: ["✓", "⚠ limitata", "⚠ limitata", "✓ gratis"]
+        cells: ["✓", "⚠ dipende", "⚠ limitata", "✓ gratis"]
 
   faq:
     kicker: "/ domande frequenti"
@@ -109,7 +109,7 @@ vexo:
       - q: "Quali versioni di Windows sono supportate?"
         a_html: "Vexo è compatibile con Windows 10 e Windows 11 (64 bit). Non richiede Microsoft Office — funziona con qualsiasi applicazione del sistema. Al momento non esiste una versione per macOS né Linux."
       - q: "In cosa si differenzia da AutoHotkey o da altri espansori come Espanso?"
-        a_html: "AutoHotkey richiede di scrivere script — non è per utenti non tecnici. Espanso e altri espansori gestiscono testo semplice o markdown, ma non incollano file DOCX con formattazione completa. Vexo è pensato per chi lavora con documenti Word reali e vuole incollarli in qualsiasi app senza aprire Word."
+        a_html: "AutoHotkey richiede di scrivere script — non è per utenti non tecnici. Espanso e altri espansori gestiscono testo semplice o markdown/HTML, ma non incollano file DOCX con formattazione completa. Vexo è pensato per chi lavora con documenti Word reali e vuole incollarli in qualsiasi app senza aprire Word."
       - q: "Posso installarlo su più computer?"
         a_html: "Sì, su tutti quelli che vuoi. Nessuna attivazione e nessun limite di dispositivi. Per avere gli stessi modelli ovunque, imposta la cartella su OneDrive, Dropbox o Google Drive."
       - q: "Posso salvare le mie firme email con loghi e immagini?"

@@ -78,9 +78,9 @@ vexo:
     headers: ["Merkmal", "Vexo", "Expander mit Abkürzungen", "Browser-Expander", "Technische Tools"]
     rows:
       - label: "Keine Abkürzungen zum Merken"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "Vollständige DOCX-/ODT-Formatierung"
-        cells: ["✓", "✕ Reintext", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "Kein Konto erforderlich"
         cells: ["✓", "⚠ je nach Fall", "✕", "✓"]
       - label: "Funktioniert in Desktop-Anwendungen"
@@ -90,7 +90,7 @@ vexo:
       - label: "Ihre Dateien, Ihr Ordner"
         cells: ["✓", "⚠ proprietäres Format", "✕ Cloud", "✓"]
       - label: "Kostenlos und ohne Limits"
-        cells: ["✓", "⚠ begrenzt", "⚠ begrenzt", "✓ kostenlos"]
+        cells: ["✓", "⚠ je nach Fall", "⚠ begrenzt", "✓ kostenlos"]
 
   faq:
     kicker: "/ häufig gestellte fragen"
@@ -109,7 +109,7 @@ vexo:
       - q: "Welche Windows-Versionen werden unterstützt?"
         a_html: "Vexo ist mit Windows 10 und Windows 11 (64-Bit) kompatibel. Microsoft Office wird nicht benötigt — es funktioniert mit jeder Anwendung des Systems. Derzeit gibt es keine macOS- oder Linux-Version."
       - q: "Wie unterscheidet es sich von AutoHotkey oder anderen Expandern wie Espanso?"
-        a_html: "AutoHotkey erfordert das Schreiben von Skripten — nichts für nicht-technische Nutzer. Espanso und andere Expander verarbeiten reinen Text oder Markdown, fügen aber keine DOCX-Dateien mit vollständiger Formatierung ein. Vexo ist für Menschen gedacht, die mit echten Word-Dokumenten arbeiten und diese in jede Anwendung einfügen möchten, ohne Word zu öffnen."
+        a_html: "AutoHotkey erfordert das Schreiben von Skripten — nichts für nicht-technische Nutzer. Espanso und andere Expander verarbeiten reinen Text oder Markdown/HTML, fügen aber keine DOCX-Dateien mit vollständiger Formatierung ein. Vexo ist für Menschen gedacht, die mit echten Word-Dokumenten arbeiten und diese in jede Anwendung einfügen möchten, ohne Word zu öffnen."
       - q: "Kann ich es auf mehreren Computern installieren?"
         a_html: "Ja, auf beliebig vielen. Es gibt keine Aktivierung und kein Gerätelimit. Für dieselben Vorlagen auf allen Geräten legen Sie den Ordner in OneDrive, Dropbox oder Google Drive."
       - q: "Kann ich meine E-Mail-Signaturen mit Logos und Bildern speichern?"

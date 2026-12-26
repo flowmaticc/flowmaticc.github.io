@@ -124,13 +124,13 @@ vexo:
     - label: Nincs megjegyzendő rövidítés
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Teljes DOCX/ODT-formázás
       cells:
       - ✓
-      - ✕ egyszerű szöveg
+      - ✕
       - ✕
       - ✕
     - label: Nincs kötelező fiók
@@ -160,7 +160,7 @@ vexo:
     - label: Ingyenes, korlátok nélkül
       cells:
       - ✓
-      - ⚠ korlátozott
+      - ⚠ attól függ
       - ⚠ korlátozott
       - ✓ ingyenes
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Mely Windows-verziók támogatottak?
       a_html: 'A Vexo Windows 10 és Windows 11 (64 bites) rendszeren működik. Nem igényel Microsoft Office-t: a rendszer bármely alkalmazásával működik. macOS- vagy Linux-verzió jelenleg nincs.'
     - q: Miben különbözik az AutoHotkeytől vagy más bővítőktől, például az Espansótól?
-      a_html: Az AutoHotkeyhez szkripteket kell írni, nem műszakilag képzetlen felhasználóknak való. Az Espanso és más bővítők egyszerű szöveggel vagy markdownnal dolgoznak, de nem illesztenek be DOCX fájlokat teljes formázással. A Vexo azoknak készült, akik valódi Word-dokumentumokkal dolgoznak, és bármelyik alkalmazásba be akarják illeszteni őket a Word megnyitása nélkül.
+      a_html: Az AutoHotkeyhez szkripteket kell írni, nem műszakilag képzetlen felhasználóknak való. Az Espanso és más bővítők egyszerű szöveggel vagy markdown/HTMLnal dolgoznak, de nem illesztenek be DOCX fájlokat teljes formázással. A Vexo azoknak készült, akik valódi Word-dokumentumokkal dolgoznak, és bármelyik alkalmazásba be akarják illeszteni őket a Word megnyitása nélkül.
     - q: Telepíthetem több számítógépre?
       a_html: Igen, ahányra csak szeretné. Nincs aktiválás és nincs eszközkorlát. Ha mindegyiken ugyanazokat a sablonokat szeretné használni, tegye a mappát a OneDrive-ba, a Dropboxba vagy a Google Drive-ba.
     - q: Elmenthetem az e-mail-aláírásaimat logókkal és képekkel?

@@ -124,13 +124,13 @@ vexo:
     - label: Ei ulkoa opeteltavia lyhenteitä
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Täysi DOCX/ODT-muotoilu
       cells:
       - ✓
-      - ✕ pelkkä teksti
+      - ✕
       - ✕
       - ✕
     - label: Ei pakollista tiliä
@@ -160,7 +160,7 @@ vexo:
     - label: Ilmainen, ilman rajoituksia
       cells:
       - ✓
-      - ⚠ rajoitettu
+      - ⚠ riippuu
       - ⚠ rajoitettu
       - ✓ ilmainen
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Mitä Windows-versioita tuetaan?
       a_html: 'Vexo toimii Windows 10:ssä ja Windows 11:ssä (64-bittinen). Se ei vaadi Microsoft Officea: se toimii kaikkien järjestelmän sovellusten kanssa. macOS- tai Linux-versiota ei tällä hetkellä ole.'
     - q: Miten se eroaa AutoHotkeysta tai muista laajentimista, kuten Espansosta?
-      a_html: AutoHotkey vaatii skriptien kirjoittamista, eikä se sovi muille kuin teknisille käyttäjille. Espanso ja muut laajentimet käsittelevät pelkkää tekstiä tai markdownia, mutta eivät liitä DOCX-tiedostoja täysin muotoiltuina. Vexo on tehty ihmisille, jotka työskentelevät oikeiden Word-asiakirjojen kanssa ja haluavat liittää ne mihin tahansa sovellukseen avaamatta Wordia.
+      a_html: AutoHotkey vaatii skriptien kirjoittamista, eikä se sovi muille kuin teknisille käyttäjille. Espanso ja muut laajentimet käsittelevät pelkkää tekstiä tai markdown/HTMLia, mutta eivät liitä DOCX-tiedostoja täysin muotoiltuina. Vexo on tehty ihmisille, jotka työskentelevät oikeiden Word-asiakirjojen kanssa ja haluavat liittää ne mihin tahansa sovellukseen avaamatta Wordia.
     - q: Voinko asentaa sen useaan tietokoneeseen?
       a_html: Kyllä, niin moneen kuin haluat. Aktivointeja tai laiterajaa ei ole. Jos haluat käyttää samoja malleja kaikissa, siirrä kansio OneDriveen, Dropboxiin tai Google Driveen.
     - q: Voinko tallentaa sähköpostin allekirjoitukseni logoineen ja kuvineen?

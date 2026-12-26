@@ -1,0 +1,15 @@
+---
+layout: guia
+design: v2
+lang: es
+hreflang_langs: [es]
+title: "Guías · Flowmaticc"
+description: "Guías paso a paso sobre plantillas de Word, verificación en dos pasos, códigos QR y Linux."
+heading: "Guías"
+canonical: https://flowmaticc.github.io/guias/
+---
+<ul>
+  {%- for g in site.data.guias %}
+  <li><a href="{{ g.url }}">{{ g.titulo }}</a>. {{ g.resumen }}</li>
+  {%- endfor %}
+</ul>

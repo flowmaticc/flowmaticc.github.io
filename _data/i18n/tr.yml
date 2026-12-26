@@ -124,13 +124,13 @@ vexo:
     - label: Ezberlenecek kısaltma yok
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Tam DOCX / ODT biçimlendirmesi
       cells:
       - ✓
-      - ✕ düz metin
+      - ✕
       - ✕
       - ✕
     - label: Zorunlu hesap yok
@@ -160,7 +160,7 @@ vexo:
     - label: Ücretsiz ve sınırsız
       cells:
       - ✓
-      - ⚠ sınırlı
+      - ⚠ duruma göre
       - ⚠ sınırlı
       - ✓ ücretsiz
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Hangi Windows sürümleri destekleniyor?
       a_html: Vexo, Windows 10 ve Windows 11 (64 bit) ile uyumludur. Microsoft Office gerektirmez — sistemdeki her uygulamayla çalışır. Şu an macOS veya Linux sürümü yoktur.
     - q: AutoHotkey'den veya Espanso gibi genişleticilerden farkı ne?
-      a_html: AutoHotkey betik yazmayı gerektirir — teknik olmayan kullanıcılar için değildir. Espanso ve diğerleri düz metin veya markdown ile çalışır, ancak DOCX dosyalarını tam biçimlendirmesiyle yapıştırmaz. Vexo, gerçek Word belgeleriyle çalışan ve bunları Word açmadan her uygulamaya yapıştırmak isteyenler içindir.
+      a_html: AutoHotkey betik yazmayı gerektirir — teknik olmayan kullanıcılar için değildir. Espanso ve diğerleri düz metin veya markdown/HTML ile çalışır, ancak DOCX dosyalarını tam biçimlendirmesiyle yapıştırmaz. Vexo, gerçek Word belgeleriyle çalışan ve bunları Word açmadan her uygulamaya yapıştırmak isteyenler içindir.
     - q: Birden fazla bilgisayara kurabilir miyim?
       a_html: Evet, istediğiniz kadar. Etkinleştirme ve cihaz sınırı yoktur. Aynı şablonları hepsinde kullanmak için klasörü OneDrive, Dropbox veya Google Drive'a yönlendirin.
     - q: Logolu ve görselli e-posta imzalarımı kaydedebilir miyim?

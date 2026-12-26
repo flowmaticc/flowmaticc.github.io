@@ -13,6 +13,7 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 | `/qr-flow/` | QR-Flow, lector QR seguro (español e inglés), con `privacidad/` (`/en/qr-flow/privacy/`). Misma estructura que Garbillo (`_includes/pages/qrflow-body.html`, textos en `qrflow:`) |
 | `/mobile-login/` | MobileLogin, huella del móvil para entrar en Linux (español e inglés), con `privacidad/` (`/en/mobile-login/privacy/`). Capturas pendientes: ver `_includes/pages/mobilelogin-body.html` y `visual:` en `_data/herramientas.yml` |
 | `/google-auth-extractor/` | Google Auth Extractor (8 idiomas) |
+| `/guias/` | Guías en español (`_layouts/guia.html`; la lista y los enlaces desde cada herramienta salen de `_data/guias.yml`) |
 | `/legal/…` | Textos legales comunes |
 | `/config/endpoints.json` | Direcciones que lee Vexo para actualizarse. **No mover nunca** |
 

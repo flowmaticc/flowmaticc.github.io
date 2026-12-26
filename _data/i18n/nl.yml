@@ -124,13 +124,13 @@ vexo:
     - label: Geen afkortingen om te onthouden
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Volledige DOCX/ODT-opmaak
       cells:
       - ✓
-      - ✕ platte tekst
+      - ✕
       - ✕
       - ✕
     - label: Geen verplicht account
@@ -160,7 +160,7 @@ vexo:
     - label: Gratis, zonder limieten
       cells:
       - ✓
-      - ⚠ beperkt
+      - ⚠ hangt ervan af
       - ⚠ beperkt
       - ✓ gratis
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Welke Windows-versies worden ondersteund?
       a_html: 'Vexo werkt op Windows 10 en Windows 11 (64-bit). Microsoft Office is niet nodig: het werkt met elke toepassing op het systeem. Er is op dit moment geen versie voor macOS of Linux.'
     - q: Wat is het verschil met AutoHotkey of andere uitbreiders zoals Espanso?
-      a_html: 'Voor AutoHotkey moet je scripts schrijven: het is niet bedoeld voor niet-technische gebruikers. Espanso en andere uitbreiders werken met platte tekst of markdown, maar plakken geen DOCX-bestanden met volledige opmaak. Vexo is gemaakt voor mensen die met echte Word-documenten werken en die in elke app willen plakken zonder Word te openen.'
+      a_html: 'Voor AutoHotkey moet je scripts schrijven: het is niet bedoeld voor niet-technische gebruikers. Espanso en andere uitbreiders werken met platte tekst of markdown/HTML, maar plakken geen DOCX-bestanden met volledige opmaak. Vexo is gemaakt voor mensen die met echte Word-documenten werken en die in elke app willen plakken zonder Word te openen.'
     - q: Kan ik het op meerdere computers installeren?
       a_html: Ja, op zoveel als je wilt. Er zijn geen activeringen en geen apparaatlimiet. Wil je dezelfde sjablonen overal gebruiken, zet de map dan in OneDrive, Dropbox of Google Drive.
     - q: Kan ik mijn e-mailhandtekeningen met logo's en afbeeldingen opslaan?

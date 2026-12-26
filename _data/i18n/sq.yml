@@ -124,13 +124,13 @@ vexo:
     - label: Pa shkurtime për të mbajtur mend
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Formatim i plotë DOCX/ODT
       cells:
       - ✓
-      - ✕ tekst i thjeshtë
+      - ✕
       - ✕
       - ✕
     - label: Pa llogari të detyrueshme
@@ -160,7 +160,7 @@ vexo:
     - label: Falas, pa kufizime
       cells:
       - ✓
-      - ⚠ i kufizuar
+      - ⚠ varet
       - ⚠ i kufizuar
       - ✓ falas
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Cilat versione të Windows mbështeten?
       a_html: 'Vexo funksionon në Windows 10 dhe Windows 11 (64-bit). Nuk kërkon Microsoft Office: funksionon me çdo aplikacion në sistem. Për momentin nuk ka version për macOS ose Linux.'
     - q: Si ndryshon nga AutoHotkey ose zgjerues të tjerë si Espanso?
-      a_html: AutoHotkey kërkon shkrimin e skripteve dhe nuk është për përdorues jo teknikë. Espanso dhe zgjerues të tjerë punojnë me tekst të thjeshtë ose markdown, por nuk ngjitin skedarë DOCX me formatim të plotë. Vexo është krijuar për njerëzit që punojnë me dokumente të vërteta Word dhe duan t'i ngjitin në çdo aplikacion pa hapur Word.
+      a_html: AutoHotkey kërkon shkrimin e skripteve dhe nuk është për përdorues jo teknikë. Espanso dhe zgjerues të tjerë punojnë me tekst të thjeshtë ose markdown/HTML, por nuk ngjitin skedarë DOCX me formatim të plotë. Vexo është krijuar për njerëzit që punojnë me dokumente të vërteta Word dhe duan t'i ngjitin në çdo aplikacion pa hapur Word.
     - q: A mund ta instaloj në disa kompjuterë?
       a_html: Po, në sa të duash. Nuk ka aktivizime dhe as kufi pajisjesh. Për të përdorur të njëjtat shabllone në të gjithë, vendose dosjen në OneDrive, Dropbox ose Google Drive.
     - q: A mund t'i ruaj nënshkrimet e emailit me logo dhe imazhe?
