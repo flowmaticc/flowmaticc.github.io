@@ -8,6 +8,9 @@ links:
   store:        "https://apps.microsoft.com/detail/9PM4WXKT35S1"
   extension:    "https://chromewebstore.google.com/detail/flowmaticc-position-caret/faibchhnndpnhmiepnlabiiddpbcckin"
 # ══════════════════════════════════════════════════════════════════════
+# Vexo está en revisión en la Microsoft Store: el botón dice «Próximamente».
+# Cuando la aprueben, pon true y vuelve el enlace.
+store_publicada: false
 description: "Herramientas pequeñas y gratuitas para tareas concretas: Vexo, Garbillo, QR-Flow, Google Auth Extractor y más."
 url: "https://flowmaticc.github.io"
 baseurl: ""

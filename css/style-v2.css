@@ -431,6 +431,10 @@ body.menu-open { overflow: hidden; }
   transition: background .2s ease, color .2s ease;
 }
 .cta-store:hover { background: #111; color: white; }
+/* «Próximamente»: se ve, pero no es un enlace */
+.store-pronto { cursor: default; opacity: .6; }
+.button-secondary.store-pronto:hover { border-color: var(--line); color: white; }
+.cta-store.store-pronto:hover { background: transparent; color: #111; }
 @media (max-width: 640px) { .cta-store { margin: 10px 0 0; } }
 
 /* =========================================================
