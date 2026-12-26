@@ -1,5 +1,26 @@
 {% assign t = site.data.i18n[page.lang].google_auth %}
 
+<!-- SEO: datos estructurados -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Google Auth Extractor",
+  "operatingSystem": "Windows, macOS, Linux",
+  "applicationCategory": "UtilitiesApplication",
+  "description": {{ page.description | jsonify }},
+  "url": "{{ site.url }}{{ page.url | replace: 'index.html', '' }}",
+  "image": "{{ site.url }}{{ page.og_image }}",
+  "inLanguage": "{{ page.lang }}",
+  "downloadUrl": "https://github.com/flowmaticc/Google_auth_extractor/archive/refs/heads/main.zip",
+  "softwareRequirements": "Python 3.9+",
+  "license": "https://opensource.org/license/mit",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "publisher": { "@type": "Organization", "name": "Flowmaticc", "url": "{{ site.url }}" }
+}
+</script>
+
 <section class="hero hero--compact hero--center">
 <div class="container">
 

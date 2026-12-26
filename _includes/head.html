@@ -14,7 +14,12 @@
 {%- elsif page.seccion == 'vexo' -%}{%- assign _vexo = site.data.herramientas | where: 'id', 'vexo' | first -%}{%- assign _langs = _vexo.idiomas -%}
 {%- else -%}{%- assign _langs = site.data.idiomas_web | where: 'completo', true | map: 'c' -%}{%- endif %}
 <meta name="available-langs" content="{{ _langs | join: ',' }}">
+{%- comment -%} x-default: para quien no tiene su idioma en la lista, la versión en inglés si existe {%- endcomment -%}
+{%- if _langs contains 'en' %}
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/en{{ base_path | replace: '/novedades/', '/changelog/' }}">
+{%- else %}
 <link rel="alternate" hreflang="x-default" href="{{ site.url }}{{ base_path }}">
+{%- endif %}
 {% for l in _langs %}{% if l == 'es' %}<link rel="alternate" hreflang="es" href="{{ site.url }}{{ base_path }}">
 {% else %}<link rel="alternate" hreflang="{{ l }}" href="{{ site.url }}/{{ l }}{{ base_path | replace: '/novedades/', '/changelog/' }}">
 {% endif %}{% endfor %}

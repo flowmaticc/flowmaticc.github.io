@@ -3,6 +3,26 @@
 {% if page.lang == 'en' %}{% assign base = '/en' %}{% else %}{% assign base = '' %}{% endif %}
 {% assign repo = 'flowmaticc/QR-Flow' %}
 
+<!-- SEO: datos estructurados -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "QR-Flow",
+  "operatingSystem": "Android 7+",
+  "applicationCategory": "SecurityApplication",
+  "description": {{ page.description | jsonify }},
+  "url": "{{ site.url }}{{ page.url | replace: 'index.html', '' }}",
+  "image": "{{ site.url }}{{ page.og_image }}",
+  "inLanguage": "{{ page.lang }}",
+  "downloadUrl": "https://github.com/flowmaticc/QR-Flow/releases/latest",
+  "license": "https://github.com/flowmaticc/QR-Flow/blob/main/LICENSE",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+  "publisher": { "@type": "Organization", "name": "Flowmaticc", "url": "{{ site.url }}" }
+}
+</script>
+
 <section class="hero hero--compact hero--center">
 <div class="container">
 
