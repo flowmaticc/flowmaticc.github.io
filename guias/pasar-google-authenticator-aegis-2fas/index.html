@@ -1,0 +1,43 @@
+---
+layout: guia
+design: v2
+lang: es
+hreflang_langs: [es]
+title: "Cómo pasar Google Authenticator a Aegis o 2FAS"
+description: "Exporta las cuentas de Google Authenticator e impórtalas en Aegis o 2FAS, paso a paso y sin subir tus claves a ninguna web."
+heading: "Cómo pasar Google Authenticator a Aegis o 2FAS"
+canonical: https://flowmaticc.github.io/guias/pasar-google-authenticator-aegis-2fas/
+actualizado: 2026-12-26
+seccion: google-auth
+---
+<p><strong>Respuesta corta:</strong> en Google Authenticator, exporta las cuentas como código QR. Después, Google Auth Extractor lee ese QR en tu ordenador y genera un archivo para Aegis o 2FAS.</p>
+<p>Si vas a 2FAS, también puedes <a href="https://2fas.com/support/2fas-auth-mobile-app/how-can-i-move-transfer-tokens-codes-from-another-app-to-2fas/">escanear el QR de Google directamente con la app</a>, sin ordenador. La herramienta es útil si quieres un archivo, ir a Aegis desde el ordenador o tener las claves a mano para otra aplicación.</p>
+
+<h2>1. Exporta desde Google Authenticator</h2>
+<ol>
+  <li>Abre Authenticator, toca <strong>Menú → Transferir códigos → Exportar códigos</strong> y desbloquea el móvil si lo pide.</li>
+  <li>Selecciona las cuentas y toca <strong>Siguiente</strong>. Aparecen uno o varios códigos QR, con 10 cuentas como máximo en cada uno.</li>
+</ol>
+<p>Fuente: <a href="https://support.google.com/accounts/answer/1066447?hl=es&amp;co=GENIE.Platform%3DAndroid">ayuda de Google</a>.</p>
+
+<h2>2. Convierte el QR en tu ordenador</h2>
+<ol>
+  <li>Instala <a href="https://www.python.org/downloads/">Python 3.9 o posterior</a>. En Windows, marca «Add Python to PATH».</li>
+  <li>Descarga <a href="https://github.com/flowmaticc/Google_auth_extractor/archive/refs/heads/main.zip">Google Auth Extractor (ZIP)</a> y descomprímelo.</li>
+  <li>Abre <code>ejecutar.bat</code> (Windows), <code>ejecutar.command</code> (macOS) o <code>ejecutar.sh</code> (Linux). La primera vez necesita Internet para instalar sus dependencias.</li>
+  <li>Haz una foto de cada QR, por ejemplo con otro dispositivo, y cárgala en la pestaña <strong>Imagen QR</strong>. También puede leer un QR que se vea en la pantalla o su enlace <code>otpauth-migration://</code>.</li>
+  <li>Pulsa <strong>Aegis</strong> para un archivo <code>.json</code>, o <strong>2FAS</strong> para un archivo <code>.2fas</code>.</li>
+</ol>
+
+<h2>3. Importa el archivo</h2>
+<ul>
+  <li><strong>Aegis (Android):</strong> completa la configuración inicial y entra en <strong>Settings → Import &amp; Export</strong> (<a href="https://github.com/beemdevelopment/Aegis/wiki/Import-from-other-app">ayuda de Aegis</a>). Elige importar desde archivo.</li>
+  <li><strong>2FAS (Android o iOS):</strong> entra en los ajustes, busca la opción de importar y elige el archivo <code>.2fas</code>. Los nombres de los menús pueden variar según la versión.</li>
+</ul>
+
+<h2>Antes de borrar Google Authenticator</h2>
+<ul>
+  <li>Comprueba que los códigos de la app nueva coinciden y que puedes entrar en tus cuentas importantes.</li>
+  <li><strong>Borra los archivos exportados y las fotos de los QR.</strong> Contienen tus claves sin cifrar: quien las tenga puede generar tus códigos.</li>
+</ul>
+<p>La herramienta es de código abierto y las claves no salen de tu equipo: <a href="/google-auth-extractor/">Google Auth Extractor</a>.</p>

@@ -1,0 +1,16 @@
+{%- comment -%} Guías de una herramienta (include.herramienta), solo en la página en español. {%- endcomment -%}
+{%- if page.lang == 'es' or page.lang == nil -%}
+{%- assign _guias = site.data.guias | where: 'herramienta', include.herramienta -%}
+{%- if _guias.size > 0 %}
+<section class="section">
+<div class="container legal-doc">
+  <h2>Guías</h2>
+  <ul>
+    {%- for g in _guias %}
+    <li><a href="{{ g.url }}">{{ g.titulo }}</a>. {{ g.resumen }}</li>
+    {%- endfor %}
+  </ul>
+</div>
+</section>
+{%- endif -%}
+{%- endif -%}

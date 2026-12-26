@@ -1686,3 +1686,7 @@ body.video-lightbox-open { overflow: hidden; }
   cursor: pointer;
 }
 .aviso-idioma button:hover { background: rgba(255, 255, 255, .08); }
+
+/* Guías: tablas anchas y direcciones largas en el móvil */
+.legal-doc { overflow-wrap: anywhere; }
+@media (max-width: 600px) { .legal-doc table { display: block; overflow-x: auto; overflow-wrap: normal; } }

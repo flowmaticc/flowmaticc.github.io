@@ -124,13 +124,13 @@ vexo:
     - label: 외울 약어 없음
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: 완전한 DOCX / ODT 서식
       cells:
       - ✓
-      - ✕ 일반 텍스트
+      - ✕
       - ✕
       - ✕
     - label: 계정 필수 아님
@@ -160,7 +160,7 @@ vexo:
     - label: 무료, 무제한
       cells:
       - ✓
-      - ⚠ 제한적
+      - ⚠ 제품에 따라 다름
       - ⚠ 제한적
       - ✓ 무료
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: 어떤 Windows 버전을 지원하나요?
       a_html: Windows 10과 Windows 11(64비트)을 지원합니다. Microsoft Office가 필요 없으며 시스템의 모든 프로그램에서 작동합니다. 아직 macOS나 Linux 버전은 없습니다.
     - q: AutoHotkey나 Espanso 같은 확장기와 무엇이 다른가요?
-      a_html: AutoHotkey는 스크립트를 작성해야 해서 비기술 사용자에게 맞지 않습니다. Espanso 등은 일반 텍스트나 마크다운을 다루지만 DOCX를 서식 그대로 붙여 넣지 못합니다. Vexo는 실제 Word 문서로 일하면서 Word를 열지 않고 어떤 프로그램에든 붙여 넣고 싶은 사람을 위해 만들었습니다.
+      a_html: AutoHotkey는 스크립트를 작성해야 해서 비기술 사용자에게 맞지 않습니다. Espanso 등은 일반 텍스트나 마크다운/HTML을 다루지만 DOCX를 서식 그대로 붙여 넣지 못합니다. Vexo는 실제 Word 문서로 일하면서 Word를 열지 않고 어떤 프로그램에든 붙여 넣고 싶은 사람을 위해 만들었습니다.
     - q: 여러 컴퓨터에 설치할 수 있나요?
       a_html: 네, 원하는 만큼 가능합니다. 활성화도 기기 제한도 없습니다. 같은 템플릿을 공유하려면 폴더를 OneDrive, Dropbox, Google Drive로 지정하세요.
     - q: 로고와 이미지가 있는 이메일 서명을 저장할 수 있나요?

@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<main class="legal-main">
+  <article class="container legal-doc">
+    {% if page.url != '/guias/' %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": {{ page.heading | jsonify }},
+      "description": {{ page.description | jsonify }},
+      "inLanguage": "es",
+      "dateModified": "{{ page.actualizado | date: '%Y-%m-%d' }}",
+      "mainEntityOfPage": "{{ site.url }}{{ page.url }}",
+      "author": { "@type": "Organization", "name": "Flowmaticc", "url": "{{ site.url }}" },
+      "publisher": { "@type": "Organization", "name": "Flowmaticc", "url": "{{ site.url }}" }
+    }
+    </script>
+    <p class="meta"><a href="/guias/">Guías</a> · Actualizada el {{ page.actualizado | date: '%d/%m/%Y' }}</p>
+    {% endif %}
+    <h1>{{ page.heading }}</h1>
+    {{ content }}
+  </article>
+</main>

@@ -124,13 +124,13 @@ vexo:
     - label: Žiadne skratky na zapamätanie
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Úplné formátovanie DOCX/ODT
       cells:
       - ✓
-      - ✕ obyčajný text
+      - ✕
       - ✕
       - ✕
     - label: Bez povinného účtu
@@ -160,7 +160,7 @@ vexo:
     - label: Zadarmo, bez obmedzení
       cells:
       - ✓
-      - ⚠ obmedzené
+      - ⚠ závisí
       - ⚠ obmedzené
       - ✓ zadarmo
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Ktoré verzie Windows sú podporované?
       a_html: 'Vexo funguje vo Windows 10 a Windows 11 (64-bitových). Nevyžaduje Microsoft Office: funguje s akoukoľvek aplikáciou v systéme. Verzia pre macOS ani Linux zatiaľ nie je.'
     - q: Čím sa líši od AutoHotkey alebo iných rozširovačov, ako je Espanso?
-      a_html: AutoHotkey vyžaduje písanie skriptov a nie je pre netechnických používateľov. Espanso a ďalšie rozširovače pracujú s obyčajným textom alebo markdownom, ale nevkladajú súbory DOCX s úplným formátovaním. Vexo je vytvorené pre ľudí, ktorí pracujú so skutočnými dokumentmi Wordu a chcú ich vkladať do akejkoľvek aplikácie bez otvárania Wordu.
+      a_html: AutoHotkey vyžaduje písanie skriptov a nie je pre netechnických používateľov. Espanso a ďalšie rozširovače pracujú s obyčajným textom alebo markdown/HTMLom, ale nevkladajú súbory DOCX s úplným formátovaním. Vexo je vytvorené pre ľudí, ktorí pracujú so skutočnými dokumentmi Wordu a chcú ich vkladať do akejkoľvek aplikácie bez otvárania Wordu.
     - q: Môžem ho nainštalovať na viac počítačov?
       a_html: Áno, na koľko chcete. Neexistujú žiadne aktivácie ani obmedzenie počtu zariadení. Ak chcete na všetkých používať rovnaké šablóny, umiestnite priečinok do OneDrive, Dropboxu alebo Google Drive.
     - q: Môžem si uložiť e-mailové podpisy s logami a obrázkami?

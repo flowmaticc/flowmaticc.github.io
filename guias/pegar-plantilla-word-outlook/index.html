@@ -1,0 +1,45 @@
+---
+layout: guia
+design: v2
+lang: es
+hreflang_langs: [es]
+title: "Cómo pegar una plantilla de Word en Outlook con formato"
+description: "Pega plantillas .docx en Outlook con negritas, tablas e imágenes sin abrir Word. Pasos con Vexo para Windows."
+heading: "Cómo pegar una plantilla de Word en Outlook"
+canonical: https://flowmaticc.github.io/guias/pegar-plantilla-word-outlook/
+actualizado: 2026-12-26
+seccion: vexo
+---
+<p><strong>Respuesta corta:</strong> guarda la plantilla como <code>.docx</code> en la carpeta de Vexo. En el correo, escribe <code>/</code> y parte del nombre del archivo, elige la plantilla y pulsa Enter. Se pega con su formato, sin abrir Word.</p>
+
+<h2>Qué necesitas</h2>
+<ul>
+  <li>Windows 10 u 11 de 64 bits. Vexo no tiene versión para macOS ni Linux.</li>
+  <li>Vexo, gratis: <a href="{{ site.links.app_download }}" data-umami="descarga-vexo" data-umami-donde="guia-outlook">descarga la versión portable (ZIP)</a>.</li>
+  <li>Tus plantillas en <code>.docx</code>, <code>.odt</code> o <code>.txt</code>. Vexo no necesita que tengas Microsoft Office.</li>
+</ul>
+
+<h2>Pasos</h2>
+<ol>
+  <li>Descomprime <code>Vexo.zip</code> donde quieras y abre <code>Vexo.exe</code>. No necesita instalación.</li>
+  <li>En el asistente, elige el idioma, la carpeta de tus plantillas y el carácter que abre la búsqueda (<code>/</code> por defecto).</li>
+  <li>Guarda cada plantilla en esa carpeta con un nombre reconocible, por ejemplo <code>Presupuesto estándar.docx</code>.</li>
+  <li>Abre un correo en Outlook y coloca el cursor donde quieras el texto.</li>
+  <li>Escribe <code>/</code> y parte del nombre, por ejemplo <code>/presu</code>.</li>
+  <li>Elige la plantilla con las flechas y pulsa Enter, o haz clic en ella. Esc cierra la lista.</li>
+</ol>
+<p>Vexo pega a través del portapapeles, así que sustituye lo que tuvieras copiado.</p>
+
+<h2>Si algo falla</h2>
+<table>
+  <tr><th>Qué pasa</th><th>Qué hacer</th></tr>
+  <tr><td>La plantilla no se pega y Vexo avisa de que está copiada</td><td>Cambiaste de ventana o seguiste escribiendo. Pégala con Ctrl+V.</td></tr>
+  <tr><td>Se pega sin formato</td><td>Usa una plantilla <code>.docx</code> u <code>.odt</code>, no <code>.txt</code>, y comprueba que el correo está en formato HTML.</td></tr>
+  <tr><td>El espacio entre párrafos no es el de Word</td><td>Por defecto se pega como si escribieras en Outlook. En Ajustes → Pegado, activa «Mantener el interlineado y el espacio entre párrafos del documento».</td></tr>
+  <tr><td>La plantilla no aparece</td><td>Comprueba que está en la carpeta de plantillas y que esa subcarpeta no está oculta en Ajustes.</td></tr>
+  <tr><td>En Outlook web la lista sale lejos del cursor</td><td>Instala la extensión opcional <a href="{{ site.links.extension }}">Position Caret</a> para navegadores Chromium.</td></tr>
+</table>
+
+<h2>¿Y sin instalar nada?</h2>
+<p>Outlook tiene sus propios bloques de texto reutilizables (Quick Parts), que conservan el formato, como explica <a href="https://support.microsoft.com/en-us/outlook/create-reuseable-text-blocks-for-email-messages">la ayuda de Microsoft (en inglés)</a>. Te bastan si solo escribes desde Outlook. Vexo encaja mejor si ya tienes archivos de Word o quieres usarlos también en otras aplicaciones.</p>
+<p>Más sobre el programa en <a href="/vexo/">la página de Vexo</a> y <a href="/guias/vexo-espanso-autohotkey/">la comparativa con Espanso y AutoHotkey</a>.</p>

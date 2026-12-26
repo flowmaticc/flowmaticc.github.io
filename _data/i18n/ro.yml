@@ -124,13 +124,13 @@ vexo:
     - label: Fără abrevieri de memorat
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Formatare DOCX/ODT completă
       cells:
       - ✓
-      - ✕ text simplu
+      - ✕
       - ✕
       - ✕
     - label: Fără cont obligatoriu
@@ -160,7 +160,7 @@ vexo:
     - label: Gratuit, fără limite
       cells:
       - ✓
-      - ⚠ limitat
+      - ⚠ depinde
       - ⚠ limitat
       - ✓ gratuit
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Ce versiuni de Windows sunt acceptate?
       a_html: 'Vexo funcționează pe Windows 10 și Windows 11 (64 de biți). Nu necesită Microsoft Office: funcționează cu orice aplicație din sistem. Deocamdată nu există versiune pentru macOS sau Linux.'
     - q: Prin ce diferă de AutoHotkey sau de alte extinderi precum Espanso?
-      a_html: AutoHotkey cere scrierea de scripturi și nu este pentru utilizatori fără cunoștințe tehnice. Espanso și alte extinderi lucrează cu text simplu sau markdown, dar nu lipesc fișiere DOCX cu formatare completă. Vexo e făcut pentru cei care lucrează cu documente Word reale și vor să le lipească în orice aplicație fără să deschidă Word.
+      a_html: AutoHotkey cere scrierea de scripturi și nu este pentru utilizatori fără cunoștințe tehnice. Espanso și alte extinderi lucrează cu text simplu sau markdown/HTML, dar nu lipesc fișiere DOCX cu formatare completă. Vexo e făcut pentru cei care lucrează cu documente Word reale și vor să le lipească în orice aplicație fără să deschidă Word.
     - q: Îl pot instala pe mai multe computere?
       a_html: Da, pe câte doriți. Nu există activări și nici limită de dispozitive. Ca să folosiți aceleași șabloane pe toate, puneți dosarul în OneDrive, Dropbox sau Google Drive.
     - q: Îmi pot salva semnăturile de e-mail cu logouri și imagini?

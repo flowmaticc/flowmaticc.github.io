@@ -124,13 +124,13 @@ vexo:
     - label: 覚える略語はなし
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: DOCX / ODT の完全な書式
       cells:
       - ✓
-      - ✕ テキストのみ
+      - ✕
       - ✕
       - ✕
     - label: アカウント登録不要
@@ -160,7 +160,7 @@ vexo:
     - label: 無料・無制限
       cells:
       - ✓
-      - ⚠ 制限あり
+      - ⚠ ツールによる
       - ⚠ 制限あり
       - ✓ 無料
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: 対応している Windows のバージョンは？
       a_html: Windows 10 と Windows 11（64 ビット）に対応しています。Microsoft Office は不要で、システム上のどのアプリでも使えます。現在、macOS 版と Linux 版はありません。
     - q: AutoHotkey や Espanso などの展開ツールとの違いは？
-      a_html: AutoHotkey はスクリプトを書く必要があり、技術者でない人向きではありません。Espanso などはプレーンテキストや Markdown を扱いますが、DOCX を書式ごと貼り付けることはできません。Vexo は実際の Word 文書で仕事をし、Word を開かずにどのアプリにも貼り付けたい人のためのツールです。
+      a_html: AutoHotkey はスクリプトを書く必要があり、技術者でない人向きではありません。Espanso などはプレーンテキストや Markdown/HTML を扱いますが、DOCX を書式ごと貼り付けることはできません。Vexo は実際の Word 文書で仕事をし、Word を開かずにどのアプリにも貼り付けたい人のためのツールです。
     - q: 複数の PC にインストールできますか？
       a_html: はい、何台でも。認証も台数制限もありません。同じテンプレートを共有するには、フォルダーを OneDrive、Dropbox、Google Drive に置いてください。
     - q: ロゴや画像入りのメール署名を保存できますか？

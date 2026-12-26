@@ -124,13 +124,13 @@ vexo:
     - label: Pole lühendeid, mida meelde jätta
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Täielik DOCX/ODT vorming
       cells:
       - ✓
-      - ✕ lihttekst
+      - ✕
       - ✕
       - ✕
     - label: Konto pole kohustuslik
@@ -160,7 +160,7 @@ vexo:
     - label: Tasuta, piiranguteta
       cells:
       - ✓
-      - ⚠ piiratud
+      - ⚠ oleneb
       - ⚠ piiratud
       - ✓ tasuta
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Milliseid Windowsi versioone toetatakse?
       a_html: 'Vexo töötab Windows 10 ja Windows 11 (64-bitine) peal. See ei vaja Microsoft Office''it: see töötab iga süsteemi rakendusega. macOS-i ega Linuxi versiooni praegu pole.'
     - q: Mille poolest see erineb AutoHotkeyst või teistest laiendajatest, nagu Espanso?
-      a_html: AutoHotkey nõuab skriptide kirjutamist ega sobi mittetehnilistele kasutajatele. Espanso ja teised laiendajad töötavad lihtteksti või markdowniga, kuid ei kleebi DOCX-faile täieliku vorminguga. Vexo on loodud inimestele, kes töötavad päris Wordi dokumentidega ja tahavad neid kleepida mis tahes rakendusse ilma Wordi avamata.
+      a_html: AutoHotkey nõuab skriptide kirjutamist ega sobi mittetehnilistele kasutajatele. Espanso ja teised laiendajad töötavad lihtteksti või markdown/HTMLiga, kuid ei kleebi DOCX-faile täieliku vorminguga. Vexo on loodud inimestele, kes töötavad päris Wordi dokumentidega ja tahavad neid kleepida mis tahes rakendusse ilma Wordi avamata.
     - q: Kas saan selle paigaldada mitmesse arvutisse?
       a_html: Jah, nii mitmesse, kui soovid. Aktiveerimisi ega seadmete piirangut pole. Kui tahad kõigis samu malle kasutada, pane kaust OneDrive'i, Dropboxi või Google Drive'i.
     - q: Kas saan salvestada oma e-posti allkirjad koos logode ja piltidega?

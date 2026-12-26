@@ -1,0 +1,21 @@
+# Guías (solo en español). Salen en /guias/ y, según «herramienta», al final de la página de cada una.
+- url: /guias/pegar-plantilla-word-outlook/
+  herramienta: vexo
+  titulo: "Cómo pegar una plantilla de Word en Outlook"
+  resumen: "Sin abrir Word y con su formato: pasos con Vexo, problemas habituales y la opción que ya trae Outlook."
+- url: /guias/vexo-espanso-autohotkey/
+  herramienta: vexo
+  titulo: "Vexo, Espanso o AutoHotkey: cuál elegir"
+  resumen: "Sistemas, precio, formato y dificultad de cada uno, y para quién es mejor."
+- url: /guias/pasar-google-authenticator-aegis-2fas/
+  herramienta: google-auth
+  titulo: "Cómo pasar Google Authenticator a Aegis o 2FAS"
+  resumen: "Exporta tus cuentas, conviértelas en tu ordenador e impórtalas en la app nueva."
+- url: /guias/estafas-codigos-qr/
+  herramienta: qr-flow
+  titulo: "Estafas con códigos QR: cómo reconocerlas"
+  resumen: "Qué mirar antes de abrir un QR y qué hacer si ya has caído."
+- url: /guias/linux-huella-movil/
+  herramienta: mobile-login
+  titulo: "Entrar en Linux con la huella del móvil Android"
+  resumen: "Instalación, vinculación y límites de MobileLogin en GNOME, sudo y SSH."

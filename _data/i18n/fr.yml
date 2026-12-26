@@ -78,9 +78,9 @@ vexo:
     headers: ["Caractéristique", "Vexo", "Expanseurs à abréviations", "Expanseurs de navigateur", "Outils techniques"]
     rows:
       - label: "Aucune abréviation à mémoriser"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "Mise en forme DOCX / ODT complète"
-        cells: ["✓", "✕ texte brut", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "Sans compte obligatoire"
         cells: ["✓", "⚠ selon les cas", "✕", "✓"]
       - label: "Fonctionne dans les applications de bureau"
@@ -90,7 +90,7 @@ vexo:
       - label: "Vos fichiers, votre dossier"
         cells: ["✓", "⚠ format propriétaire", "✕ cloud", "✓"]
       - label: "Gratuit et sans limites"
-        cells: ["✓", "⚠ limité", "⚠ limité", "✓ gratuit"]
+        cells: ["✓", "⚠ selon les cas", "⚠ limité", "✓ gratuit"]
 
   faq:
     kicker: "/ questions fréquentes"
@@ -109,7 +109,7 @@ vexo:
       - q: "Quelles versions de Windows sont prises en charge ?"
         a_html: "Vexo est compatible avec Windows 10 et Windows 11 (64 bits). Il ne nécessite pas Microsoft Office — il fonctionne avec n'importe quelle application du système. Il n'y a pas de version macOS ni Linux pour le moment."
       - q: "En quoi est-il différent d'AutoHotkey ou d'autres expanseurs comme Espanso ?"
-        a_html: "AutoHotkey nécessite d'écrire des scripts — ce n'est pas pour les utilisateurs non techniques. Espanso et d'autres expanseurs gèrent le texte brut ou le markdown, mais ne collent pas de fichiers DOCX avec une mise en forme complète. Vexo est conçu pour les personnes qui travaillent avec de vrais documents Word et veulent les coller dans n'importe quelle application sans ouvrir Word."
+        a_html: "AutoHotkey nécessite d'écrire des scripts — ce n'est pas pour les utilisateurs non techniques. Espanso et d'autres expanseurs gèrent le texte brut ou le markdown/HTML, mais ne collent pas de fichiers DOCX avec une mise en forme complète. Vexo est conçu pour les personnes qui travaillent avec de vrais documents Word et veulent les coller dans n'importe quelle application sans ouvrir Word."
       - q: "Puis-je l'installer sur plusieurs ordinateurs ?"
         a_html: "Oui, sur autant que vous voulez. Aucune activation ni limite d'appareils. Pour partager les mêmes modèles, placez le dossier dans OneDrive, Dropbox ou Google Drive."
       - q: "Puis-je enregistrer mes signatures d'e-mail avec logos et images ?"

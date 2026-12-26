@@ -65,7 +65,7 @@ vexo:
       - title: "No account, no mandatory cloud"
         text_html: "Many text expanders require creating an account and store your templates on their servers. Your files are yours: they stay in your folder, on your computer."
       - title: "Works in any app"
-        text_html: "Outlook, Word, CRM, websites, chat, and any Windows application where you can type — no exceptions."
+        text_html: "Outlook, Word, CRM, websites, chat, and any Windows application where you can type."
       - title: "Ready in 2 minutes"
         text_html: "Install, point to your folder and start working. No technical setup, no files to edit by hand."
       - title: "Sync without lock-in"
@@ -79,9 +79,9 @@ vexo:
     headers: ["Feature", "Vexo", "Abbreviation-based expanders", "Browser expanders", "Technical tools"]
     rows:
       - label: "No abbreviations to memorize"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "Full DOCX / ODT formatting"
-        cells: ["✓", "✕ plain text", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "No mandatory account"
         cells: ["✓", "⚠ depends", "✕", "✓"]
       - label: "Works in desktop apps"
@@ -91,7 +91,7 @@ vexo:
       - label: "Your files, your folder"
         cells: ["✓", "⚠ proprietary format", "✕ cloud", "✓"]
       - label: "Free, with no limits"
-        cells: ["✓", "⚠ limited", "⚠ limited", "✓ free"]
+        cells: ["✓", "⚠ depends", "⚠ limited", "✓ free"]
 
   faq:
     kicker: "/ frequently asked questions"
@@ -110,7 +110,7 @@ vexo:
       - q: "Which Windows versions are supported?"
         a_html: "Vexo is compatible with Windows 10 and Windows 11 (64-bit). It doesn't require Microsoft Office — it works with any application on the system. There's no macOS or Linux version at this time."
       - q: "How is it different from AutoHotkey or other expanders like Espanso?"
-        a_html: "AutoHotkey requires writing scripts — it's not for non-technical users. Espanso and other expanders handle plain text or markdown, but don't paste DOCX files with full formatting. Vexo is built for people who work with real Word documents and want to paste them into any app without opening Word."
+        a_html: "AutoHotkey requires writing scripts — it's not for non-technical users. Espanso and other expanders handle plain text or markdown/HTML, but don't paste DOCX files with full formatting. Vexo is built for people who work with real Word documents and want to paste them into any app without opening Word."
       - q: "Can I install it on several computers?"
         a_html: "Yes, on as many as you like. There are no activations and no device limit. To share the same templates across them, point the folder to OneDrive, Dropbox or Google Drive."
       - q: "Can I save my email signatures with logos and images?"

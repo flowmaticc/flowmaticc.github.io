@@ -71,7 +71,7 @@ vexo:
       - title: "Sin cuenta, sin nube obligatoria"
         text_html: "Muchos expansores requieren crear una cuenta y almacenan tus plantillas en sus servidores. Tus archivos son tuyos: permanecen en tu carpeta, en tu equipo."
       - title: "Funciona en cualquier app"
-        text_html: "Outlook, Word, CRM, webs, chat y cualquier aplicación de Windows donde puedas escribir — sin excepción."
+        text_html: "Outlook, Word, CRM, webs, chat y cualquier aplicación de Windows donde puedas escribir."
       - title: "Listo en 2 minutos"
         text_html: "Instalas, señalas tu carpeta y empiezas a trabajar. Sin configuración técnica ni archivos que editar a mano."
       - title: "Sync sin lock-in"
@@ -85,9 +85,9 @@ vexo:
     headers: ["Característica", "Vexo", "Expansores con abreviaturas", "Expansores de navegador", "Herramientas técnicas"]
     rows:
       - label: "Sin abreviaturas a memorizar"
-        cells: ["✓", "✕", "✕", "✕"]
+        cells: ["✓", "⚠", "✕", "✕"]
       - label: "Formato DOCX / ODT completo"
-        cells: ["✓", "✕ texto plano", "✕", "✕"]
+        cells: ["✓", "✕", "✕", "✕"]
       - label: "Sin cuenta obligatoria"
         cells: ["✓", "⚠ depende", "✕", "✓"]
       - label: "Funciona en apps de escritorio"
@@ -97,7 +97,7 @@ vexo:
       - label: "Tus archivos, tu carpeta"
         cells: ["✓", "⚠ formato propio", "✕ nube", "✓"]
       - label: "Gratis y sin límites"
-        cells: ["✓", "⚠ limitada", "⚠ limitada", "✓ gratis"]
+        cells: ["✓", "⚠ depende", "⚠ limitada", "✓ gratis"]
 
   faq:
     kicker: "/ preguntas frecuentes"
@@ -116,7 +116,7 @@ vexo:
       - q: "¿Qué versiones de Windows son compatibles?"
         a_html: "Vexo es compatible con Windows 10 y Windows 11 (64 bits). No requiere instalar Microsoft Office — funciona con cualquier aplicación del sistema. No hay versión para macOS ni Linux por el momento."
       - q: "¿En qué se diferencia de AutoHotkey o de otros expansores como Espanso?"
-        a_html: "AutoHotkey requiere programar scripts — no es para usuarios no técnicos. Espanso y otros expansores manejan texto plano o markdown, pero no pegan archivos DOCX con formato completo. Vexo está pensado para quienes trabajan con documentos Word reales y quieren pegarlos en cualquier app sin abrir Word."
+        a_html: "AutoHotkey requiere programar scripts — no es para usuarios no técnicos. Espanso y otros expansores manejan texto plano o markdown/HTML, pero no pegan archivos DOCX con formato completo. Vexo está pensado para quienes trabajan con documentos Word reales y quieren pegarlos en cualquier app sin abrir Word."
       - q: "¿Puedo instalarlo en varios equipos?"
         a_html: "Sí, en todos los que quieras. No hay activaciones ni límite de equipos. Si quieres las mismas plantillas en todos, apunta la carpeta a OneDrive, Dropbox o Google Drive."
       - q: "¿Puedo guardar mis firmas de correo con logos e imágenes?"

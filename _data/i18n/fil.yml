@@ -124,13 +124,13 @@ vexo:
     - label: Walang daglat na isasaulo
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Buong format ng DOCX / ODT
       cells:
       - ✓
-      - ✕ plain text
+      - ✕
       - ✕
       - ✕
     - label: Walang sapilitang account
@@ -160,7 +160,7 @@ vexo:
     - label: Libre, walang limitasyon
       cells:
       - ✓
-      - ⚠ limitado
+      - ⚠ depende
       - ⚠ limitado
       - ✓ libre
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Aling mga bersyon ng Windows ang suportado?
       a_html: Tugma ang Vexo sa Windows 10 at Windows 11 (64-bit). Hindi kailangan ang Microsoft Office — gumagana sa anumang application sa system. Wala pang bersyon para sa macOS o Linux.
     - q: Ano ang pinagkaiba nito sa AutoHotkey o sa expander gaya ng Espanso?
-      a_html: Kailangan ng pagsulat ng script sa AutoHotkey — hindi ito para sa hindi teknikal. Plain text o markdown ang hawak ng Espanso at iba pa, pero hindi nagpe-paste ng DOCX na buo ang format. Para ang Vexo sa mga gumagamit ng totoong dokumentong Word na gustong i-paste ito sa kahit anong app nang hindi binubuksan ang Word.
+      a_html: Kailangan ng pagsulat ng script sa AutoHotkey — hindi ito para sa hindi teknikal. Plain text o markdown/HTML ang hawak ng Espanso at iba pa, pero hindi nagpe-paste ng DOCX na buo ang format. Para ang Vexo sa mga gumagamit ng totoong dokumentong Word na gustong i-paste ito sa kahit anong app nang hindi binubuksan ang Word.
     - q: Puwede ba itong i-install sa maraming computer?
       a_html: Oo, gaano man karami. Walang activation at limitasyon sa device. Para pare-pareho ang template, ituro ang folder sa OneDrive, Dropbox o Google Drive.
     - q: Mase-save ko ba ang mga lagda sa email na may logo at larawan?

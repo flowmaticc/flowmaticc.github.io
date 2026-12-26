@@ -124,13 +124,13 @@ vexo:
     - label: Yodlanadigan qisqartma yo‘q
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: To‘liq DOCX / ODT formatlashi
       cells:
       - ✓
-      - ✕ oddiy matn
+      - ✕
       - ✕
       - ✕
     - label: Majburiy hisob yo‘q
@@ -160,7 +160,7 @@ vexo:
     - label: Bepul va cheksiz
       cells:
       - ✓
-      - ⚠ cheklangan
+      - ⚠ bog‘liq
       - ⚠ cheklangan
       - ✓ bepul
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Windows’ning qaysi versiyalari qo‘llab-quvvatlanadi?
       a_html: Vexo Windows 10 va Windows 11 (64 bit) bilan mos. Microsoft Office talab qilinmaydi — tizimdagi istalgan dastur bilan ishlaydi. Hozircha macOS yoki Linux versiyasi yo‘q.
     - q: AutoHotkey yoki Espanso kabi kengaytiruvchilardan nimasi bilan farq qiladi?
-      a_html: AutoHotkey skript yozishni talab qiladi — texnik bo‘lmagan foydalanuvchilar uchun emas. Espanso va boshqalar oddiy matn yoki markdown bilan ishlaydi, lekin DOCX fayllarini to‘liq formati bilan qo‘ymaydi. Vexo haqiqiy Word hujjatlari bilan ishlab, ularni Word’ni ochmasdan istalgan dasturga qo‘ymoqchi bo‘lganlar uchun.
+      a_html: AutoHotkey skript yozishni talab qiladi — texnik bo‘lmagan foydalanuvchilar uchun emas. Espanso va boshqalar oddiy matn yoki markdown/HTML bilan ishlaydi, lekin DOCX fayllarini to‘liq formati bilan qo‘ymaydi. Vexo haqiqiy Word hujjatlari bilan ishlab, ularni Word’ni ochmasdan istalgan dasturga qo‘ymoqchi bo‘lganlar uchun.
     - q: Bir nechta kompyuterga o‘rnatsam bo‘ladimi?
       a_html: Ha, istaganingizcha. Faollashtirish va qurilma cheklovi yo‘q. Hammasida bir xil shablon bo‘lishi uchun jildni OneDrive, Dropbox yoki Google Drive’ga yo‘naltiring.
     - q: Logotip va rasmli pochta imzolarimni saqlay olamanmi?

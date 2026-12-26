@@ -124,13 +124,13 @@ vexo:
     - label: Nav jāiegaumē saīsinājumi
       cells:
       - ✓
-      - ✕
+      - ⚠
       - ✕
       - ✕
     - label: Pilns DOCX/ODT formatējums
       cells:
       - ✓
-      - ✕ vienkāršs teksts
+      - ✕
       - ✕
       - ✕
     - label: Konts nav obligāts
@@ -160,7 +160,7 @@ vexo:
     - label: Bez maksas, bez ierobežojumiem
       cells:
       - ✓
-      - ⚠ ierobežots
+      - ⚠ atkarīgs
       - ⚠ ierobežots
       - ✓ bez maksas
   faq:
@@ -180,7 +180,7 @@ vexo:
     - q: Kuras Windows versijas tiek atbalstītas?
       a_html: 'Vexo darbojas operētājsistēmā Windows 10 un Windows 11 (64 bitu). Tam nav vajadzīgs Microsoft Office: tas darbojas ar jebkuru sistēmas lietotni. Pagaidām nav versijas macOS vai Linux.'
     - q: Ar ko tas atšķiras no AutoHotkey vai citiem paplašinātājiem, piemēram, Espanso?
-      a_html: AutoHotkey prasa rakstīt skriptus, un tas nav paredzēts netehniskiem lietotājiem. Espanso un citi paplašinātāji strādā ar vienkāršu tekstu vai markdown, bet neielīmē DOCX failus ar pilnu formatējumu. Vexo ir radīts cilvēkiem, kuri strādā ar īstiem Word dokumentiem un vēlas tos ielīmēt jebkurā lietotnē, neatverot Word.
+      a_html: AutoHotkey prasa rakstīt skriptus, un tas nav paredzēts netehniskiem lietotājiem. Espanso un citi paplašinātāji strādā ar vienkāršu tekstu vai markdown/HTML, bet neielīmē DOCX failus ar pilnu formatējumu. Vexo ir radīts cilvēkiem, kuri strādā ar īstiem Word dokumentiem un vēlas tos ielīmēt jebkurā lietotnē, neatverot Word.
     - q: Vai varu to instalēt vairākos datoros?
       a_html: Jā, tik daudzos, cik vēlaties. Nav aktivizāciju un nav ierīču ierobežojuma. Lai visos izmantotu tās pašas veidnes, ievietojiet mapi OneDrive, Dropbox vai Google Drive.
     - q: Vai varu saglabāt e-pasta parakstus ar logotipiem un attēliem?
