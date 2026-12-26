@@ -1,8 +1,10 @@
-"""Imágenes para compartir (og) de Flowmaticc y Vexo, con Edge sin ventana.
-Uso: python _herramientas/crear_og.py <carpeta de la web>"""
-import os, subprocess, sys
+"""Imágenes para compartir (og) de Flowmaticc y sus herramientas, con Edge (o Chromium) sin ventana.
+Uso: python _herramientas/crear_og.py <carpeta de la web> [nombres…]
+Sin nombres crea todas; con nombres (p. ej. og_garbillo_es) solo esas.
+Otro navegador: variable de entorno NAVEGADOR."""
+import os, pathlib, subprocess, sys
 D=os.path.dirname(os.path.abspath(__file__)); WEB=sys.argv[1]
-EDGE=r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+EDGE=os.environ.get("NAVEGADOR") or r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 BASE="""<!doctype html><meta charset=utf-8>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>*{box-sizing:border-box;margin:0;padding:0}html,body{width:1200px;height:630px;overflow:hidden}
@@ -43,9 +45,46 @@ FLOW="""<div style="position:absolute;left:72px;top:74px" class=marca><span clas
 <span class=chip style="background:#caff33;color:#111;border-color:#caff33">Vexo · Windows</span><span class=chip>Garbillo · Android</span><span class=chip>Google Auth Extractor</span></div>
 <div style="position:absolute;right:72px;bottom:44px" class=url>flowmaticc.github.io</div>
 <div style="position:absolute;right:90px;top:120px;width:200px;height:200px;background:#caff33;display:grid;place-items:center;font-family:'DM Mono',monospace;font-size:120px;color:#111;transform:rotate(0deg)">/</div>"""
+def img(ruta): return pathlib.Path(WEB,'img',*ruta.split('/')).resolve().as_uri()
+def ficha(ceja, titulo, chips, ruta, visual):
+    chips=''.join(f'<span class=chip{" style=background:#caff33;color:#111;border-color:#caff33" if i==0 else ""}>{c}</span>' for i,c in enumerate(chips))
+    return f"""<div style="position:absolute;left:72px;top:74px" class=marca><span class=m>/</span>Flowmaticc</div>
+<div style="position:absolute;left:72px;top:170px;width:640px"><div class=ceja>{ceja}</div>
+<h1 style="margin-top:22px;font-size:66px;line-height:.98">{titulo}</h1>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:34px">{chips}</div></div>
+{visual}<div style="position:absolute;left:72px;bottom:44px" class=url>flowmaticc.github.io/{ruta}</div>"""
+def movil(ruta): return f'<img src="{img(ruta)}" style="position:absolute;left:800px;top:70px;width:320px;border-radius:26px;border:1px solid #2d2d29;box-shadow:0 30px 70px rgba(0,0,0,.6)">'
+def ventana(ruta): return f'<img src="{img(ruta)}" style="position:absolute;left:750px;top:70px;width:400px;border-radius:10px;box-shadow:0 30px 70px rgba(0,0,0,.6)">'
+def icono(ruta): return f'<img src="{img(ruta)}" style="position:absolute;right:100px;top:190px;width:250px;height:250px">'
+
+HERRAMIENTAS={
+ 'garbillo':('bloqueador',{
+  'es':('/ garbillo · android · gratis','Adiós a los anuncios y a las <span>webs peligrosas.</span>',['Sin root','Código abierto','Nada sale del móvil']),
+  'en':('/ garbillo · android · free','Goodbye ads and <span>dangerous sites.</span>',['No root','Open source','Nothing leaves the phone'])},
+  lambda l: movil('bloqueador/inicio.webp')),
+ 'qr-flow':('qr-flow',{
+  'es':('/ qr-flow · android · gratis','Lee códigos QR sin miedo a las <span>estafas.</span>',['Sin Internet','Código abierto','Historial cifrado']),
+  'en':('/ qr-flow · android · free','Scan QR codes without fear of <span>scams.</span>',['No internet','Open source','Encrypted history'])},
+  lambda l: movil('qr-flow/'+('en/' if l=='en' else '')+'resultado-peligroso.webp')),
+ 'mobile-login':('mobile-login',{
+  'es':('/ mobilelogin · linux + android · gratis','Entra en Linux con la <span>huella de tu móvil.</span>',['GNOME · sudo · SSH','Sin nube','Código abierto']),
+  'en':('/ mobilelogin · linux + android · free','Sign in to Linux with your <span>phone’s fingerprint.</span>',['GNOME · sudo · SSH','No cloud','Open source'])},
+  lambda l: icono('mobile-login/icono.svg')),
+ 'google-auth':('google-auth-extractor',{
+  'es':('/ google auth extractor · gratis','Saca tus códigos 2FA de <span>Google Authenticator.</span>',['TXT · Aegis · 2FAS · CSV','Código abierto','Sin conexión']),
+  'en':('/ google auth extractor · free','Get your 2FA codes out of <span>Google Authenticator.</span>',['TXT · Aegis · 2FAS · CSV','Open source','Offline'])},
+  lambda l: ventana('google-auth-extractor/'+('screenshot4_enEN.png' if l=='en' else 'screenshot2.png'))),
+}
+
 def render(nombre, cuerpo, salida):
+    if sys.argv[2:] and nombre not in sys.argv[2:]: return
     html=os.path.join(D,nombre+'.html'); open(html,'w',encoding='utf-8').write(BASE.replace('%s',cuerpo))
-    subprocess.run([EDGE,'--headless=new','--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1','--virtual-time-budget=5000',f'--screenshot={salida}','--window-size=1200,630','file:///'+html.replace(chr(92),'/')],capture_output=True,timeout=90)
+    subprocess.run([EDGE,'--headless=new',*(['--no-sandbox'] if os.name!='nt' else []),'--disable-gpu','--hide-scrollbars','--force-device-scale-factor=1','--virtual-time-budget=5000',f'--screenshot={salida}','--window-size=1200,630',pathlib.Path(html).resolve().as_uri()],capture_output=True,timeout=90)
+    os.remove(html)
     print(nombre, os.path.exists(salida))
 render('og_vexo',VEXO,os.path.join(WEB,'img','vexo','og-vexo.png'))
 render('og_flowmaticc',FLOW,os.path.join(WEB,'img','marca','og-flowmaticc.png'))
+for ident,(carpeta,textos,visual) in HERRAMIENTAS.items():
+    for l,(ceja,titulo,chips) in textos.items():
+        ruta=('en/' if l=='en' else '')+('google-auth-extractor' if ident=='google-auth' else ident)
+        render(f'og_{ident}_{l}',ficha(ceja,titulo,chips,ruta,visual(l)),os.path.join(WEB,'img',carpeta,f'og-{ident}-{l}.png'))
