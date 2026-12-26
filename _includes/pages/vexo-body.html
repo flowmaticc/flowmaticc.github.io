@@ -16,7 +16,9 @@
   "url": "{{ site.url }}{{ page.url }}",
   "downloadUrl": "{{ site.links.app_download }}",
   "softwareVersion": "4.1.0.0",
+{%- if site.store_publicada %}
   "installUrl": "{{ site.links.store }}",
+{%- endif %}
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "publisher": { "@type": "Organization", "name": "Flowmaticc", "url": "{{ site.url }}" }
 }
@@ -53,7 +55,11 @@
 
     <div class="hero-actions">
       <a href="{{ site.links.app_download }}" class="button-primary" data-umami="descarga-vexo" data-umami-donde="inicio-principal">{{ t.hero.cta_download }}</a>
+      {%- if site.store_publicada %}
       <a href="{{ site.links.store }}" class="button-secondary button-store" target="_blank" rel="noopener" data-umami="store-vexo" data-umami-donde="inicio-principal"><svg class="ms-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>{{ t.hero.cta_store }}</a>
+      {%- else %}
+      <span class="button-secondary button-store store-pronto"><svg class="ms-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>{{ site.data.store_pronto[page.lang] | default: site.data.store_pronto.es }}</span>
+      {%- endif %}
     </div>
   </div>
 
@@ -332,7 +338,11 @@ fetch("https://api.github.com/repos/flowmaticc/vexo-releases/releases/latest")
   <h2>{{ t.final_cta.title }}</h2>
   <p>{{ t.final_cta.text }}</p>
   <a href="{{ site.links.app_download }}" class="cta-button" data-umami="descarga-vexo" data-umami-donde="inicio-final">{{ t.final_cta.button }}</a>
+  {%- if site.store_publicada %}
   <a href="{{ site.links.store }}" class="cta-store" target="_blank" rel="noopener" data-umami="store-vexo" data-umami-donde="inicio-final"><svg class="ms-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>{{ t.hero.cta_store }}</a>
+  {%- else %}
+  <span class="cta-store store-pronto"><svg class="ms-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>{{ site.data.store_pronto[page.lang] | default: site.data.store_pronto.es }}</span>
+  {%- endif %}
 </div>
 </section>
 
