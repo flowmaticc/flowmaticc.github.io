@@ -89,7 +89,7 @@
 <div class="video-lightbox" id="videoLightbox">
   <div class="video-lightbox-inner">
     <button type="button" class="video-lightbox-close" id="videoLightboxClose" aria-label="{{ t.hero.video_close_label }}">×</button>
-    <video id="videoLightboxPlayer" disablepictureinpicture playsinline muted preload="none" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4">
+    <video id="videoLightboxPlayer" disablepictureinpicture playsinline muted loop preload="none" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4">
       {{ t.hero.video_fallback }}
     </video>
     <div class="video-lightbox-cual">
@@ -115,10 +115,6 @@
     lightboxVideo.play().catch(function () {});
   }
   cuales.forEach(function (b, i) { b.addEventListener('click', function () { poner(i); }); });
-  // Al acabar uno, el otro
-  lightboxVideo.addEventListener('ended', function () {
-    poner((cuales.findIndex(function (b) { return b.classList.contains('activo'); }) + 1) % cuales.length);
-  });
 
   function openLightbox(b) {
     tarjeta = b;

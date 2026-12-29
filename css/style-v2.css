@@ -497,7 +497,7 @@ body.menu-open { overflow: hidden; }
 .video-lightbox-inner {
   position: relative;
   width: 100%;
-  max-width: 1150px;
+  max-width: min(1150px, calc((100vh - 160px) * 16 / 9)); /* el vídeo entero, con la × y los botones */
 }
 
 .video-lightbox video {
@@ -531,11 +531,10 @@ body.menu-open { overflow: hidden; }
 .video-marco { position: relative; }
 .video-marco video { cursor: pointer; }
 .video-mandos {
-  position: absolute; inset: auto 1px 1px; display: flex; justify-content: space-between; padding: 34px 12px 12px;
-  background: linear-gradient(transparent, rgba(0, 0, 0, .7)); opacity: 0; pointer-events: none; transition: opacity .25s ease;
+  position: absolute; inset: auto 1px 1px; display: flex; justify-content: space-between; padding: 12px;
+  opacity: 0; pointer-events: none; transition: opacity .25s ease;
 }
 .video-marco:hover .video-mandos, .video-marco:focus-within .video-mandos, .video-marco.parado .video-mandos { opacity: 1; }
-.video-mandos i { position: absolute; left: 0; bottom: 0; width: 0; height: 3px; background: var(--lime); }
 .video-mandos button { width: 42px; height: 42px; display: grid; place-items: center; padding: 0; border: 0; background: rgba(0, 0, 0, .6); color: white; cursor: pointer; pointer-events: auto; }
 .video-mandos button:hover { color: var(--lime); }
 .video-mandos svg { width: 22px; height: 22px; fill: currentColor; }

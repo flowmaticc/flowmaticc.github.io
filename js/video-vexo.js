@@ -1,6 +1,7 @@
 /*
  * video-vexo.js — Controles de los vídeos ampliados (.video-lightbox): solo
- * play/pausa y pantalla completa, sin el menú del navegador (descargar…).
+ * play/pausa y pantalla completa, sin el menú del navegador (descargar…)
+ * ni barra de tiempo.
  */
 (function () {
   function icono(d) { return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' + d + '"/></svg>'; }
@@ -11,12 +12,12 @@
     var marco = document.createElement("div"), barra = document.createElement("div");
     marco.className = "video-marco";
     barra.className = "video-mandos";
-    barra.innerHTML = '<i></i><button type="button" aria-label="Play / Pause"></button><button type="button" aria-label="Fullscreen">' + AMPLIAR + "</button>";
+    barra.innerHTML = '<button type="button" aria-label="Play / Pause"></button><button type="button" aria-label="Fullscreen">' + AMPLIAR + "</button>";
     v.parentNode.insertBefore(marco, v);
     marco.appendChild(v);
     marco.appendChild(barra);
     v.controls = false;
-    var linea = barra.firstChild, play = barra.children[1], ampliar = barra.children[2];
+    var play = barra.children[0], ampliar = barra.children[1];
 
     function alternar() { if (v.paused) v.play().catch(function () {}); else v.pause(); }
     function pintar() { play.innerHTML = v.paused ? PLAY : PAUSA; marco.classList.toggle("parado", v.paused); }
@@ -30,7 +31,6 @@
     ampliar.addEventListener("click", completa);
     v.addEventListener("play", pintar);
     v.addEventListener("pause", pintar);
-    v.addEventListener("timeupdate", function () { linea.style.width = (v.duration ? 100 * v.currentTime / v.duration : 0) + "%"; });
     pintar();
   });
 })();
