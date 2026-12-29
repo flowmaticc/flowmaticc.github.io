@@ -1,7 +1,22 @@
 {%- comment -%} Lo que se ve de cada herramienta en su tarjeta (include.h). Siempre su aspecto real. {%- endcomment -%}
 {%- assign v = include.h.visual -%}
-{%- if v.tipo == 'demo-vexo' -%}
-  {% include demo-vexo.html id="demo-tarjeta" compacta=true %}
+{%- if v.tipo == 'video-vexo' -%}
+  {%- assign _v = page.lang | default: 'es' -%}{%- if _v == 'my' -%}{%- assign _v = 'en' -%}{%- endif %}
+  <video class="vis-video" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4" poster="{{ site.links.videos }}/ejemplos-{{ _v }}.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="Vexo"></video>
+  <script>
+  // Se reproduce solo mientras se ve en pantalla; si lo paran a mano, se queda parado
+  (function () {
+    var v = document.querySelector('.vis-video'), parado = false, solo = false;
+    if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.muted = true;
+    v.addEventListener('pause', function () { if (!solo) parado = true; solo = false; });
+    v.addEventListener('play', function () { parado = false; });
+    new IntersectionObserver(function (e) {
+      if (e[e.length - 1].isIntersecting) { if (!parado) v.play().catch(function () {}); }
+      else if (!v.paused) { solo = true; v.pause(); }
+    }, { threshold: .5 }).observe(v);
+  })();
+  </script>
 {%- elsif v.tipo == 'movil' -%}
   {%- comment -%} src_en: la misma captura en inglés, para todas las páginas que no están en español. {%- endcomment -%}
   {%- assign _src = v.src -%}{%- if v.src_en and page.lang and page.lang != 'es' -%}{%- assign _src = v.src_en -%}{%- endif -%}

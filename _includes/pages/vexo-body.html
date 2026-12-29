@@ -66,15 +66,26 @@
   <!-- DEMO INTERACTIVA: el popup real de Vexo en un correo de prueba -->
   <div class="hero-demo">
     {% include demo-vexo.html id="demo-hero" %}
-    <button type="button" class="ver-video" id="videoExpandBtn" aria-label="{{ t.hero.video_aria_label }}">▶ {{ s.ver_video }}</button>
+  </div>
+
+  <!-- VÍDEOS: portada de cada uno; al pulsarla se abre ampliado -->
+  {%- comment -%} Birmano: Vexo no está en la Store en ese idioma y no tiene vídeo {%- endcomment -%}
+  {%- assign _v = page.lang | default: 'es' -%}{%- if _v == 'my' -%}{%- assign _v = 'en' -%}{%- endif %}
+  <div class="hero-videos">
+    {%- assign _tipos = 'ejemplos,general' | split: ',' %}
+    {%- for tipo in _tipos %}
+    <button type="button" class="video-tarjeta" data-abrir-video="{{ forloop.index0 }}" aria-label="{{ s.ver_video }} {{ forloop.index }}">
+      <img src="{{ site.links.videos }}/{{ tipo }}-{{ _v }}.jpg" width="960" height="540" alt="" decoding="async">
+      <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
+      <span class="video-pie" aria-hidden="true"><b>{{ s.ver_video }}</b><i>{{ site.data.videos_vexo[_v][tipo] }}</i></span>
+    </button>
+    {%- endfor %}
   </div>
 
 </div>
 </section>
 
 <!-- Lightbox: los dos vídeos de Vexo (ejemplos y general), en el idioma de la página -->
-{%- comment -%} Birmano: Vexo no está en la Store en ese idioma y no tiene vídeo {%- endcomment -%}
-{%- assign _v = page.lang | default: 'es' -%}{%- if _v == 'my' -%}{%- assign _v = 'en' -%}{%- endif %}
 <div class="video-lightbox" id="videoLightbox">
   <div class="video-lightbox-inner">
     <button type="button" class="video-lightbox-close" id="videoLightboxClose" aria-label="{{ t.hero.video_close_label }}">×</button>
@@ -90,11 +101,12 @@
 
 <script>
 (function () {
-  var expandBtn = document.getElementById('videoExpandBtn');
+  var tarjetas = Array.prototype.slice.call(document.querySelectorAll('[data-abrir-video]'));
+  var tarjeta;
   var lightbox = document.getElementById('videoLightbox');
   var closeBtn = document.getElementById('videoLightboxClose');
   var lightboxVideo = document.getElementById('videoLightboxPlayer');
-  if (!expandBtn || !lightbox) return;
+  if (!tarjetas.length || !lightbox) return;
   var cuales = Array.prototype.slice.call(lightbox.querySelectorAll('[data-video]'));
 
   function poner(n) {
@@ -108,21 +120,22 @@
     poner((cuales.findIndex(function (b) { return b.classList.contains('activo'); }) + 1) % cuales.length);
   });
 
-  function openLightbox(e) {
-    if (e) e.stopPropagation();
+  function openLightbox(b) {
+    tarjeta = b;
     lightbox.classList.add('active');
     document.body.classList.add('video-lightbox-open');
-    lightboxVideo.currentTime = 0;
-    lightboxVideo.play().catch(function () {});
+    poner(+b.getAttribute('data-abrir-video'));
+    closeBtn.focus();
   }
 
   function closeLightbox() {
     lightbox.classList.remove('active');
     document.body.classList.remove('video-lightbox-open');
     lightboxVideo.pause();
+    if (tarjeta) tarjeta.focus({ preventScroll: true });
   }
 
-  expandBtn.addEventListener('click', openLightbox);
+  tarjetas.forEach(function (b) { b.addEventListener('click', function () { openLightbox(b); }); });
   closeBtn.addEventListener('click', closeLightbox);
 
   lightbox.addEventListener('click', function (e) {
