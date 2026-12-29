@@ -528,6 +528,21 @@ body.menu-open { overflow: hidden; }
 
 .video-lightbox-close:hover { border-color: var(--lime); color: var(--lime); }
 
+.video-marco { position: relative; }
+.video-marco video { cursor: pointer; }
+.video-mandos {
+  position: absolute; inset: auto 1px 1px; display: flex; justify-content: space-between; padding: 34px 12px 12px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, .7)); opacity: 0; pointer-events: none; transition: opacity .25s ease;
+}
+.video-marco:hover .video-mandos, .video-marco:focus-within .video-mandos, .video-marco.parado .video-mandos { opacity: 1; }
+.video-mandos i { position: absolute; left: 0; bottom: 0; width: 0; height: 3px; background: var(--lime); }
+.video-mandos button { width: 42px; height: 42px; display: grid; place-items: center; padding: 0; border: 0; background: rgba(0, 0, 0, .6); color: white; cursor: pointer; pointer-events: auto; }
+.video-mandos button:hover { color: var(--lime); }
+.video-mandos svg { width: 22px; height: 22px; fill: currentColor; }
+@media (hover: none) { .video-mandos { opacity: 1; } }
+.video-marco:fullscreen { background: #000; }
+.video-marco:fullscreen video { height: 100%; max-height: none; border: 0; }
+
 .video-lightbox-cual { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
 .video-lightbox-cual button {
   width: 34px;

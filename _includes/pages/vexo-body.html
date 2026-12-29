@@ -89,7 +89,7 @@
 <div class="video-lightbox" id="videoLightbox">
   <div class="video-lightbox-inner">
     <button type="button" class="video-lightbox-close" id="videoLightboxClose" aria-label="{{ t.hero.video_close_label }}">×</button>
-    <video id="videoLightboxPlayer" controls playsinline muted preload="none" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4">
+    <video id="videoLightboxPlayer" disablepictureinpicture playsinline muted preload="none" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4">
       {{ t.hero.video_fallback }}
     </video>
     <div class="video-lightbox-cual">
@@ -404,3 +404,4 @@ document.querySelectorAll(".faq-question").forEach(button => {
 </script>
 
 <script src="/js/demo-vexo.js?v=1" defer></script>
+<script src="/js/video-vexo.js?v=1" defer></script>
