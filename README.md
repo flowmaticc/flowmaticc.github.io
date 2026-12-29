@@ -20,6 +20,8 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 Las direcciones antiguas (`/utilities/extension/`, `/utilities/bloqueador-android/`, `/utilities/google-auth/`, `/novedades/`, `/xx/changelog/`, `/ayuda/`)
 redirigen a las nuevas (`_layouts/redirect.html`): Vexo instalado y la ficha de la Chrome Web Store las usan.
 
+Los vídeos de `/vexo/` (dos por idioma) están en su propio repositorio, `flowmaticc/vexo-videos` (también GitHub Pages, `links.videos` en `_config.yml`): pesan unos 230 MB.
+
 ## Añadir una herramienta
 
 1. Una entrada en `_data/herramientas.yml` (nombre, estado, plataformas, ruta, visual y textos por idioma).

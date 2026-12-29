@@ -72,14 +72,19 @@
 </div>
 </section>
 
-<!-- Lightbox: ampliar el vídeo del producto sin salir de la web -->
+<!-- Lightbox: los dos vídeos de Vexo (ejemplos y general), en el idioma de la página -->
+{%- comment -%} Birmano: Vexo no está en la Store en ese idioma y no tiene vídeo {%- endcomment -%}
+{%- assign _v = page.lang | default: 'es' -%}{%- if _v == 'my' -%}{%- assign _v = 'en' -%}{%- endif %}
 <div class="video-lightbox" id="videoLightbox">
   <div class="video-lightbox-inner">
     <button type="button" class="video-lightbox-close" id="videoLightboxClose" aria-label="{{ t.hero.video_close_label }}">×</button>
-    <video id="videoLightboxPlayer" controls playsinline loop>
-      <source src="/videos/vexo-popup-outlook.webm" type="video/webm">
+    <video id="videoLightboxPlayer" controls playsinline muted preload="none" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4">
       {{ t.hero.video_fallback }}
     </video>
+    <div class="video-lightbox-cual">
+      <button type="button" class="activo" data-video="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4" aria-label="{{ s.ver_video }} 1">1</button>
+      <button type="button" data-video="{{ site.links.videos }}/general-{{ _v }}.mp4" aria-label="{{ s.ver_video }} 2">2</button>
+    </div>
   </div>
 </div>
 
@@ -90,6 +95,18 @@
   var closeBtn = document.getElementById('videoLightboxClose');
   var lightboxVideo = document.getElementById('videoLightboxPlayer');
   if (!expandBtn || !lightbox) return;
+  var cuales = Array.prototype.slice.call(lightbox.querySelectorAll('[data-video]'));
+
+  function poner(n) {
+    cuales.forEach(function (b, i) { b.classList.toggle('activo', i === n); });
+    lightboxVideo.src = cuales[n].getAttribute('data-video');
+    lightboxVideo.play().catch(function () {});
+  }
+  cuales.forEach(function (b, i) { b.addEventListener('click', function () { poner(i); }); });
+  // Al acabar uno, el otro
+  lightboxVideo.addEventListener('ended', function () {
+    poner((cuales.findIndex(function (b) { return b.classList.contains('activo'); }) + 1) % cuales.length);
+  });
 
   function openLightbox(e) {
     if (e) e.stopPropagation();

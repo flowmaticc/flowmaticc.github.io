@@ -528,6 +528,18 @@ body.menu-open { overflow: hidden; }
 
 .video-lightbox-close:hover { border-color: var(--lime); color: var(--lime); }
 
+.video-lightbox-cual { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+.video-lightbox-cual button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+}
+.video-lightbox-cual button:hover,
+.video-lightbox-cual .activo { border-color: var(--lime); color: var(--lime); }
+
 body.video-lightbox-open { overflow: hidden; }
 
 .window-top {
