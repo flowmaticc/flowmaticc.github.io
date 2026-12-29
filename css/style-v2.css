@@ -430,7 +430,12 @@ body.menu-open { overflow: hidden; }
   font-weight: 700;
   transition: background .2s ease, color .2s ease;
 }
-.cta-store:hover { background: #111; color: white; }
+.store-oficial { display: inline-block; line-height: 0; vertical-align: middle; transition: transform .2s ease; }
+.store-oficial img { display: block; height: 44px; width: auto; }
+.store-oficial:hover { transform: translateY(-2px); }
+.final-cta .store-oficial { margin: 6px 0 6px 10px; }
+.herramienta-acciones { align-items: center; }
+@media (max-width: 640px) { .final-cta .store-oficial { margin-left: 0; } .hero-grid > *, .section-header > * { min-width: 0; } h1, h2, h3 { overflow-wrap: break-word; } .hero-actions .store-oficial img { margin: 0 auto; } }
 /* «Próximamente»: se ve, pero no es un enlace */
 .store-pronto { cursor: default; opacity: .6; }
 .button-secondary.store-pronto:hover { border-color: var(--line); color: white; }

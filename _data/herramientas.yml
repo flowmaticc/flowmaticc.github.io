@@ -10,7 +10,7 @@
 #              cambia por el código). idiomas: los que tiene la página (si el
 #              de la web no está, se enlaza la inglesa).
 #  visual      tipo: video-vexo | movil | captura | pendiente (sin imágenes aún) (ver _includes/visual-herramienta.html)
-#  accion      botón directo opcional (descarga…); url_config: clave de site.links
+#  accion      botón directo opcional (descarga…); url_config: clave de site.links; store: también el de la Microsoft Store
 #  textos      por idioma (si falta uno, se usa el inglés): lema, desc, puntos
 # ══════════════════════════════════════════════════════════════════════
 
@@ -27,6 +27,7 @@
   accion:
     url_config: app_download
     umami: descarga-vexo
+    store: true
   textos:
     es:
       lema: "Escribe / y tu plantilla aparece."

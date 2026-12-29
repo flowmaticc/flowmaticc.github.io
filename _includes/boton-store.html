@@ -1,0 +1,11 @@
+{%- comment -%}
+  Botón oficial de la Microsoft Store (claro), servido por Microsoft en cada idioma.
+  include.donde: sitio, para las visitas. En nb, ky, my, si y tg no existe: en inglés.
+{%- endcomment -%}
+{%- assign _b = page.lang | default: 'es' -%}
+{%- case _b -%}
+{%- when 'en', 'nb', 'ky', 'my', 'si', 'tg' -%}{%- assign _b = 'en-us' -%}
+{%- when 'pt' -%}{%- assign _b = 'pt-br' -%}
+{%- when 'zh' -%}{%- assign _b = 'zh-cn' -%}
+{%- endcase -%}
+<a href="{{ site.links.store }}" class="store-oficial" target="_blank" rel="noopener" data-umami="store-vexo" data-umami-donde="{{ include.donde }}"><img src="https://get.microsoft.com/images/{{ _b }}%20light.svg" height="44" alt="Microsoft Store"></a>

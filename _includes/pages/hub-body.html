@@ -47,6 +47,9 @@
         <div class="herramienta-acciones">
           {%- if h.accion %}
           <a href="{{ site.links[h.accion.url_config] }}" class="button-primary" data-umami="{{ h.accion.umami }}" data-umami-donde="hub">{{ tx.accion }} →</a>
+          {%- if h.accion.store and site.store_publicada %}
+          {% include boton-store.html donde="hub" %}
+          {%- endif %}
           <a href="{{ url_herramienta }}" class="button-secondary" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ s.ver }} {{ h.nombre }}</a>
           {%- else %}
           <a href="{{ url_herramienta }}" class="button-secondary" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ s.ver }} {{ h.nombre }} →</a>
