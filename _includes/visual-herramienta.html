@@ -2,19 +2,42 @@
 {%- assign v = include.h.visual -%}
 {%- if v.tipo == 'video-vexo' -%}
   {%- assign _v = page.lang | default: 'es' -%}{%- if _v == 'my' -%}{%- assign _v = 'en' -%}{%- endif %}
-  <video class="vis-video" src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4" poster="{{ site.links.videos }}/ejemplos-{{ _v }}.jpg" width="960" height="540" muted loop playsinline controls preload="none" aria-label="Vexo"></video>
+  <button type="button" class="vis-video" aria-label="{{ s.ver_video }}">
+    <video src="{{ site.links.videos }}/ejemplos-{{ _v }}.mp4" poster="{{ site.links.videos }}/ejemplos-{{ _v }}.jpg" width="960" height="540" muted loop playsinline disablepictureinpicture preload="none" tabindex="-1"></video>
+    <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
+  </button>
+  <div class="video-lightbox" id="videoPortada">
+    <div class="video-lightbox-inner">
+      <button type="button" class="video-lightbox-close" aria-label="×">×</button>
+      <video controls controlslist="nodownload" playsinline muted loop preload="none"></video>
+    </div>
+  </div>
   <script>
-  // Se reproduce solo mientras se ve en pantalla; si lo paran a mano, se queda parado
+  // Se reproduce solo, sin controles, mientras se ve en pantalla; al pulsarlo se amplía y sigue por donde iba
   (function () {
-    var v = document.querySelector('.vis-video'), parado = false, solo = false;
-    if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    v.muted = true;
-    v.addEventListener('pause', function () { if (!solo) parado = true; solo = false; });
-    v.addEventListener('play', function () { parado = false; });
-    new IntersectionObserver(function (e) {
-      if (e[e.length - 1].isIntersecting) { if (!parado) v.play().catch(function () {}); }
-      else if (!v.paused) { solo = true; v.pause(); }
-    }, { threshold: .5 }).observe(v);
+    var b = document.querySelector('.vis-video'), v = b.querySelector('video'), caja = document.getElementById('videoPortada');
+    var grande = caja.querySelector('video'), cerrar = caja.querySelector('button'), visible = false;
+    var quieto = !window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.body.appendChild(caja); // fuera de la tarjeta: su animación la descolocaría
+    function abierto() { return caja.classList.contains('active'); }
+    function seguir() { if (visible && !quieto && !abierto()) v.play().catch(function () {}); else v.pause(); }
+    ['play', 'pause'].forEach(function (e) { v.addEventListener(e, function () { b.classList.toggle('en-marcha', !v.paused); }); });
+    function ampliar(si) {
+      caja.classList.toggle('active', si);
+      document.body.classList.toggle('video-lightbox-open', si);
+      if (si) {
+        if (!grande.src) grande.src = v.src;
+        grande.currentTime = v.currentTime;
+        grande.play().catch(function () {});
+        cerrar.focus();
+      } else { grande.pause(); b.focus({ preventScroll: true }); }
+      seguir();
+    }
+    b.addEventListener('click', function () { ampliar(true); });
+    cerrar.addEventListener('click', function () { ampliar(false); });
+    caja.addEventListener('click', function (e) { if (e.target === caja) ampliar(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && abierto()) ampliar(false); });
+    if (!quieto) new IntersectionObserver(function (e) { visible = e[e.length - 1].isIntersecting; seguir(); }, { threshold: .5 }).observe(b);
   })();
   </script>
 {%- elsif v.tipo == 'movil' -%}

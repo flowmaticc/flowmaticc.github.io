@@ -20,7 +20,7 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 Las direcciones antiguas (`/utilities/extension/`, `/utilities/bloqueador-android/`, `/utilities/google-auth/`, `/novedades/`, `/xx/changelog/`, `/ayuda/`)
 redirigen a las nuevas (`_layouts/redirect.html`): Vexo instalado y la ficha de la Chrome Web Store las usan.
 
-Los vídeos de `/vexo/` (dos por idioma) están en su propio repositorio, `flowmaticc/vexo-videos` (también GitHub Pages, `links.videos` en `_config.yml`): pesan unos 230 MB. En `/vexo/` salen como dos tarjetas (`<tipo>-<idioma>.jpg`) que se amplían al pulsarlas; en la portada, la tarjeta de Vexo reproduce sola el de ejemplos mientras se ve en pantalla (`visual-herramienta.html`). Duraciones: `_data/videos_vexo.json`, que genera `herramientas/videos_idiomas.py --web` del repositorio de Vexo.
+Los vídeos de `/vexo/` (dos por idioma) están en su propio repositorio, `flowmaticc/vexo-videos` (también GitHub Pages, `links.videos` en `_config.yml`): pesan unos 230 MB. En `/vexo/` salen como dos tarjetas (`<tipo>-<idioma>.jpg`) que se amplían al pulsarlas; en la portada, la tarjeta de Vexo reproduce sola el de ejemplos mientras se ve en pantalla, sin controles, y se amplía al pulsarla (`visual-herramienta.html`). Duraciones: `_data/videos_vexo.json`, que genera `herramientas/videos_idiomas.py --web` del repositorio de Vexo.
 
 ## Añadir una herramienta
 
