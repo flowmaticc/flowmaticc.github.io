@@ -9,9 +9,9 @@ links:
   videos:       "https://flowmaticc.github.io/vexo-videos"  # repositorio aparte (pesan): vexo-videos
   extension:    "https://chromewebstore.google.com/detail/flowmaticc-position-caret/faibchhnndpnhmiepnlabiiddpbcckin"
 # ══════════════════════════════════════════════════════════════════════
-# Vexo está en revisión en la Microsoft Store: el botón dice «Próximamente».
-# Cuando la aprueben, pon true y vuelve el enlace.
-store_publicada: false
+# true: botón con el enlace a la Microsoft Store (Vexo es público allí).
+# false: el botón dice «Próximamente», sin enlace.
+store_publicada: true
 description: "Herramientas pequeñas y gratuitas para tareas concretas: Vexo, Garbillo, QR-Flow, Google Auth Extractor y más."
 url: "https://flowmaticc.github.io"
 baseurl: ""
