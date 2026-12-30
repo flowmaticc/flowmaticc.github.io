@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/zh.txt
+pronto: 即将推出
+sin_nombre: 名称待公布
+hero:
+  kicker: 电量与控制
+  title_pre: 你的蓝牙设备，
+  title_highlight: 始终一目了然。
+  copy_1: 一款小巧的 Windows 悬浮小组件，显示耳机、手柄、鼠标和键盘的电量，并可一键连接耳机和扬声器。
+  copy_2: 它始终位于其他窗口之上，不使用时会自动变淡。
+strip:
+- label: 一目了然
+  text: 所有设备的电量都在一处。
+- label: 一键操作
+  text: 无需打开 Windows 设置即可连接和断开。
+- label: 保护隐私
+  text: 无需账户，没有广告，也不联网。
+producto:
+  kicker: 功能
+  title: 所有蓝牙设备，尽在一个小面板。
+  items:
+  - title: 一键连接
+    text: 连接和断开耳机与扬声器，或开关蓝牙，都不必进入 Windows 设置。
+  - title: 彩色电量
+    text: 电量下降时指示器变为橙色，电量低时变为红色。颜色和界限由你决定。
+  - title: 及时提醒
+    text: 设备电量降到你选择的水平时，Windows 会通知你：50、30、20、15、10 或 5%。
+  - title: 始终可见的胶囊条
+    text: 可缩小为显示电量的胶囊条，横排或竖排。面板在旁边打开，不会遮住它。
+  - title: 随你喜好
+    text: 五种样式、六种色调，浅色或深色背景。
+  - title: 非常轻巧
+    text: 原生程序：约 3 MB 内存，几乎不占用处理器。
+capturas:
+  kicker: 截图
+  title: 它是这个样子。
+  nota: 图中的设备仅为示例。
+compat:
+  kicker: 兼容性
+  title: 适用于你已有的设备。
+  text: 只要 Windows 知道设备的电量，小组件就会显示。它还能读取许多 Windows 不显示的设备，例如使用 USB 接收器的设备。
+  nota: 有些厂商不提供电量信息，我们也还没能测试所有型号。
+faq:
+  kicker: 常见问题
+  title: 开始之前。
+  mas: 还有疑问？查看完整帮助
+  cats:
+  - label: 入门
+    items:
+    - q: 什么时候推出？叫什么名字？
+      a: 目前处于最后的测试阶段。名称仍在挑选中，之后会在 Microsoft Store 发布。
+    - q: 支持哪些 Windows 版本？
+      a: 64 位的 Windows 10 和 Windows 11。无需安装其他任何东西。
+    - q: 支持哪些语言？
+      a: 共 63 种。首次启动时使用你的 Windows 语言，之后可随时在“设置”中更改，并带有搜索框。
+    - q: 会随 Windows 启动吗？
+      a: 只有你愿意时才会。首次启动的向导会询问你，之后可在“设置”中更改。
+    - q: 可以去掉 Windows 的蓝牙图标吗？
+      a: 可以，这样时钟旁就只剩一个图标。只有在你同意后才会执行，并可在“设置”中恢复。请在卸载前恢复：它不会自己回来。
+  - label: 设备与电量
+    items:
+    - q: 为什么不能一键连接手柄、鼠标或键盘？
+      a: 因为连接由它们发起，而不是电脑。按一下按钮或移动鼠标，它们就会自动连接。
+    - q: 为什么有的设备不显示电量？
+      a: 有些厂商不提供这项信息。这时你会看到“无法获取电量”。
+    - q: 可以添加或移除设备吗？
+      a: 可以。+ 按钮会搜索附近的设备并配对。要移除设备，请点击它的名称；你有 6 秒时间可以撤销。
+  - label: 胶囊条与面板
+    items:
+    - q: 它会挡住其他窗口吗？
+      a: 它位于最上层，方便你随时看到，但不使用时会变淡。变淡程度由你决定，也可以移动、锁定或隐藏它。
+    - q: 玩游戏时能看到吗？
+      a: 独占全屏的游戏中不能：Windows 会把游戏显示在最上层。无边框窗口模式下可以。
+  - label: 隐私与价格
+    items:
+    - q: 多少钱？
+      a: 免费。包含全部功能，无需账户，没有广告。
+    - q: 会收集数据吗？
+      a: 不会。它不联网，你的设置只保存在你的电脑上。
+final:
+  title: 很快登陆你的 Windows。
+  text: 将在 Microsoft Store 免费提供。
+priv:
+  title: 隐私政策
+  fecha: 最后更新
+  resumen: 本应用不收集、不发送、也不共享任何数据。它不联网，没有账户、广告或使用统计。
+  quien: 负责方
+  lee: 它在你的电脑上读取什么
+  lee_1: 已配对设备的名称、类型、蓝牙地址、状态和电量，用于显示。
+  lee_2: 兼容的 USB 接收器和手柄的型号与电量。不会保存或查看你输入或按下的内容。
+  lee_3: AirPods 和 Beats 的蓝牙广播，每五分钟读取几秒，且仅在已连接时进行。
+  lee_4: 附近可配对的设备，仅在你搜索新设备时读取。
+  guarda: 它保存什么
+  guarda_1: 你电脑上的一个文件，包含你的偏好设置，以及每个设备的类别和上次电量提醒。它不会离开你的电脑。
+  cambia: 它在 Windows 中更改什么
+  cambia_1: 仅在你同意后：随 Windows 启动，以及隐藏时钟旁的 Windows 蓝牙图标。两者都可在“设置”中撤销。
+  borrar: 如何删除
+  borrar_1: 卸载应用时数据会一并删除。如果你隐藏了 Windows 蓝牙图标，请先在“设置”中恢复它。
+  terceros: 第三方
+  terceros_1: 下载和更新由 Microsoft Store 负责，适用 Microsoft 的隐私政策。
+  cambios: 本政策的变更
+  cambios_1: 如有变更，新版本将连同日期发布在本页面。
+  prevalece: 本文为译文。如有差异，以西班牙语版本为准。
+  dia: 2026年12月30日
+tarjeta:
+  titulo: 你的蓝牙设备， 始终一目了然
+  lema: 所有蓝牙设备，尽在一个小面板。
+  desc: 一款小巧的 Windows 悬浮小组件，显示耳机、手柄、鼠标和键盘的电量，并可一键连接耳机和扬声器。
+  puntos:
+  - 彩色电量
+  - 及时提醒
+  - 随你喜好
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 340
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/az.txt
+pronto: Tezliklə
+sin_nombre: Adı açıqlanacaq
+hero:
+  kicker: Batareya və idarəetmə
+  title_pre: Bluetooth cihazlarınız
+  title_highlight: həmişə göz önündə.
+  copy_1: 'Windows üçün kiçik üzən vidcet: qulaqlıqların, oyun pultlarının, siçanların və klaviaturaların batareyasını göstərir, qulaqlıq və dinamikləri bir kliklə qoşur.'
+  copy_2: Digər pəncərələrin üstündə qalır və istifadə etmədikdə solğunlaşır.
+strip:
+- label: Bir baxışda
+  text: Bütün cihazlarınızın batareyası bir yerdə.
+- label: Bir klik
+  text: Windows ayarlarını açmadan qoşun və ayırın.
+- label: Məxfi
+  text: Hesab, reklam və internet bağlantısı yoxdur.
+producto:
+  kicker: Nə edir
+  title: Bütün Bluetooth cihazlarınız kiçik bir paneldə.
+  items:
+  - title: Bir kliklə qoşun
+    text: Qulaqlıq və dinamikləri qoşun və ayırın, Bluetooth-u yandırıb-söndürün, Windows ayarlarına keçmədən.
+  - title: Batareya rənglə
+    text: Göstərici batareya azaldıqda narıncı, az qaldıqda qırmızı olur. Rəngləri və hədləri siz seçirsiniz.
+  - title: Vaxtında bildirişlər
+    text: 'Cihaz seçdiyiniz səviyyəyə düşəndə Windows sizə bildirir: 50, 30, 20, 15, 10 və ya 5%.'
+  - title: Həmişə görünən zolaq
+    text: Onu batareya səviyyələrini sətir və ya sütunda göstərən zolağa kiçildin. Panel onu örtmədən yanında açılır.
+  - title: Zövqünüzə görə
+    text: Beş format, altı rəng tonu, açıq və ya tünd fon.
+  - title: Çox yüngül
+    text: 'Yerli proqram: təxminən 3 MB yaddaş və demək olar ki, sıfır prosessor yükü.'
+capturas:
+  kicker: Ekran görüntüləri
+  title: Belə görünür.
+  nota: Şəkillərdəki cihazlar nümunədir.
+compat:
+  kicker: Uyğunluq
+  title: Artıq sizdə olanlarla işləyir.
+  text: Windows cihazın batareyasını bilirsə, vidcet onu göstərir. Windows-un göstərmədiyi bir çox cihazı da oxuya bilir, məsələn, USB qəbuledicisi olanları.
+  nota: Bəzi istehsalçılar batareya səviyyəsini paylaşmır və biz hələ bütün modelləri yoxlaya bilməmişik.
+faq:
+  kicker: Tez-tez verilən suallar
+  title: Başlamazdan əvvəl.
+  mas: Başqa sualınız var? Tam yardıma baxın
+  cats:
+  - label: İlk addımlar
+    items:
+    - q: Nə vaxt çıxacaq və adı nə olacaq?
+      a: Son sınaq mərhələsindədir. Adını hələ seçirik, Microsoft Store-da dərc olunacaq.
+    - q: Windows-un hansı versiyalarında işləyir?
+      a: 64 bitlik Windows 10 və Windows 11-də. Başqa heç nə quraşdırmaq lazım deyil.
+    - q: Hansı dillərdə mövcuddur?
+      a: Cəmi 63 dildə. Windows-unuzun dilində açılır və dili istənilən vaxt “Ayarlar” bölməsində axtarışla dəyişə bilərsiniz.
+    - q: Windows başlayanda açılır?
+      a: Yalnız istəsəniz. İlk açılış bələdçisi bunu soruşur, sonra isə “Ayarlar” bölməsində dəyişmək olar.
+    - q: Windows-un Bluetooth ikonunu silə bilərəm?
+      a: 'Bəli, saatın yanında yalnız biri qalsın deyə. Bu, yalnız razılaşsanız edilir və “Ayarlar” bölməsində geri qaytarılır. Proqramı silməzdən əvvəl onu bərpa edin: özü qayıtmır.'
+  - label: Cihazlar və batareya
+    items:
+    - q: Niyə oyun pultunu, siçanı və ya klaviaturanı bir kliklə qoşa bilmirəm?
+      a: Çünki bağlantını kompüter yox, onlar başladır. Düyməyə basın və ya siçanı tərpədin, özləri qoşulacaq.
+    - q: Niyə cihaz batareyasını göstərmir?
+      a: Bəzi istehsalçılar bu məlumatı paylaşmır. Belə halda “Batareya məlumatı yoxdur” görəcəksiniz.
+    - q: Cihaz əlavə edə və ya silə bilərəm?
+      a: Bəli. + düyməsi yaxınlıqdakı cihazları axtarır və cütləşdirir. Birini silmək üçün adına klikləyin; geri qaytarmaq üçün 6 saniyəniz var.
+  - label: Zolaq və panel
+    items:
+    - q: Digər pəncərələri örtür?
+      a: Həmişə görəsiniz deyə üstdə qalır, amma istifadəni dayandıranda solğunlaşır. Nə qədər olacağını siz seçirsiniz; onu köçürə, kilidləyə və ya gizlədə bilərsiniz.
+    - q: Oyunların üstündə görünür?
+      a: 'Eksklüziv tam ekran oyunlarda yox: Windows onları hər şeyin üstündə göstərir. Çərçivəsiz pəncərədə bəli.'
+  - label: Məxfilik və qiymət
+    items:
+    - q: Qiyməti nə qədərdir?
+      a: Pulsuz. Bütün funksiyalarla, hesabsız və reklamsız olacaq.
+    - q: Məlumat toplayır?
+      a: Xeyr. İnternetə qoşulmur və ayarlarınız yalnız kompüterinizdə saxlanılır.
+final:
+  title: Çox tezliklə Windows-unuzda.
+  text: Microsoft Store-da pulsuz olacaq.
+priv:
+  title: Məxfilik siyasəti
+  fecha: Son yenilənmə
+  resumen: Tətbiq heç bir məlumat toplamır, göndərmir və paylaşmır. İnternetə qoşulmur, hesabları, reklamı və istifadə statistikası yoxdur.
+  quien: Məsul tərəf
+  lee: Kompüterinizdə nə oxuyur
+  lee_1: Cütləşdirilmiş cihazların adını, növünü, Bluetooth ünvanını, vəziyyətini və batareyasını, onları göstərmək üçün.
+  lee_2: Uyğun USB qəbuledicilərin və oyun pultlarının modelini və batareyasını. Yazdıqlarınızı və basdıqlarınızı saxlamır və onlara baxmır.
+  lee_3: AirPods və Beats cihazlarının Bluetooth elanlarını, hər beş dəqiqədə bir neçə saniyə və yalnız qoşulubsa.
+  lee_4: Cütləşdirməyə hazır yaxınlıqdakı cihazları, yalnız yenisini axtararkən.
+  guarda: Nə saxlayır
+  guarda_1: Kompüterinizdə seçimlərinizi, hər cihazın kateqoriyasını və son batareya bildirişini saxlayan fayl. Kompüterinizdən kənara çıxmır.
+  cambia: Windows-da nəyi dəyişir
+  cambia_1: 'Yalnız razılaşsanız: Windows başlayanda açılmanı və saatın yanındakı Windows Bluetooth ikonunun gizlədilməsini. Hər ikisi “Ayarlar” bölməsində geri qaytarılır.'
+  borrar: Necə silmək olar
+  borrar_1: Tətbiqi sildikdə məlumatlar da silinir. Windows-un Bluetooth ikonunu gizlətmisinizsə, əvvəlcə onu “Ayarlar” bölməsində bərpa edin.
+  terceros: Üçüncü tərəflər
+  terceros_1: Yükləmə və yeniləmələri Microsoft-un məxfilik siyasətinə uyğun olaraq Microsoft Store həyata keçirir.
+  cambios: Bu siyasətdə dəyişikliklər
+  cambios_1: Dəyişərsə, yeni versiya tarixi ilə birlikdə bu səhifədə dərc olunacaq.
+  prevalece: Bu, tərcümədir. Fərq olarsa, ispan dilindəki versiya əsas götürülür.
+  dia: 30 dekabr 2026
+tarjeta:
+  titulo: Bluetooth cihazlarınız həmişə göz önündə
+  lema: Bütün Bluetooth cihazlarınız kiçik bir paneldə.
+  desc: 'Windows üçün kiçik üzən vidcet: qulaqlıqların, oyun pultlarının, siçanların və klaviaturaların batareyasını göstərir, qulaqlıq və dinamikləri bir kliklə qoşur.'
+  puntos:
+  - Batareya rənglə
+  - Vaxtında bildirişlər
+  - Zövqünüzə görə
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

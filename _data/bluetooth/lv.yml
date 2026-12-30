@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/lv.txt
+pronto: Drīzumā
+sin_nombre: Nosaukums tiks paziņots
+hero:
+  kicker: Baterija un vadība
+  title_pre: Jūsu Bluetooth ierīces
+  title_highlight: vienmēr redzamas.
+  copy_1: Neliels peldošs logrīks sistēmai Windows, kas rāda austiņu, kontrolleru, peļu un tastatūru bateriju un ar vienu klikšķi savieno austiņas un skaļruņus.
+  copy_2: Tas paliek virs citiem logiem un kļūst blāvāks, kad to nelietojat.
+strip:
+- label: Vienā mirklī
+  text: Visu ierīču baterija vienuviet.
+- label: Viens klikšķis
+  text: Savienojiet un atvienojiet, neatverot Windows iestatījumus.
+- label: Privāti
+  text: Bez konta, bez reklāmām un bez interneta savienojuma.
+producto:
+  kicker: Ko tas dara
+  title: Viss jūsu Bluetooth vienā mazā panelī.
+  items:
+  - title: Savienošana ar vienu klikšķi
+    text: Savienojiet un atvienojiet austiņas un skaļruņus vai ieslēdziet un izslēdziet Bluetooth, neejot uz Windows iestatījumiem.
+  - title: Baterija krāsās
+    text: Rādītājs kļūst oranžs, kad baterija dilst, un sarkans, kad tās ir maz. Krāsas un robežas izvēlaties jūs.
+  - title: Savlaicīgi paziņojumi
+    text: 'Windows paziņo, kad ierīce sasniedz izvēlēto līmeni: 50, 30, 20, 15, 10 vai 5 %.'
+  - title: Vienmēr redzama tablete
+    text: Samaziniet to līdz tabletei ar bateriju līmeņiem, rindā vai kolonnā. Panelis atveras blakus un to neaizsedz.
+  - title: Pēc jūsu gaumes
+    text: Pieci formāti, seši toņi un gaišs vai tumšs fons.
+  - title: Ļoti viegls
+    text: 'Windows vietējā programma: aptuveni 3 MB atmiņas un gandrīz nekādas procesora slodzes.'
+capturas:
+  kicker: Ekrānuzņēmumi
+  title: Šādi tas izskatās.
+  nota: Attēlos redzamās ierīces ir piemēri.
+compat:
+  kicker: Saderība
+  title: Darbojas ar to, kas jums jau ir.
+  text: Ja Windows zina ierīces baterijas līmeni, logrīks to parāda. Tas prot nolasīt arī daudzas ierīces, ko Windows nerāda, piemēram, ar USB uztvērēju.
+  nota: Daži ražotāji baterijas līmeni neizpauž, un mēs vēl neesam varējuši pārbaudīt visus modeļus.
+faq:
+  kicker: Biežāk uzdotie jautājumi
+  title: Pirms sākat.
+  mas: Vēl jautājumi? Skatiet pilno palīdzību
+  cats:
+  - label: Pirmie soļi
+    items:
+    - q: Kad tas iznāks, un kā to sauks?
+      a: Notiek pēdējais testēšanas posms. Nosaukumu vēl izvēlamies, un tas tiks publicēts Microsoft Store.
+    - q: Kurās Windows versijās tas darbojas?
+      a: 64 bitu sistēmās Windows 10 un Windows 11. Nekas cits nav jāinstalē.
+    - q: Kādās valodās tas ir pieejams?
+      a: Pieejamas 63 valodas. Tas sāk darbu jūsu Windows valodā, un to jebkurā brīdī var mainīt sadaļā “Iestatījumi”, kur ir arī meklēšana.
+    - q: Vai tas atveras, startējot Windows?
+      a: Tikai ja vēlaties. To jautā pirmās palaišanas ceļvedis, un vēlāk to var mainīt sadaļā “Iestatījumi”.
+    - q: Vai varu noņemt Windows Bluetooth ikonu?
+      a: 'Jā, lai pie pulksteņa paliktu tikai viena. Tas notiek tikai ar jūsu piekrišanu, un to var atjaunot sadaļā “Iestatījumi”. Atjaunojiet to pirms atinstalēšanas: pati tā neatgriežas.'
+  - label: Ierīces un baterija
+    items:
+    - q: Kāpēc nevaru ar vienu klikšķi savienot kontrolleri, peli vai tastatūru?
+      a: Jo savienojumu sāk tās, nevis dators. Nospiediet pogu vai pakustiniet peli, un tās savienosies pašas.
+    - q: Kāpēc ierīce nerāda bateriju?
+      a: Daži ražotāji šo informāciju neizpauž. Tad redzēsiet “Akumulatora līmenis nav pieejams”.
+    - q: Vai varu pievienot vai noņemt ierīces?
+      a: Jā. Poga + meklē tuvumā esošās ierīces un savieno tās pārī. Lai kādu noņemtu, noklikšķiniet uz tās nosaukuma; atsaukšanai ir 6 sekundes.
+  - label: Tablete un panelis
+    items:
+    - q: Vai tas aizsedz citus logus?
+      a: Tas paliek virspusē, lai jūs to vienmēr redzētu, bet kļūst blāvāks, kad pārstājat to lietot. Cik ļoti, izvēlaties jūs, un varat to arī pārvietot, nostiprināt vai paslēpt.
+    - q: Vai to var redzēt virs spēlēm?
+      a: 'Spēlēs ar ekskluzīvu pilnekrāna režīmu nē: Windows tās rāda virs visa. Logā bez apmales jā.'
+  - label: Privātums un cena
+    items:
+    - q: Cik tas maksā?
+      a: Neko. Tas būs bez maksas, ar visām funkcijām, bez konta un bez reklāmām.
+    - q: Vai tas vāc datus?
+      a: Nē. Tas neveido savienojumu ar internetu, un jūsu iestatījumi tiek glabāti tikai jūsu datorā.
+final:
+  title: Pavisam drīz jūsu Windows.
+  text: Bez maksas no Microsoft Store.
+priv:
+  title: Privātuma politika
+  fecha: Pēdējoreiz atjaunināts
+  resumen: Lietotne nevāc, nesūta un nekopīgo nekādus datus. Tā neveido savienojumu ar internetu, un tai nav kontu, reklāmu vai lietošanas statistikas.
+  quien: Atbildīgais
+  lee: Ko tā nolasa jūsu datorā
+  lee_1: Pārī savienoto ierīču nosaukumu, veidu, Bluetooth adresi, stāvokli un bateriju, lai tās parādītu.
+  lee_2: Saderīgu USB uztvērēju un kontrolleru modeli un bateriju. Tā nesaglabā un neskatās, ko rakstāt vai nospiežat.
+  lee_3: AirPods un Beats Bluetooth paziņojumus, dažas sekundes ik pēc piecām minūtēm un tikai tad, ja kādi ir savienoti.
+  lee_4: Tuvumā esošās ierīces, kas gatavas savienošanai pārī, tikai kamēr meklējat jaunu.
+  guarda: Ko tā saglabā
+  guarda_1: Failu jūsu datorā ar jūsu izvēlēm un katras ierīces kategoriju un pēdējo baterijas paziņojumu. Tas neatstāj jūsu datoru.
+  cambia: Ko tā maina sistēmā Windows
+  cambia_1: 'Tikai ar jūsu piekrišanu: atvēršanu, startējot Windows, un Windows Bluetooth ikonas paslēpšanu pie pulksteņa. Abas darbības var atsaukt sadaļā “Iestatījumi”.'
+  borrar: Kā visu izdzēst
+  borrar_1: Dati tiek izdzēsti, atinstalējot lietotni. Ja paslēpāt Windows Bluetooth ikonu, vispirms atjaunojiet to sadaļā “Iestatījumi”.
+  terceros: Trešās puses
+  terceros_1: Lejupielādi un atjauninājumus nodrošina Microsoft Store saskaņā ar Microsoft privātuma politiku.
+  cambios: Izmaiņas šajā politikā
+  cambios_1: Ja tā mainīsies, jaunā versija ar datumu tiks publicēta šajā lapā.
+  prevalece: Šis ir tulkojums. Atšķirību gadījumā spēkā ir versija spāņu valodā.
+  dia: 2026. gada 30. decembris
+tarjeta:
+  titulo: Jūsu Bluetooth ierīces vienmēr redzamas
+  lema: Viss jūsu Bluetooth vienā mazā panelī.
+  desc: Neliels peldošs logrīks sistēmai Windows, kas rāda austiņu, kontrolleru, peļu un tastatūru bateriju un ar vienu klikšķi savieno austiņas un skaļruņus.
+  puntos:
+  - Baterija krāsās
+  - Savlaicīgi paziņojumi
+  - Pēc jūsu gaumes
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

@@ -1,5 +1,5 @@
 {%- assign s = site.data.i18n[page.lang].sitio | default: site.data.i18n.es.sitio -%}
-{%- include inicio.html -%}{%- assign inicio = url_inicio -%}
+{%- include inicio.html -%}{%- assign inicio = url_inicio -%}{%- assign actual_h = page.lang | default: 'es' -%}
 <nav class="nav-v2 navbar">
   <div class="nav-v2-inner">
 
@@ -19,7 +19,7 @@
           {%- for h in site.data.herramientas %}
           {%- include url-herramienta.html h=h %}
           <a href="{{ url_herramienta }}" class="dropdown-item dropdown-item--herramienta {% if page.seccion == h.id %}dropdown-item--active{% endif %}" data-umami="menu" data-umami-donde="{{ h.id }}">
-            <span>{{ h.nombre }}</span><small>{{ h.plataformas | join: ' · ' }}</small>
+            <span>{{ h.nombre }}</span><small>{{ h.plataformas | join: ' · ' }}{% if h.estado == 'pronto' %} · {{ site.data.bluetooth[actual_h].pronto }}{% endif %}</small>
           </a>
           {%- endfor %}
           <div class="dropdown-divider"></div>

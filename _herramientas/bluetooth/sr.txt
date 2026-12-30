@@ -1,0 +1,87 @@
+Uskoro
+Naziv uskoro
+Baterija i upravljanje
+Vaši Bluetooth uređaji,
+uvek na vidiku.
+Mali plutajući vidžet za Windows koji prikazuje bateriju slušalica, kontrolera, miševa i tastatura i povezuje slušalice i zvučnike jednim klikom.
+Ostaje iznad ostalih prozora i izbledi kad ga ne koristite.
+Na prvi pogled
+Baterija svih uređaja na jednom mestu.
+Jedan klik
+Povežite i prekinite vezu bez otvaranja podešavanja Windowsa.
+Privatno
+Bez naloga, bez reklama i bez internet veze.
+Šta radi
+Sav vaš Bluetooth u jednom malom panelu.
+Povezivanje jednim klikom
+Povežite slušalice i zvučnike ili prekinite vezu, uključite i isključite Bluetooth, bez odlaska u podešavanja Windowsa.
+Baterija u boji
+Pokazatelj postaje narandžast kad se baterija prazni, a crven kad je pri kraju. Boje i granice birate sami.
+Obaveštenja na vreme
+Windows vas obavesti kad uređaj padne na nivo koji izaberete: 50, 30, 20, 15, 10 ili 5%.
+Pločica uvek na vidiku
+Smanjite ga na pločicu sa nivoima baterije, u redu ili koloni. Panel se otvara pored nje i ne prekriva je.
+Po vašem ukusu
+Pet formata, šest nijansi i svetla ili tamna pozadina.
+Veoma lagan
+Izvorni program: oko 3 MB memorije i gotovo nimalo procesora.
+Snimci ekrana
+Ovako izgleda.
+Uređaji na slikama samo su primeri.
+Kompatibilnost
+Radi sa onim što već imate.
+Ako Windows zna nivo baterije uređaja, vidžet ga prikazuje. Ume da čita i mnoge koje Windows ne prikazuje, na primer one sa USB prijemnikom.
+Neki proizvođači ne dele nivo baterije, a još nismo uspeli da isprobamo sve modele.
+Česta pitanja
+Pre početka.
+Još pitanja? Pogledajte celu pomoć
+Prvi koraci
+Kada izlazi i kako će se zvati?
+U završnoj je fazi testiranja. Naziv još biramo, a biće objavljen u Microsoft Store-u.
+Na kojim verzijama Windowsa radi?
+Na 64-bitnim Windows 10 i Windows 11. Ne treba instalirati ništa drugo.
+Na kojim jezicima je dostupan?
+Na 63. Pokreće se na jeziku vašeg Windowsa, a možete ga promeniti bilo kada u odeljku „{settings}“, uz pretragu.
+Da li se otvara pri pokretanju Windowsa?
+Samo ako želite. Vodič pri prvom pokretanju vas to pita, a kasnije se menja u odeljku „{settings}“.
+Mogu li da uklonim Windowsovu ikonu za Bluetooth?
+Da, tako da pored sata ostane samo jedna. To se radi samo ako prihvatite, a vraća se u odeljku „{settings}“. Vratite je pre deinstalacije: ne vraća se sama.
+Uređaji i baterija
+Zašto ne mogu da povežem kontroler, miš ili tastaturu jednim klikom?
+Zato što vezu pokreću oni, a ne računar. Pritisnite dugme ili pomerite miš i povezaće se sami.
+Zašto uređaj ne prikazuje bateriju?
+Neki proizvođači ne dele taj podatak. U tom slučaju videćete „{no_battery}“.
+Mogu li da dodam ili uklonim uređaje?
+Da. Dugme + traži uređaje u blizini i uparuje ih. Za uklanjanje kliknite na naziv uređaja; imate 6 sekundi za opoziv.
+Pločica i panel
+Da li prekriva druge prozore?
+Ostaje na vrhu da ga uvek vidite, ali izbledi kad prestanete da ga koristite. Koliko, birate sami, a možete i da ga premestite, zaključate ili sakrijete.
+Da li se vidi iznad igara?
+U igrama sa ekskluzivnim prikazom preko celog ekrana ne: Windows ih prikazuje iznad svega. U prozoru bez okvira da.
+Privatnost i cena
+Koliko košta?
+Ništa. Biće besplatan, sa svim funkcijama, bez naloga i bez reklama.
+Da li prikuplja podatke?
+Ne. Ne povezuje se sa internetom, a vaša podešavanja se čuvaju samo na vašem računaru.
+Veoma skoro na vašem Windowsu.
+Biće besplatan, u Microsoft Store-u.
+Politika privatnosti
+Poslednje ažuriranje
+Aplikacija ne prikuplja, ne šalje i ne deli nikakve podatke. Ne povezuje se sa internetom i nema naloge, reklame ni statistiku korišćenja.
+Odgovorna strana
+Šta čita na vašem računaru
+Naziv, vrstu, Bluetooth adresu, stanje i bateriju uparenih uređaja, da bi ih prikazala.
+Model i bateriju kompatibilnih USB prijemnika i kontrolera. Ne čuva i ne gleda šta kucate ili pritiskate.
+Bluetooth oglašavanje uređaja AirPods i Beats, nekoliko sekundi svakih pet minuta i samo ako su povezani.
+Uređaje u blizini spremne za uparivanje, samo dok tražite novi.
+Šta čuva
+Datoteku na vašem računaru sa vašim podešavanjima i, za svaki uređaj, kategorijom i poslednjim obaveštenjem o bateriji. Ne napušta vaš računar.
+Šta menja u Windowsu
+Samo ako prihvatite: otvaranje pri pokretanju Windowsa i skrivanje Windowsove ikone za Bluetooth pored sata. Oboje se može opozvati u odeljku „{settings}“.
+Kako izbrisati podatke
+Podaci se brišu deinstalacijom aplikacije. Ako ste sakrili Windowsovu ikonu za Bluetooth, prvo je vratite u odeljku „{settings}“.
+Treće strane
+Za preuzimanje i ažuriranja brine se Microsoft Store, prema Microsoftovoj politici privatnosti.
+Promene ove politike
+Ako se promeni, nova verzija biće objavljena na ovoj stranici sa datumom.
+Ovo je prevod. U slučaju razlika važi španska verzija.

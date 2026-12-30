@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/nl.txt
+pronto: Binnenkort
+sin_nombre: Naam volgt nog
+hero:
+  kicker: Batterij en bediening
+  title_pre: Je Bluetooth-apparaten,
+  title_highlight: altijd in beeld.
+  copy_1: Een kleine zwevende widget voor Windows die de batterij van koptelefoons, controllers, muizen en toetsenborden toont en koptelefoons en luidsprekers met één klik verbindt.
+  copy_2: Hij blijft boven je andere vensters en vervaagt als je hem niet gebruikt.
+strip:
+- label: In één oogopslag
+  text: De batterij van al je apparaten op één plek.
+- label: Eén klik
+  text: Verbind en verbreek zonder de Windows-instellingen te openen.
+- label: Privé
+  text: Geen account, geen reclame en geen internetverbinding.
+producto:
+  kicker: Wat hij doet
+  title: Al je Bluetooth in één klein paneel.
+  items:
+  - title: Verbinden met één klik
+    text: Verbind koptelefoons en luidsprekers of verbreek de verbinding, en zet Bluetooth aan of uit, zonder langs de Windows-instellingen te gaan.
+  - title: De batterij in kleur
+    text: De indicator wordt oranje als de batterij daalt en rood als hij bijna leeg is. Jij kiest de kleuren en de grenzen.
+  - title: Op tijd gewaarschuwd
+    text: 'Windows laat het weten als een apparaat het gekozen niveau bereikt: 50, 30, 20, 15, 10 of 5%.'
+  - title: Een pil die altijd zichtbaar is
+    text: Verklein hem tot een pil met de batterijniveaus, in een rij of kolom. Het paneel opent ernaast, zonder de pil te bedekken.
+  - title: Zoals jij het wilt
+    text: Vijf formaten, zes tinten en een lichte of donkere achtergrond.
+  - title: Heel licht
+    text: 'Een echt Windows-programma: ongeveer 3 MB geheugen en bijna geen processorgebruik.'
+capturas:
+  kicker: Schermafbeeldingen
+  title: Zo ziet hij eruit.
+  nota: De apparaten op de afbeeldingen zijn voorbeelden.
+compat:
+  kicker: Compatibiliteit
+  title: Werkt met wat je al hebt.
+  text: Als Windows de batterij van een apparaat kent, toont de widget die. Hij kan ook veel apparaten lezen die Windows niet toont, zoals die met een USB-ontvanger.
+  nota: Sommige fabrikanten delen het batterijniveau niet, en we hebben nog niet alle modellen kunnen testen.
+faq:
+  kicker: Veelgestelde vragen
+  title: Voordat je begint.
+  mas: Meer vragen? Bekijk de volledige hulp
+  cats:
+  - label: Aan de slag
+    items:
+    - q: Wanneer komt hij uit en hoe gaat hij heten?
+      a: Hij zit in de laatste testfase. We zijn de naam nog aan het kiezen, en hij verschijnt in de Microsoft Store.
+    - q: Op welke versies van Windows werkt hij?
+      a: Op Windows 10 en Windows 11, 64-bits. Je hoeft verder niets te installeren.
+    - q: In welke talen is hij beschikbaar?
+      a: In 63. Hij start in de taal van je Windows, en je kunt die altijd wijzigen onder ‘Instellingen’, waar ook een zoekveld is.
+    - q: Opent hij als Windows start?
+      a: Alleen als je dat wilt. De gids bij de eerste start vraagt het je, en daarna wijzig je het onder ‘Instellingen’.
+    - q: Kan ik het Bluetooth-pictogram van Windows weghalen?
+      a: 'Ja, zodat er naast de klok maar één overblijft. Dat gebeurt alleen als je akkoord gaat en is te herstellen onder ‘Instellingen’. Doe dat voordat je de widget verwijdert: het komt niet vanzelf terug.'
+  - label: Apparaten en batterij
+    items:
+    - q: Waarom kan ik mijn controller, muis of toetsenbord niet met één klik verbinden?
+      a: Omdat zij de verbinding starten, niet de computer. Druk op een knop of beweeg de muis, en ze verbinden vanzelf.
+    - q: Waarom toont een apparaat zijn batterij niet?
+      a: Sommige fabrikanten delen die informatie niet. Dan zie je ‘Batterij niet beschikbaar’.
+    - q: Kan ik apparaten toevoegen of verwijderen?
+      a: Ja. De knop + zoekt apparaten in de buurt en koppelt ze. Klik op de naam om er een te verwijderen; je hebt 6 seconden om het ongedaan te maken.
+  - label: De pil en het paneel
+    items:
+    - q: Bedekt hij andere vensters?
+      a: Hij blijft bovenop zodat je hem altijd ziet, maar vervaagt zodra je hem niet meer gebruikt. Jij kiest hoeveel, en je kunt hem verplaatsen, vergrendelen of verbergen.
+    - q: Is hij zichtbaar boven games?
+      a: 'Niet bij games in exclusief volledig scherm: Windows toont die boven alles. In een venster zonder randen wel.'
+  - label: Privacy en prijs
+    items:
+    - q: Wat kost hij?
+      a: Niets. Hij wordt gratis, met alle functies, zonder account en zonder reclame.
+    - q: Verzamelt hij gegevens?
+      a: Nee. Hij maakt geen verbinding met internet, en je instellingen worden alleen op je computer bewaard.
+final:
+  title: Heel binnenkort op je Windows.
+  text: Gratis in de Microsoft Store.
+priv:
+  title: Privacybeleid
+  fecha: Laatst bijgewerkt
+  resumen: De app verzamelt, verstuurt en deelt geen gegevens. Hij maakt geen verbinding met internet en heeft geen accounts, reclame of gebruiksstatistieken.
+  quien: Verantwoordelijke
+  lee: Wat hij op je computer leest
+  lee_1: De naam, het type, het Bluetooth-adres, de status en de batterij van gekoppelde apparaten, om ze te tonen.
+  lee_2: Het model en de batterij van compatibele USB-ontvangers en controllers. Hij bewaart of bekijkt niet wat je typt of indrukt.
+  lee_3: De Bluetooth-signalen van AirPods en Beats, elke vijf minuten een paar seconden en alleen als er een verbonden is.
+  lee_4: Apparaten in de buurt die klaar zijn om te koppelen, alleen terwijl je een nieuw apparaat zoekt.
+  guarda: Wat hij bewaart
+  guarda_1: Een bestand op je computer met je voorkeuren en, per apparaat, de categorie en de laatste batterijmelding. Het verlaat je computer niet.
+  cambia: Wat hij in Windows verandert
+  cambia_1: 'Alleen als je akkoord gaat: openen als Windows start en het Bluetooth-pictogram van Windows naast de klok verbergen. Beide zijn ongedaan te maken onder ‘Instellingen’.'
+  borrar: Zo wis je alles
+  borrar_1: De gegevens worden gewist als je de app verwijdert. Heb je het Bluetooth-pictogram van Windows verborgen, herstel het dan eerst onder ‘Instellingen’.
+  terceros: Derden
+  terceros_1: Downloads en updates lopen via de Microsoft Store, volgens het privacybeleid van Microsoft.
+  cambios: Wijzigingen in dit beleid
+  cambios_1: Als het verandert, verschijnt de nieuwe versie met datum op deze pagina.
+  prevalece: Dit is een vertaling. Bij verschillen geldt de Spaanse versie.
+  dia: 30 december 2026
+tarjeta:
+  titulo: Je Bluetooth-apparaten, altijd in beeld
+  lema: Al je Bluetooth in één klein paneel.
+  desc: Een kleine zwevende widget voor Windows die de batterij van koptelefoons, controllers, muizen en toetsenborden toont en koptelefoons en luidsprekers met één klik verbindt.
+  puntos:
+  - De batterij in kleur
+  - Op tijd gewaarschuwd
+  - Zoals jij het wilt
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

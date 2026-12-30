@@ -1,0 +1,87 @@
+Hamarosan
+A név később derül ki
+Akkumulátor és vezérlés
+Bluetooth-eszközei
+mindig szem előtt.
+Kis lebegő widget Windowsra, amely mutatja a fejhallgatók, kontrollerek, egerek és billentyűzetek töltöttségét, és egy kattintással csatlakoztatja a fejhallgatókat és hangszórókat.
+A többi ablak felett marad, és elhalványul, amikor nem használja.
+Egy pillantással
+Minden eszköz töltöttsége egy helyen.
+Egy kattintás
+Csatlakoztatás és leválasztás a Windows beállításainak megnyitása nélkül.
+Privát
+Fiók, hirdetés és internetkapcsolat nélkül.
+Mit tud
+Az összes Bluetooth-eszköz egy kis panelen.
+Csatlakoztatás egy kattintással
+Csatlakoztasson és válasszon le fejhallgatókat és hangszórókat, vagy kapcsolja be és ki a Bluetootht a Windows beállításai nélkül.
+Töltöttség színekkel
+A jelző narancssárga lesz, amikor csökken a töltöttség, és piros, amikor alacsony. A színeket és a határokat Ön választja ki.
+Időben érkező értesítések
+A Windows értesíti, amikor egy eszköz eléri a kiválasztott szintet: 50, 30, 20, 15, 10 vagy 5%.
+Mindig látható sáv
+Kicsinyítse le a töltöttségeket mutató sávvá, sorban vagy oszlopban. A panel mellette nyílik meg, és nem takarja el.
+Ahogy Önnek tetszik
+Öt formátum, hat árnyalat, világos vagy sötét háttér.
+Nagyon könnyű
+Natív program: nagyjából 3 MB memória és szinte semmi processzorhasználat.
+Képernyőképek
+Így néz ki.
+A képeken látható eszközök csak példák.
+Kompatibilitás
+Működik azzal, amije már van.
+Ha a Windows ismeri egy eszköz töltöttségét, a widget megmutatja. Sok olyat is ki tud olvasni, amelyet a Windows nem mutat, például az USB-vevővel működőket.
+Egyes gyártók nem adják meg a töltöttséget, és még nem tudtunk minden modellt kipróbálni.
+Gyakori kérdések
+Mielőtt elkezdi.
+További kérdései vannak? Nézze meg a teljes súgót
+Első lépések
+Mikor jelenik meg, és mi lesz a neve?
+A tesztelés utolsó szakaszában van. A nevet még válogatjuk, és a Microsoft Store-ban fog megjelenni.
+A Windows mely verzióin működik?
+A 64 bites Windows 10 és Windows 11 rendszeren. Semmi mást nem kell telepíteni.
+Milyen nyelveken érhető el?
+Összesen 63 nyelven. A Windows nyelvén indul, és bármikor megváltoztathatja a „{settings}” részben, ahol kereső is van.
+Megnyílik a Windows indításakor?
+Csak ha szeretné. Az első indítás útmutatója megkérdezi, később pedig a „{settings}” részben módosítható.
+Eltávolíthatom a Windows saját Bluetooth-ikonját?
+Igen, hogy csak egy maradjon az óra mellett. Ez csak az Ön beleegyezésével történik meg, és a „{settings}” részben visszaállítható. Állítsa vissza az eltávolítás előtt: magától nem jön vissza.
+Eszközök és akkumulátor
+Miért nem tudom egy kattintással csatlakoztatni a kontrollert, az egeret vagy a billentyűzetet?
+Mert a kapcsolatot ezek kezdeményezik, nem a számítógép. Nyomjon meg egy gombot, vagy mozdítsa meg az egeret, és maguktól csatlakoznak.
+Miért nem mutatja egy eszköz a töltöttségét?
+Egyes gyártók nem adják meg ezt az adatot. Ilyenkor ezt látja: „{no_battery}”.
+Hozzáadhatok vagy eltávolíthatok eszközöket?
+Igen. A + gomb megkeresi a közeli eszközöket, és párosítja őket. Eltávolításhoz kattintson az eszköz nevére; 6 másodperce van a visszavonásra.
+A sáv és a panel
+Eltakarja a többi ablakot?
+Felül marad, hogy mindig lássa, de elhalványul, amikor már nem használja. Ön választja ki, mennyire, és át is helyezheti, rögzítheti vagy elrejtheti.
+Látszik a játékok felett?
+A kizárólagos teljes képernyős játékokban nem: a Windows ezeket minden fölött jeleníti meg. Keret nélküli ablakban igen.
+Adatvédelem és ár
+Mennyibe kerül?
+Semmibe. Ingyenes lesz, minden funkcióval, fiók és hirdetés nélkül.
+Gyűjt adatokat?
+Nem. Nem csatlakozik az internethez, és a beállításai csak a saját számítógépén tárolódnak.
+Nagyon hamar az Ön Windowsán.
+Ingyenes lesz a Microsoft Store-ban.
+Adatvédelmi szabályzat
+Utolsó frissítés
+Az alkalmazás nem gyűjt, nem küld és nem oszt meg adatokat. Nem csatlakozik az internethez, és nincsenek benne fiókok, hirdetések vagy használati statisztikák.
+Felelős
+Mit olvas a számítógépén
+A párosított eszközök nevét, típusát, Bluetooth-címét, állapotát és töltöttségét, hogy megjelenítse őket.
+A kompatibilis USB-vevők és kontrollerek modelljét és töltöttségét. Nem menti és nem nézi, mit ír vagy nyom meg.
+Az AirPods és Beats eszközök Bluetooth-jelzéseit, ötpercenként néhány másodpercig, és csak ha van csatlakoztatva ilyen.
+A közeli, párosításra kész eszközöket, csak amíg újat keres.
+Mit tárol
+Egy fájlt a számítógépén a beállításaival, valamint eszközönként a kategóriával és az utolsó akkumulátor-értesítéssel. Nem hagyja el a számítógépét.
+Mit módosít a Windowsban
+Csak ha elfogadja: a megnyitást a Windows indításakor és a Windows Bluetooth-ikonjának elrejtését az óra mellett. Mindkettő visszavonható a „{settings}” részben.
+Hogyan törölhető
+Az adatok az alkalmazás eltávolításakor törlődnek. Ha elrejtette a Windows Bluetooth-ikonját, előbb állítsa vissza a „{settings}” részben.
+Harmadik felek
+A letöltésről és a frissítésekről a Microsoft Store gondoskodik, a Microsoft adatvédelmi szabályzata szerint.
+A szabályzat változásai
+Ha megváltozik, az új verzió dátummal együtt ezen az oldalon jelenik meg.
+Ez egy fordítás. Eltérés esetén a spanyol változat az irányadó.

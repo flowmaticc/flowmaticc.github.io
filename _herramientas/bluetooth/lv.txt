@@ -1,0 +1,87 @@
+Drīzumā
+Nosaukums tiks paziņots
+Baterija un vadība
+Jūsu Bluetooth ierīces
+vienmēr redzamas.
+Neliels peldošs logrīks sistēmai Windows, kas rāda austiņu, kontrolleru, peļu un tastatūru bateriju un ar vienu klikšķi savieno austiņas un skaļruņus.
+Tas paliek virs citiem logiem un kļūst blāvāks, kad to nelietojat.
+Vienā mirklī
+Visu ierīču baterija vienuviet.
+Viens klikšķis
+Savienojiet un atvienojiet, neatverot Windows iestatījumus.
+Privāti
+Bez konta, bez reklāmām un bez interneta savienojuma.
+Ko tas dara
+Viss jūsu Bluetooth vienā mazā panelī.
+Savienošana ar vienu klikšķi
+Savienojiet un atvienojiet austiņas un skaļruņus vai ieslēdziet un izslēdziet Bluetooth, neejot uz Windows iestatījumiem.
+Baterija krāsās
+Rādītājs kļūst oranžs, kad baterija dilst, un sarkans, kad tās ir maz. Krāsas un robežas izvēlaties jūs.
+Savlaicīgi paziņojumi
+Windows paziņo, kad ierīce sasniedz izvēlēto līmeni: 50, 30, 20, 15, 10 vai 5 %.
+Vienmēr redzama tablete
+Samaziniet to līdz tabletei ar bateriju līmeņiem, rindā vai kolonnā. Panelis atveras blakus un to neaizsedz.
+Pēc jūsu gaumes
+Pieci formāti, seši toņi un gaišs vai tumšs fons.
+Ļoti viegls
+Windows vietējā programma: aptuveni 3 MB atmiņas un gandrīz nekādas procesora slodzes.
+Ekrānuzņēmumi
+Šādi tas izskatās.
+Attēlos redzamās ierīces ir piemēri.
+Saderība
+Darbojas ar to, kas jums jau ir.
+Ja Windows zina ierīces baterijas līmeni, logrīks to parāda. Tas prot nolasīt arī daudzas ierīces, ko Windows nerāda, piemēram, ar USB uztvērēju.
+Daži ražotāji baterijas līmeni neizpauž, un mēs vēl neesam varējuši pārbaudīt visus modeļus.
+Biežāk uzdotie jautājumi
+Pirms sākat.
+Vēl jautājumi? Skatiet pilno palīdzību
+Pirmie soļi
+Kad tas iznāks, un kā to sauks?
+Notiek pēdējais testēšanas posms. Nosaukumu vēl izvēlamies, un tas tiks publicēts Microsoft Store.
+Kurās Windows versijās tas darbojas?
+64 bitu sistēmās Windows 10 un Windows 11. Nekas cits nav jāinstalē.
+Kādās valodās tas ir pieejams?
+Pieejamas 63 valodas. Tas sāk darbu jūsu Windows valodā, un to jebkurā brīdī var mainīt sadaļā “{settings}”, kur ir arī meklēšana.
+Vai tas atveras, startējot Windows?
+Tikai ja vēlaties. To jautā pirmās palaišanas ceļvedis, un vēlāk to var mainīt sadaļā “{settings}”.
+Vai varu noņemt Windows Bluetooth ikonu?
+Jā, lai pie pulksteņa paliktu tikai viena. Tas notiek tikai ar jūsu piekrišanu, un to var atjaunot sadaļā “{settings}”. Atjaunojiet to pirms atinstalēšanas: pati tā neatgriežas.
+Ierīces un baterija
+Kāpēc nevaru ar vienu klikšķi savienot kontrolleri, peli vai tastatūru?
+Jo savienojumu sāk tās, nevis dators. Nospiediet pogu vai pakustiniet peli, un tās savienosies pašas.
+Kāpēc ierīce nerāda bateriju?
+Daži ražotāji šo informāciju neizpauž. Tad redzēsiet “{no_battery}”.
+Vai varu pievienot vai noņemt ierīces?
+Jā. Poga + meklē tuvumā esošās ierīces un savieno tās pārī. Lai kādu noņemtu, noklikšķiniet uz tās nosaukuma; atsaukšanai ir 6 sekundes.
+Tablete un panelis
+Vai tas aizsedz citus logus?
+Tas paliek virspusē, lai jūs to vienmēr redzētu, bet kļūst blāvāks, kad pārstājat to lietot. Cik ļoti, izvēlaties jūs, un varat to arī pārvietot, nostiprināt vai paslēpt.
+Vai to var redzēt virs spēlēm?
+Spēlēs ar ekskluzīvu pilnekrāna režīmu nē: Windows tās rāda virs visa. Logā bez apmales jā.
+Privātums un cena
+Cik tas maksā?
+Neko. Tas būs bez maksas, ar visām funkcijām, bez konta un bez reklāmām.
+Vai tas vāc datus?
+Nē. Tas neveido savienojumu ar internetu, un jūsu iestatījumi tiek glabāti tikai jūsu datorā.
+Pavisam drīz jūsu Windows.
+Bez maksas no Microsoft Store.
+Privātuma politika
+Pēdējoreiz atjaunināts
+Lietotne nevāc, nesūta un nekopīgo nekādus datus. Tā neveido savienojumu ar internetu, un tai nav kontu, reklāmu vai lietošanas statistikas.
+Atbildīgais
+Ko tā nolasa jūsu datorā
+Pārī savienoto ierīču nosaukumu, veidu, Bluetooth adresi, stāvokli un bateriju, lai tās parādītu.
+Saderīgu USB uztvērēju un kontrolleru modeli un bateriju. Tā nesaglabā un neskatās, ko rakstāt vai nospiežat.
+AirPods un Beats Bluetooth paziņojumus, dažas sekundes ik pēc piecām minūtēm un tikai tad, ja kādi ir savienoti.
+Tuvumā esošās ierīces, kas gatavas savienošanai pārī, tikai kamēr meklējat jaunu.
+Ko tā saglabā
+Failu jūsu datorā ar jūsu izvēlēm un katras ierīces kategoriju un pēdējo baterijas paziņojumu. Tas neatstāj jūsu datoru.
+Ko tā maina sistēmā Windows
+Tikai ar jūsu piekrišanu: atvēršanu, startējot Windows, un Windows Bluetooth ikonas paslēpšanu pie pulksteņa. Abas darbības var atsaukt sadaļā “{settings}”.
+Kā visu izdzēst
+Dati tiek izdzēsti, atinstalējot lietotni. Ja paslēpāt Windows Bluetooth ikonu, vispirms atjaunojiet to sadaļā “{settings}”.
+Trešās puses
+Lejupielādi un atjauninājumus nodrošina Microsoft Store saskaņā ar Microsoft privātuma politiku.
+Izmaiņas šajā politikā
+Ja tā mainīsies, jaunā versija ar datumu tiks publicēta šajā lapā.
+Šis ir tulkojums. Atšķirību gadījumā spēkā ir versija spāņu valodā.

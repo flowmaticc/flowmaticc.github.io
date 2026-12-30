@@ -1,0 +1,18 @@
+{%- assign s = site.data.i18n[page.lang].sitio | default: site.data.i18n.es.sitio -%}
+{%- assign b = site.data.bluetooth[page.lang] | default: site.data.bluetooth.es -%}
+{%- assign h = site.data.herramientas | where: 'id', 'bluetooth' | first -%}
+{%- include url-herramienta.html h=h -%}
+<div class="subnav subnav-bt">
+  <div class="container subnav-inner">
+    <a href="{{ url_herramienta }}" class="subnav-marca {% if page.subseccion == 'inicio' %}active{% endif %}">{{ h.nombre }}</a>
+    <div class="subnav-links">
+      <a href="{{ url_herramienta }}ayuda/" class="{% if page.subseccion == 'ayuda' %}active{% endif %}" data-umami="menu" data-umami-donde="bluetooth-ayuda">{{ s.vexo_nav.ayuda }}</a>
+      <a href="{{ url_herramienta }}privacidad/" class="{% if page.subseccion == 'privacidad' %}active{% endif %}" data-umami="menu" data-umami-donde="bluetooth-privacidad">{{ s.privacidad }}</a>
+    </div>
+    {%- if h.store %}
+    <a href="{{ h.store }}" class="subnav-cta" data-umami="descarga-bluetooth" data-umami-donde="subnav">↓ {{ s.vexo_nav.descargar }}</a>
+    {%- else %}
+    <span class="estado estado--pronto subnav-pronto">{{ b.pronto }}</span>
+    {%- endif %}
+  </div>
+</div>

@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/uz.txt
+pronto: Tez orada
+sin_nombre: Nomi keyinroq eʼlon qilinadi
+hero:
+  kicker: Batareya va boshqaruv
+  title_pre: Bluetooth qurilmalaringiz
+  title_highlight: doim koʻz oldingizda.
+  copy_1: 'Windows uchun kichik suzuvchi vidjet: quloqchin, geympad, sichqoncha va klaviaturalar batareyasini koʻrsatadi, quloqchin va karnaylarni bir bosishda ulaydi.'
+  copy_2: U boshqa oynalar ustida turadi va ishlatmaganingizda xiralashadi.
+strip:
+- label: Bir qarashda
+  text: Barcha qurilmalar batareyasi bir joyda.
+- label: Bir bosish
+  text: Windows sozlamalarini ochmasdan ulang va uzing.
+- label: Maxfiy
+  text: Hisob, reklama va internet aloqasisiz.
+producto:
+  kicker: Nima qiladi
+  title: Butun Bluetooth kichik bir panelda.
+  items:
+  - title: Bir bosishda ulash
+    text: Quloqchin va karnaylarni ulang yoki uzing, Bluetoothni yoqing yoki oʻchiring, Windows sozlamalariga kirmasdan.
+  - title: Rangli batareya
+    text: Batareya kamayganda koʻrsatkich toʻq sariq, oz qolganda qizil boʻladi. Ranglar va chegaralarni oʻzingiz tanlaysiz.
+  - title: Oʻz vaqtida bildirishnomalar
+    text: 'Qurilma siz tanlagan darajaga tushganda Windows xabar beradi: 50, 30, 20, 15, 10 yoki 5%.'
+  - title: Doim koʻrinadigan tasma
+    text: Uni batareya darajalari qator yoki ustunda turgan tasmaga kichraytiring. Panel uni toʻsmasdan yonida ochiladi.
+  - title: Didingizga mos
+    text: Besh xil koʻrinish, olti xil rang, och yoki toʻq fon.
+  - title: Juda yengil
+    text: 'Tizimga xos dastur: taxminan 3 MB xotira va deyarli nol protsessor yuki.'
+capturas:
+  kicker: Skrinshotlar
+  title: U shunday koʻrinadi.
+  nota: Rasmlardagi qurilmalar namuna sifatida berilgan.
+compat:
+  kicker: Moslik
+  title: Sizda bor qurilmalar bilan ishlaydi.
+  text: Windows qurilma batareyasini bilsa, vidjet uni koʻrsatadi. U Windows koʻrsatmaydigan koʻp qurilmalarni ham oʻqiy oladi, masalan, USB qabul qilgichli qurilmalarni.
+  nota: Baʼzi ishlab chiqaruvchilar batareya darajasini bildirmaydi va biz hali barcha modellarni sinab koʻra olmadik.
+faq:
+  kicker: Koʻp soʻraladigan savollar
+  title: Boshlashdan oldin.
+  mas: Yana savollar bormi? Toʻliq yordamni koʻring
+  cats:
+  - label: Birinchi qadamlar
+    items:
+    - q: U qachon chiqadi va nomi nima boʻladi?
+      a: Sinovning oxirgi bosqichida. Nomini hali tanlayapmiz, u Microsoft Storeʼda chiqadi.
+    - q: Windowsʼning qaysi versiyalarida ishlaydi?
+      a: 64 bitli Windows 10 va Windows 11 da. Boshqa hech narsa oʻrnatish shart emas.
+    - q: Qaysi tillarda mavjud?
+      a: Jami 63 tilda. U Windows tilingizda ochiladi va tilni istalgan vaqtda “Sozlamalar” boʻlimida qidiruv orqali oʻzgartira olasiz.
+    - q: Windows ishga tushganda ochiladimi?
+      a: Faqat xohlasangiz. Birinchi ishga tushirish qoʻllanmasi buni soʻraydi, keyin “Sozlamalar” boʻlimida oʻzgartirish mumkin.
+    - q: Windowsʼning Bluetooth belgisini olib tashlay olamanmi?
+      a: 'Ha, soat yonida faqat bittasi qolishi uchun. Bu faqat roziligingiz bilan qilinadi va “Sozlamalar” boʻlimida qaytariladi. Dasturni oʻchirishdan oldin uni tiklang: oʻzi qaytmaydi.'
+  - label: Qurilmalar va batareya
+    items:
+    - q: Nega geympad, sichqoncha yoki klaviaturani bir bosishda ulay olmayman?
+      a: Chunki aloqani kompyuter emas, ular boshlaydi. Tugmani bosing yoki sichqonchani qimirlating, ular oʻzi ulanadi.
+    - q: Nega qurilma batareyasini koʻrsatmaydi?
+      a: Baʼzi ishlab chiqaruvchilar bu maʼlumotni bermaydi. Bunda “Batareya maʼlumoti yoʻq” yozuvini koʻrasiz.
+    - q: Qurilma qoʻshish yoki olib tashlash mumkinmi?
+      a: Ha. + tugmasi yaqin atrofdagi qurilmalarni qidiradi va juftlaydi. Olib tashlash uchun nomini bosing; bekor qilish uchun 6 soniya bor.
+  - label: Tasma va panel
+    items:
+    - q: U boshqa oynalarni toʻsadimi?
+      a: Doim koʻrinib turishi uchun u ustda qoladi, lekin ishlatmay qoʻysangiz xiralashadi. Qanchalik xiralashishini oʻzingiz tanlaysiz; uni koʻchirish, qulflash yoki yashirish mumkin.
+    - q: Oʻyinlar ustida koʻrinadimi?
+      a: 'Eksklyuziv toʻliq ekranli oʻyinlarda yoʻq: Windows ularni hamma narsa ustida koʻrsatadi. Hoshiyasiz oynada ha.'
+  - label: Maxfiylik va narx
+    items:
+    - q: Narxi qancha?
+      a: Bepul. Barcha funksiyalari bilan, hisobsiz va reklamasiz boʻladi.
+    - q: U maʼlumot yigʻadimi?
+      a: Yoʻq. U internetga ulanmaydi, sozlamalaringiz faqat kompyuteringizda saqlanadi.
+final:
+  title: Tez orada sizning Windowsʼingizda.
+  text: Microsoft Storeʼda bepul boʻladi.
+priv:
+  title: Maxfiylik siyosati
+  fecha: Oxirgi yangilanish
+  resumen: Ilova hech qanday maʼlumot yigʻmaydi, yubormaydi va ulashmaydi. U internetga ulanmaydi, unda hisoblar, reklama va foydalanish statistikasi yoʻq.
+  quien: Masʼul
+  lee: Kompyuteringizda nimani oʻqiydi
+  lee_1: Juftlangan qurilmalarning nomi, turi, Bluetooth manzili, holati va batareyasini, ularni koʻrsatish uchun.
+  lee_2: Mos USB qabul qilgichlar va geympadlarning modeli va batareyasini. Nima yozganingiz yoki bosganingizni saqlamaydi va kuzatmaydi.
+  lee_3: AirPods va Beatsʼning Bluetooth xabarlarini, har besh daqiqada bir necha soniya va faqat ular ulangan boʻlsa.
+  lee_4: Juftlashga tayyor yaqin atrofdagi qurilmalarni, faqat yangisini qidirayotganingizda.
+  guarda: Nimani saqlaydi
+  guarda_1: Kompyuteringizdagi faylda sozlamalaringizni, har bir qurilmaning toifasini va oxirgi batareya xabarini. U kompyuteringizdan chiqmaydi.
+  cambia: Windowsʼda nimani oʻzgartiradi
+  cambia_1: 'Faqat rozi boʻlsangiz: Windows ishga tushganda ochilishni va soat yonidagi Windows Bluetooth belgisini yashirishni. Ikkalasi ham “Sozlamalar” boʻlimida bekor qilinadi.'
+  borrar: Qanday oʻchiriladi
+  borrar_1: Ilovani oʻchirganingizda maʼlumotlar ham oʻchadi. Windowsʼning Bluetooth belgisini yashirgan boʻlsangiz, avval uni “Sozlamalar” boʻlimida tiklang.
+  terceros: Uchinchi tomonlar
+  terceros_1: Yuklab olish va yangilanishlarni Microsoft maxfiylik siyosatiga koʻra Microsoft Store bajaradi.
+  cambios: Bu siyosatdagi oʻzgarishlar
+  cambios_1: Oʻzgarsa, yangi versiya sanasi bilan shu sahifada eʼlon qilinadi.
+  prevalece: Bu tarjima. Farq boʻlsa, ispancha versiya amal qiladi.
+  dia: 30-dekabr, 2026
+tarjeta:
+  titulo: Bluetooth qurilmalaringiz doim koʻz oldingizda
+  lema: Butun Bluetooth kichik bir panelda.
+  desc: 'Windows uchun kichik suzuvchi vidjet: quloqchin, geympad, sichqoncha va klaviaturalar batareyasini koʻrsatadi, quloqchin va karnaylarni bir bosishda ulaydi.'
+  puntos:
+  - Rangli batareya
+  - Oʻz vaqtida bildirishnomalar
+  - Didingizga mos
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

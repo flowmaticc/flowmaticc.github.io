@@ -1,0 +1,87 @@
+Çok yakında
+Adı açıklanacak
+Pil ve denetim
+Bluetooth aygıtlarınız
+hep göz önünde.
+Kulaklıkların, oyun kumandalarının, farelerin ve klavyelerin pilini gösteren, kulaklık ve hoparlörleri tek tıklamayla bağlayan küçük bir Windows widget'ı.
+Diğer pencerelerin üzerinde kalır ve kullanmadığınızda soluklaşır.
+Tek bakışta
+Tüm aygıtlarınızın pili tek yerde.
+Tek tıklama
+Windows Ayarları'nı açmadan bağlayın ve bağlantıyı kesin.
+Özel
+Hesap yok, reklam yok, internet bağlantısı yok.
+Ne yapar
+Bluetooth'unuzun tamamı küçük bir panelde.
+Tek tıklamayla bağlanın
+Kulaklık ve hoparlörleri bağlayın veya bağlantısını kesin, Bluetooth'u açıp kapatın; Windows Ayarları'na girmeniz gerekmez.
+Renkli pil göstergesi
+Gösterge pil azalınca turuncu, düşükken kırmızı olur. Renkleri ve sınırları siz seçersiniz.
+Zamanında uyarılar
+Bir aygıt seçtiğiniz düzeye indiğinde Windows size haber verir: %50, 30, 20, 15, 10 veya 5.
+Her zaman görünen bir çubuk
+Pil düzeylerini satır veya sütun halinde gösteren bir çubuğa küçültün. Panel, çubuğu kapatmadan yanında açılır.
+Size göre
+Beş biçim, altı renk tonu, açık veya koyu arka plan.
+Çok hafif
+Yerel program: yaklaşık 3 MB bellek ve neredeyse sıfır işlemci kullanımı.
+Ekran görüntüleri
+İşte böyle görünüyor.
+Resimlerdeki aygıtlar örnektir.
+Uyumluluk
+Elinizdekilerle çalışır.
+Windows bir aygıtın pilini biliyorsa widget gösterir. USB alıcılı aygıtlar gibi Windows'un göstermediği pek çok aygıtı da okuyabilir.
+Bazı üreticiler pil düzeyini paylaşmaz ve henüz tüm modelleri deneyemedik.
+Sık sorulan sorular
+Başlamadan önce.
+Başka sorunuz mu var? Tüm yardıma bakın
+İlk adımlar
+Ne zaman çıkacak ve adı ne olacak?
+Son test aşamasında. Adını hâlâ seçiyoruz; Microsoft Store'da yayımlanacak.
+Hangi Windows sürümlerinde çalışır?
+64 bit Windows 10 ve Windows 11'de. Başka bir şey yüklemeniz gerekmez.
+Hangi dillerde kullanılabilir?
+Tam 63 dilde. Windows'unuzun dilinde açılır; dili istediğiniz zaman “{settings}” bölümünden, arama kutusuyla değiştirebilirsiniz.
+Windows başlarken açılır mı?
+Yalnızca isterseniz. İlk açılıştaki kılavuz bunu sorar, sonra “{settings}” bölümünden değiştirebilirsiniz.
+Windows'un Bluetooth simgesini kaldırabilir miyim?
+Evet, böylece saatin yanında yalnızca bir simge kalır. Bu yalnızca kabul ederseniz yapılır ve “{settings}” bölümünden geri alınır. Programı kaldırmadan önce geri getirin: kendiliğinden dönmez.
+Aygıtlar ve pil
+Oyun kumandamı, faremi veya klavyemi neden tek tıklamayla bağlayamıyorum?
+Çünkü bağlantıyı bilgisayar değil, onlar başlatır. Bir düğmeye basın veya fareyi oynatın, kendiliğinden bağlanırlar.
+Bir aygıt neden pilini göstermiyor?
+Bazı üreticiler bu bilgiyi paylaşmaz. Bu durumda “{no_battery}” yazısını görürsünüz.
+Aygıt ekleyip kaldırabilir miyim?
+Evet. + düğmesi yakındaki aygıtları arar ve eşleştirir. Birini kaldırmak için adına tıklayın; geri almak için 6 saniyeniz var.
+Çubuk ve panel
+Diğer pencereleri kapatır mı?
+Her zaman görebilmeniz için üstte kalır, ama kullanmayı bıraktığınızda soluklaşır. Ne kadar soluklaşacağını siz seçersiniz; taşıyabilir, kilitleyebilir veya gizleyebilirsiniz.
+Oyunların üzerinde görünür mü?
+Özel tam ekran oyunlarda hayır: Windows onları her şeyin üzerinde gösterir. Kenarlıksız pencerede evet.
+Gizlilik ve fiyat
+Ne kadar?
+Ücretsiz. Tüm özellikleriyle, hesapsız ve reklamsız olacak.
+Veri toplar mı?
+Hayır. İnternete bağlanmaz ve ayarlarınız yalnızca bilgisayarınızda saklanır.
+Çok yakında Windows'unuzda.
+Microsoft Store'da ücretsiz olacak.
+Gizlilik politikası
+Son güncelleme
+Uygulama hiçbir veri toplamaz, göndermez veya paylaşmaz. İnternete bağlanmaz; hesap, reklam veya kullanım istatistiği içermez.
+Sorumlu
+Bilgisayarınızda ne okur
+Eşleştirilmiş aygıtların adını, türünü, Bluetooth adresini, durumunu ve pilini, bunları göstermek için.
+Uyumlu USB alıcılarının ve oyun kumandalarının modelini ve pilini. Yazdıklarınızı veya bastığınız tuşları kaydetmez ve bunlara bakmaz.
+AirPods ve Beats'in Bluetooth duyurularını, her beş dakikada birkaç saniye ve yalnızca bağlıysalar.
+Eşleştirmeye hazır yakındaki aygıtları, yalnızca yeni bir aygıt ararken.
+Ne saklar
+Bilgisayarınızda tercihlerinizi ve her aygıtın kategorisi ile son pil uyarısını içeren bir dosya. Bilgisayarınızdan çıkmaz.
+Windows'ta ne değiştirir
+Yalnızca kabul ederseniz: Windows başlarken açılma ve saatin yanındaki Windows Bluetooth simgesinin gizlenmesi. İkisi de “{settings}” bölümünden geri alınabilir.
+Nasıl silinir
+Uygulamayı kaldırdığınızda veriler silinir. Windows'un Bluetooth simgesini gizlediyseniz önce “{settings}” bölümünden geri getirin.
+Üçüncü taraflar
+İndirme ve güncellemeleri, Microsoft'un gizlilik politikası kapsamında Microsoft Store yürütür.
+Bu politikadaki değişiklikler
+Değişirse yeni sürüm tarihiyle birlikte bu sayfada yayımlanır.
+Bu bir çeviridir. Farklılık olması durumunda İspanyolca sürüm geçerlidir.

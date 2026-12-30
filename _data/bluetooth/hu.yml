@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/hu.txt
+pronto: Hamarosan
+sin_nombre: A név később derül ki
+hero:
+  kicker: Akkumulátor és vezérlés
+  title_pre: Bluetooth-eszközei
+  title_highlight: mindig szem előtt.
+  copy_1: Kis lebegő widget Windowsra, amely mutatja a fejhallgatók, kontrollerek, egerek és billentyűzetek töltöttségét, és egy kattintással csatlakoztatja a fejhallgatókat és hangszórókat.
+  copy_2: A többi ablak felett marad, és elhalványul, amikor nem használja.
+strip:
+- label: Egy pillantással
+  text: Minden eszköz töltöttsége egy helyen.
+- label: Egy kattintás
+  text: Csatlakoztatás és leválasztás a Windows beállításainak megnyitása nélkül.
+- label: Privát
+  text: Fiók, hirdetés és internetkapcsolat nélkül.
+producto:
+  kicker: Mit tud
+  title: Az összes Bluetooth-eszköz egy kis panelen.
+  items:
+  - title: Csatlakoztatás egy kattintással
+    text: Csatlakoztasson és válasszon le fejhallgatókat és hangszórókat, vagy kapcsolja be és ki a Bluetootht a Windows beállításai nélkül.
+  - title: Töltöttség színekkel
+    text: A jelző narancssárga lesz, amikor csökken a töltöttség, és piros, amikor alacsony. A színeket és a határokat Ön választja ki.
+  - title: Időben érkező értesítések
+    text: 'A Windows értesíti, amikor egy eszköz eléri a kiválasztott szintet: 50, 30, 20, 15, 10 vagy 5%.'
+  - title: Mindig látható sáv
+    text: Kicsinyítse le a töltöttségeket mutató sávvá, sorban vagy oszlopban. A panel mellette nyílik meg, és nem takarja el.
+  - title: Ahogy Önnek tetszik
+    text: Öt formátum, hat árnyalat, világos vagy sötét háttér.
+  - title: Nagyon könnyű
+    text: 'Natív program: nagyjából 3 MB memória és szinte semmi processzorhasználat.'
+capturas:
+  kicker: Képernyőképek
+  title: Így néz ki.
+  nota: A képeken látható eszközök csak példák.
+compat:
+  kicker: Kompatibilitás
+  title: Működik azzal, amije már van.
+  text: Ha a Windows ismeri egy eszköz töltöttségét, a widget megmutatja. Sok olyat is ki tud olvasni, amelyet a Windows nem mutat, például az USB-vevővel működőket.
+  nota: Egyes gyártók nem adják meg a töltöttséget, és még nem tudtunk minden modellt kipróbálni.
+faq:
+  kicker: Gyakori kérdések
+  title: Mielőtt elkezdi.
+  mas: További kérdései vannak? Nézze meg a teljes súgót
+  cats:
+  - label: Első lépések
+    items:
+    - q: Mikor jelenik meg, és mi lesz a neve?
+      a: A tesztelés utolsó szakaszában van. A nevet még válogatjuk, és a Microsoft Store-ban fog megjelenni.
+    - q: A Windows mely verzióin működik?
+      a: A 64 bites Windows 10 és Windows 11 rendszeren. Semmi mást nem kell telepíteni.
+    - q: Milyen nyelveken érhető el?
+      a: Összesen 63 nyelven. A Windows nyelvén indul, és bármikor megváltoztathatja a „Beállítások” részben, ahol kereső is van.
+    - q: Megnyílik a Windows indításakor?
+      a: Csak ha szeretné. Az első indítás útmutatója megkérdezi, később pedig a „Beállítások” részben módosítható.
+    - q: Eltávolíthatom a Windows saját Bluetooth-ikonját?
+      a: 'Igen, hogy csak egy maradjon az óra mellett. Ez csak az Ön beleegyezésével történik meg, és a „Beállítások” részben visszaállítható. Állítsa vissza az eltávolítás előtt: magától nem jön vissza.'
+  - label: Eszközök és akkumulátor
+    items:
+    - q: Miért nem tudom egy kattintással csatlakoztatni a kontrollert, az egeret vagy a billentyűzetet?
+      a: Mert a kapcsolatot ezek kezdeményezik, nem a számítógép. Nyomjon meg egy gombot, vagy mozdítsa meg az egeret, és maguktól csatlakoznak.
+    - q: Miért nem mutatja egy eszköz a töltöttségét?
+      a: 'Egyes gyártók nem adják meg ezt az adatot. Ilyenkor ezt látja: „Nincs akkumulátoradat”.'
+    - q: Hozzáadhatok vagy eltávolíthatok eszközöket?
+      a: Igen. A + gomb megkeresi a közeli eszközöket, és párosítja őket. Eltávolításhoz kattintson az eszköz nevére; 6 másodperce van a visszavonásra.
+  - label: A sáv és a panel
+    items:
+    - q: Eltakarja a többi ablakot?
+      a: Felül marad, hogy mindig lássa, de elhalványul, amikor már nem használja. Ön választja ki, mennyire, és át is helyezheti, rögzítheti vagy elrejtheti.
+    - q: Látszik a játékok felett?
+      a: 'A kizárólagos teljes képernyős játékokban nem: a Windows ezeket minden fölött jeleníti meg. Keret nélküli ablakban igen.'
+  - label: Adatvédelem és ár
+    items:
+    - q: Mennyibe kerül?
+      a: Semmibe. Ingyenes lesz, minden funkcióval, fiók és hirdetés nélkül.
+    - q: Gyűjt adatokat?
+      a: Nem. Nem csatlakozik az internethez, és a beállításai csak a saját számítógépén tárolódnak.
+final:
+  title: Nagyon hamar az Ön Windowsán.
+  text: Ingyenes lesz a Microsoft Store-ban.
+priv:
+  title: Adatvédelmi szabályzat
+  fecha: Utolsó frissítés
+  resumen: Az alkalmazás nem gyűjt, nem küld és nem oszt meg adatokat. Nem csatlakozik az internethez, és nincsenek benne fiókok, hirdetések vagy használati statisztikák.
+  quien: Felelős
+  lee: Mit olvas a számítógépén
+  lee_1: A párosított eszközök nevét, típusát, Bluetooth-címét, állapotát és töltöttségét, hogy megjelenítse őket.
+  lee_2: A kompatibilis USB-vevők és kontrollerek modelljét és töltöttségét. Nem menti és nem nézi, mit ír vagy nyom meg.
+  lee_3: Az AirPods és Beats eszközök Bluetooth-jelzéseit, ötpercenként néhány másodpercig, és csak ha van csatlakoztatva ilyen.
+  lee_4: A közeli, párosításra kész eszközöket, csak amíg újat keres.
+  guarda: Mit tárol
+  guarda_1: Egy fájlt a számítógépén a beállításaival, valamint eszközönként a kategóriával és az utolsó akkumulátor-értesítéssel. Nem hagyja el a számítógépét.
+  cambia: Mit módosít a Windowsban
+  cambia_1: 'Csak ha elfogadja: a megnyitást a Windows indításakor és a Windows Bluetooth-ikonjának elrejtését az óra mellett. Mindkettő visszavonható a „Beállítások” részben.'
+  borrar: Hogyan törölhető
+  borrar_1: Az adatok az alkalmazás eltávolításakor törlődnek. Ha elrejtette a Windows Bluetooth-ikonját, előbb állítsa vissza a „Beállítások” részben.
+  terceros: Harmadik felek
+  terceros_1: A letöltésről és a frissítésekről a Microsoft Store gondoskodik, a Microsoft adatvédelmi szabályzata szerint.
+  cambios: A szabályzat változásai
+  cambios_1: Ha megváltozik, az új verzió dátummal együtt ezen az oldalon jelenik meg.
+  prevalece: Ez egy fordítás. Eltérés esetén a spanyol változat az irányadó.
+  dia: 2026. december 30.
+tarjeta:
+  titulo: Bluetooth-eszközei mindig szem előtt
+  lema: Az összes Bluetooth-eszköz egy kis panelen.
+  desc: Kis lebegő widget Windowsra, amely mutatja a fejhallgatók, kontrollerek, egerek és billentyűzetek töltöttségét, és egy kattintással csatlakoztatja a fejhallgatókat és hangszórókat.
+  puntos:
+  - Töltöttség színekkel
+  - Időben érkező értesítések
+  - Ahogy Önnek tetszik
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

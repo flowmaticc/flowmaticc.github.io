@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/sv.txt
+pronto: Kommer snart
+sin_nombre: Namnet meddelas senare
+hero:
+  kicker: Batteri och styrning
+  title_pre: Dina Bluetooth-enheter,
+  title_highlight: alltid synliga.
+  copy_1: En liten flytande widget för Windows som visar batteriet i hörlurar, handkontroller, möss och tangentbord och ansluter hörlurar och högtalare med ett klick.
+  copy_2: Den ligger ovanpå andra fönster och tonas ned när du inte använder den.
+strip:
+- label: Med en blick
+  text: Batteriet i alla dina enheter på ett ställe.
+- label: Ett klick
+  text: Anslut och koppla från utan att öppna Windows inställningar.
+- label: Privat
+  text: Inget konto, ingen reklam och ingen internetanslutning.
+producto:
+  kicker: Vad den gör
+  title: All din Bluetooth i en liten panel.
+  items:
+  - title: Anslut med ett klick
+    text: Anslut och koppla från hörlurar och högtalare, eller slå på och av Bluetooth, utan att gå via Windows inställningar.
+  - title: Batteriet i färg
+    text: Indikatorn blir orange när batteriet sjunker och röd när det är lågt. Du väljer färgerna och gränserna.
+  - title: Aviseringar i tid
+    text: 'Windows meddelar dig när en enhet når nivån du valt: 50, 30, 20, 15, 10 eller 5 %.'
+  - title: Ett piller som alltid syns
+    text: Förminska den till ett piller med batterinivåerna, på rad eller i kolumn. Panelen öppnas bredvid utan att täcka det.
+  - title: På ditt sätt
+    text: Fem format, sex färgtoner och ljus eller mörk bakgrund.
+  - title: Mycket lätt
+    text: 'Ett inbyggt Windows-program: cirka 3 MB minne och nästan ingen processoranvändning.'
+capturas:
+  kicker: Skärmbilder
+  title: Så här ser den ut.
+  nota: Enheterna på bilderna är exempel.
+compat:
+  kicker: Kompatibilitet
+  title: Fungerar med det du redan har.
+  text: Om Windows känner till en enhets batterinivå visar widgeten den. Den kan också läsa många som Windows inte visar, till exempel de med USB-mottagare.
+  nota: Vissa tillverkare delar inte batterinivån, och vi har ännu inte kunnat testa alla modeller.
+faq:
+  kicker: Vanliga frågor
+  title: Innan du börjar.
+  mas: Fler frågor? Se hela hjälpen
+  cats:
+  - label: Kom igång
+    items:
+    - q: När kommer den och vad ska den heta?
+      a: Den är i den sista testfasen. Vi håller fortfarande på att välja namn, och den kommer att ges ut i Microsoft Store.
+    - q: Vilka versioner av Windows fungerar den på?
+      a: På Windows 10 och Windows 11 i 64-bitarsversion. Du behöver inte installera något annat.
+    - q: Vilka språk finns den på?
+      a: På 63. Den startar på språket i ditt Windows, och du kan byta när som helst under ”Inställningar”, där det också finns ett sökfält.
+    - q: Öppnas den när Windows startar?
+      a: Bara om du vill. Guiden vid första starten frågar dig, och sedan kan det ändras under ”Inställningar”.
+    - q: Kan jag ta bort Windows egen Bluetooth-ikon?
+      a: 'Ja, så att bara en blir kvar vid klockan. Det görs bara om du godkänner det och kan återställas under ”Inställningar”. Återställ den innan du avinstallerar: den kommer inte tillbaka av sig själv.'
+  - label: Enheter och batteri
+    items:
+    - q: Varför kan jag inte ansluta handkontrollen, musen eller tangentbordet med ett klick?
+      a: För att det är de som startar anslutningen, inte datorn. Tryck på en knapp eller rör musen så ansluter de själva.
+    - q: Varför visar en enhet inte sitt batteri?
+      a: Vissa tillverkare delar inte den uppgiften. Då ser du ”Batterinivå saknas”.
+    - q: Kan jag lägga till eller ta bort enheter?
+      a: Ja. Knappen + söker efter enheter i närheten och parkopplar dem. Klicka på namnet för att ta bort en enhet; du har 6 sekunder på dig att ångra.
+  - label: Pillret och panelen
+    items:
+    - q: Täcker den andra fönster?
+      a: Den ligger överst så att du alltid ser den, men tonas ned när du slutar använda den. Du väljer hur mycket, och du kan flytta den, låsa den eller dölja den.
+    - q: Syns den ovanpå spel?
+      a: 'Inte i spel i exklusiv helskärm: Windows visar dem ovanpå allt annat. I fönster utan ram, ja.'
+  - label: Integritet och pris
+    items:
+    - q: Vad kostar den?
+      a: Ingenting. Den blir gratis, med alla funktioner, utan konto och utan reklam.
+    - q: Samlar den in data?
+      a: Nej. Den ansluter inte till internet, och dina inställningar sparas bara på din dator.
+final:
+  title: Mycket snart i ditt Windows.
+  text: Den blir gratis i Microsoft Store.
+priv:
+  title: Integritetspolicy
+  fecha: Senast uppdaterad
+  resumen: Appen samlar inte in, skickar inte och delar inte några data. Den ansluter inte till internet och har varken konton, reklam eller användningsstatistik.
+  quien: Ansvarig
+  lee: Vad den läser på din dator
+  lee_1: Namn, typ, Bluetooth-adress, status och batteri för parkopplade enheter, för att visa dem.
+  lee_2: Modell och batteri för kompatibla USB-mottagare och handkontroller. Den varken sparar eller tittar på vad du skriver eller trycker på.
+  lee_3: Bluetooth-signaler från AirPods och Beats, några sekunder var femte minut och bara om några är anslutna.
+  lee_4: Enheter i närheten som är redo att parkopplas, bara medan du söker efter en ny.
+  guarda: Vad den sparar
+  guarda_1: En fil på din dator med dina inställningar och, för varje enhet, kategorin och den senaste batteriaviseringen. Den lämnar inte din dator.
+  cambia: Vad den ändrar i Windows
+  cambia_1: 'Bara om du godkänner det: att öppnas när Windows startar och att dölja Windows Bluetooth-ikon vid klockan. Båda kan ångras under ”Inställningar”.'
+  borrar: Så raderar du allt
+  borrar_1: Data raderas när du avinstallerar appen. Om du har dolt Windows Bluetooth-ikon ska du först återställa den under ”Inställningar”.
+  terceros: Tredje part
+  terceros_1: Nedladdning och uppdateringar sköts av Microsoft Store enligt Microsofts integritetspolicy.
+  cambios: Ändringar i policyn
+  cambios_1: Om den ändras publiceras den nya versionen på den här sidan med datum.
+  prevalece: Detta är en översättning. Vid skillnader gäller den spanska versionen.
+  dia: 30 december 2026
+tarjeta:
+  titulo: Dina Bluetooth-enheter, alltid synliga
+  lema: All din Bluetooth i en liten panel.
+  desc: En liten flytande widget för Windows som visar batteriet i hörlurar, handkontroller, möss och tangentbord och ansluter hörlurar och högtalare med ett klick.
+  puntos:
+  - Batteriet i färg
+  - Aviseringar i tid
+  - På ditt sätt
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 322

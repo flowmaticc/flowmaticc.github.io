@@ -1,0 +1,87 @@
+Demnächst
+Name folgt
+Akku und Steuerung
+Ihre Bluetooth-Geräte,
+immer im Blick.
+Ein kleines schwebendes Widget für Windows, das den Akkustand von Kopfhörern, Controllern, Mäusen und Tastaturen zeigt und Kopfhörer und Lautsprecher mit einem Klick verbindet.
+Es bleibt über den anderen Fenstern und wird blasser, wenn Sie es nicht benutzen.
+Auf einen Blick
+Der Akkustand aller Geräte an einem Ort.
+Ein Klick
+Verbinden und trennen, ohne die Windows-Einstellungen zu öffnen.
+Privat
+Kein Konto, keine Werbung und keine Internetverbindung.
+Was es kann
+Ihr ganzes Bluetooth in einem kleinen Fenster.
+Mit einem Klick verbinden
+Kopfhörer und Lautsprecher verbinden und trennen oder Bluetooth ein- und ausschalten, ohne Umweg über die Windows-Einstellungen.
+Akkustand in Farbe
+Die Anzeige wird orange, wenn der Akkustand sinkt, und rot, wenn er niedrig ist. Farben und Grenzwerte bestimmen Sie.
+Rechtzeitig gewarnt
+Windows meldet sich, wenn ein Gerät den gewählten Stand erreicht: 50, 30, 20, 15, 10 oder 5 %.
+Eine Pille, die sichtbar bleibt
+Verkleinern Sie es zu einer Pille mit den Akkuständen, als Zeile oder Spalte. Das Fenster öffnet sich daneben, ohne sie zu verdecken.
+Ganz nach Ihrem Geschmack
+Fünf Formate, sechs Farbtöne und heller oder dunkler Hintergrund.
+Sehr sparsam
+Ein natives Programm: rund 3 MB Arbeitsspeicher und kaum Prozessorlast.
+Bilder
+So sieht es aus.
+Die Geräte auf den Bildern sind Beispiele.
+Kompatibilität
+Funktioniert mit dem, was Sie schon haben.
+Kennt Windows den Akkustand eines Geräts, zeigt das Widget ihn an. Es liest auch viele Geräte aus, die Windows nicht anzeigt, etwa solche mit USB-Empfänger.
+Manche Hersteller geben den Akkustand nicht weiter, und wir konnten noch nicht alle Modelle testen.
+Häufige Fragen
+Bevor Sie anfangen.
+Noch Fragen? Zur vollständigen Hilfe
+Erste Schritte
+Wann erscheint es und wie wird es heißen?
+Es ist in der letzten Testphase. Den Namen suchen wir noch aus, und erscheinen wird es im Microsoft Store.
+Mit welchen Windows-Versionen funktioniert es?
+Mit Windows 10 und Windows 11 in der 64-Bit-Version. Weiter muss nichts installiert werden.
+In welchen Sprachen gibt es das Widget?
+In 63. Es startet in der Sprache Ihres Windows, und unter „{settings}“ können Sie sie jederzeit ändern, auch über ein Suchfeld.
+Öffnet es sich beim Start von Windows?
+Nur wenn Sie möchten. Die Einführung beim ersten Start fragt danach, und später lässt es sich unter „{settings}“ ändern.
+Kann ich das Bluetooth-Symbol von Windows entfernen?
+Ja, damit neben der Uhr nur eines bleibt. Das geschieht nur mit Ihrer Zustimmung und lässt sich unter „{settings}“ rückgängig machen. Tun Sie das vor dem Deinstallieren: Von selbst kommt es nicht zurück.
+Geräte und Akku
+Warum kann ich Controller, Maus oder Tastatur nicht mit einem Klick verbinden?
+Weil diese Geräte die Verbindung aufbauen, nicht der Computer. Drücken Sie eine Taste oder bewegen Sie die Maus, dann verbinden sie sich von selbst.
+Warum zeigt ein Gerät keinen Akkustand an?
+Manche Hersteller geben diese Information nicht weiter. Dann sehen Sie „{no_battery}“.
+Kann ich Geräte hinzufügen oder entfernen?
+Ja. Die Schaltfläche + sucht Geräte in der Nähe und koppelt sie. Zum Entfernen klicken Sie auf den Namen; Sie haben 6 Sekunden, um es rückgängig zu machen.
+Die Pille und das Fenster
+Verdeckt es andere Fenster?
+Es bleibt oben, damit Sie es immer sehen, wird aber blasser, sobald Sie es nicht mehr benutzen. Wie stark, bestimmen Sie. Sie können es auch verschieben, sperren oder ausblenden.
+Sieht man es über Spielen?
+Nicht bei Spielen im exklusiven Vollbild: Windows zeigt sie über allem anderen an. Im randlosen Fenstermodus schon.
+Datenschutz und Preis
+Was kostet es?
+Nichts. Es wird kostenlos sein, mit allen Funktionen, ohne Konto und ohne Werbung.
+Werden Daten gesammelt?
+Nein. Es verbindet sich nicht mit dem Internet, und Ihre Einstellungen werden nur auf Ihrem Computer gespeichert.
+Bald auf Ihrem Windows.
+Kostenlos im Microsoft Store.
+Datenschutzerklärung
+Letzte Aktualisierung
+Die App sammelt, sendet und teilt keine Daten. Sie verbindet sich nicht mit dem Internet und hat weder Konten noch Werbung noch Nutzungsstatistiken.
+Verantwortlich
+Was sie auf Ihrem Computer liest
+Name, Typ, Bluetooth-Adresse, Status und Akkustand der gekoppelten Geräte, um sie anzuzeigen.
+Modell und Akkustand kompatibler USB-Empfänger und Controller. Was Sie tippen oder drücken, wird weder gespeichert noch ausgewertet.
+Die Bluetooth-Signale von AirPods und Beats, alle fünf Minuten für einige Sekunden und nur, wenn welche verbunden sind.
+Geräte in der Nähe, die zum Koppeln bereit sind, nur während Sie ein neues suchen.
+Was sie speichert
+Eine Datei auf Ihrem Computer mit Ihren Einstellungen und, für jedes Gerät, Kategorie und letzter Akkuwarnung. Sie verlässt Ihren Computer nicht.
+Was sie in Windows ändert
+Nur wenn Sie zustimmen: den automatischen Start mit Windows und das Ausblenden des Bluetooth-Symbols neben der Uhr. Beides lässt sich unter „{settings}“ rückgängig machen.
+So löschen Sie alles
+Die Daten werden beim Deinstallieren der App gelöscht. Falls Sie das Bluetooth-Symbol von Windows ausgeblendet haben, stellen Sie es vorher unter „{settings}“ wieder her.
+Dritte
+Download und Updates übernimmt der Microsoft Store gemäß der Datenschutzerklärung von Microsoft.
+Änderungen dieser Erklärung
+Bei Änderungen wird die neue Fassung mit Datum auf dieser Seite veröffentlicht.
+Dies ist eine Übersetzung. Bei Abweichungen gilt die spanische Fassung.

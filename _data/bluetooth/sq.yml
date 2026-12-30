@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/sq.txt
+pronto: Së shpejti
+sin_nombre: Emri do të njoftohet
+hero:
+  kicker: Bateria dhe kontrolli
+  title_pre: Pajisjet tuaja Bluetooth,
+  title_highlight: gjithmonë para syve.
+  copy_1: Një widget i vogël pluskues për Windows që tregon baterinë e kufjeve, kontrollueseve, mausëve dhe tastierave dhe lidh kufjet e altoparlantët me një klik.
+  copy_2: Qëndron mbi dritaret e tjera dhe zbehet kur nuk e përdorni.
+strip:
+- label: Me një shikim
+  text: Bateria e të gjitha pajisjeve në një vend.
+- label: Një klik
+  text: Lidhni dhe shkëputni pa hapur Cilësimet e Windows.
+- label: Privat
+  text: Pa llogari, pa reklama dhe pa lidhje interneti.
+producto:
+  kicker: Çfarë bën
+  title: I gjithë Bluetooth-i juaj në një panel të vogël.
+  items:
+  - title: Lidhje me një klik
+    text: Lidhni dhe shkëputni kufje e altoparlantë, ose ndizni dhe fikni Bluetooth-in, pa kaluar nga Cilësimet e Windows.
+  - title: Bateria me ngjyra
+    text: Treguesi bëhet portokalli kur bateria bie dhe i kuq kur është e ulët. Ngjyrat dhe kufijtë i zgjidhni ju.
+  - title: Njoftime në kohë
+    text: 'Windows ju njofton kur një pajisje bie në nivelin që zgjidhni: 50, 30, 20, 15, 10 ose 5%.'
+  - title: Një shirit gjithmonë i dukshëm
+    text: Zvogëlojeni në një shirit me nivelet e baterive, në rresht ose në kolonë. Paneli hapet pranë tij pa e mbuluar.
+  - title: Sipas shijes suaj
+    text: Pesë formate, gjashtë nuanca dhe sfond i çelët ose i errët.
+  - title: Shumë i lehtë
+    text: 'Program i mirëfilltë për Windows: rreth 3 MB memorie dhe pothuajse zero procesor.'
+capturas:
+  kicker: Pamje nga ekrani
+  title: Kështu duket.
+  nota: Pajisjet në figura janë shembuj.
+compat:
+  kicker: Përputhshmëria
+  title: Punon me ato që keni tashmë.
+  text: Nëse Windows e di baterinë e një pajisjeje, widget-i e tregon. Di të lexojë edhe shumë pajisje që Windows nuk i shfaq, si ato me marrës USB.
+  nota: Disa prodhues nuk e japin nivelin e baterisë dhe ne ende nuk kemi mundur t'i provojmë të gjitha modelet.
+faq:
+  kicker: Pyetje të shpeshta
+  title: Para se të filloni.
+  mas: Keni pyetje të tjera? Shihni ndihmën e plotë
+  cats:
+  - label: Hapat e parë
+    items:
+    - q: Kur del dhe si do të quhet?
+      a: Është në fazën e fundit të testimit. Emrin po e zgjedhim ende dhe do të publikohet në Microsoft Store.
+    - q: Në cilat versione të Windows punon?
+      a: Në Windows 10 dhe Windows 11 64-bit. Nuk duhet të instaloni asgjë tjetër.
+    - q: Në cilat gjuhë ofrohet?
+      a: Në 63. Niset në gjuhën e Windows-it tuaj dhe mund ta ndryshoni kur të doni te “Cilësimet”, ku ka edhe kërkim.
+    - q: A hapet kur niset Windows?
+      a: Vetëm nëse dëshironi. Udhëzuesi i nisjes së parë ju pyet dhe më pas ndryshohet te “Cilësimet”.
+    - q: A mund ta heq ikonën Bluetooth të Windows?
+      a: 'Po, që pranë orës të mbetet vetëm një. Bëhet vetëm nëse pranoni dhe kthehet te “Cilësimet”. Rikthejeni para se ta çinstaloni: nuk kthehet vetë.'
+  - label: Pajisjet dhe bateria
+    items:
+    - q: Pse nuk mund të lidh një kontrollues, maus ose tastierë me një klik?
+      a: Sepse lidhjen e nisin ato, jo kompjuteri. Shtypni një buton ose lëvizni mausin dhe lidhen vetë.
+    - q: Pse një pajisje nuk e tregon baterinë?
+      a: Disa prodhues nuk e japin këtë të dhënë. Atëherë do të shihni “Bateria nuk është e disponueshme”.
+    - q: A mund të shtoj ose të heq pajisje?
+      a: Po. Butoni + kërkon pajisje pranë jush dhe i çifton. Për të hequr një, klikoni emrin e saj; keni 6 sekonda për ta zhbërë.
+  - label: Shiriti dhe paneli
+    items:
+    - q: A i mbulon dritaret e tjera?
+      a: Qëndron sipër që ta shihni gjithmonë, por zbehet kur nuk e përdorni më. Sa, e zgjidhni ju, dhe mund ta zhvendosni, ta kyçni ose ta fshihni.
+    - q: A duket mbi lojërat?
+      a: 'Në lojërat me ekran të plotë ekskluziv jo: Windows i shfaq mbi gjithçka. Në dritare pa korniza po.'
+  - label: Privatësia dhe çmimi
+    items:
+    - q: Sa kushton?
+      a: Asgjë. Do të jetë falas, me të gjitha funksionet, pa llogari dhe pa reklama.
+    - q: A mbledh të dhëna?
+      a: Jo. Nuk lidhet me internetin dhe cilësimet tuaja ruhen vetëm në kompjuterin tuaj.
+final:
+  title: Shumë shpejt në Windows-in tuaj.
+  text: Do të jetë falas, në Microsoft Store.
+priv:
+  title: Politika e privatësisë
+  fecha: Përditësimi i fundit
+  resumen: Aplikacioni nuk mbledh, nuk dërgon dhe nuk ndan asnjë të dhënë. Nuk lidhet me internetin dhe nuk ka llogari, reklama apo statistika përdorimi.
+  quien: Përgjegjësi
+  lee: Çfarë lexon në kompjuterin tuaj
+  lee_1: Emrin, llojin, adresën Bluetooth, gjendjen dhe baterinë e pajisjeve të çiftuara, për t'i treguar.
+  lee_2: Modelin dhe baterinë e marrësve USB dhe kontrollueseve të përputhshëm. Nuk ruan dhe nuk shikon çfarë shkruani ose shtypni.
+  lee_3: Sinjalet Bluetooth të AirPods dhe Beats, për disa sekonda çdo pesë minuta dhe vetëm nëse janë të lidhura.
+  lee_4: Pajisjet pranë jush gati për çiftim, vetëm ndërsa kërkoni një të re.
+  guarda: Çfarë ruan
+  guarda_1: Një skedar në kompjuterin tuaj me parapëlqimet dhe, për çdo pajisje, kategorinë dhe njoftimin e fundit të baterisë. Nuk del nga kompjuteri juaj.
+  cambia: Çfarë ndryshon në Windows
+  cambia_1: 'Vetëm nëse pranoni: hapjen kur niset Windows dhe fshehjen e ikonës Bluetooth të Windows pranë orës. Të dyja zhbëhen te “Cilësimet”.'
+  borrar: Si t'i fshini të dhënat
+  borrar_1: Të dhënat fshihen kur çinstaloni aplikacionin. Nëse keni fshehur ikonën Bluetooth të Windows, rikthejeni më parë te “Cilësimet”.
+  terceros: Palë të treta
+  terceros_1: Për shkarkimin dhe përditësimet kujdeset Microsoft Store, sipas politikës së privatësisë së Microsoft.
+  cambios: Ndryshime në këtë politikë
+  cambios_1: Nëse ndryshon, versioni i ri do të publikohet në këtë faqe me datën e tij.
+  prevalece: Ky është një përkthim. Nëse ka dallime, vlen versioni në spanjisht.
+  dia: 30 dhjetor 2026
+tarjeta:
+  titulo: Pajisjet tuaja Bluetooth, gjithmonë para syve
+  lema: I gjithë Bluetooth-i juaj në një panel të vogël.
+  desc: Një widget i vogël pluskues për Windows që tregon baterinë e kufjeve, kontrollueseve, mausëve dhe tastierave dhe lidh kufjet e altoparlantët me një klik.
+  puntos:
+  - Bateria me ngjyra
+  - Njoftime në kohë
+  - Sipas shijes suaj
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

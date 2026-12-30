@@ -1,0 +1,87 @@
+Prochainement
+Nom à venir
+Batterie et contrôle
+Vos appareils Bluetooth,
+toujours sous vos yeux.
+Un petit widget flottant pour Windows qui affiche la batterie de vos casques, manettes, souris et claviers, et connecte les casques et haut-parleurs en un clic.
+Il reste au-dessus des autres fenêtres et s'estompe quand vous ne l'utilisez pas.
+En un coup d'œil
+La batterie de tous vos appareils, au même endroit.
+En un clic
+Connectez et déconnectez sans ouvrir les Paramètres de Windows.
+Privé
+Sans compte, sans publicité et sans connexion à Internet.
+Ce qu'il fait
+Tout votre Bluetooth dans un petit panneau.
+Connexion en un clic
+Connectez et déconnectez casques et haut-parleurs, ou activez et désactivez le Bluetooth, sans passer par les Paramètres de Windows.
+La batterie en couleur
+L'indicateur passe à l'orange quand la batterie baisse et au rouge quand elle est faible. Vous choisissez les couleurs et les seuils.
+Des alertes à temps
+Windows vous prévient quand un appareil descend au niveau choisi : 50, 30, 20, 15, 10 ou 5 %.
+Une pastille toujours visible
+Réduisez-le à une pastille avec les niveaux de batterie, en ligne ou en colonne. Le panneau s'ouvre à côté, sans la cacher.
+À votre façon
+Cinq formats, six teintes et un fond clair ou sombre.
+Très léger
+Programme natif : environ 3 Mo de mémoire et presque pas de processeur.
+Captures
+Voici à quoi il ressemble.
+Les appareils des images sont des exemples.
+Compatibilité
+Compatible avec ce que vous avez déjà.
+Si Windows connaît la batterie d'un appareil, le widget l'affiche. Il sait aussi lire beaucoup d'appareils que Windows ne montre pas, comme ceux à récepteur USB.
+Certains fabricants ne communiquent pas le niveau de batterie, et nous n'avons pas encore pu tester tous les modèles.
+Questions fréquentes
+Avant de commencer.
+D'autres questions ? Consultez l'aide complète
+Premiers pas
+Quand sortira-t-il et comment s'appellera-t-il ?
+Il est en phase finale de test. Nous choisissons encore le nom, et il sera publié sur le Microsoft Store.
+Avec quelles versions de Windows fonctionne-t-il ?
+Windows 10 et Windows 11, 64 bits. Rien d'autre à installer.
+Dans quelles langues est-il disponible ?
+En 63 langues. Il démarre dans la langue de votre Windows, et vous pouvez en changer à tout moment dans « {settings} », avec un champ de recherche.
+S'ouvre-t-il au démarrage de Windows ?
+Seulement si vous le voulez. Le guide du premier démarrage vous le demande, et cela se change ensuite dans « {settings} ».
+Puis-je retirer l'icône Bluetooth de Windows ?
+Oui, pour n'en garder qu'une près de l'horloge. Cela ne se fait que si vous l'acceptez, et se rétablit dans « {settings} ». Rétablissez-la avant de désinstaller : elle ne revient pas toute seule.
+Appareils et batterie
+Pourquoi ne puis-je pas connecter ma manette, ma souris ou mon clavier en un clic ?
+Parce que ce sont eux qui établissent la connexion, pas l'ordinateur. Appuyez sur un bouton ou bougez la souris, et ils se connectent tout seuls.
+Pourquoi un appareil n'affiche-t-il pas sa batterie ?
+Certains fabricants ne communiquent pas cette donnée. Dans ce cas, vous verrez « {no_battery} ».
+Puis-je ajouter ou retirer des appareils ?
+Oui. Le bouton + cherche les appareils à proximité et les associe. Pour en retirer un, cliquez sur son nom ; vous avez 6 secondes pour annuler.
+La pastille et le panneau
+Cache-t-il les autres fenêtres ?
+Il reste au-dessus pour que vous le voyiez toujours, mais s'estompe quand vous ne l'utilisez plus. Vous choisissez à quel point, et vous pouvez le déplacer, le verrouiller ou le masquer.
+Le voit-on par-dessus les jeux ?
+Pas dans les jeux en plein écran exclusif : Windows les affiche au-dessus de tout. En mode fenêtré sans bordure, oui.
+Confidentialité et prix
+Combien coûte-t-il ?
+Rien. Il sera gratuit, avec toutes les fonctions, sans compte ni publicité.
+Collecte-t-il des données ?
+Non. Il ne se connecte pas à Internet, et vos réglages sont enregistrés uniquement sur votre ordinateur.
+Très bientôt sur votre Windows.
+Il sera gratuit, sur le Microsoft Store.
+Politique de confidentialité
+Dernière mise à jour
+L'application ne collecte, n'envoie et ne partage aucune donnée. Elle ne se connecte pas à Internet et n'a ni comptes, ni publicité, ni statistiques d'utilisation.
+Responsable
+Ce qu'elle lit sur votre ordinateur
+Le nom, le type, l'adresse Bluetooth, l'état et la batterie des appareils associés, pour les afficher.
+Le modèle et la batterie des récepteurs USB et manettes compatibles. Elle n'enregistre pas et ne regarde pas ce que vous tapez.
+Les annonces Bluetooth des AirPods et Beats, quelques secondes toutes les cinq minutes et seulement si vous en avez de connectés.
+Les appareils proches prêts à être associés, uniquement pendant que vous en cherchez un nouveau.
+Ce qu'elle enregistre
+Un fichier sur votre ordinateur avec vos préférences et, pour chaque appareil, sa catégorie et la dernière alerte de batterie. Il ne quitte pas votre ordinateur.
+Ce qu'elle change dans Windows
+Seulement si vous l'acceptez : l'ouverture au démarrage de Windows et le masquage de l'icône Bluetooth de Windows près de l'horloge. Les deux s'annulent dans « {settings} ».
+Comment tout effacer
+Les données sont supprimées quand vous désinstallez l'application. Si vous avez masqué l'icône Bluetooth de Windows, rétablissez-la d'abord dans « {settings} ».
+Tiers
+Le téléchargement et les mises à jour sont assurés par le Microsoft Store, selon la politique de confidentialité de Microsoft.
+Modifications de cette politique
+Si elle change, la nouvelle version sera publiée sur cette page avec sa date.
+Ceci est une traduction. En cas de différence, la version espagnole prévaut.

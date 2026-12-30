@@ -1,0 +1,87 @@
+Už čoskoro
+Názov bude oznámený
+Batéria a ovládanie
+Vaše zariadenia Bluetooth
+stále na očiach.
+Malý plávajúci widget pre Windows, ktorý ukazuje batériu slúchadiel, ovládačov, myší a klávesníc a jedným kliknutím pripojí slúchadlá a reproduktory.
+Zostáva nad ostatnými oknami a spriehľadnie, keď ho nepoužívate.
+Na prvý pohľad
+Batéria všetkých zariadení na jednom mieste.
+Jedno kliknutie
+Pripájajte a odpájajte bez otvárania Nastavení Windows.
+Súkromné
+Bez účtu, bez reklám a bez pripojenia na internet.
+Čo dokáže
+Celý váš Bluetooth v jednom malom paneli.
+Pripojenie jedným kliknutím
+Pripájajte a odpájajte slúchadlá a reproduktory alebo zapínajte a vypínajte Bluetooth bez toho, aby ste išli do Nastavení Windows.
+Batéria vo farbách
+Ukazovateľ zoranžovie, keď batéria klesá, a sčervenie, keď je takmer vybitá. Farby a hranice si volíte sami.
+Upozornenia včas
+Windows vás upozorní, keď zariadenie klesne na zvolenú úroveň: 50, 30, 20, 15, 10 alebo 5 %.
+Lišta stále na očiach
+Zmenšite ho na lištu s úrovňami batérií, v riadku alebo v stĺpci. Panel sa otvorí vedľa nej a nezakryje ju.
+Podľa vás
+Päť formátov, šesť odtieňov a svetlé alebo tmavé pozadie.
+Veľmi ľahký
+Natívny program: asi 3 MB pamäte a takmer žiadna záťaž procesora.
+Snímky obrazovky
+Takto vyzerá.
+Zariadenia na obrázkoch sú len príklady.
+Kompatibilita
+Funguje s tým, čo už máte.
+Ak Windows pozná stav batérie zariadenia, widget ho ukáže. Dokáže čítať aj mnohé, ktoré Windows nezobrazuje, napríklad s USB prijímačom.
+Niektorí výrobcovia stav batérie nezdieľajú a zatiaľ sme nemohli vyskúšať všetky modely.
+Časté otázky
+Skôr než začnete.
+Ďalšie otázky? Pozrite si úplného pomocníka
+Prvé kroky
+Kedy vyjde a ako sa bude volať?
+Je v záverečnej fáze testovania. Názov ešte vyberáme a vyjde v Microsoft Store.
+Na ktorých verziách Windows funguje?
+Na 64-bitových Windows 10 a Windows 11. Nič ďalšie netreba inštalovať.
+V akých jazykoch je k dispozícii?
+V 63. Spustí sa v jazyku vašich Windows a kedykoľvek ho môžete zmeniť v časti „{settings}“, kde je aj vyhľadávanie.
+Otvorí sa pri spustení Windows?
+Len ak chcete. Opýta sa vás sprievodca pri prvom spustení a neskôr sa to mení v časti „{settings}“.
+Môžem odstrániť ikonu Bluetooth systému Windows?
+Áno, aby vedľa hodín zostala len jedna. Urobí sa to len s vaším súhlasom a vrátiť sa to dá v časti „{settings}“. Obnovte ju pred odinštalovaním: sama sa nevráti.
+Zariadenia a batéria
+Prečo nemôžem pripojiť ovládač, myš alebo klávesnicu jedným kliknutím?
+Pretože pripojenie začínajú ony, nie počítač. Stlačte tlačidlo alebo pohnite myšou a pripoja sa samy.
+Prečo zariadenie neukazuje batériu?
+Niektorí výrobcovia tento údaj nezdieľajú. V tom prípade uvidíte „{no_battery}“.
+Môžem pridávať alebo odoberať zariadenia?
+Áno. Tlačidlo + vyhľadá zariadenia v okolí a spáruje ich. Ak chcete niektoré odobrať, kliknite na jeho názov; na vrátenie máte 6 sekúnd.
+Lišta a panel
+Zakrýva ostatné okná?
+Zostáva navrchu, aby ste ho stále videli, ale spriehľadnie, keď ho prestanete používať. Ako veľmi, volíte sami, a môžete ho presunúť, zamknúť alebo skryť.
+Vidno ho nad hrami?
+V hrách s výhradným režimom celej obrazovky nie: Windows ich zobrazuje nad všetkým. V okne bez okrajov áno.
+Súkromie a cena
+Koľko stojí?
+Nič. Bude zadarmo, so všetkými funkciami, bez účtu a bez reklám.
+Zbiera nejaké údaje?
+Nie. Nepripája sa na internet a vaše nastavenia sa ukladajú len vo vašom počítači.
+Už čoskoro vo vašich Windows.
+Bude zadarmo v Microsoft Store.
+Zásady ochrany súkromia
+Posledná aktualizácia
+Aplikácia nezhromažďuje, neodosiela ani nezdieľa žiadne údaje. Nepripája sa na internet a nemá účty, reklamy ani štatistiky používania.
+Zodpovedná osoba
+Čo vo vašom počítači číta
+Názov, typ, adresu Bluetooth, stav a batériu spárovaných zariadení, aby ich mohla zobraziť.
+Model a batériu kompatibilných USB prijímačov a ovládačov. Neukladá ani nesleduje, čo píšete alebo stláčate.
+Vysielanie Bluetooth z AirPods a Beats, na niekoľko sekúnd každých päť minút a len keď sú pripojené.
+Zariadenia v okolí pripravené na spárovanie, len keď hľadáte nové.
+Čo ukladá
+Súbor vo vašom počítači s vašimi predvoľbami a pri každom zariadení s kategóriou a posledným upozornením na batériu. Váš počítač neopúšťa.
+Čo mení vo Windows
+Len ak súhlasíte: otváranie pri spustení Windows a skrytie ikony Bluetooth systému Windows vedľa hodín. Oboje sa dá vrátiť v časti „{settings}“.
+Ako údaje vymazať
+Údaje sa odstránia pri odinštalovaní aplikácie. Ak ste skryli ikonu Bluetooth systému Windows, najprv ju obnovte v časti „{settings}“.
+Tretie strany
+O sťahovanie a aktualizácie sa stará Microsoft Store podľa zásad ochrany súkromia spoločnosti Microsoft.
+Zmeny týchto zásad
+Ak sa zmenia, nová verzia bude s dátumom zverejnená na tejto stránke.
+Toto je preklad. V prípade rozdielov platí španielska verzia.

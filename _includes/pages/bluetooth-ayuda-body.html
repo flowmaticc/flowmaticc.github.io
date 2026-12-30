@@ -1,0 +1,43 @@
+{%- assign t = site.data.bluetooth[page.lang] | default: site.data.bluetooth.es -%}
+<section class="hero hero--compact">
+<div class="container">
+  <div class="hero-kicker">/ {{ t.hero.kicker }}</div>
+  <h1 class="bt-h1">{{ t.faq.kicker }}</h1>
+</div>
+</section>
+
+<section class="section" style="padding-top:0;padding-bottom:0;">
+<div class="container">
+  <nav class="help-nav">
+    {%- for cat in t.faq.cats %}
+    <a href="#t{{ forloop.index }}">{{ cat.label }}</a>
+    {%- endfor %}
+  </nav>
+</div>
+</section>
+
+{%- for cat in t.faq.cats %}
+<section class="help-category" id="t{{ forloop.index }}">
+<div class="container">
+  <div class="help-cat-header">
+    <span class="help-cat-number">0{{ forloop.index }}</span>
+    <h2>{{ cat.label }}</h2>
+  </div>
+  <div class="faq">
+    {%- for item in cat.items %}
+    {% include bluetooth-faq.html item=item %}
+    {%- endfor %}
+  </div>
+</div>
+</section>
+{%- endfor %}
+
+<section class="final-cta" id="cta-final">
+<div class="container">
+  <h2>{{ t.final.title }}</h2>
+  <p>{{ t.final.text }}</p>
+  {% include bluetooth-store.html clase="cta-store" donde="ayuda" %}
+</div>
+</section>
+
+{% include bluetooth-faq-js.html %}

@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/tr.txt
+pronto: Çok yakında
+sin_nombre: Adı açıklanacak
+hero:
+  kicker: Pil ve denetim
+  title_pre: Bluetooth aygıtlarınız
+  title_highlight: hep göz önünde.
+  copy_1: Kulaklıkların, oyun kumandalarının, farelerin ve klavyelerin pilini gösteren, kulaklık ve hoparlörleri tek tıklamayla bağlayan küçük bir Windows widget'ı.
+  copy_2: Diğer pencerelerin üzerinde kalır ve kullanmadığınızda soluklaşır.
+strip:
+- label: Tek bakışta
+  text: Tüm aygıtlarınızın pili tek yerde.
+- label: Tek tıklama
+  text: Windows Ayarları'nı açmadan bağlayın ve bağlantıyı kesin.
+- label: Özel
+  text: Hesap yok, reklam yok, internet bağlantısı yok.
+producto:
+  kicker: Ne yapar
+  title: Bluetooth'unuzun tamamı küçük bir panelde.
+  items:
+  - title: Tek tıklamayla bağlanın
+    text: Kulaklık ve hoparlörleri bağlayın veya bağlantısını kesin, Bluetooth'u açıp kapatın; Windows Ayarları'na girmeniz gerekmez.
+  - title: Renkli pil göstergesi
+    text: Gösterge pil azalınca turuncu, düşükken kırmızı olur. Renkleri ve sınırları siz seçersiniz.
+  - title: Zamanında uyarılar
+    text: 'Bir aygıt seçtiğiniz düzeye indiğinde Windows size haber verir: %50, 30, 20, 15, 10 veya 5.'
+  - title: Her zaman görünen bir çubuk
+    text: Pil düzeylerini satır veya sütun halinde gösteren bir çubuğa küçültün. Panel, çubuğu kapatmadan yanında açılır.
+  - title: Size göre
+    text: Beş biçim, altı renk tonu, açık veya koyu arka plan.
+  - title: Çok hafif
+    text: 'Yerel program: yaklaşık 3 MB bellek ve neredeyse sıfır işlemci kullanımı.'
+capturas:
+  kicker: Ekran görüntüleri
+  title: İşte böyle görünüyor.
+  nota: Resimlerdeki aygıtlar örnektir.
+compat:
+  kicker: Uyumluluk
+  title: Elinizdekilerle çalışır.
+  text: Windows bir aygıtın pilini biliyorsa widget gösterir. USB alıcılı aygıtlar gibi Windows'un göstermediği pek çok aygıtı da okuyabilir.
+  nota: Bazı üreticiler pil düzeyini paylaşmaz ve henüz tüm modelleri deneyemedik.
+faq:
+  kicker: Sık sorulan sorular
+  title: Başlamadan önce.
+  mas: Başka sorunuz mu var? Tüm yardıma bakın
+  cats:
+  - label: İlk adımlar
+    items:
+    - q: Ne zaman çıkacak ve adı ne olacak?
+      a: Son test aşamasında. Adını hâlâ seçiyoruz; Microsoft Store'da yayımlanacak.
+    - q: Hangi Windows sürümlerinde çalışır?
+      a: 64 bit Windows 10 ve Windows 11'de. Başka bir şey yüklemeniz gerekmez.
+    - q: Hangi dillerde kullanılabilir?
+      a: Tam 63 dilde. Windows'unuzun dilinde açılır; dili istediğiniz zaman “Ayarlar” bölümünden, arama kutusuyla değiştirebilirsiniz.
+    - q: Windows başlarken açılır mı?
+      a: Yalnızca isterseniz. İlk açılıştaki kılavuz bunu sorar, sonra “Ayarlar” bölümünden değiştirebilirsiniz.
+    - q: Windows'un Bluetooth simgesini kaldırabilir miyim?
+      a: 'Evet, böylece saatin yanında yalnızca bir simge kalır. Bu yalnızca kabul ederseniz yapılır ve “Ayarlar” bölümünden geri alınır. Programı kaldırmadan önce geri getirin: kendiliğinden dönmez.'
+  - label: Aygıtlar ve pil
+    items:
+    - q: Oyun kumandamı, faremi veya klavyemi neden tek tıklamayla bağlayamıyorum?
+      a: Çünkü bağlantıyı bilgisayar değil, onlar başlatır. Bir düğmeye basın veya fareyi oynatın, kendiliğinden bağlanırlar.
+    - q: Bir aygıt neden pilini göstermiyor?
+      a: Bazı üreticiler bu bilgiyi paylaşmaz. Bu durumda “Pil bilgisi yok” yazısını görürsünüz.
+    - q: Aygıt ekleyip kaldırabilir miyim?
+      a: Evet. + düğmesi yakındaki aygıtları arar ve eşleştirir. Birini kaldırmak için adına tıklayın; geri almak için 6 saniyeniz var.
+  - label: Çubuk ve panel
+    items:
+    - q: Diğer pencereleri kapatır mı?
+      a: Her zaman görebilmeniz için üstte kalır, ama kullanmayı bıraktığınızda soluklaşır. Ne kadar soluklaşacağını siz seçersiniz; taşıyabilir, kilitleyebilir veya gizleyebilirsiniz.
+    - q: Oyunların üzerinde görünür mü?
+      a: 'Özel tam ekran oyunlarda hayır: Windows onları her şeyin üzerinde gösterir. Kenarlıksız pencerede evet.'
+  - label: Gizlilik ve fiyat
+    items:
+    - q: Ne kadar?
+      a: Ücretsiz. Tüm özellikleriyle, hesapsız ve reklamsız olacak.
+    - q: Veri toplar mı?
+      a: Hayır. İnternete bağlanmaz ve ayarlarınız yalnızca bilgisayarınızda saklanır.
+final:
+  title: Çok yakında Windows'unuzda.
+  text: Microsoft Store'da ücretsiz olacak.
+priv:
+  title: Gizlilik politikası
+  fecha: Son güncelleme
+  resumen: Uygulama hiçbir veri toplamaz, göndermez veya paylaşmaz. İnternete bağlanmaz; hesap, reklam veya kullanım istatistiği içermez.
+  quien: Sorumlu
+  lee: Bilgisayarınızda ne okur
+  lee_1: Eşleştirilmiş aygıtların adını, türünü, Bluetooth adresini, durumunu ve pilini, bunları göstermek için.
+  lee_2: Uyumlu USB alıcılarının ve oyun kumandalarının modelini ve pilini. Yazdıklarınızı veya bastığınız tuşları kaydetmez ve bunlara bakmaz.
+  lee_3: AirPods ve Beats'in Bluetooth duyurularını, her beş dakikada birkaç saniye ve yalnızca bağlıysalar.
+  lee_4: Eşleştirmeye hazır yakındaki aygıtları, yalnızca yeni bir aygıt ararken.
+  guarda: Ne saklar
+  guarda_1: Bilgisayarınızda tercihlerinizi ve her aygıtın kategorisi ile son pil uyarısını içeren bir dosya. Bilgisayarınızdan çıkmaz.
+  cambia: Windows'ta ne değiştirir
+  cambia_1: 'Yalnızca kabul ederseniz: Windows başlarken açılma ve saatin yanındaki Windows Bluetooth simgesinin gizlenmesi. İkisi de “Ayarlar” bölümünden geri alınabilir.'
+  borrar: Nasıl silinir
+  borrar_1: Uygulamayı kaldırdığınızda veriler silinir. Windows'un Bluetooth simgesini gizlediyseniz önce “Ayarlar” bölümünden geri getirin.
+  terceros: Üçüncü taraflar
+  terceros_1: İndirme ve güncellemeleri, Microsoft'un gizlilik politikası kapsamında Microsoft Store yürütür.
+  cambios: Bu politikadaki değişiklikler
+  cambios_1: Değişirse yeni sürüm tarihiyle birlikte bu sayfada yayımlanır.
+  prevalece: Bu bir çeviridir. Farklılık olması durumunda İspanyolca sürüm geçerlidir.
+  dia: 30 Aralık 2026
+tarjeta:
+  titulo: Bluetooth aygıtlarınız hep göz önünde
+  lema: Bluetooth'unuzun tamamı küçük bir panelde.
+  desc: Kulaklıkların, oyun kumandalarının, farelerin ve klavyelerin pilini gösteren, kulaklık ve hoparlörleri tek tıklamayla bağlayan küçük bir Windows widget'ı.
+  puntos:
+  - Renkli pil göstergesi
+  - Zamanında uyarılar
+  - Size göre
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

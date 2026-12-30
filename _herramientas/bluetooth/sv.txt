@@ -1,0 +1,87 @@
+Kommer snart
+Namnet meddelas senare
+Batteri och styrning
+Dina Bluetooth-enheter,
+alltid synliga.
+En liten flytande widget för Windows som visar batteriet i hörlurar, handkontroller, möss och tangentbord och ansluter hörlurar och högtalare med ett klick.
+Den ligger ovanpå andra fönster och tonas ned när du inte använder den.
+Med en blick
+Batteriet i alla dina enheter på ett ställe.
+Ett klick
+Anslut och koppla från utan att öppna Windows inställningar.
+Privat
+Inget konto, ingen reklam och ingen internetanslutning.
+Vad den gör
+All din Bluetooth i en liten panel.
+Anslut med ett klick
+Anslut och koppla från hörlurar och högtalare, eller slå på och av Bluetooth, utan att gå via Windows inställningar.
+Batteriet i färg
+Indikatorn blir orange när batteriet sjunker och röd när det är lågt. Du väljer färgerna och gränserna.
+Aviseringar i tid
+Windows meddelar dig när en enhet når nivån du valt: 50, 30, 20, 15, 10 eller 5 %.
+Ett piller som alltid syns
+Förminska den till ett piller med batterinivåerna, på rad eller i kolumn. Panelen öppnas bredvid utan att täcka det.
+På ditt sätt
+Fem format, sex färgtoner och ljus eller mörk bakgrund.
+Mycket lätt
+Ett inbyggt Windows-program: cirka 3 MB minne och nästan ingen processoranvändning.
+Skärmbilder
+Så här ser den ut.
+Enheterna på bilderna är exempel.
+Kompatibilitet
+Fungerar med det du redan har.
+Om Windows känner till en enhets batterinivå visar widgeten den. Den kan också läsa många som Windows inte visar, till exempel de med USB-mottagare.
+Vissa tillverkare delar inte batterinivån, och vi har ännu inte kunnat testa alla modeller.
+Vanliga frågor
+Innan du börjar.
+Fler frågor? Se hela hjälpen
+Kom igång
+När kommer den och vad ska den heta?
+Den är i den sista testfasen. Vi håller fortfarande på att välja namn, och den kommer att ges ut i Microsoft Store.
+Vilka versioner av Windows fungerar den på?
+På Windows 10 och Windows 11 i 64-bitarsversion. Du behöver inte installera något annat.
+Vilka språk finns den på?
+På 63. Den startar på språket i ditt Windows, och du kan byta när som helst under ”{settings}”, där det också finns ett sökfält.
+Öppnas den när Windows startar?
+Bara om du vill. Guiden vid första starten frågar dig, och sedan kan det ändras under ”{settings}”.
+Kan jag ta bort Windows egen Bluetooth-ikon?
+Ja, så att bara en blir kvar vid klockan. Det görs bara om du godkänner det och kan återställas under ”{settings}”. Återställ den innan du avinstallerar: den kommer inte tillbaka av sig själv.
+Enheter och batteri
+Varför kan jag inte ansluta handkontrollen, musen eller tangentbordet med ett klick?
+För att det är de som startar anslutningen, inte datorn. Tryck på en knapp eller rör musen så ansluter de själva.
+Varför visar en enhet inte sitt batteri?
+Vissa tillverkare delar inte den uppgiften. Då ser du ”{no_battery}”.
+Kan jag lägga till eller ta bort enheter?
+Ja. Knappen + söker efter enheter i närheten och parkopplar dem. Klicka på namnet för att ta bort en enhet; du har 6 sekunder på dig att ångra.
+Pillret och panelen
+Täcker den andra fönster?
+Den ligger överst så att du alltid ser den, men tonas ned när du slutar använda den. Du väljer hur mycket, och du kan flytta den, låsa den eller dölja den.
+Syns den ovanpå spel?
+Inte i spel i exklusiv helskärm: Windows visar dem ovanpå allt annat. I fönster utan ram, ja.
+Integritet och pris
+Vad kostar den?
+Ingenting. Den blir gratis, med alla funktioner, utan konto och utan reklam.
+Samlar den in data?
+Nej. Den ansluter inte till internet, och dina inställningar sparas bara på din dator.
+Mycket snart i ditt Windows.
+Den blir gratis i Microsoft Store.
+Integritetspolicy
+Senast uppdaterad
+Appen samlar inte in, skickar inte och delar inte några data. Den ansluter inte till internet och har varken konton, reklam eller användningsstatistik.
+Ansvarig
+Vad den läser på din dator
+Namn, typ, Bluetooth-adress, status och batteri för parkopplade enheter, för att visa dem.
+Modell och batteri för kompatibla USB-mottagare och handkontroller. Den varken sparar eller tittar på vad du skriver eller trycker på.
+Bluetooth-signaler från AirPods och Beats, några sekunder var femte minut och bara om några är anslutna.
+Enheter i närheten som är redo att parkopplas, bara medan du söker efter en ny.
+Vad den sparar
+En fil på din dator med dina inställningar och, för varje enhet, kategorin och den senaste batteriaviseringen. Den lämnar inte din dator.
+Vad den ändrar i Windows
+Bara om du godkänner det: att öppnas när Windows startar och att dölja Windows Bluetooth-ikon vid klockan. Båda kan ångras under ”{settings}”.
+Så raderar du allt
+Data raderas när du avinstallerar appen. Om du har dolt Windows Bluetooth-ikon ska du först återställa den under ”{settings}”.
+Tredje part
+Nedladdning och uppdateringar sköts av Microsoft Store enligt Microsofts integritetspolicy.
+Ändringar i policyn
+Om den ändras publiceras den nya versionen på den här sidan med datum.
+Detta är en översättning. Vid skillnader gäller den spanska versionen.

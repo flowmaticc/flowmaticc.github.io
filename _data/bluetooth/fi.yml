@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/fi.txt
+pronto: Tulossa pian
+sin_nombre: Nimi julkistetaan myöhemmin
+hero:
+  kicker: Akku ja ohjaus
+  title_pre: Bluetooth-laitteesi
+  title_highlight: aina näkyvillä.
+  copy_1: Pieni kelluva widget Windowsille. Se näyttää kuulokkeiden, ohjainten, hiirten ja näppäimistöjen akun ja yhdistää kuulokkeet ja kaiuttimet yhdellä napsautuksella.
+  copy_2: Se pysyy muiden ikkunoiden päällä ja himmenee, kun et käytä sitä.
+strip:
+- label: Yhdellä silmäyksellä
+  text: Kaikkien laitteiden akut yhdessä paikassa.
+- label: Yksi napsautus
+  text: Yhdistä ja katkaise avaamatta Windowsin asetuksia.
+- label: Yksityinen
+  text: Ei tiliä, ei mainoksia eikä internetyhteyttä.
+producto:
+  kicker: Mitä se tekee
+  title: Kaikki Bluetooth-laitteet yhdessä pienessä paneelissa.
+  items:
+  - title: Yhdistä yhdellä napsautuksella
+    text: Yhdistä kuulokkeet ja kaiuttimet tai katkaise yhteys, ja kytke Bluetooth päälle tai pois käymättä Windowsin asetuksissa.
+  - title: Akku väreinä
+    text: Ilmaisin muuttuu oranssiksi, kun akku hupenee, ja punaiseksi, kun se on vähissä. Värit ja rajat valitset itse.
+  - title: Ilmoitukset ajoissa
+    text: 'Windows ilmoittaa, kun laite laskee valitsemallesi tasolle: 50, 30, 20, 15, 10 tai 5 %.'
+  - title: Aina näkyvä pilleri
+    text: Pienennä se pilleriksi, joka näyttää akkutasot rivissä tai sarakkeessa. Paneeli avautuu viereen peittämättä sitä.
+  - title: Omaan makuusi
+    text: Viisi ulkoasua, kuusi sävyä ja vaalea tai tumma tausta.
+  - title: Todella kevyt
+    text: 'Natiivi ohjelma: noin 3 Mt muistia ja tuskin lainkaan suorittimen käyttöä.'
+capturas:
+  kicker: Kuvakaappaukset
+  title: Tältä se näyttää.
+  nota: Kuvien laitteet ovat esimerkkejä.
+compat:
+  kicker: Yhteensopivuus
+  title: Toimii niiden laitteiden kanssa, jotka sinulla jo on.
+  text: Jos Windows tietää laitteen akun tason, widget näyttää sen. Se osaa lukea myös monia laitteita, joita Windows ei näytä, kuten USB-vastaanottimella toimivia.
+  nota: Jotkin valmistajat eivät kerro akun tasoa, emmekä ole vielä voineet testata kaikkia malleja.
+faq:
+  kicker: Usein kysyttyä
+  title: Ennen kuin aloitat.
+  mas: Lisää kysyttävää? Katso koko ohje
+  cats:
+  - label: Alkuun
+    items:
+    - q: Milloin se julkaistaan ja mikä sen nimeksi tulee?
+      a: Se on viimeisessä testausvaiheessa. Valitsemme vielä nimeä, ja se julkaistaan Microsoft Storessa.
+    - q: Missä Windows-versioissa se toimii?
+      a: 64-bittisissä Windows 10:ssä ja Windows 11:ssä. Muuta ei tarvitse asentaa.
+    - q: Millä kielillä se on saatavilla?
+      a: Kieliä on 63. Se käynnistyy Windowsisi kielellä, ja voit vaihtaa kieltä milloin tahansa kohdassa ”Asetukset”, jossa on myös haku.
+    - q: Avautuuko se, kun Windows käynnistyy?
+      a: Vain jos haluat. Ensimmäisen käynnistyksen opas kysyy sitä, ja myöhemmin sen voi muuttaa kohdassa ”Asetukset”.
+    - q: Voinko poistaa Windowsin oman Bluetooth-kuvakkeen?
+      a: 'Kyllä, niin että kellon viereen jää vain yksi. Se tehdään vain, jos hyväksyt sen, ja sen voi palauttaa kohdassa ”Asetukset”. Palauta se ennen asennuksen poistamista: se ei palaa itsestään.'
+  - label: Laitteet ja akku
+    items:
+    - q: Miksi en voi yhdistää ohjainta, hiirtä tai näppäimistöä yhdellä napsautuksella?
+      a: Koska yhteyden aloittavat ne, ei tietokone. Paina painiketta tai liikuta hiirtä, niin ne yhdistyvät itsestään.
+    - q: Miksi laite ei näytä akkuaan?
+      a: Jotkin valmistajat eivät kerro tätä tietoa. Silloin näet tekstin ”Akun tila ei saatavilla”.
+    - q: Voinko lisätä tai poistaa laitteita?
+      a: Kyllä. Painike + etsii lähellä olevia laitteita ja muodostaa niiden kanssa parin. Poista laite napsauttamalla sen nimeä; sinulla on 6 sekuntia aikaa kumota.
+  - label: Pilleri ja paneeli
+    items:
+    - q: Peittääkö se muut ikkunat?
+      a: Se pysyy päällimmäisenä, jotta näet sen aina, mutta himmenee, kun lakkaat käyttämästä sitä. Valitset itse, kuinka paljon, ja voit siirtää, lukita tai piilottaa sen.
+    - q: Näkyykö se pelien päällä?
+      a: 'Yksinomaista koko näytön tilaa käyttävissä peleissä ei: Windows näyttää ne kaiken päällä. Reunattomassa ikkunassa kyllä.'
+  - label: Tietosuoja ja hinta
+    items:
+    - q: Mitä se maksaa?
+      a: Ei mitään. Se on ilmainen, kaikilla toiminnoilla, ilman tiliä ja mainoksia.
+    - q: Kerääkö se tietoja?
+      a: Ei. Se ei yhdistä internetiin, ja asetuksesi tallennetaan vain omalle tietokoneellesi.
+final:
+  title: Pian sinun Windowsissasi.
+  text: Ilmaiseksi Microsoft Storesta.
+priv:
+  title: Tietosuojakäytäntö
+  fecha: Päivitetty viimeksi
+  resumen: Sovellus ei kerää, lähetä eikä jaa mitään tietoja. Se ei yhdistä internetiin, eikä siinä ole tilejä, mainoksia tai käyttötilastoja.
+  quien: Vastuutaho
+  lee: Mitä se lukee tietokoneestasi
+  lee_1: Pariksi liitettyjen laitteiden nimen, tyypin, Bluetooth-osoitteen, tilan ja akun, jotta se voi näyttää ne.
+  lee_2: Yhteensopivien USB-vastaanottimien ja ohjainten mallin ja akun. Se ei tallenna eikä katso, mitä kirjoitat tai painat.
+  lee_3: AirPodien ja Beatsien Bluetooth-lähetykset muutaman sekunnin ajan viiden minuutin välein ja vain, jos sellaisia on yhdistettynä.
+  lee_4: Lähellä olevat laitteet, jotka ovat valmiita pariliitokseen, vain kun etsit uutta.
+  guarda: Mitä se tallentaa
+  guarda_1: Tietokoneellesi tiedoston, jossa ovat valintasi sekä kunkin laitteen luokka ja viimeisin akkuilmoitus. Se ei poistu tietokoneeltasi.
+  cambia: Mitä se muuttaa Windowsissa
+  cambia_1: 'Vain jos hyväksyt: avautumisen Windowsin käynnistyessä ja Windowsin Bluetooth-kuvakkeen piilottamisen kellon vierestä. Molemmat voi kumota kohdassa ”Asetukset”.'
+  borrar: Tietojen poistaminen
+  borrar_1: Tiedot poistetaan, kun poistat sovelluksen. Jos piilotit Windowsin Bluetooth-kuvakkeen, palauta se ensin kohdassa ”Asetukset”.
+  terceros: Kolmannet osapuolet
+  terceros_1: Latauksesta ja päivityksistä vastaa Microsoft Store Microsoftin tietosuojakäytännön mukaisesti.
+  cambios: Muutokset tähän käytäntöön
+  cambios_1: Jos se muuttuu, uusi versio julkaistaan tällä sivulla päivämäärineen.
+  prevalece: Tämä on käännös. Jos eroja on, espanjankielinen versio on voimassa.
+  dia: 30. joulukuuta 2026
+tarjeta:
+  titulo: Bluetooth-laitteesi aina näkyvillä
+  lema: Kaikki Bluetooth-laitteet yhdessä pienessä paneelissa.
+  desc: Pieni kelluva widget Windowsille. Se näyttää kuulokkeiden, ohjainten, hiirten ja näppäimistöjen akun ja yhdistää kuulokkeet ja kaiuttimet yhdellä napsautuksella.
+  puntos:
+  - Akku väreinä
+  - Ilmoitukset ajoissa
+  - Omaan makuusi
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 322

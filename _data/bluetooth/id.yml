@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/id.txt
+pronto: Segera hadir
+sin_nombre: Nama akan diumumkan
+hero:
+  kicker: Baterai dan kontrol
+  title_pre: Perangkat Bluetooth Anda,
+  title_highlight: selalu terlihat.
+  copy_1: Widget mengambang kecil untuk Windows yang menampilkan baterai headphone, kontroler, mouse, dan keyboard, serta menyambungkan headphone dan speaker dengan satu klik.
+  copy_2: Tetap di atas jendela lain dan memudar saat tidak Anda gunakan.
+strip:
+- label: Sekali lihat
+  text: Baterai semua perangkat Anda di satu tempat.
+- label: Satu klik
+  text: Sambungkan dan putuskan tanpa membuka Pengaturan Windows.
+- label: Privat
+  text: Tanpa akun, tanpa iklan, dan tanpa koneksi internet.
+producto:
+  kicker: Kegunaannya
+  title: Seluruh Bluetooth Anda dalam satu panel kecil.
+  items:
+  - title: Sambungkan dengan satu klik
+    text: Sambungkan dan putuskan headphone serta speaker, atau nyalakan dan matikan Bluetooth, tanpa melalui Pengaturan Windows.
+  - title: Baterai berwarna
+    text: Indikator menjadi oranye saat baterai menurun dan merah saat hampir habis. Warna dan batasnya Anda yang tentukan.
+  - title: Pemberitahuan tepat waktu
+    text: 'Windows memberi tahu Anda saat perangkat turun ke tingkat yang Anda pilih: 50, 30, 20, 15, 10, atau 5%.'
+  - title: Pil yang selalu terlihat
+    text: Kecilkan menjadi pil berisi tingkat baterai, dalam baris atau kolom. Panel terbuka di sebelahnya tanpa menutupinya.
+  - title: Sesuai selera Anda
+    text: Lima format, enam warna, serta latar terang atau gelap.
+  - title: Sangat ringan
+    text: 'Program asli Windows: sekitar 3 MB memori dan hampir tanpa beban prosesor.'
+capturas:
+  kicker: Tangkapan layar
+  title: Seperti inilah tampilannya.
+  nota: Perangkat pada gambar hanyalah contoh.
+compat:
+  kicker: Kompatibilitas
+  title: Bekerja dengan yang sudah Anda miliki.
+  text: Jika Windows mengetahui baterai suatu perangkat, widget akan menampilkannya. Widget juga bisa membaca banyak perangkat yang tidak ditampilkan Windows, misalnya yang memakai penerima USB.
+  nota: Sebagian produsen tidak membagikan tingkat baterai, dan kami belum bisa menguji semua model.
+faq:
+  kicker: Pertanyaan umum
+  title: Sebelum mulai.
+  mas: Masih ada pertanyaan? Lihat bantuan lengkap
+  cats:
+  - label: Langkah pertama
+    items:
+    - q: Kapan dirilis dan apa namanya?
+      a: Widget ini dalam tahap akhir pengujian. Kami masih memilih namanya, dan akan dirilis di Microsoft Store.
+    - q: Di versi Windows apa saja widget ini berjalan?
+      a: Di Windows 10 dan Windows 11 64-bit. Tidak perlu memasang apa pun lagi.
+    - q: Tersedia dalam bahasa apa saja?
+      a: Dalam 63 bahasa. Widget dimulai dalam bahasa Windows Anda, dan bisa diganti kapan saja di “Pengaturan”, lengkap dengan pencarian.
+    - q: Apakah terbuka saat Windows dimulai?
+      a: Hanya jika Anda mau. Panduan awal akan menanyakannya, dan setelah itu bisa diubah di “Pengaturan”.
+    - q: Bisakah saya menghilangkan ikon Bluetooth Windows?
+      a: 'Bisa, agar hanya tersisa satu di dekat jam. Ini hanya dilakukan jika Anda setuju dan bisa dikembalikan di “Pengaturan”. Kembalikan sebelum mencopot pemasangan: ikon itu tidak kembali sendiri.'
+  - label: Perangkat dan baterai
+    items:
+    - q: Mengapa saya tidak bisa menyambungkan kontroler, mouse, atau keyboard dengan satu klik?
+      a: Karena sambungannya dimulai oleh perangkat itu, bukan komputer. Tekan tombol atau gerakkan mouse, dan perangkat akan tersambung sendiri.
+    - q: Mengapa suatu perangkat tidak menampilkan baterainya?
+      a: Sebagian produsen tidak membagikan data itu. Anda akan melihat “Baterai tidak tersedia”.
+    - q: Bisakah saya menambah atau menghapus perangkat?
+      a: Bisa. Tombol + mencari perangkat di sekitar dan memasangkannya. Untuk menghapus, klik namanya; Anda punya 6 detik untuk membatalkan.
+  - label: Pil dan panel
+    items:
+    - q: Apakah menutupi jendela lain?
+      a: Widget tetap di atas agar selalu terlihat, tetapi memudar saat Anda berhenti menggunakannya. Anda yang menentukan seberapa pudar, dan bisa memindahkan, mengunci, atau menyembunyikannya.
+    - q: Apakah terlihat di atas game?
+      a: 'Tidak untuk game layar penuh eksklusif: Windows menampilkannya di atas segalanya. Dalam jendela tanpa bingkai, ya.'
+  - label: Privasi dan harga
+    items:
+    - q: Berapa harganya?
+      a: Gratis. Semua fitur tersedia, tanpa akun dan tanpa iklan.
+    - q: Apakah mengumpulkan data?
+      a: Tidak. Widget tidak terhubung ke internet, dan pengaturan Anda hanya disimpan di komputer Anda.
+final:
+  title: Segera hadir di Windows Anda.
+  text: Gratis di Microsoft Store.
+priv:
+  title: Kebijakan privasi
+  fecha: Terakhir diperbarui
+  resumen: Aplikasi ini tidak mengumpulkan, mengirim, atau membagikan data apa pun. Aplikasi tidak terhubung ke internet dan tidak memiliki akun, iklan, atau statistik penggunaan.
+  quien: Penanggung jawab
+  lee: Yang dibaca di komputer Anda
+  lee_1: Nama, jenis, alamat Bluetooth, status, dan baterai perangkat yang dipasangkan, untuk ditampilkan.
+  lee_2: Model dan baterai penerima USB serta kontroler yang kompatibel. Aplikasi tidak menyimpan atau melihat apa yang Anda ketik atau tekan.
+  lee_3: Siaran Bluetooth dari AirPods dan Beats, selama beberapa detik setiap lima menit dan hanya jika ada yang tersambung.
+  lee_4: Perangkat di sekitar yang siap dipasangkan, hanya saat Anda mencari perangkat baru.
+  guarda: Yang disimpan
+  guarda_1: Sebuah file di komputer Anda berisi preferensi Anda dan, untuk setiap perangkat, kategori serta pemberitahuan baterai terakhir. File itu tidak meninggalkan komputer Anda.
+  cambia: Yang diubah di Windows
+  cambia_1: 'Hanya jika Anda setuju: terbuka saat Windows dimulai dan menyembunyikan ikon Bluetooth Windows di dekat jam. Keduanya bisa dibatalkan di “Pengaturan”.'
+  borrar: Cara menghapusnya
+  borrar_1: Data dihapus saat Anda mencopot aplikasi. Jika Anda menyembunyikan ikon Bluetooth Windows, kembalikan dulu di “Pengaturan”.
+  terceros: Pihak ketiga
+  terceros_1: Unduhan dan pembaruan ditangani Microsoft Store, sesuai kebijakan privasi Microsoft.
+  cambios: Perubahan kebijakan ini
+  cambios_1: Jika berubah, versi baru akan diterbitkan di halaman ini beserta tanggalnya.
+  prevalece: Ini adalah terjemahan. Jika ada perbedaan, versi bahasa Spanyol yang berlaku.
+  dia: 30 Desember 2026
+tarjeta:
+  titulo: Perangkat Bluetooth Anda, selalu terlihat
+  lema: Seluruh Bluetooth Anda dalam satu panel kecil.
+  desc: Widget mengambang kecil untuk Windows yang menampilkan baterai headphone, kontroler, mouse, dan keyboard, serta menyambungkan headphone dan speaker dengan satu klik.
+  puntos:
+  - Baterai berwarna
+  - Pemberitahuan tepat waktu
+  - Sesuai selera Anda
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

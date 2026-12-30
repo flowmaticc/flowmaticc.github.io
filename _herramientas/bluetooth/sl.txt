@@ -1,0 +1,87 @@
+Kmalu
+Ime bo znano pozneje
+Baterija in upravljanje
+Vaše naprave Bluetooth,
+vedno na očeh.
+Majhen plavajoč pripomoček za Windows, ki prikazuje baterijo slušalk, krmilnikov, mišk in tipkovnic ter z enim klikom poveže slušalke in zvočnike.
+Ostane nad drugimi okni in zbledi, ko ga ne uporabljate.
+Na prvi pogled
+Baterija vseh naprav na enem mestu.
+En klik
+Povežite in prekinite povezavo brez odpiranja nastavitev sistema Windows.
+Zasebno
+Brez računa, brez oglasov in brez internetne povezave.
+Kaj zmore
+Ves vaš Bluetooth v eni majhni plošči.
+Povezava z enim klikom
+Povežite slušalke in zvočnike ali prekinite povezavo, vklopite in izklopite Bluetooth, ne da bi šli v nastavitve sistema Windows.
+Baterija v barvah
+Kazalnik postane oranžen, ko se baterija prazni, in rdeč, ko je skoraj prazna. Barve in meje izberete sami.
+Pravočasna obvestila
+Windows vas obvesti, ko naprava pade na izbrano raven: 50, 30, 20, 15, 10 ali 5 %.
+Ploščica, vedno na očeh
+Pomanjšajte ga v ploščico z ravnmi baterij, v vrstici ali stolpcu. Plošča se odpre ob njej in je ne prekrije.
+Po vašem okusu
+Pet oblik, šest odtenkov ter svetlo ali temno ozadje.
+Zelo lahek
+Domoroden program: približno 3 MB pomnilnika in skoraj nič procesorja.
+Posnetki zaslona
+Takole je videti.
+Naprave na slikah so samo primeri.
+Združljivost
+Deluje s tem, kar že imate.
+Če Windows pozna raven baterije naprave, jo pripomoček prikaže. Zna prebrati tudi veliko takih, ki jih Windows ne prikaže, na primer tiste s sprejemnikom USB.
+Nekateri proizvajalci ravni baterije ne sporočajo, vseh modelov pa še nismo mogli preizkusiti.
+Pogosta vprašanja
+Preden začnete.
+Še kakšno vprašanje? Oglejte si celotno pomoč
+Prvi koraki
+Kdaj bo na voljo in kako se bo imenoval?
+Je v zadnji fazi preizkušanja. Ime še izbiramo, objavljen pa bo v trgovini Microsoft Store.
+V katerih različicah sistema Windows deluje?
+V 64-bitnih Windows 10 in Windows 11. Ničesar drugega ni treba namestiti.
+V katerih jezikih je na voljo?
+V 63. Zažene se v jeziku vašega sistema Windows, kadar koli pa ga lahko spremenite v razdelku »{settings}«, kjer je tudi iskalnik.
+Ali se odpre ob zagonu sistema Windows?
+Samo če želite. Vodnik ob prvem zagonu vas to vpraša, pozneje pa se spremeni v razdelku »{settings}«.
+Ali lahko odstranim Windowsovo ikono za Bluetooth?
+Da, tako da ob uri ostane samo ena. To se zgodi le, če se strinjate, razveljavi pa se v razdelku »{settings}«. Obnovite jo pred odstranitvijo programa: sama se ne vrne.
+Naprave in baterija
+Zakaj krmilnika, miške ali tipkovnice ne morem povezati z enim klikom?
+Ker povezavo začnejo te naprave, ne računalnik. Pritisnite gumb ali premaknite miško in povezale se bodo same.
+Zakaj naprava ne prikaže baterije?
+Nekateri proizvajalci tega podatka ne sporočajo. V tem primeru boste videli »{no_battery}«.
+Ali lahko dodam ali odstranim naprave?
+Da. Gumb + poišče naprave v bližini in jih seznani. Za odstranitev kliknite ime naprave; za razveljavitev imate 6 sekund.
+Ploščica in plošča
+Ali prekriva druga okna?
+Ostane na vrhu, da ga vedno vidite, a zbledi, ko ga nehate uporabljati. Koliko, izberete sami, lahko pa ga tudi premaknete, zaklenete ali skrijete.
+Ali je viden nad igrami?
+V igrah z izključnim celozaslonskim načinom ne: Windows jih prikaže nad vsem drugim. V oknu brez obrobe da.
+Zasebnost in cena
+Koliko stane?
+Nič. Brezplačen bo, z vsemi funkcijami, brez računa in brez oglasov.
+Ali zbira podatke?
+Ne. Ne povezuje se z internetom, vaše nastavitve pa se shranijo samo v vašem računalniku.
+Kmalu v vašem sistemu Windows.
+Brezplačno v trgovini Microsoft Store.
+Pravilnik o zasebnosti
+Zadnja posodobitev
+Aplikacija ne zbira, ne pošilja in ne deli nobenih podatkov. Ne povezuje se z internetom in nima računov, oglasov ali statistike uporabe.
+Odgovorna oseba
+Kaj bere v vašem računalniku
+Ime, vrsto, naslov Bluetooth, stanje in baterijo seznanjenih naprav, da jih prikaže.
+Model in baterijo združljivih sprejemnikov USB in krmilnikov. Ne shranjuje in ne gleda, kaj tipkate ali pritiskate.
+Oglaševanje Bluetooth naprav AirPods in Beats, nekaj sekund vsakih pet minut in samo, če so povezane.
+Bližnje naprave, pripravljene na seznanitev, samo medtem ko iščete novo.
+Kaj shrani
+Datoteko v vašem računalniku z vašimi nastavitvami ter, za vsako napravo, kategorijo in zadnjim obvestilom o bateriji. Računalnika ne zapusti.
+Kaj spremeni v sistemu Windows
+Samo če se strinjate: odpiranje ob zagonu sistema Windows in skritje Windowsove ikone za Bluetooth ob uri. Oboje se razveljavi v razdelku »{settings}«.
+Kako izbrisati podatke
+Podatki se izbrišejo ob odstranitvi aplikacije. Če ste skrili Windowsovo ikono za Bluetooth, jo prej obnovite v razdelku »{settings}«.
+Tretje osebe
+Za prenos in posodobitve skrbi Microsoft Store v skladu z Microsoftovim pravilnikom o zasebnosti.
+Spremembe tega pravilnika
+Če se spremeni, bo nova različica z datumom objavljena na tej strani.
+To je prevod. Ob razlikah velja španska različica.

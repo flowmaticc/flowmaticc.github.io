@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/cs.txt
+pronto: Již brzy
+sin_nombre: Název bude oznámen
+hero:
+  kicker: Baterie a ovládání
+  title_pre: Vaše zařízení Bluetooth
+  title_highlight: stále na očích.
+  copy_1: Malý plovoucí widget pro Windows, který ukazuje baterii sluchátek, ovladačů, myší a klávesnic a jedním kliknutím připojí sluchátka a reproduktory.
+  copy_2: Zůstává nad ostatními okny a zprůhlední, když ho nepoužíváte.
+strip:
+- label: Na první pohled
+  text: Baterie všech zařízení na jednom místě.
+- label: Jedno kliknutí
+  text: Připojujte a odpojujte bez otevírání Nastavení Windows.
+- label: Soukromé
+  text: Bez účtu, bez reklam a bez připojení k internetu.
+producto:
+  kicker: Co umí
+  title: Celý váš Bluetooth v jednom malém panelu.
+  items:
+  - title: Připojení jedním kliknutím
+    text: Připojujte a odpojujte sluchátka a reproduktory nebo zapínejte a vypínejte Bluetooth, aniž byste chodili do Nastavení Windows.
+  - title: Baterie v barvách
+    text: Ukazatel zoranžoví, když baterie klesá, a zčervená, když je téměř vybitá. Barvy a meze si volíte sami.
+  - title: Včasná upozornění
+    text: 'Windows vás upozorní, když zařízení klesne na zvolenou úroveň: 50, 30, 20, 15, 10 nebo 5 %.'
+  - title: Lišta stále na očích
+    text: Zmenšete ho na lištu s úrovněmi baterií, v řádku nebo ve sloupci. Panel se otevře vedle ní a nezakryje ji.
+  - title: Podle vás
+    text: Pět formátů, šest odstínů a světlé nebo tmavé pozadí.
+  - title: Velmi lehký
+    text: 'Nativní program: asi 3 MB paměti a téměř žádná zátěž procesoru.'
+capturas:
+  kicker: Snímky obrazovky
+  title: Takhle vypadá.
+  nota: Zařízení na obrázcích jsou jen příklady.
+compat:
+  kicker: Kompatibilita
+  title: Funguje s tím, co už máte.
+  text: Pokud Windows zná stav baterie zařízení, widget ho ukáže. Umí číst i mnoho těch, která Windows nezobrazuje, například s USB přijímačem.
+  nota: Někteří výrobci stav baterie nesdílejí a zatím jsme nemohli vyzkoušet všechny modely.
+faq:
+  kicker: Časté dotazy
+  title: Než začnete.
+  mas: Další otázky? Podívejte se do úplné nápovědy
+  cats:
+  - label: První kroky
+    items:
+    - q: Kdy vyjde a jak se bude jmenovat?
+      a: Je v závěrečné fázi testování. Název ještě vybíráme a vyjde v Microsoft Store.
+    - q: Na kterých verzích Windows funguje?
+      a: Na 64bitových Windows 10 a Windows 11. Nic dalšího není potřeba instalovat.
+    - q: V jakých jazycích je k dispozici?
+      a: V 63. Spustí se v jazyce vašich Windows a kdykoli ho můžete změnit v části „Nastavení“, kde je i vyhledávání.
+    - q: Otevře se při spuštění Windows?
+      a: Jen pokud chcete. Zeptá se vás průvodce při prvním spuštění a později se to mění v části „Nastavení“.
+    - q: Mohu odstranit ikonu Bluetooth systému Windows?
+      a: 'Ano, aby vedle hodin zůstala jen jedna. Provede se to jen s vaším souhlasem a vrátit to lze v části „Nastavení“. Obnovte ji před odinstalací: sama se nevrátí.'
+  - label: Zařízení a baterie
+    items:
+    - q: Proč nemohu připojit ovladač, myš nebo klávesnici jedním kliknutím?
+      a: Protože připojení zahajují ona, ne počítač. Stiskněte tlačítko nebo pohněte myší a připojí se sama.
+    - q: Proč zařízení neukazuje baterii?
+      a: Někteří výrobci tento údaj nesdílejí. V tom případě uvidíte „Stav baterie není dostupný“.
+    - q: Mohu přidávat nebo odebírat zařízení?
+      a: Ano. Tlačítko + vyhledá zařízení v okolí a spáruje je. Chcete-li některé odebrat, klikněte na jeho název; na vrácení máte 6 sekund.
+  - label: Lišta a panel
+    items:
+    - q: Zakrývá ostatní okna?
+      a: Zůstává nahoře, abyste ho stále viděli, ale zprůhlední, když ho přestanete používat. Jak moc, volíte sami, a můžete ho přesunout, zamknout nebo skrýt.
+    - q: Je vidět nad hrami?
+      a: 'Ve hrách s výhradním režimem celé obrazovky ne: Windows je zobrazuje nad vším. V okně bez okrajů ano.'
+  - label: Soukromí a cena
+    items:
+    - q: Kolik stojí?
+      a: Nic. Bude zdarma, se všemi funkcemi, bez účtu a bez reklam.
+    - q: Sbírá nějaké údaje?
+      a: Ne. Nepřipojuje se k internetu a vaše nastavení se ukládá jen ve vašem počítači.
+final:
+  title: Už brzy ve vašich Windows.
+  text: Bude zdarma v Microsoft Store.
+priv:
+  title: Zásady ochrany soukromí
+  fecha: Poslední aktualizace
+  resumen: Aplikace neshromažďuje, neodesílá ani nesdílí žádné údaje. Nepřipojuje se k internetu a nemá účty, reklamy ani statistiky používání.
+  quien: Odpovědná osoba
+  lee: Co ve vašem počítači čte
+  lee_1: Název, typ, adresu Bluetooth, stav a baterii spárovaných zařízení, aby je mohla zobrazit.
+  lee_2: Model a baterii kompatibilních USB přijímačů a ovladačů. Neukládá ani nesleduje, co píšete nebo mačkáte.
+  lee_3: Vysílání Bluetooth z AirPods a Beats, na několik sekund každých pět minut a jen když jsou připojené.
+  lee_4: Zařízení v okolí připravená ke spárování, jen když hledáte nové.
+  guarda: Co ukládá
+  guarda_1: Soubor ve vašem počítači s vašimi předvolbami a u každého zařízení s kategorií a posledním upozorněním na baterii. Váš počítač neopouští.
+  cambia: Co mění ve Windows
+  cambia_1: 'Jen pokud souhlasíte: otevírání při spuštění Windows a skrytí ikony Bluetooth systému Windows vedle hodin. Obojí lze vrátit v části „Nastavení“.'
+  borrar: Jak data smazat
+  borrar_1: Data se odstraní při odinstalaci aplikace. Pokud jste skryli ikonu Bluetooth systému Windows, nejdřív ji obnovte v části „Nastavení“.
+  terceros: Třetí strany
+  terceros_1: O stažení a aktualizace se stará Microsoft Store podle zásad ochrany soukromí společnosti Microsoft.
+  cambios: Změny těchto zásad
+  cambios_1: Pokud se změní, nová verze bude s datem zveřejněna na této stránce.
+  prevalece: Toto je překlad. V případě rozdílů platí španělská verze.
+  dia: 30. prosince 2026
+tarjeta:
+  titulo: Vaše zařízení Bluetooth stále na očích
+  lema: Celý váš Bluetooth v jednom malém panelu.
+  desc: Malý plovoucí widget pro Windows, který ukazuje baterii sluchátek, ovladačů, myší a klávesnic a jedním kliknutím připojí sluchátka a reproduktory.
+  puntos:
+  - Baterie v barvách
+  - Včasná upozornění
+  - Podle vás
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 322

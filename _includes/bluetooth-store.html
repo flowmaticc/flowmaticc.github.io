@@ -1,0 +1,8 @@
+{%- comment -%} Botón de la Microsoft Store: con enlace si la herramienta tiene «store»; si no, «Próximamente». clase: button-secondary o cta-store {%- endcomment -%}
+{%- assign _h = site.data.herramientas | where: 'id', 'bluetooth' | first -%}
+{%- capture _ico %}<svg class="ms-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>{% endcapture -%}
+{%- if _h.store -%}
+<a href="{{ _h.store }}" class="{{ include.clase }} button-store" target="_blank" rel="noopener" data-umami="descarga-bluetooth" data-umami-donde="{{ include.donde }}">{{ _ico }}Microsoft Store</a>
+{%- else -%}
+<span class="{{ include.clase }} button-store store-pronto">{{ _ico }}{{ site.data.store_pronto[page.lang] | default: site.data.store_pronto.es }}</span>
+{%- endif -%}

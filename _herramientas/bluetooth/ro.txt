@@ -1,0 +1,87 @@
+În curând
+Numele va fi anunțat
+Baterie și control
+Dispozitivele tale Bluetooth,
+mereu la vedere.
+Un mic widget plutitor pentru Windows care arată bateria căștilor, controlerelor, mouse-urilor și tastaturilor și conectează căștile și boxele cu un clic.
+Rămâne deasupra celorlalte ferestre și se estompează când nu îl folosești.
+Dintr-o privire
+Bateria tuturor dispozitivelor, într-un singur loc.
+Un singur clic
+Conectează și deconectează fără să deschizi Setările Windows.
+Privat
+Fără cont, fără reclame și fără conexiune la internet.
+Ce face
+Tot Bluetooth-ul tău, într-un panou mic.
+Conectare cu un clic
+Conectează și deconectează căști și boxe sau pornește și oprește Bluetooth, fără să treci prin Setările Windows.
+Bateria în culori
+Indicatorul devine portocaliu când bateria scade și roșu când e aproape goală. Culorile și limitele le alegi tu.
+Avertizări la timp
+Windows te anunță când un dispozitiv coboară la nivelul ales: 50, 30, 20, 15, 10 sau 5%.
+O pastilă mereu vizibilă
+Micșorează-l la o pastilă cu nivelurile bateriilor, pe rând sau pe coloană. Panoul se deschide alături, fără să o acopere.
+Pe gustul tău
+Cinci formate, șase nuanțe și fundal deschis sau închis.
+Foarte ușor
+Program nativ: circa 3 MB de memorie și aproape deloc procesor.
+Capturi
+Așa arată.
+Dispozitivele din imagini sunt exemple.
+Compatibilitate
+Funcționează cu ce ai deja.
+Dacă Windows cunoaște bateria unui dispozitiv, widgetul o arată. Știe să citească și multe dispozitive pe care Windows nu le arată, cum sunt cele cu receptor USB.
+Unii producători nu comunică nivelul bateriei, iar noi nu am putut testa încă toate modelele.
+Întrebări frecvente
+Înainte de a începe.
+Mai ai întrebări? Vezi ajutorul complet
+Primii pași
+Când apare și cum se va numi?
+Este în faza finală de testare. Încă alegem numele și va fi publicat în Microsoft Store.
+Pe ce versiuni de Windows funcționează?
+Pe Windows 10 și Windows 11 pe 64 de biți. Nu trebuie să instalezi nimic altceva.
+În ce limbi este disponibil?
+În 63. Pornește în limba din Windows și o poți schimba oricând în „{settings}”, unde există și căutare.
+Se deschide la pornirea Windows?
+Doar dacă vrei. Te întreabă ghidul de la prima pornire, iar apoi se schimbă în „{settings}”.
+Pot elimina pictograma Bluetooth din Windows?
+Da, ca lângă ceas să rămână una singură. Se face doar dacă accepți și se restabilește din „{settings}”. Restabilește-o înainte de dezinstalare: nu revine singură.
+Dispozitive și baterie
+De ce nu pot conecta controlerul, mouse-ul sau tastatura cu un clic?
+Pentru că ele inițiază conexiunea, nu calculatorul. Apasă un buton sau mișcă mouse-ul și se conectează singure.
+De ce un dispozitiv nu își arată bateria?
+Unii producători nu comunică această informație. În acest caz vei vedea „{no_battery}”.
+Pot adăuga sau elimina dispozitive?
+Da. Butonul + caută dispozitivele din apropiere și le asociază. Ca să elimini unul, fă clic pe numele lui; ai 6 secunde să anulezi.
+Pastila și panoul
+Acoperă celelalte ferestre?
+Rămâne deasupra ca să îl vezi mereu, dar se estompează când nu îl mai folosești. Tu alegi cât, și îl poți muta, bloca sau ascunde.
+Se vede peste jocuri?
+În jocurile pe ecran complet exclusiv, nu: Windows le afișează peste orice. În modul fereastră fără margini, da.
+Confidențialitate și preț
+Cât costă?
+Nimic. Va fi gratuit, cu toate funcțiile, fără cont și fără reclame.
+Colectează date?
+Nu. Nu se conectează la internet, iar setările tale se salvează doar pe calculatorul tău.
+Foarte curând în Windows.
+Va fi gratuit, în Microsoft Store.
+Politica de confidențialitate
+Ultima actualizare
+Aplicația nu colectează, nu trimite și nu partajează nicio dată. Nu se conectează la internet și nu are conturi, reclame sau statistici de utilizare.
+Responsabil
+Ce citește pe calculatorul tău
+Numele, tipul, adresa Bluetooth, starea și bateria dispozitivelor asociate, ca să le afișeze.
+Modelul și bateria receptoarelor USB și controlerelor compatibile. Nu salvează și nu urmărește ce scrii sau apeși.
+Anunțurile Bluetooth ale AirPods și Beats, câteva secunde la fiecare cinci minute și doar dacă ai unele conectate.
+Dispozitivele din apropiere pregătite pentru asociere, doar cât timp cauți unul nou.
+Ce salvează
+Un fișier pe calculatorul tău cu preferințele și, pentru fiecare dispozitiv, categoria și ultima avertizare de baterie. Nu părăsește calculatorul.
+Ce modifică în Windows
+Doar dacă accepți: deschiderea la pornirea Windows și ascunderea pictogramei Bluetooth de lângă ceas. Ambele se anulează din „{settings}”.
+Cum ștergi datele
+Datele se șterg la dezinstalarea aplicației. Dacă ai ascuns pictograma Bluetooth din Windows, restabilește-o mai întâi din „{settings}”.
+Terți
+De descărcare și actualizări se ocupă Microsoft Store, conform politicii de confidențialitate Microsoft.
+Modificări ale acestei politici
+Dacă se schimbă, noua versiune va fi publicată pe această pagină, cu data ei.
+Aceasta este o traducere. Dacă există diferențe, prevalează versiunea în spaniolă.

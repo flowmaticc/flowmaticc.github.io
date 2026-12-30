@@ -1,0 +1,87 @@
+Jau greitai
+Pavadinimas bus paskelbtas
+Baterija ir valdymas
+Jūsų „Bluetooth“ įrenginiai
+visada matomi.
+Mažas plaukiojantis valdiklis, skirtas „Windows“: rodo ausinių, pultelių, pelių ir klaviatūrų bateriją ir vienu spustelėjimu prijungia ausines bei garsiakalbius.
+Jis lieka virš kitų langų ir priblėsta, kai jo nenaudojate.
+Vienu žvilgsniu
+Visų įrenginių baterija vienoje vietoje.
+Vienu spustelėjimu
+Prijunkite ir atjunkite neatidarydami „Windows“ parametrų.
+Privatu
+Be paskyros, be reklamų ir be interneto ryšio.
+Ką jis moka
+Visas jūsų „Bluetooth“ mažame skydelyje.
+Prijungimas vienu spustelėjimu
+Prijunkite ir atjunkite ausines bei garsiakalbius arba įjunkite ir išjunkite „Bluetooth“ neidami į „Windows“ parametrus.
+Baterija spalvomis
+Indikatorius tampa oranžinis, kai baterija senka, ir raudonas, kai jos lieka mažai. Spalvas ir ribas pasirenkate patys.
+Pranešimai laiku
+„Windows“ praneša, kai įrenginys pasiekia pasirinktą lygį: 50, 30, 20, 15, 10 arba 5 %.
+Visada matoma juostelė
+Sumažinkite jį iki juostelės su baterijų lygiais, eilute arba stulpeliu. Skydelis atsidaro šalia ir jos neuždengia.
+Pagal jūsų skonį
+Penki formatai, šeši atspalviai ir šviesus arba tamsus fonas.
+Labai lengvas
+Sava „Windows“ programa: apie 3 MB atminties ir beveik jokios procesoriaus apkrovos.
+Ekrano kopijos
+Taip jis atrodo.
+Paveikslėliuose rodomi įrenginiai yra pavyzdžiai.
+Suderinamumas
+Veikia su tuo, ką jau turite.
+Jei „Windows“ žino įrenginio bateriją, valdiklis ją parodo. Jis moka nuskaityti ir daug įrenginių, kurių „Windows“ nerodo, pavyzdžiui, su USB imtuvu.
+Kai kurie gamintojai baterijos lygio nepateikia, o mes dar negalėjome išbandyti visų modelių.
+Dažni klausimai
+Prieš pradedant.
+Turite daugiau klausimų? Žiūrėkite visą žinyną
+Pirmieji žingsniai
+Kada jis pasirodys ir kaip vadinsis?
+Vyksta paskutinis bandymų etapas. Pavadinimą dar renkame, o išleistas jis bus „Microsoft Store“.
+Kuriose „Windows“ versijose jis veikia?
+64 bitų „Windows 10“ ir „Windows 11“. Nieko daugiau diegti nereikia.
+Kokiomis kalbomis jis veikia?
+Kalbų yra 63. Jis paleidžiamas jūsų „Windows“ kalba, o pakeisti ją galite bet kada skiltyje „{settings}“, kur yra ir paieška.
+Ar jis atsidaro paleidžiant „Windows“?
+Tik jei norite. To paklausia pirmojo paleidimo vadovas, o vėliau tai keičiama skiltyje „{settings}“.
+Ar galiu pašalinti „Windows“ „Bluetooth“ piktogramą?
+Taip, kad prie laikrodžio liktų tik viena. Tai daroma tik jums sutikus ir atkuriama skiltyje „{settings}“. Atkurkite ją prieš šalindami programą: pati ji negrįžta.
+Įrenginiai ir baterija
+Kodėl negaliu vienu spustelėjimu prijungti pultelio, pelės ar klaviatūros?
+Nes ryšį pradeda jie, o ne kompiuteris. Paspauskite mygtuką arba pajudinkite pelę, ir jie prisijungs patys.
+Kodėl įrenginys nerodo baterijos?
+Kai kurie gamintojai šios informacijos nepateikia. Tada matysite „{no_battery}“.
+Ar galiu pridėti arba pašalinti įrenginių?
+Taip. Mygtukas + ieško netoliese esančių įrenginių ir juos susieja. Norėdami pašalinti, spustelėkite įrenginio pavadinimą; atšaukti turite 6 sekundes.
+Juostelė ir skydelis
+Ar jis uždengia kitus langus?
+Jis lieka viršuje, kad visada jį matytumėte, bet priblėsta, kai nustojate naudoti. Kiek, renkatės patys, taip pat galite jį perkelti, užrakinti arba paslėpti.
+Ar jis matomas virš žaidimų?
+Išskirtinio viso ekrano žaidimuose ne: „Windows“ juos rodo virš visko. Lange be rėmelio taip.
+Privatumas ir kaina
+Kiek jis kainuoja?
+Nieko. Jis bus nemokamas, su visomis funkcijomis, be paskyros ir be reklamų.
+Ar jis renka duomenis?
+Ne. Jis nesijungia prie interneto, o jūsų nustatymai saugomi tik jūsų kompiuteryje.
+Labai greitai jūsų „Windows“.
+Nemokamai iš „Microsoft Store“.
+Privatumo politika
+Paskutinį kartą atnaujinta
+Programa nerenka, nesiunčia ir nesidalija jokiais duomenimis. Ji nesijungia prie interneto ir neturi paskyrų, reklamų ar naudojimo statistikos.
+Atsakingas asmuo
+Ką ji skaito jūsų kompiuteryje
+Susietų įrenginių pavadinimą, tipą, „Bluetooth“ adresą, būseną ir bateriją, kad galėtų juos parodyti.
+Suderinamų USB imtuvų ir pultelių modelį ir bateriją. Ji neįrašo ir nežiūri, ką rašote ar spaudžiate.
+„AirPods“ ir „Beats“ „Bluetooth“ pranešimus, kelias sekundes kas penkias minutes ir tik jei jie prijungti.
+Netoliese esančius susieti paruoštus įrenginius, tik kol ieškote naujo.
+Ką ji įrašo
+Failą jūsų kompiuteryje su jūsų nuostatomis ir kiekvieno įrenginio kategorija bei paskutiniu baterijos pranešimu. Jis nepalieka jūsų kompiuterio.
+Ką ji keičia sistemoje „Windows“
+Tik jums sutikus: atsidarymą paleidžiant „Windows“ ir „Windows“ „Bluetooth“ piktogramos prie laikrodžio paslėpimą. Abu dalykus galima atšaukti skiltyje „{settings}“.
+Kaip viską ištrinti
+Duomenys ištrinami pašalinus programą. Jei paslėpėte „Windows“ „Bluetooth“ piktogramą, pirmiausia atkurkite ją skiltyje „{settings}“.
+Trečiosios šalys
+Atsisiuntimu ir naujinimais rūpinasi „Microsoft Store“ pagal „Microsoft“ privatumo politiką.
+Šios politikos pakeitimai
+Jei ji pasikeis, nauja versija su data bus paskelbta šiame puslapyje.
+Tai vertimas. Jei yra skirtumų, galioja versija ispanų kalba.

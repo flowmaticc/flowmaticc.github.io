@@ -1,0 +1,87 @@
+Binnenkort
+Naam volgt nog
+Batterij en bediening
+Je Bluetooth-apparaten,
+altijd in beeld.
+Een kleine zwevende widget voor Windows die de batterij van koptelefoons, controllers, muizen en toetsenborden toont en koptelefoons en luidsprekers met één klik verbindt.
+Hij blijft boven je andere vensters en vervaagt als je hem niet gebruikt.
+In één oogopslag
+De batterij van al je apparaten op één plek.
+Eén klik
+Verbind en verbreek zonder de Windows-instellingen te openen.
+Privé
+Geen account, geen reclame en geen internetverbinding.
+Wat hij doet
+Al je Bluetooth in één klein paneel.
+Verbinden met één klik
+Verbind koptelefoons en luidsprekers of verbreek de verbinding, en zet Bluetooth aan of uit, zonder langs de Windows-instellingen te gaan.
+De batterij in kleur
+De indicator wordt oranje als de batterij daalt en rood als hij bijna leeg is. Jij kiest de kleuren en de grenzen.
+Op tijd gewaarschuwd
+Windows laat het weten als een apparaat het gekozen niveau bereikt: 50, 30, 20, 15, 10 of 5%.
+Een pil die altijd zichtbaar is
+Verklein hem tot een pil met de batterijniveaus, in een rij of kolom. Het paneel opent ernaast, zonder de pil te bedekken.
+Zoals jij het wilt
+Vijf formaten, zes tinten en een lichte of donkere achtergrond.
+Heel licht
+Een echt Windows-programma: ongeveer 3 MB geheugen en bijna geen processorgebruik.
+Schermafbeeldingen
+Zo ziet hij eruit.
+De apparaten op de afbeeldingen zijn voorbeelden.
+Compatibiliteit
+Werkt met wat je al hebt.
+Als Windows de batterij van een apparaat kent, toont de widget die. Hij kan ook veel apparaten lezen die Windows niet toont, zoals die met een USB-ontvanger.
+Sommige fabrikanten delen het batterijniveau niet, en we hebben nog niet alle modellen kunnen testen.
+Veelgestelde vragen
+Voordat je begint.
+Meer vragen? Bekijk de volledige hulp
+Aan de slag
+Wanneer komt hij uit en hoe gaat hij heten?
+Hij zit in de laatste testfase. We zijn de naam nog aan het kiezen, en hij verschijnt in de Microsoft Store.
+Op welke versies van Windows werkt hij?
+Op Windows 10 en Windows 11, 64-bits. Je hoeft verder niets te installeren.
+In welke talen is hij beschikbaar?
+In 63. Hij start in de taal van je Windows, en je kunt die altijd wijzigen onder ‘{settings}’, waar ook een zoekveld is.
+Opent hij als Windows start?
+Alleen als je dat wilt. De gids bij de eerste start vraagt het je, en daarna wijzig je het onder ‘{settings}’.
+Kan ik het Bluetooth-pictogram van Windows weghalen?
+Ja, zodat er naast de klok maar één overblijft. Dat gebeurt alleen als je akkoord gaat en is te herstellen onder ‘{settings}’. Doe dat voordat je de widget verwijdert: het komt niet vanzelf terug.
+Apparaten en batterij
+Waarom kan ik mijn controller, muis of toetsenbord niet met één klik verbinden?
+Omdat zij de verbinding starten, niet de computer. Druk op een knop of beweeg de muis, en ze verbinden vanzelf.
+Waarom toont een apparaat zijn batterij niet?
+Sommige fabrikanten delen die informatie niet. Dan zie je ‘{no_battery}’.
+Kan ik apparaten toevoegen of verwijderen?
+Ja. De knop + zoekt apparaten in de buurt en koppelt ze. Klik op de naam om er een te verwijderen; je hebt 6 seconden om het ongedaan te maken.
+De pil en het paneel
+Bedekt hij andere vensters?
+Hij blijft bovenop zodat je hem altijd ziet, maar vervaagt zodra je hem niet meer gebruikt. Jij kiest hoeveel, en je kunt hem verplaatsen, vergrendelen of verbergen.
+Is hij zichtbaar boven games?
+Niet bij games in exclusief volledig scherm: Windows toont die boven alles. In een venster zonder randen wel.
+Privacy en prijs
+Wat kost hij?
+Niets. Hij wordt gratis, met alle functies, zonder account en zonder reclame.
+Verzamelt hij gegevens?
+Nee. Hij maakt geen verbinding met internet, en je instellingen worden alleen op je computer bewaard.
+Heel binnenkort op je Windows.
+Gratis in de Microsoft Store.
+Privacybeleid
+Laatst bijgewerkt
+De app verzamelt, verstuurt en deelt geen gegevens. Hij maakt geen verbinding met internet en heeft geen accounts, reclame of gebruiksstatistieken.
+Verantwoordelijke
+Wat hij op je computer leest
+De naam, het type, het Bluetooth-adres, de status en de batterij van gekoppelde apparaten, om ze te tonen.
+Het model en de batterij van compatibele USB-ontvangers en controllers. Hij bewaart of bekijkt niet wat je typt of indrukt.
+De Bluetooth-signalen van AirPods en Beats, elke vijf minuten een paar seconden en alleen als er een verbonden is.
+Apparaten in de buurt die klaar zijn om te koppelen, alleen terwijl je een nieuw apparaat zoekt.
+Wat hij bewaart
+Een bestand op je computer met je voorkeuren en, per apparaat, de categorie en de laatste batterijmelding. Het verlaat je computer niet.
+Wat hij in Windows verandert
+Alleen als je akkoord gaat: openen als Windows start en het Bluetooth-pictogram van Windows naast de klok verbergen. Beide zijn ongedaan te maken onder ‘{settings}’.
+Zo wis je alles
+De gegevens worden gewist als je de app verwijdert. Heb je het Bluetooth-pictogram van Windows verborgen, herstel het dan eerst onder ‘{settings}’.
+Derden
+Downloads en updates lopen via de Microsoft Store, volgens het privacybeleid van Microsoft.
+Wijzigingen in dit beleid
+Als het verandert, verschijnt de nieuwe versie met datum op deze pagina.
+Dit is een vertaling. Bij verschillen geldt de Spaanse versie.

@@ -1,0 +1,8 @@
+{%- comment -%} Una pregunta desplegable (include.item) {%- endcomment -%}
+<div class="faq-item" data-reveal>
+  <button class="faq-question">
+    <span>{{ include.item.q }}</span>
+    <span class="faq-plus">+</span>
+  </button>
+  <div class="faq-answer"><div class="faq-answer-inner">{{ include.item.a }}</div></div>
+</div>

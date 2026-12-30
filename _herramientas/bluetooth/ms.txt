@@ -1,0 +1,87 @@
+Akan datang
+Nama akan diumumkan
+Bateri dan kawalan
+Peranti Bluetooth anda,
+sentiasa kelihatan.
+Widget terapung kecil untuk Windows yang menunjukkan bateri fon kepala, pengawal, tetikus dan papan kekunci, serta menyambungkan fon kepala dan pembesar suara dengan satu klik.
+Ia kekal di atas tetingkap lain dan memudar apabila anda tidak menggunakannya.
+Sepintas lalu
+Bateri semua peranti anda di satu tempat.
+Satu klik
+Sambung dan putuskan sambungan tanpa membuka Tetapan Windows.
+Peribadi
+Tanpa akaun, tanpa iklan dan tanpa sambungan internet.
+Fungsinya
+Semua Bluetooth anda dalam satu panel kecil.
+Sambung dengan satu klik
+Sambung dan putuskan fon kepala serta pembesar suara, atau hidupkan dan matikan Bluetooth, tanpa melalui Tetapan Windows.
+Bateri berwarna
+Penunjuk bertukar jingga apabila bateri menurun dan merah apabila hampir habis. Anda yang memilih warna dan hadnya.
+Pemberitahuan tepat pada masanya
+Windows memberitahu anda apabila peranti turun ke tahap yang anda pilih: 50, 30, 20, 15, 10 atau 5%.
+Pil yang sentiasa kelihatan
+Kecilkan menjadi pil dengan tahap bateri, dalam baris atau lajur. Panel dibuka di sebelahnya tanpa menutupinya.
+Mengikut cita rasa anda
+Lima format, enam warna serta latar cerah atau gelap.
+Sangat ringan
+Program asli Windows: kira-kira 3 MB memori dan hampir tiada beban pemproses.
+Tangkapan skrin
+Beginilah rupanya.
+Peranti dalam gambar hanyalah contoh.
+Keserasian
+Berfungsi dengan apa yang anda sudah ada.
+Jika Windows mengetahui bateri sesuatu peranti, widget akan menunjukkannya. Ia juga boleh membaca banyak peranti yang tidak dipaparkan oleh Windows, seperti yang menggunakan penerima USB.
+Sesetengah pengeluar tidak berkongsi tahap bateri, dan kami belum dapat menguji semua model.
+Soalan lazim
+Sebelum anda bermula.
+Ada soalan lain? Lihat bantuan penuh
+Langkah pertama
+Bilakah ia dikeluarkan dan apakah namanya?
+Ia dalam fasa akhir ujian. Kami masih memilih namanya, dan ia akan diterbitkan di Microsoft Store.
+Pada versi Windows manakah ia berfungsi?
+Pada Windows 10 dan Windows 11 64-bit. Anda tidak perlu memasang apa-apa lagi.
+Dalam bahasa apakah ia tersedia?
+Dalam 63 bahasa. Ia bermula dalam bahasa Windows anda, dan anda boleh menukarnya pada bila-bila masa di “{settings}”, yang turut mempunyai carian.
+Adakah ia dibuka apabila Windows bermula?
+Hanya jika anda mahu. Panduan permulaan akan bertanya, dan selepas itu ia boleh diubah di “{settings}”.
+Bolehkah saya membuang ikon Bluetooth Windows?
+Boleh, supaya hanya satu yang tinggal di sebelah jam. Ini hanya dilakukan jika anda bersetuju dan boleh dipulihkan di “{settings}”. Pulihkannya sebelum menyahpasang: ia tidak kembali sendiri.
+Peranti dan bateri
+Mengapa saya tidak boleh menyambungkan pengawal, tetikus atau papan kekunci dengan satu klik?
+Kerana peranti itu yang memulakan sambungan, bukan komputer. Tekan butang atau gerakkan tetikus, dan ia akan bersambung sendiri.
+Mengapa sesuatu peranti tidak menunjukkan baterinya?
+Sesetengah pengeluar tidak berkongsi maklumat itu. Anda akan melihat “{no_battery}”.
+Bolehkah saya menambah atau membuang peranti?
+Boleh. Butang + mencari peranti berdekatan dan memasangkannya. Untuk membuang peranti, klik namanya; anda ada 6 saat untuk membuat asal.
+Pil dan panel
+Adakah ia menutupi tetingkap lain?
+Ia kekal di atas supaya anda sentiasa nampak, tetapi memudar apabila anda berhenti menggunakannya. Anda memilih sebanyak mana, dan boleh mengalihkan, mengunci atau menyembunyikannya.
+Adakah ia kelihatan di atas permainan?
+Tidak bagi permainan skrin penuh eksklusif: Windows memaparkannya di atas segala-galanya. Dalam tetingkap tanpa sempadan, ya.
+Privasi dan harga
+Berapakah harganya?
+Percuma. Dengan semua fungsi, tanpa akaun dan tanpa iklan.
+Adakah ia mengumpul data?
+Tidak. Ia tidak bersambung ke internet, dan tetapan anda hanya disimpan pada komputer anda.
+Tidak lama lagi di Windows anda.
+Percuma di Microsoft Store.
+Dasar privasi
+Kemas kini terakhir
+Aplikasi ini tidak mengumpul, menghantar atau berkongsi sebarang data. Ia tidak bersambung ke internet dan tidak mempunyai akaun, iklan atau statistik penggunaan.
+Pihak bertanggungjawab
+Apa yang dibaca pada komputer anda
+Nama, jenis, alamat Bluetooth, status dan bateri peranti yang dipasangkan, untuk memaparkannya.
+Model dan bateri penerima USB serta pengawal yang serasi. Ia tidak menyimpan atau melihat apa yang anda taip atau tekan.
+Siaran Bluetooth daripada AirPods dan Beats, selama beberapa saat setiap lima minit dan hanya jika ada yang bersambung.
+Peranti berdekatan yang sedia dipasangkan, hanya semasa anda mencari yang baharu.
+Apa yang disimpan
+Sebuah fail pada komputer anda dengan pilihan anda dan, bagi setiap peranti, kategori serta pemberitahuan bateri terakhir. Ia tidak meninggalkan komputer anda.
+Apa yang diubah dalam Windows
+Hanya jika anda bersetuju: dibuka apabila Windows bermula dan menyembunyikan ikon Bluetooth Windows di sebelah jam. Kedua-duanya boleh dibatalkan di “{settings}”.
+Cara memadamnya
+Data dipadam apabila anda menyahpasang aplikasi. Jika anda menyembunyikan ikon Bluetooth Windows, pulihkannya dahulu di “{settings}”.
+Pihak ketiga
+Muat turun dan kemas kini dikendalikan oleh Microsoft Store, mengikut dasar privasi Microsoft.
+Perubahan pada dasar ini
+Jika ia berubah, versi baharu akan diterbitkan di halaman ini bersama tarikhnya.
+Ini ialah terjemahan. Jika terdapat perbezaan, versi bahasa Sepanyol diguna pakai.

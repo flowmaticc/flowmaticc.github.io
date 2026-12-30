@@ -1,0 +1,14 @@
+<script>
+document.querySelectorAll(".faq-question").forEach(function (b) {
+  b.setAttribute("aria-expanded", "false");
+  b.addEventListener("click", function () {
+    var item = b.parentElement, abrir = !item.classList.contains("open");
+    document.querySelectorAll(".faq-item").forEach(function (o) {
+      var si = o === item && abrir, r = o.querySelector(".faq-answer");
+      o.classList.toggle("open", si);
+      o.querySelector(".faq-question").setAttribute("aria-expanded", si);
+      r.style.maxHeight = si ? r.scrollHeight + "px" : null;
+    });
+  });
+});
+</script>

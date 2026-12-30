@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/vi.txt
+pronto: Sắp ra mắt
+sin_nombre: Tên sẽ công bố sau
+hero:
+  kicker: Pin và điều khiển
+  title_pre: Các thiết bị Bluetooth của bạn,
+  title_highlight: luôn trong tầm mắt.
+  copy_1: Tiện ích nổi nhỏ gọn cho Windows, hiển thị pin của tai nghe, tay cầm, chuột và bàn phím, đồng thời kết nối tai nghe và loa chỉ với một cú nhấp.
+  copy_2: Tiện ích nằm trên các cửa sổ khác và mờ đi khi bạn không dùng.
+strip:
+- label: Nhìn là biết
+  text: Pin của mọi thiết bị ở cùng một chỗ.
+- label: Một cú nhấp
+  text: Kết nối và ngắt kết nối mà không cần mở Cài đặt Windows.
+- label: Riêng tư
+  text: Không tài khoản, không quảng cáo, không kết nối internet.
+producto:
+  kicker: Làm được gì
+  title: Toàn bộ Bluetooth của bạn trong một bảng nhỏ.
+  items:
+  - title: Kết nối bằng một cú nhấp
+    text: Kết nối, ngắt kết nối tai nghe và loa, hoặc bật tắt Bluetooth mà không cần vào Cài đặt Windows.
+  - title: Pin theo màu
+    text: Chỉ báo chuyển sang cam khi pin giảm và đỏ khi pin yếu. Bạn tự chọn màu và các mức.
+  - title: Thông báo kịp thời
+    text: 'Windows báo cho bạn khi thiết bị xuống đến mức đã chọn: 50, 30, 20, 15, 10 hoặc 5%.'
+  - title: Thanh nhỏ luôn hiển thị
+    text: Thu gọn thành thanh nhỏ với các mức pin, theo hàng hoặc theo cột. Bảng mở ra bên cạnh mà không che thanh.
+  - title: Theo ý bạn
+    text: Năm kiểu hiển thị, sáu tông màu, nền sáng hoặc tối.
+  - title: Rất nhẹ
+    text: 'Chương trình gốc cho Windows: khoảng 3 MB bộ nhớ và gần như không tốn bộ xử lý.'
+capturas:
+  kicker: Ảnh chụp màn hình
+  title: Trông như thế này.
+  nota: Các thiết bị trong ảnh chỉ là ví dụ.
+compat:
+  kicker: Khả năng tương thích
+  title: Dùng được với những gì bạn đang có.
+  text: Nếu Windows biết mức pin của thiết bị, tiện ích sẽ hiển thị. Tiện ích còn đọc được nhiều thiết bị mà Windows không hiển thị, chẳng hạn loại dùng đầu thu USB.
+  nota: Một số nhà sản xuất không chia sẻ mức pin, và chúng tôi chưa thể thử hết mọi mẫu máy.
+faq:
+  kicker: Câu hỏi thường gặp
+  title: Trước khi bắt đầu.
+  mas: Còn thắc mắc? Xem toàn bộ phần trợ giúp
+  cats:
+  - label: Những bước đầu tiên
+    items:
+    - q: Khi nào ra mắt và sẽ có tên là gì?
+      a: Tiện ích đang ở giai đoạn thử nghiệm cuối. Chúng tôi vẫn đang chọn tên và sẽ phát hành trên Microsoft Store.
+    - q: Dùng được trên phiên bản Windows nào?
+      a: Trên Windows 10 và Windows 11 bản 64 bit. Không cần cài thêm gì khác.
+    - q: Có những ngôn ngữ nào?
+      a: Có 63 ngôn ngữ. Tiện ích khởi động bằng ngôn ngữ Windows của bạn và bạn có thể đổi bất cứ lúc nào trong “Cài đặt”, có cả ô tìm kiếm.
+    - q: Có tự mở khi khởi động Windows không?
+      a: Chỉ khi bạn muốn. Phần hướng dẫn lần đầu sẽ hỏi bạn, sau đó có thể đổi trong “Cài đặt”.
+    - q: Tôi có thể bỏ biểu tượng Bluetooth của Windows không?
+      a: 'Có, để cạnh đồng hồ chỉ còn một biểu tượng. Việc này chỉ thực hiện khi bạn đồng ý và có thể khôi phục trong “Cài đặt”. Hãy khôi phục trước khi gỡ cài đặt: biểu tượng không tự quay lại.'
+  - label: Thiết bị và pin
+    items:
+    - q: Vì sao tôi không thể kết nối tay cầm, chuột hay bàn phím bằng một cú nhấp?
+      a: Vì chính chúng bắt đầu kết nối chứ không phải máy tính. Hãy nhấn một nút hoặc di chuột, chúng sẽ tự kết nối.
+    - q: Vì sao một thiết bị không hiển thị pin?
+      a: Một số nhà sản xuất không chia sẻ thông tin này. Khi đó bạn sẽ thấy “Không có thông tin pin”.
+    - q: Tôi có thể thêm hoặc xóa thiết bị không?
+      a: Có. Nút + tìm các thiết bị ở gần và ghép đôi. Để xóa một thiết bị, hãy nhấp vào tên của nó; bạn có 6 giây để hoàn tác.
+  - label: Thanh nhỏ và bảng
+    items:
+    - q: Có che các cửa sổ khác không?
+      a: Tiện ích nằm trên cùng để bạn luôn thấy, nhưng mờ đi khi bạn ngừng dùng. Bạn tự chọn độ mờ, và có thể di chuyển, khóa hoặc ẩn tiện ích.
+    - q: Có hiện trên trò chơi không?
+      a: 'Với trò chơi toàn màn hình độc quyền thì không: Windows hiển thị chúng trên mọi thứ. Ở chế độ cửa sổ không viền thì có.'
+  - label: Quyền riêng tư và giá
+    items:
+    - q: Giá bao nhiêu?
+      a: Miễn phí. Có đầy đủ tính năng, không tài khoản và không quảng cáo.
+    - q: Có thu thập dữ liệu không?
+      a: Không. Tiện ích không kết nối internet và cài đặt của bạn chỉ được lưu trên máy tính của bạn.
+final:
+  title: Sắp có trên Windows của bạn.
+  text: Miễn phí trên Microsoft Store.
+priv:
+  title: Chính sách quyền riêng tư
+  fecha: Cập nhật lần cuối
+  resumen: Ứng dụng không thu thập, gửi hay chia sẻ bất kỳ dữ liệu nào. Ứng dụng không kết nối internet, không có tài khoản, quảng cáo hay thống kê sử dụng.
+  quien: Bên chịu trách nhiệm
+  lee: Ứng dụng đọc gì trên máy tính của bạn
+  lee_1: Tên, loại, địa chỉ Bluetooth, trạng thái và pin của các thiết bị đã ghép đôi, để hiển thị chúng.
+  lee_2: Mẫu máy và pin của các đầu thu USB và tay cầm tương thích. Ứng dụng không lưu cũng không xem những gì bạn gõ hay nhấn.
+  lee_3: Tín hiệu quảng bá Bluetooth của AirPods và Beats, trong vài giây mỗi năm phút và chỉ khi có thiết bị đang kết nối.
+  lee_4: Các thiết bị ở gần sẵn sàng ghép đôi, chỉ trong lúc bạn tìm thiết bị mới.
+  guarda: Ứng dụng lưu gì
+  guarda_1: Một tệp trên máy tính của bạn chứa các tùy chọn và, với mỗi thiết bị, danh mục cùng thông báo pin gần nhất. Tệp không rời khỏi máy tính của bạn.
+  cambia: Ứng dụng thay đổi gì trong Windows
+  cambia_1: 'Chỉ khi bạn đồng ý: mở khi khởi động Windows và ẩn biểu tượng Bluetooth của Windows cạnh đồng hồ. Cả hai đều có thể hoàn tác trong “Cài đặt”.'
+  borrar: Cách xóa dữ liệu
+  borrar_1: Dữ liệu bị xóa khi bạn gỡ ứng dụng. Nếu đã ẩn biểu tượng Bluetooth của Windows, hãy khôi phục trước trong “Cài đặt”.
+  terceros: Bên thứ ba
+  terceros_1: Việc tải xuống và cập nhật do Microsoft Store đảm nhiệm, theo chính sách quyền riêng tư của Microsoft.
+  cambios: Thay đổi đối với chính sách này
+  cambios_1: Nếu có thay đổi, phiên bản mới sẽ được đăng trên trang này kèm ngày tháng.
+  prevalece: Đây là bản dịch. Nếu có khác biệt, bản tiếng Tây Ban Nha được ưu tiên áp dụng.
+  dia: 30 tháng 12, 2026
+tarjeta:
+  titulo: Các thiết bị Bluetooth của bạn, luôn trong tầm mắt
+  lema: Toàn bộ Bluetooth của bạn trong một bảng nhỏ.
+  desc: Tiện ích nổi nhỏ gọn cho Windows, hiển thị pin của tai nghe, tay cầm, chuột và bàn phím, đồng thời kết nối tai nghe và loa chỉ với một cú nhấp.
+  puntos:
+  - Pin theo màu
+  - Thông báo kịp thời
+  - Theo ý bạn
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

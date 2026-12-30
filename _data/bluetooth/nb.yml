@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/nb.txt
+pronto: Kommer snart
+sin_nombre: Navnet kommer senere
+hero:
+  kicker: Batteri og styring
+  title_pre: Bluetooth-enhetene dine,
+  title_highlight: alltid i sikte.
+  copy_1: En liten flytende widget for Windows som viser batteriet på hodetelefoner, kontrollere, mus og tastaturer, og kobler til hodetelefoner og høyttalere med ett klikk.
+  copy_2: Den ligger over de andre vinduene og tones ned når du ikke bruker den.
+strip:
+- label: Med ett blikk
+  text: Batteriet på alle enhetene dine på ett sted.
+- label: Ett klikk
+  text: Koble til og fra uten å åpne innstillingene i Windows.
+- label: Privat
+  text: Ingen konto, ingen reklame og ingen internettforbindelse.
+producto:
+  kicker: Hva den gjør
+  title: All din Bluetooth i ett lite panel.
+  items:
+  - title: Koble til med ett klikk
+    text: Koble hodetelefoner og høyttalere til og fra, eller slå Bluetooth av og på, uten å gå via innstillingene i Windows.
+  - title: Batteriet i farger
+    text: Indikatoren blir oransje når batteriet synker, og rød når det er lavt. Du velger fargene og grensene.
+  - title: Varsler i tide
+    text: 'Windows varsler deg når en enhet når nivået du velger: 50, 30, 20, 15, 10 eller 5 %.'
+  - title: En pille som alltid synes
+    text: Gjør den om til en pille med batterinivåene, på rad eller i kolonne. Panelet åpnes ved siden av uten å dekke den.
+  - title: Slik du vil ha det
+    text: Fem formater, seks fargetoner og lys eller mørk bakgrunn.
+  - title: Veldig lett
+    text: 'Et ekte Windows-program: rundt 3 MB minne og nesten ingen prosessorbruk.'
+capturas:
+  kicker: Skjermbilder
+  title: Slik ser den ut.
+  nota: Enhetene på bildene er eksempler.
+compat:
+  kicker: Kompatibilitet
+  title: Virker med det du allerede har.
+  text: Hvis Windows kjenner batterinivået til en enhet, viser widgeten det. Den kan også lese mange som Windows ikke viser, for eksempel de med USB-mottaker.
+  nota: Noen produsenter deler ikke batterinivået, og vi har ennå ikke fått testet alle modeller.
+faq:
+  kicker: Vanlige spørsmål
+  title: Før du begynner.
+  mas: Flere spørsmål? Se hele hjelpen
+  cats:
+  - label: Kom i gang
+    items:
+    - q: Når kommer den, og hva skal den hete?
+      a: Den er i siste testfase. Vi holder fortsatt på å velge navnet, og den blir utgitt i Microsoft Store.
+    - q: Hvilke versjoner av Windows virker den på?
+      a: På Windows 10 og Windows 11 i 64-bit. Du trenger ikke å installere noe annet.
+    - q: Hvilke språk finnes den på?
+      a: På 63. Den starter på språket i din Windows, og du kan når som helst bytte under «Innstillinger», der det også er et søkefelt.
+    - q: Åpnes den når Windows starter?
+      a: Bare hvis du vil. Veiledningen ved første oppstart spør deg, og siden kan det endres under «Innstillinger».
+    - q: Kan jeg fjerne Bluetooth-ikonet til Windows?
+      a: 'Ja, slik at det bare er ett igjen ved klokken. Det skjer bare hvis du godtar det, og kan gjenopprettes under «Innstillinger». Gjenopprett det før du avinstallerer: Det kommer ikke tilbake av seg selv.'
+  - label: Enheter og batteri
+    items:
+    - q: Hvorfor kan jeg ikke koble til kontroller, mus eller tastatur med ett klikk?
+      a: Fordi det er de som starter tilkoblingen, ikke datamaskinen. Trykk på en knapp eller beveg musen, så kobler de seg til selv.
+    - q: Hvorfor viser ikke en enhet batteriet sitt?
+      a: Noen produsenter deler ikke den opplysningen. Da ser du «Batteri ikke tilgjengelig».
+    - q: Kan jeg legge til eller fjerne enheter?
+      a: Ja. Knappen + søker etter enheter i nærheten og sammenkobler dem. Klikk på navnet for å fjerne en enhet; du har 6 sekunder på å angre.
+  - label: Pillen og panelet
+    items:
+    - q: Dekker den andre vinduer?
+      a: Den ligger øverst så du alltid ser den, men tones ned når du slutter å bruke den. Du velger hvor mye, og du kan flytte den, låse den eller skjule den.
+    - q: Synes den over spill?
+      a: 'Ikke i spill i eksklusiv fullskjerm: Windows viser dem over alt annet. I vindu uten ramme, ja.'
+  - label: Personvern og pris
+    items:
+    - q: Hva koster den?
+      a: Ingenting. Den blir gratis, med alle funksjoner, uten konto og uten reklame.
+    - q: Samler den inn data?
+      a: Nei. Den kobler seg ikke til internett, og innstillingene dine lagres bare på datamaskinen din.
+final:
+  title: Veldig snart på din Windows.
+  text: Den blir gratis i Microsoft Store.
+priv:
+  title: Personvernerklæring
+  fecha: Sist oppdatert
+  resumen: Appen samler ikke inn, sender ikke og deler ikke data. Den kobler seg ikke til internett og har verken kontoer, reklame eller bruksstatistikk.
+  quien: Ansvarlig
+  lee: Hva den leser på datamaskinen din
+  lee_1: Navn, type, Bluetooth-adresse, status og batteri for sammenkoblede enheter, for å vise dem.
+  lee_2: Modell og batteri for kompatible USB-mottakere og kontrollere. Den verken lagrer eller ser på hva du skriver eller trykker på.
+  lee_3: Bluetooth-signaler fra AirPods og Beats, noen sekunder hvert femte minutt og bare hvis noen er tilkoblet.
+  lee_4: Enheter i nærheten som er klare for sammenkobling, bare mens du søker etter en ny.
+  guarda: Hva den lagrer
+  guarda_1: En fil på datamaskinen din med innstillingene dine og, for hver enhet, kategorien og siste batterivarsel. Den forlater ikke datamaskinen.
+  cambia: Hva den endrer i Windows
+  cambia_1: 'Bare hvis du godtar det: å åpnes når Windows starter, og å skjule Bluetooth-ikonet til Windows ved klokken. Begge deler kan angres under «Innstillinger».'
+  borrar: Slik sletter du alt
+  borrar_1: Dataene slettes når du avinstallerer appen. Hvis du har skjult Bluetooth-ikonet til Windows, må du først gjenopprette det under «Innstillinger».
+  terceros: Tredjeparter
+  terceros_1: Nedlasting og oppdateringer håndteres av Microsoft Store etter Microsofts personvernerklæring.
+  cambios: Endringer i denne erklæringen
+  cambios_1: Hvis den endres, blir den nye versjonen publisert på denne siden med dato.
+  prevalece: Dette er en oversettelse. Ved forskjeller gjelder den spanske versjonen.
+  dia: 30. desember 2026
+tarjeta:
+  titulo: Bluetooth-enhetene dine, alltid i sikte
+  lema: All din Bluetooth i ett lite panel.
+  desc: En liten flytende widget for Windows som viser batteriet på hodetelefoner, kontrollere, mus og tastaturer, og kobler til hodetelefoner og høyttalere med ett klikk.
+  puntos:
+  - Batteriet i farger
+  - Varsler i tide
+  - Slik du vil ha det
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 322

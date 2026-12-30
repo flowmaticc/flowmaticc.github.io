@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/hr.txt
+pronto: Uskoro
+sin_nombre: Naziv uskoro
+hero:
+  kicker: Baterija i upravljanje
+  title_pre: Vaši Bluetooth uređaji,
+  title_highlight: uvijek na vidiku.
+  copy_1: Mali plutajući widget za Windows koji prikazuje bateriju slušalica, kontrolera, miševa i tipkovnica te povezuje slušalice i zvučnike jednim klikom.
+  copy_2: Ostaje iznad ostalih prozora i izblijedi kad ga ne koristite.
+strip:
+- label: Na prvi pogled
+  text: Baterija svih uređaja na jednom mjestu.
+- label: Jedan klik
+  text: Povežite i prekinite vezu bez otvaranja postavki sustava Windows.
+- label: Privatno
+  text: Bez računa, bez oglasa i bez internetske veze.
+producto:
+  kicker: Što radi
+  title: Sav vaš Bluetooth u jednoj maloj ploči.
+  items:
+  - title: Povezivanje jednim klikom
+    text: Povežite slušalice i zvučnike ili prekinite vezu, uključite i isključite Bluetooth, bez odlaska u postavke sustava Windows.
+  - title: Baterija u boji
+    text: Pokazatelj postaje narančast kad se baterija prazni, a crven kad je pri kraju. Boje i granice birate sami.
+  - title: Obavijesti na vrijeme
+    text: 'Windows vas obavijesti kad uređaj padne na razinu koju odaberete: 50, 30, 20, 15, 10 ili 5 %.'
+  - title: Pločica uvijek na vidiku
+    text: Smanjite ga na pločicu s razinama baterije, u retku ili stupcu. Ploča se otvara pokraj nje i ne prekriva je.
+  - title: Po vašem ukusu
+    text: Pet formata, šest nijansi te svijetla ili tamna pozadina.
+  - title: Vrlo lagan
+    text: 'Izvorni program: oko 3 MB memorije i gotovo nimalo procesora.'
+capturas:
+  kicker: Snimke zaslona
+  title: Ovako izgleda.
+  nota: Uređaji na slikama samo su primjeri.
+compat:
+  kicker: Kompatibilnost
+  title: Radi s onim što već imate.
+  text: Ako Windows zna razinu baterije uređaja, widget je prikazuje. Zna čitati i mnoge koje Windows ne prikazuje, primjerice one s USB prijamnikom.
+  nota: Neki proizvođači ne dijele razinu baterije, a još nismo uspjeli isprobati sve modele.
+faq:
+  kicker: Česta pitanja
+  title: Prije početka.
+  mas: Još pitanja? Pogledajte cijelu pomoć
+  cats:
+  - label: Prvi koraci
+    items:
+    - q: Kada izlazi i kako će se zvati?
+      a: U završnoj je fazi testiranja. Naziv još biramo, a bit će objavljen u trgovini Microsoft Store.
+    - q: Na kojim verzijama sustava Windows radi?
+      a: Na 64-bitnim sustavima Windows 10 i Windows 11. Ne treba instalirati ništa drugo.
+    - q: Na kojim je jezicima dostupan?
+      a: Na 63. Pokreće se na jeziku vašeg sustava Windows, a možete ga promijeniti bilo kada u odjeljku „Postavke”, uz tražilicu.
+    - q: Otvara li se pri pokretanju sustava Windows?
+      a: Samo ako želite. Vodič pri prvom pokretanju to vas pita, a poslije se mijenja u odjeljku „Postavke”.
+    - q: Mogu li ukloniti Windowsovu ikonu za Bluetooth?
+      a: 'Da, tako da pokraj sata ostane samo jedna. To se radi samo ako prihvatite, a vraća se u odjeljku „Postavke”. Vratite je prije deinstalacije: ne vraća se sama.'
+  - label: Uređaji i baterija
+    items:
+    - q: Zašto ne mogu povezati kontroler, miš ili tipkovnicu jednim klikom?
+      a: Zato što vezu pokreću oni, a ne računalo. Pritisnite gumb ili pomaknite miš i povezat će se sami.
+    - q: Zašto uređaj ne prikazuje bateriju?
+      a: Neki proizvođači ne dijele taj podatak. U tom slučaju vidjet ćete „Baterija nije dostupna”.
+    - q: Mogu li dodati ili ukloniti uređaje?
+      a: Da. Gumb + traži uređaje u blizini i uparuje ih. Za uklanjanje kliknite naziv uređaja; imate 6 sekundi za poništavanje.
+  - label: Pločica i ploča
+    items:
+    - q: Prekriva li druge prozore?
+      a: Ostaje na vrhu da ga uvijek vidite, ali izblijedi kad ga prestanete koristiti. Koliko, birate sami, a možete ga i premjestiti, zaključati ili sakriti.
+    - q: Vidi li se iznad igara?
+      a: 'U igrama s isključivim prikazom preko cijelog zaslona ne: Windows ih prikazuje iznad svega. U prozoru bez obruba da.'
+  - label: Privatnost i cijena
+    items:
+    - q: Koliko košta?
+      a: Ništa. Bit će besplatan, sa svim funkcijama, bez računa i bez oglasa.
+    - q: Prikuplja li podatke?
+      a: Ne. Ne povezuje se s internetom, a vaše se postavke spremaju samo na vaše računalo.
+final:
+  title: Vrlo skoro na vašem Windowsu.
+  text: Bit će besplatan, u trgovini Microsoft Store.
+priv:
+  title: Pravila o privatnosti
+  fecha: Zadnje ažuriranje
+  resumen: Aplikacija ne prikuplja, ne šalje i ne dijeli nikakve podatke. Ne povezuje se s internetom i nema račune, oglase ni statistiku korištenja.
+  quien: Odgovorna strana
+  lee: Što čita na vašem računalu
+  lee_1: Naziv, vrstu, Bluetooth adresu, stanje i bateriju uparenih uređaja, kako bi ih prikazala.
+  lee_2: Model i bateriju kompatibilnih USB prijamnika i kontrolera. Ne sprema i ne gleda što tipkate ili pritišćete.
+  lee_3: Bluetooth oglašavanje uređaja AirPods i Beats, nekoliko sekundi svakih pet minuta i samo ako su povezani.
+  lee_4: Uređaje u blizini spremne za uparivanje, samo dok tražite novi.
+  guarda: Što sprema
+  guarda_1: Datoteku na vašem računalu s vašim postavkama te, za svaki uređaj, kategorijom i zadnjom obavijesti o bateriji. Ne napušta vaše računalo.
+  cambia: Što mijenja u sustavu Windows
+  cambia_1: 'Samo ako prihvatite: otvaranje pri pokretanju sustava Windows i skrivanje Windowsove ikone za Bluetooth pokraj sata. Oboje se može poništiti u odjeljku „Postavke”.'
+  borrar: Kako izbrisati podatke
+  borrar_1: Podaci se brišu deinstalacijom aplikacije. Ako ste sakrili Windowsovu ikonu za Bluetooth, najprije je vratite u odjeljku „Postavke”.
+  terceros: Treće strane
+  terceros_1: Za preuzimanje i ažuriranja brine se Microsoft Store, prema Microsoftovim pravilima o privatnosti.
+  cambios: Promjene ovih pravila
+  cambios_1: Ako se promijene, nova će verzija biti objavljena na ovoj stranici s datumom.
+  prevalece: Ovo je prijevod. U slučaju razlika vrijedi španjolska verzija.
+  dia: 30. prosinca 2026.
+tarjeta:
+  titulo: Vaši Bluetooth uređaji, uvijek na vidiku
+  lema: Sav vaš Bluetooth u jednoj maloj ploči.
+  desc: Mali plutajući widget za Windows koji prikazuje bateriju slušalica, kontrolera, miševa i tipkovnica te povezuje slušalice i zvučnike jednim klikom.
+  puntos:
+  - Baterija u boji
+  - Obavijesti na vrijeme
+  - Po vašem ukusu
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 322

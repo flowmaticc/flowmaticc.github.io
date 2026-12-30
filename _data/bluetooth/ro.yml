@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/ro.txt
+pronto: În curând
+sin_nombre: Numele va fi anunțat
+hero:
+  kicker: Baterie și control
+  title_pre: Dispozitivele tale Bluetooth,
+  title_highlight: mereu la vedere.
+  copy_1: Un mic widget plutitor pentru Windows care arată bateria căștilor, controlerelor, mouse-urilor și tastaturilor și conectează căștile și boxele cu un clic.
+  copy_2: Rămâne deasupra celorlalte ferestre și se estompează când nu îl folosești.
+strip:
+- label: Dintr-o privire
+  text: Bateria tuturor dispozitivelor, într-un singur loc.
+- label: Un singur clic
+  text: Conectează și deconectează fără să deschizi Setările Windows.
+- label: Privat
+  text: Fără cont, fără reclame și fără conexiune la internet.
+producto:
+  kicker: Ce face
+  title: Tot Bluetooth-ul tău, într-un panou mic.
+  items:
+  - title: Conectare cu un clic
+    text: Conectează și deconectează căști și boxe sau pornește și oprește Bluetooth, fără să treci prin Setările Windows.
+  - title: Bateria în culori
+    text: Indicatorul devine portocaliu când bateria scade și roșu când e aproape goală. Culorile și limitele le alegi tu.
+  - title: Avertizări la timp
+    text: 'Windows te anunță când un dispozitiv coboară la nivelul ales: 50, 30, 20, 15, 10 sau 5%.'
+  - title: O pastilă mereu vizibilă
+    text: Micșorează-l la o pastilă cu nivelurile bateriilor, pe rând sau pe coloană. Panoul se deschide alături, fără să o acopere.
+  - title: Pe gustul tău
+    text: Cinci formate, șase nuanțe și fundal deschis sau închis.
+  - title: Foarte ușor
+    text: 'Program nativ: circa 3 MB de memorie și aproape deloc procesor.'
+capturas:
+  kicker: Capturi
+  title: Așa arată.
+  nota: Dispozitivele din imagini sunt exemple.
+compat:
+  kicker: Compatibilitate
+  title: Funcționează cu ce ai deja.
+  text: Dacă Windows cunoaște bateria unui dispozitiv, widgetul o arată. Știe să citească și multe dispozitive pe care Windows nu le arată, cum sunt cele cu receptor USB.
+  nota: Unii producători nu comunică nivelul bateriei, iar noi nu am putut testa încă toate modelele.
+faq:
+  kicker: Întrebări frecvente
+  title: Înainte de a începe.
+  mas: Mai ai întrebări? Vezi ajutorul complet
+  cats:
+  - label: Primii pași
+    items:
+    - q: Când apare și cum se va numi?
+      a: Este în faza finală de testare. Încă alegem numele și va fi publicat în Microsoft Store.
+    - q: Pe ce versiuni de Windows funcționează?
+      a: Pe Windows 10 și Windows 11 pe 64 de biți. Nu trebuie să instalezi nimic altceva.
+    - q: În ce limbi este disponibil?
+      a: În 63. Pornește în limba din Windows și o poți schimba oricând în „Setări”, unde există și căutare.
+    - q: Se deschide la pornirea Windows?
+      a: Doar dacă vrei. Te întreabă ghidul de la prima pornire, iar apoi se schimbă în „Setări”.
+    - q: Pot elimina pictograma Bluetooth din Windows?
+      a: 'Da, ca lângă ceas să rămână una singură. Se face doar dacă accepți și se restabilește din „Setări”. Restabilește-o înainte de dezinstalare: nu revine singură.'
+  - label: Dispozitive și baterie
+    items:
+    - q: De ce nu pot conecta controlerul, mouse-ul sau tastatura cu un clic?
+      a: Pentru că ele inițiază conexiunea, nu calculatorul. Apasă un buton sau mișcă mouse-ul și se conectează singure.
+    - q: De ce un dispozitiv nu își arată bateria?
+      a: Unii producători nu comunică această informație. În acest caz vei vedea „Baterie indisponibilă”.
+    - q: Pot adăuga sau elimina dispozitive?
+      a: Da. Butonul + caută dispozitivele din apropiere și le asociază. Ca să elimini unul, fă clic pe numele lui; ai 6 secunde să anulezi.
+  - label: Pastila și panoul
+    items:
+    - q: Acoperă celelalte ferestre?
+      a: Rămâne deasupra ca să îl vezi mereu, dar se estompează când nu îl mai folosești. Tu alegi cât, și îl poți muta, bloca sau ascunde.
+    - q: Se vede peste jocuri?
+      a: 'În jocurile pe ecran complet exclusiv, nu: Windows le afișează peste orice. În modul fereastră fără margini, da.'
+  - label: Confidențialitate și preț
+    items:
+    - q: Cât costă?
+      a: Nimic. Va fi gratuit, cu toate funcțiile, fără cont și fără reclame.
+    - q: Colectează date?
+      a: Nu. Nu se conectează la internet, iar setările tale se salvează doar pe calculatorul tău.
+final:
+  title: Foarte curând în Windows.
+  text: Va fi gratuit, în Microsoft Store.
+priv:
+  title: Politica de confidențialitate
+  fecha: Ultima actualizare
+  resumen: Aplicația nu colectează, nu trimite și nu partajează nicio dată. Nu se conectează la internet și nu are conturi, reclame sau statistici de utilizare.
+  quien: Responsabil
+  lee: Ce citește pe calculatorul tău
+  lee_1: Numele, tipul, adresa Bluetooth, starea și bateria dispozitivelor asociate, ca să le afișeze.
+  lee_2: Modelul și bateria receptoarelor USB și controlerelor compatibile. Nu salvează și nu urmărește ce scrii sau apeși.
+  lee_3: Anunțurile Bluetooth ale AirPods și Beats, câteva secunde la fiecare cinci minute și doar dacă ai unele conectate.
+  lee_4: Dispozitivele din apropiere pregătite pentru asociere, doar cât timp cauți unul nou.
+  guarda: Ce salvează
+  guarda_1: Un fișier pe calculatorul tău cu preferințele și, pentru fiecare dispozitiv, categoria și ultima avertizare de baterie. Nu părăsește calculatorul.
+  cambia: Ce modifică în Windows
+  cambia_1: 'Doar dacă accepți: deschiderea la pornirea Windows și ascunderea pictogramei Bluetooth de lângă ceas. Ambele se anulează din „Setări”.'
+  borrar: Cum ștergi datele
+  borrar_1: Datele se șterg la dezinstalarea aplicației. Dacă ai ascuns pictograma Bluetooth din Windows, restabilește-o mai întâi din „Setări”.
+  terceros: Terți
+  terceros_1: De descărcare și actualizări se ocupă Microsoft Store, conform politicii de confidențialitate Microsoft.
+  cambios: Modificări ale acestei politici
+  cambios_1: Dacă se schimbă, noua versiune va fi publicată pe această pagină, cu data ei.
+  prevalece: Aceasta este o traducere. Dacă există diferențe, prevalează versiunea în spaniolă.
+  dia: 30 decembrie 2026
+tarjeta:
+  titulo: Dispozitivele tale Bluetooth, mereu la vedere
+  lema: Tot Bluetooth-ul tău, într-un panou mic.
+  desc: Un mic widget plutitor pentru Windows care arată bateria căștilor, controlerelor, mouse-urilor și tastaturilor și conectează căștile și boxele cu un clic.
+  puntos:
+  - Bateria în culori
+  - Avertizări la timp
+  - Pe gustul tău
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 322

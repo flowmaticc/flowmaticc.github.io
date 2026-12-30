@@ -1,0 +1,87 @@
+Wkrótce
+Nazwa zostanie ogłoszona
+Bateria i sterowanie
+Twoje urządzenia Bluetooth
+zawsze na widoku.
+Mały pływający widżet dla Windows, który pokazuje baterię słuchawek, padów, myszy i klawiatur oraz łączy słuchawki i głośniki jednym kliknięciem.
+Pozostaje nad innymi oknami i przygasa, gdy go nie używasz.
+Jednym spojrzeniem
+Bateria wszystkich urządzeń w jednym miejscu.
+Jedno kliknięcie
+Łącz i rozłączaj bez otwierania Ustawień Windows.
+Prywatnie
+Bez konta, bez reklam i bez połączenia z internetem.
+Co potrafi
+Cały Twój Bluetooth w małym panelu.
+Łączenie jednym kliknięciem
+Łącz i rozłączaj słuchawki i głośniki albo włączaj i wyłączaj Bluetooth bez wchodzenia do Ustawień Windows.
+Bateria w kolorze
+Wskaźnik robi się pomarańczowy, gdy bateria spada, i czerwony, gdy jest niska. Kolory i progi wybierasz Ty.
+Powiadomienia na czas
+Windows powiadomi Cię, gdy urządzenie spadnie do wybranego poziomu: 50, 30, 20, 15, 10 lub 5%.
+Pastylka zawsze na widoku
+Zmniejsz go do pastylki z poziomami baterii, w wierszu lub w kolumnie. Panel otwiera się obok i jej nie zasłania.
+Po swojemu
+Pięć formatów, sześć odcieni oraz jasne lub ciemne tło.
+Bardzo lekki
+Program natywny: około 3 MB pamięci i prawie zerowe użycie procesora.
+Zrzuty ekranu
+Tak wygląda.
+Urządzenia na obrazkach są przykładowe.
+Zgodność
+Działa z tym, co już masz.
+Jeśli Windows zna stan baterii urządzenia, widżet go pokaże. Potrafi też odczytać wiele urządzeń, których Windows nie pokazuje, na przykład z odbiornikiem USB.
+Niektórzy producenci nie udostępniają stanu baterii, a my nie mogliśmy jeszcze sprawdzić wszystkich modeli.
+Częste pytania
+Zanim zaczniesz.
+Masz więcej pytań? Zobacz pełną pomoc
+Pierwsze kroki
+Kiedy się ukaże i jak będzie się nazywać?
+Jest w końcowej fazie testów. Nadal wybieramy nazwę, a widżet ukaże się w Microsoft Store.
+Na jakich wersjach Windows działa?
+Na 64-bitowych Windows 10 i Windows 11. Nie trzeba instalować niczego więcej.
+W jakich językach jest dostępny?
+W 63. Uruchamia się w języku Twojego Windows, a zmienisz go w każdej chwili w sekcji „{settings}”, gdzie jest też wyszukiwarka.
+Czy otwiera się przy starcie Windows?
+Tylko jeśli chcesz. Zapyta o to przewodnik przy pierwszym uruchomieniu, a później zmienisz to w sekcji „{settings}”.
+Czy mogę usunąć ikonę Bluetooth systemu Windows?
+Tak, żeby obok zegara została tylko jedna. Dzieje się to wyłącznie za Twoją zgodą, a przywrócisz ją w sekcji „{settings}”. Zrób to przed odinstalowaniem: sama nie wróci.
+Urządzenia i bateria
+Dlaczego nie mogę połączyć pada, myszy lub klawiatury jednym kliknięciem?
+Bo to one rozpoczynają połączenie, a nie komputer. Naciśnij przycisk lub porusz myszą, a połączą się same.
+Dlaczego urządzenie nie pokazuje baterii?
+Niektórzy producenci nie udostępniają tej informacji. Zobaczysz wtedy „{no_battery}”.
+Czy mogę dodawać lub usuwać urządzenia?
+Tak. Przycisk + wyszukuje urządzenia w pobliżu i je paruje. Aby usunąć urządzenie, kliknij jego nazwę; masz 6 sekund na cofnięcie.
+Pastylka i panel
+Czy zasłania inne okna?
+Pozostaje na wierzchu, żeby było go zawsze widać, ale przygasa, gdy przestajesz go używać. To Ty wybierasz, jak bardzo, i możesz go przesunąć, zablokować lub ukryć.
+Czy widać go nad grami?
+W grach na wyłącznym pełnym ekranie nie: Windows wyświetla je nad wszystkim. W oknie bez ramek tak.
+Prywatność i cena
+Ile kosztuje?
+Nic. Będzie bezpłatny, ze wszystkimi funkcjami, bez konta i bez reklam.
+Czy zbiera jakieś dane?
+Nie. Nie łączy się z internetem, a Twoje ustawienia są zapisywane tylko na Twoim komputerze.
+Już wkrótce w Twoim Windows.
+Będzie bezpłatny, w Microsoft Store.
+Polityka prywatności
+Ostatnia aktualizacja
+Aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych. Nie łączy się z internetem i nie ma kont, reklam ani statystyk użycia.
+Podmiot odpowiedzialny
+Co odczytuje na Twoim komputerze
+Nazwę, typ, adres Bluetooth, stan i baterię sparowanych urządzeń, aby je pokazać.
+Model i baterię zgodnych odbiorników USB i padów. Nie zapisuje ani nie sprawdza, co piszesz lub naciskasz.
+Rozgłaszanie Bluetooth słuchawek AirPods i Beats, przez kilka sekund co pięć minut i tylko gdy są połączone.
+Pobliskie urządzenia gotowe do sparowania, tylko gdy szukasz nowego.
+Co zapisuje
+Plik na Twoim komputerze z preferencjami oraz, dla każdego urządzenia, kategorią i ostatnim powiadomieniem o baterii. Nie opuszcza on Twojego komputera.
+Co zmienia w Windows
+Tylko za Twoją zgodą: otwieranie przy starcie Windows i ukrycie ikony Bluetooth systemu Windows obok zegara. Jedno i drugie cofniesz w sekcji „{settings}”.
+Jak usunąć dane
+Dane są usuwane przy odinstalowaniu aplikacji. Jeśli ukryto ikonę Bluetooth systemu Windows, najpierw przywróć ją w sekcji „{settings}”.
+Podmioty trzecie
+Pobieranie i aktualizacje obsługuje Microsoft Store, zgodnie z polityką prywatności firmy Microsoft.
+Zmiany tej polityki
+Jeśli się zmieni, nowa wersja pojawi się na tej stronie wraz z datą.
+To jest tłumaczenie. W razie różnic obowiązuje wersja hiszpańska.

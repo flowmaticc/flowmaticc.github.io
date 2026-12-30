@@ -1,0 +1,87 @@
+Próximamente
+Nombre por anunciar
+Batería y control
+Tus dispositivos Bluetooth,
+siempre a la vista.
+Un pequeño widget flotante para Windows que muestra la batería de tus auriculares, mandos, ratones y teclados, y conecta los auriculares y altavoces con un clic.
+Se queda por encima de las demás ventanas y se atenúa cuando no lo usas.
+De un vistazo
+La batería de todos tus dispositivos, en un solo sitio.
+Con un clic
+Conecta y desconecta sin abrir la Configuración de Windows.
+Privado
+Sin cuenta, sin anuncios y sin conexión a internet.
+Qué hace
+Todo tu Bluetooth, en un panel pequeño.
+Conecta con un clic
+Conecta y desconecta auriculares y altavoces, o enciende y apaga el Bluetooth, sin pasar por la Configuración de Windows.
+La batería, en color
+El indicador pasa a naranja cuando la batería baja y a rojo cuando queda poca. Los colores y los límites los eliges tú.
+Avisos a tiempo
+Windows te avisa cuando un dispositivo baja al nivel que elijas: 50, 30, 20, 15, 10 o 5 %.
+Una pastilla siempre visible
+Redúcelo a una pastilla con las baterías, en fila o en columna. El panel se abre a su lado, sin taparla.
+A tu manera
+Cinco formatos, seis tonos y fondo claro u oscuro.
+Muy ligero
+Programa nativo: unos 3 MB de memoria y casi nada de procesador.
+Capturas
+Así se ve.
+Los dispositivos de las imágenes son de ejemplo.
+Compatibilidad
+Funciona con lo que ya tienes.
+Si Windows conoce la batería de un dispositivo, el widget la muestra. También sabe leer muchos que Windows no muestra, como los que usan receptor USB.
+Algunos fabricantes no comparten el nivel de batería, y todavía no hemos podido probar todos los modelos.
+Preguntas frecuentes
+Antes de empezar.
+¿Más dudas? Consulta la ayuda completa
+Primeros pasos
+¿Cuándo saldrá y cómo se llamará?
+Está en la fase final de pruebas. Todavía estamos eligiendo el nombre, y se publicará en la Microsoft Store.
+¿En qué versiones de Windows funciona?
+En Windows 10 y Windows 11 de 64 bits. No hace falta instalar nada más.
+¿En qué idiomas está?
+En 63. Empieza en el idioma de tu Windows, y puedes cambiarlo cuando quieras en «{settings}», con un buscador.
+¿Se abre al iniciar Windows?
+Solo si quieres. La guía del primer inicio te lo pregunta, y después se cambia en «{settings}».
+¿Puedo quitar el icono de Bluetooth de Windows?
+Sí, para que junto al reloj quede solo uno. Se hace únicamente si lo aceptas y se recupera en «{settings}». Recupéralo antes de desinstalar: no vuelve solo.
+Dispositivos y batería
+¿Por qué no puedo conectar el mando, el ratón o el teclado con un clic?
+Porque la conexión la inician ellos, no el ordenador. Pulsa un botón o mueve el ratón y se conectan solos.
+¿Por qué un dispositivo no muestra su batería?
+Hay fabricantes que no comparten ese dato. En ese caso verás «{no_battery}».
+¿Puedo añadir o quitar dispositivos?
+Sí. El botón + busca los que estén cerca y los vincula. Para quitar uno, haz clic en su nombre; tienes 6 segundos para deshacerlo.
+La pastilla y el panel
+¿Tapa las demás ventanas?
+Queda por encima para que siempre la veas, pero se atenúa al dejar de usarla. Tú eliges cuánto, y puedes moverla, fijarla en su sitio u ocultarla.
+¿Se ve encima de los juegos?
+En los juegos a pantalla completa exclusiva, no: Windows los dibuja por encima de todo. En modo ventana sin bordes, sí.
+Privacidad y precio
+¿Cuánto cuesta?
+Nada. Será gratis, con todas las funciones, sin cuenta y sin anuncios.
+¿Recoge algún dato?
+No. No se conecta a internet, y tus ajustes se guardan solo en tu equipo.
+Muy pronto en tu Windows.
+Será gratis, desde la Microsoft Store.
+Política de privacidad
+Última actualización
+La aplicación no recoge, envía ni comparte ningún dato. No se conecta a internet y no tiene cuentas, publicidad ni estadísticas de uso.
+Responsable
+Qué lee en tu equipo
+El nombre, el tipo, la dirección Bluetooth, el estado y la batería de los dispositivos vinculados, para mostrarlos.
+El modelo y la batería de receptores USB y mandos compatibles. No guarda ni mira lo que escribes o pulsas.
+Los anuncios Bluetooth de AirPods y Beats, unos segundos cada cinco minutos y solo si tienes unos conectados.
+Los dispositivos cercanos listos para vincularse, solo mientras buscas uno nuevo.
+Qué guarda
+Un archivo en tu equipo con tus preferencias y, de cada dispositivo, su categoría y el último aviso de batería. No sale de tu ordenador.
+Qué cambia en Windows
+Solo si lo aceptas: que se abra al iniciar Windows y que se oculte el icono de Bluetooth de Windows junto al reloj. Las dos cosas se deshacen en «{settings}».
+Cómo borrarlo
+Los datos se eliminan al desinstalar la aplicación. Si quitaste el icono de Bluetooth de Windows, recupéralo antes en «{settings}».
+Terceros
+De la descarga y las actualizaciones se encarga la Microsoft Store, con la política de privacidad de Microsoft.
+Cambios en esta política
+Si cambia, la nueva versión se publicará en esta página con su fecha.
+Esta es una traducción. Si hay diferencias, vale la versión en español.

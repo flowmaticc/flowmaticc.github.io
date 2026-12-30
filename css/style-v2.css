@@ -1512,6 +1512,7 @@ body.video-lightbox-open { overflow: hidden; }
   padding: 4px 8px; border: 1px solid var(--line); color: var(--muted);
 }
 .estado--estable { border-color: rgba(202, 255, 51, .4); color: var(--lime); }
+.estado--pronto { border-color: rgba(244, 244, 239, .35); color: var(--text); }
 .estado--beta { border-color: rgba(255, 184, 77, .45); color: #ffb84d; }
 .estado--experimento { border-color: rgba(147, 197, 253, .45); color: #93c5fd; }
 .herramienta h3 { margin: 0 0 8px; font-size: 30px; letter-spacing: -.05em; font-weight: 800; }
@@ -1745,3 +1746,31 @@ body.video-lightbox-open { overflow: hidden; }
 /* Guías: tablas anchas y direcciones largas en el móvil */
 .legal-doc { overflow-wrap: anywhere; }
 @media (max-width: 600px) { .legal-doc table { display: block; overflow-x: auto; overflow-wrap: normal; } }
+
+/* ── Widget de Bluetooth (_includes/pages/bluetooth-*.html) ── */
+.subnav-pronto { margin-left: auto; white-space: nowrap; }
+/* Titulares con acentos altos (Ő, Ế…) y escrituras con signos encima y debajo: sin esto, las líneas se tocan */
+.subnav-bt ~ section h2 { line-height: 1.14; }
+.subnav-bt ~ section :is(h1, h2):is(:lang(bn), :lang(hi), :lang(mr), :lang(my), :lang(km), :lang(lo), :lang(si), :lang(ta), :lang(te), :lang(th)) { line-height: 1.4; letter-spacing: -.01em; }
+.bt-h1 { text-wrap: balance; overflow-wrap: break-word; }
+.hero h1.bt-h1 { font-size: clamp(38px, 5vw, 66px); line-height: 1.1; }
+.bt-nombre { align-self: center; color: var(--muted); font-size: 12px; }
+.bt-hero { display: flex; justify-content: center; align-items: flex-end; min-width: 0; }
+.bt-hero img { display: block; height: auto; }
+.bt-hero .bt-panel { width: 75.2%; max-width: 416px; }
+.bt-hero .bt-pastilla { width: 24.8%; max-width: 137px; margin-left: -5%; }
+.bt-capturas { columns: 2; column-gap: 24px; }
+.bt-capturas figure { break-inside: avoid; margin: 0 0 24px; padding: 34px 20px 24px; border: 1px solid var(--line); background: radial-gradient(circle at 50% 120%, rgba(202, 255, 51, .07), transparent 60%), #171717; text-align: center; }
+.bt-capturas img { display: block; height: auto; margin: 0 auto; }
+.bt-capturas figcaption { margin-top: 18px; color: var(--muted); font-size: 12px; }
+.bt-marcas { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.bt-marcas li { padding: 12px 18px; border: 1px solid var(--line); font-size: 13px; font-weight: 600; }
+.bt-nota { max-width: 620px; margin: 24px 0 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.bt-mas { margin: 26px 0 0; text-align: center; font-size: 13px; }
+.bt-mas a { color: var(--text); text-decoration: underline; text-decoration-color: var(--muted-2); text-underline-offset: 4px; }
+.bt-mas a:hover { color: var(--lime); }
+.vis-widget { width: 330px; margin-top: 16px; transition: transform .5s cubic-bezier(.2, .8, .2, 1); }
+.vis-widget img { display: block; width: 100%; height: auto; }
+.herramienta:hover .vis-widget { transform: translateY(-14px); }
+@media (max-width: 850px) { .bt-capturas { columns: 1; } }
+@media (prefers-reduced-motion: reduce) { .vis-widget { transition: none; } }

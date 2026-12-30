@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/sr.txt
+pronto: Uskoro
+sin_nombre: Naziv uskoro
+hero:
+  kicker: Baterija i upravljanje
+  title_pre: Vaši Bluetooth uređaji,
+  title_highlight: uvek na vidiku.
+  copy_1: Mali plutajući vidžet za Windows koji prikazuje bateriju slušalica, kontrolera, miševa i tastatura i povezuje slušalice i zvučnike jednim klikom.
+  copy_2: Ostaje iznad ostalih prozora i izbledi kad ga ne koristite.
+strip:
+- label: Na prvi pogled
+  text: Baterija svih uređaja na jednom mestu.
+- label: Jedan klik
+  text: Povežite i prekinite vezu bez otvaranja podešavanja Windowsa.
+- label: Privatno
+  text: Bez naloga, bez reklama i bez internet veze.
+producto:
+  kicker: Šta radi
+  title: Sav vaš Bluetooth u jednom malom panelu.
+  items:
+  - title: Povezivanje jednim klikom
+    text: Povežite slušalice i zvučnike ili prekinite vezu, uključite i isključite Bluetooth, bez odlaska u podešavanja Windowsa.
+  - title: Baterija u boji
+    text: Pokazatelj postaje narandžast kad se baterija prazni, a crven kad je pri kraju. Boje i granice birate sami.
+  - title: Obaveštenja na vreme
+    text: 'Windows vas obavesti kad uređaj padne na nivo koji izaberete: 50, 30, 20, 15, 10 ili 5%.'
+  - title: Pločica uvek na vidiku
+    text: Smanjite ga na pločicu sa nivoima baterije, u redu ili koloni. Panel se otvara pored nje i ne prekriva je.
+  - title: Po vašem ukusu
+    text: Pet formata, šest nijansi i svetla ili tamna pozadina.
+  - title: Veoma lagan
+    text: 'Izvorni program: oko 3 MB memorije i gotovo nimalo procesora.'
+capturas:
+  kicker: Snimci ekrana
+  title: Ovako izgleda.
+  nota: Uređaji na slikama samo su primeri.
+compat:
+  kicker: Kompatibilnost
+  title: Radi sa onim što već imate.
+  text: Ako Windows zna nivo baterije uređaja, vidžet ga prikazuje. Ume da čita i mnoge koje Windows ne prikazuje, na primer one sa USB prijemnikom.
+  nota: Neki proizvođači ne dele nivo baterije, a još nismo uspeli da isprobamo sve modele.
+faq:
+  kicker: Česta pitanja
+  title: Pre početka.
+  mas: Još pitanja? Pogledajte celu pomoć
+  cats:
+  - label: Prvi koraci
+    items:
+    - q: Kada izlazi i kako će se zvati?
+      a: U završnoj je fazi testiranja. Naziv još biramo, a biće objavljen u Microsoft Store-u.
+    - q: Na kojim verzijama Windowsa radi?
+      a: Na 64-bitnim Windows 10 i Windows 11. Ne treba instalirati ništa drugo.
+    - q: Na kojim jezicima je dostupan?
+      a: Na 63. Pokreće se na jeziku vašeg Windowsa, a možete ga promeniti bilo kada u odeljku „Podešavanja“, uz pretragu.
+    - q: Da li se otvara pri pokretanju Windowsa?
+      a: Samo ako želite. Vodič pri prvom pokretanju vas to pita, a kasnije se menja u odeljku „Podešavanja“.
+    - q: Mogu li da uklonim Windowsovu ikonu za Bluetooth?
+      a: 'Da, tako da pored sata ostane samo jedna. To se radi samo ako prihvatite, a vraća se u odeljku „Podešavanja“. Vratite je pre deinstalacije: ne vraća se sama.'
+  - label: Uređaji i baterija
+    items:
+    - q: Zašto ne mogu da povežem kontroler, miš ili tastaturu jednim klikom?
+      a: Zato što vezu pokreću oni, a ne računar. Pritisnite dugme ili pomerite miš i povezaće se sami.
+    - q: Zašto uređaj ne prikazuje bateriju?
+      a: Neki proizvođači ne dele taj podatak. U tom slučaju videćete „Baterija nije dostupna“.
+    - q: Mogu li da dodam ili uklonim uređaje?
+      a: Da. Dugme + traži uređaje u blizini i uparuje ih. Za uklanjanje kliknite na naziv uređaja; imate 6 sekundi za opoziv.
+  - label: Pločica i panel
+    items:
+    - q: Da li prekriva druge prozore?
+      a: Ostaje na vrhu da ga uvek vidite, ali izbledi kad prestanete da ga koristite. Koliko, birate sami, a možete i da ga premestite, zaključate ili sakrijete.
+    - q: Da li se vidi iznad igara?
+      a: 'U igrama sa ekskluzivnim prikazom preko celog ekrana ne: Windows ih prikazuje iznad svega. U prozoru bez okvira da.'
+  - label: Privatnost i cena
+    items:
+    - q: Koliko košta?
+      a: Ništa. Biće besplatan, sa svim funkcijama, bez naloga i bez reklama.
+    - q: Da li prikuplja podatke?
+      a: Ne. Ne povezuje se sa internetom, a vaša podešavanja se čuvaju samo na vašem računaru.
+final:
+  title: Veoma skoro na vašem Windowsu.
+  text: Biće besplatan, u Microsoft Store-u.
+priv:
+  title: Politika privatnosti
+  fecha: Poslednje ažuriranje
+  resumen: Aplikacija ne prikuplja, ne šalje i ne deli nikakve podatke. Ne povezuje se sa internetom i nema naloge, reklame ni statistiku korišćenja.
+  quien: Odgovorna strana
+  lee: Šta čita na vašem računaru
+  lee_1: Naziv, vrstu, Bluetooth adresu, stanje i bateriju uparenih uređaja, da bi ih prikazala.
+  lee_2: Model i bateriju kompatibilnih USB prijemnika i kontrolera. Ne čuva i ne gleda šta kucate ili pritiskate.
+  lee_3: Bluetooth oglašavanje uređaja AirPods i Beats, nekoliko sekundi svakih pet minuta i samo ako su povezani.
+  lee_4: Uređaje u blizini spremne za uparivanje, samo dok tražite novi.
+  guarda: Šta čuva
+  guarda_1: Datoteku na vašem računaru sa vašim podešavanjima i, za svaki uređaj, kategorijom i poslednjim obaveštenjem o bateriji. Ne napušta vaš računar.
+  cambia: Šta menja u Windowsu
+  cambia_1: 'Samo ako prihvatite: otvaranje pri pokretanju Windowsa i skrivanje Windowsove ikone za Bluetooth pored sata. Oboje se može opozvati u odeljku „Podešavanja“.'
+  borrar: Kako izbrisati podatke
+  borrar_1: Podaci se brišu deinstalacijom aplikacije. Ako ste sakrili Windowsovu ikonu za Bluetooth, prvo je vratite u odeljku „Podešavanja“.
+  terceros: Treće strane
+  terceros_1: Za preuzimanje i ažuriranja brine se Microsoft Store, prema Microsoftovoj politici privatnosti.
+  cambios: Promene ove politike
+  cambios_1: Ako se promeni, nova verzija biće objavljena na ovoj stranici sa datumom.
+  prevalece: Ovo je prevod. U slučaju razlika važi španska verzija.
+  dia: 30. decembar 2026.
+tarjeta:
+  titulo: Vaši Bluetooth uređaji, uvek na vidiku
+  lema: Sav vaš Bluetooth u jednom malom panelu.
+  desc: Mali plutajući vidžet za Windows koji prikazuje bateriju slušalica, kontrolera, miševa i tastatura i povezuje slušalice i zvučnike jednim klikom.
+  puntos:
+  - Baterija u boji
+  - Obaveštenja na vreme
+  - Po vašem ukusu
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

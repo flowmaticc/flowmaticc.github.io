@@ -12,6 +12,7 @@ Jekyll en GitHub Pages (rama `main` = lo publicado).
 | `/garbillo/` | Garbillo (español e inglés), con `privacidad/` (`/en/garbillo/privacy/`) |
 | `/qr-flow/` | QR-Flow, lector QR seguro (español e inglés), con `privacidad/` (`/en/qr-flow/privacy/`). Misma estructura que Garbillo (`_includes/pages/qrflow-body.html`, textos en `qrflow:`) |
 | `/mobile-login/` | MobileLogin, huella del móvil para entrar en Linux (español e inglés), con `privacidad/` (`/en/mobile-login/privacy/`). Capturas pendientes: ver `_includes/pages/mobilelogin-body.html` y `visual:` en `_data/herramientas.yml` |
+| `/bluetooth/` | Widget de Bluetooth para Windows, **próximamente y sin nombre** (54 idiomas), con `ayuda/` y `privacidad/`. Las páginas y sus textos los genera `_herramientas/bluetooth.py` |
 | `/google-auth-extractor/` | Google Auth Extractor (8 idiomas) |
 | `/guias/` | Guías en español (`_layouts/guia.html`; la lista y los enlaces desde cada herramienta salen de `_data/guias.yml`) |
 | `/legal/…` | Textos legales comunes |
@@ -36,6 +37,13 @@ Los vídeos de `/vexo/` (dos por idioma) están en su propio repositorio, `flowm
 - Aviso «ver en tu idioma» de las páginas en español: `js/lang-redirect.js` + `_data/aviso_idioma.yml` (un texto por idioma). No redirige.
 - Textos: `_data/i18n/<idioma>.yml` (`sitio:` para lo común, `vexo:` para la página de Vexo…).
 - Marca: `img/marca/` (icono y `og-flowmaticc.png`), `img/vexo/og-vexo.png`. Se generan con `_herramientas/crear_iconos.py` y `_herramientas/crear_og.py`.
+
+## Widget de Bluetooth
+
+- Textos: `_herramientas/bluetooth/<idioma>.txt`, una línea por texto en el orden de `_claves.txt`. Tras cambiarlos: `python _herramientas/bluetooth.py textos` (los comprueba y escribe `_data/bluetooth/` y las páginas; no editar esos a mano).
+- Capturas: `python _herramientas/bluetooth.py capturas <carpeta>` con las que dibuja el programa (`src/app/shots.rs` de su proyecto).
+- **Ponerle nombre**: en `_data/herramientas.yml`, `nombre:` y quitar `sin_nombre`; después, `python _herramientas/bluetooth.py textos` (lo pone en el título de las páginas). Las capturas no llevan nombre: no hay que rehacerlas.
+- **Publicarlo**: ahí mismo, el enlace en `store:` y `estado: estable`. Los botones «Próximamente» pasan a ser de descarga. Cambiar también la primera pregunta (cuándo sale y cómo se llamará) y la línea 67 de cada texto.
 
 ## Probar en local
 

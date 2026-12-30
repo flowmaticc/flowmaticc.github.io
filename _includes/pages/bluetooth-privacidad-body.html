@@ -1,0 +1,23 @@
+{%- assign s = site.data.i18n[page.lang].sitio | default: site.data.i18n.es.sitio -%}
+{%- assign t = site.data.bluetooth[page.lang] | default: site.data.bluetooth.es -%}
+{%- assign p = t.priv -%}
+{%- if page.lang == 'es' or page.lang == nil -%}{%- assign lg = '/legal/' -%}{%- else -%}{%- assign lg = '/en/legal/' -%}{%- endif -%}
+<div class="doc-badge">{{ t.hero.kicker }}</div>
+<h1>{{ p.title }}</h1>
+<p class="meta">{{ p.fecha }}: {{ p.dia }} · Flowmaticc</p>
+<div class="alert">{{ p.resumen }}</div>
+{%- if page.lang != 'es' %}
+<p>{{ p.prevalece }} <a href="/bluetooth/privacidad/" lang="es" hreflang="es">Español</a></p>
+{%- endif %}
+<hr class="divider">
+<section><h2>{{ p.quien }}</h2>
+<p><strong>Flowmaticc</strong> · <a href="mailto:suport.flowmaticc@gmail.com">suport.flowmaticc@gmail.com</a></p></section>
+<section><h2>{{ p.lee }}</h2>
+<ul><li>{{ p.lee_1 }}</li><li>{{ p.lee_2 }}</li><li>{{ p.lee_3 }}</li><li>{{ p.lee_4 }}</li></ul></section>
+<section><h2>{{ p.guarda }}</h2><p>{{ p.guarda_1 }}</p></section>
+<section><h2>{{ p.cambia }}</h2><p>{{ p.cambia_1 }}</p></section>
+<section><h2>{{ p.borrar }}</h2><p>{{ p.borrar_1 }}</p></section>
+<section><h2>{{ p.terceros }}</h2><p>{{ p.terceros_1 }}</p></section>
+<section><h2>{{ p.cambios }}</h2><p>{{ p.cambios_1 }}</p></section>
+<hr class="divider">
+<p><a href="{{ lg }}privacidad/">flowmaticc.github.io · {{ s.privacidad }}</a></p>

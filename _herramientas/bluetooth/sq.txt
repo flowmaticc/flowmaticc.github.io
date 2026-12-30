@@ -1,0 +1,87 @@
+Së shpejti
+Emri do të njoftohet
+Bateria dhe kontrolli
+Pajisjet tuaja Bluetooth,
+gjithmonë para syve.
+Një widget i vogël pluskues për Windows që tregon baterinë e kufjeve, kontrollueseve, mausëve dhe tastierave dhe lidh kufjet e altoparlantët me një klik.
+Qëndron mbi dritaret e tjera dhe zbehet kur nuk e përdorni.
+Me një shikim
+Bateria e të gjitha pajisjeve në një vend.
+Një klik
+Lidhni dhe shkëputni pa hapur Cilësimet e Windows.
+Privat
+Pa llogari, pa reklama dhe pa lidhje interneti.
+Çfarë bën
+I gjithë Bluetooth-i juaj në një panel të vogël.
+Lidhje me një klik
+Lidhni dhe shkëputni kufje e altoparlantë, ose ndizni dhe fikni Bluetooth-in, pa kaluar nga Cilësimet e Windows.
+Bateria me ngjyra
+Treguesi bëhet portokalli kur bateria bie dhe i kuq kur është e ulët. Ngjyrat dhe kufijtë i zgjidhni ju.
+Njoftime në kohë
+Windows ju njofton kur një pajisje bie në nivelin që zgjidhni: 50, 30, 20, 15, 10 ose 5%.
+Një shirit gjithmonë i dukshëm
+Zvogëlojeni në një shirit me nivelet e baterive, në rresht ose në kolonë. Paneli hapet pranë tij pa e mbuluar.
+Sipas shijes suaj
+Pesë formate, gjashtë nuanca dhe sfond i çelët ose i errët.
+Shumë i lehtë
+Program i mirëfilltë për Windows: rreth 3 MB memorie dhe pothuajse zero procesor.
+Pamje nga ekrani
+Kështu duket.
+Pajisjet në figura janë shembuj.
+Përputhshmëria
+Punon me ato që keni tashmë.
+Nëse Windows e di baterinë e një pajisjeje, widget-i e tregon. Di të lexojë edhe shumë pajisje që Windows nuk i shfaq, si ato me marrës USB.
+Disa prodhues nuk e japin nivelin e baterisë dhe ne ende nuk kemi mundur t'i provojmë të gjitha modelet.
+Pyetje të shpeshta
+Para se të filloni.
+Keni pyetje të tjera? Shihni ndihmën e plotë
+Hapat e parë
+Kur del dhe si do të quhet?
+Është në fazën e fundit të testimit. Emrin po e zgjedhim ende dhe do të publikohet në Microsoft Store.
+Në cilat versione të Windows punon?
+Në Windows 10 dhe Windows 11 64-bit. Nuk duhet të instaloni asgjë tjetër.
+Në cilat gjuhë ofrohet?
+Në 63. Niset në gjuhën e Windows-it tuaj dhe mund ta ndryshoni kur të doni te “{settings}”, ku ka edhe kërkim.
+A hapet kur niset Windows?
+Vetëm nëse dëshironi. Udhëzuesi i nisjes së parë ju pyet dhe më pas ndryshohet te “{settings}”.
+A mund ta heq ikonën Bluetooth të Windows?
+Po, që pranë orës të mbetet vetëm një. Bëhet vetëm nëse pranoni dhe kthehet te “{settings}”. Rikthejeni para se ta çinstaloni: nuk kthehet vetë.
+Pajisjet dhe bateria
+Pse nuk mund të lidh një kontrollues, maus ose tastierë me një klik?
+Sepse lidhjen e nisin ato, jo kompjuteri. Shtypni një buton ose lëvizni mausin dhe lidhen vetë.
+Pse një pajisje nuk e tregon baterinë?
+Disa prodhues nuk e japin këtë të dhënë. Atëherë do të shihni “{no_battery}”.
+A mund të shtoj ose të heq pajisje?
+Po. Butoni + kërkon pajisje pranë jush dhe i çifton. Për të hequr një, klikoni emrin e saj; keni 6 sekonda për ta zhbërë.
+Shiriti dhe paneli
+A i mbulon dritaret e tjera?
+Qëndron sipër që ta shihni gjithmonë, por zbehet kur nuk e përdorni më. Sa, e zgjidhni ju, dhe mund ta zhvendosni, ta kyçni ose ta fshihni.
+A duket mbi lojërat?
+Në lojërat me ekran të plotë ekskluziv jo: Windows i shfaq mbi gjithçka. Në dritare pa korniza po.
+Privatësia dhe çmimi
+Sa kushton?
+Asgjë. Do të jetë falas, me të gjitha funksionet, pa llogari dhe pa reklama.
+A mbledh të dhëna?
+Jo. Nuk lidhet me internetin dhe cilësimet tuaja ruhen vetëm në kompjuterin tuaj.
+Shumë shpejt në Windows-in tuaj.
+Do të jetë falas, në Microsoft Store.
+Politika e privatësisë
+Përditësimi i fundit
+Aplikacioni nuk mbledh, nuk dërgon dhe nuk ndan asnjë të dhënë. Nuk lidhet me internetin dhe nuk ka llogari, reklama apo statistika përdorimi.
+Përgjegjësi
+Çfarë lexon në kompjuterin tuaj
+Emrin, llojin, adresën Bluetooth, gjendjen dhe baterinë e pajisjeve të çiftuara, për t'i treguar.
+Modelin dhe baterinë e marrësve USB dhe kontrollueseve të përputhshëm. Nuk ruan dhe nuk shikon çfarë shkruani ose shtypni.
+Sinjalet Bluetooth të AirPods dhe Beats, për disa sekonda çdo pesë minuta dhe vetëm nëse janë të lidhura.
+Pajisjet pranë jush gati për çiftim, vetëm ndërsa kërkoni një të re.
+Çfarë ruan
+Një skedar në kompjuterin tuaj me parapëlqimet dhe, për çdo pajisje, kategorinë dhe njoftimin e fundit të baterisë. Nuk del nga kompjuteri juaj.
+Çfarë ndryshon në Windows
+Vetëm nëse pranoni: hapjen kur niset Windows dhe fshehjen e ikonës Bluetooth të Windows pranë orës. Të dyja zhbëhen te “{settings}”.
+Si t'i fshini të dhënat
+Të dhënat fshihen kur çinstaloni aplikacionin. Nëse keni fshehur ikonën Bluetooth të Windows, rikthejeni më parë te “{settings}”.
+Palë të treta
+Për shkarkimin dhe përditësimet kujdeset Microsoft Store, sipas politikës së privatësisë së Microsoft.
+Ndryshime në këtë politikë
+Nëse ndryshon, versioni i ri do të publikohet në këtë faqe me datën e tij.
+Ky është një përkthim. Nëse ka dallime, vlen versioni në spanjisht.

@@ -1,0 +1,87 @@
+Sắp ra mắt
+Tên sẽ công bố sau
+Pin và điều khiển
+Các thiết bị Bluetooth của bạn,
+luôn trong tầm mắt.
+Tiện ích nổi nhỏ gọn cho Windows, hiển thị pin của tai nghe, tay cầm, chuột và bàn phím, đồng thời kết nối tai nghe và loa chỉ với một cú nhấp.
+Tiện ích nằm trên các cửa sổ khác và mờ đi khi bạn không dùng.
+Nhìn là biết
+Pin của mọi thiết bị ở cùng một chỗ.
+Một cú nhấp
+Kết nối và ngắt kết nối mà không cần mở Cài đặt Windows.
+Riêng tư
+Không tài khoản, không quảng cáo, không kết nối internet.
+Làm được gì
+Toàn bộ Bluetooth của bạn trong một bảng nhỏ.
+Kết nối bằng một cú nhấp
+Kết nối, ngắt kết nối tai nghe và loa, hoặc bật tắt Bluetooth mà không cần vào Cài đặt Windows.
+Pin theo màu
+Chỉ báo chuyển sang cam khi pin giảm và đỏ khi pin yếu. Bạn tự chọn màu và các mức.
+Thông báo kịp thời
+Windows báo cho bạn khi thiết bị xuống đến mức đã chọn: 50, 30, 20, 15, 10 hoặc 5%.
+Thanh nhỏ luôn hiển thị
+Thu gọn thành thanh nhỏ với các mức pin, theo hàng hoặc theo cột. Bảng mở ra bên cạnh mà không che thanh.
+Theo ý bạn
+Năm kiểu hiển thị, sáu tông màu, nền sáng hoặc tối.
+Rất nhẹ
+Chương trình gốc cho Windows: khoảng 3 MB bộ nhớ và gần như không tốn bộ xử lý.
+Ảnh chụp màn hình
+Trông như thế này.
+Các thiết bị trong ảnh chỉ là ví dụ.
+Khả năng tương thích
+Dùng được với những gì bạn đang có.
+Nếu Windows biết mức pin của thiết bị, tiện ích sẽ hiển thị. Tiện ích còn đọc được nhiều thiết bị mà Windows không hiển thị, chẳng hạn loại dùng đầu thu USB.
+Một số nhà sản xuất không chia sẻ mức pin, và chúng tôi chưa thể thử hết mọi mẫu máy.
+Câu hỏi thường gặp
+Trước khi bắt đầu.
+Còn thắc mắc? Xem toàn bộ phần trợ giúp
+Những bước đầu tiên
+Khi nào ra mắt và sẽ có tên là gì?
+Tiện ích đang ở giai đoạn thử nghiệm cuối. Chúng tôi vẫn đang chọn tên và sẽ phát hành trên Microsoft Store.
+Dùng được trên phiên bản Windows nào?
+Trên Windows 10 và Windows 11 bản 64 bit. Không cần cài thêm gì khác.
+Có những ngôn ngữ nào?
+Có 63 ngôn ngữ. Tiện ích khởi động bằng ngôn ngữ Windows của bạn và bạn có thể đổi bất cứ lúc nào trong “{settings}”, có cả ô tìm kiếm.
+Có tự mở khi khởi động Windows không?
+Chỉ khi bạn muốn. Phần hướng dẫn lần đầu sẽ hỏi bạn, sau đó có thể đổi trong “{settings}”.
+Tôi có thể bỏ biểu tượng Bluetooth của Windows không?
+Có, để cạnh đồng hồ chỉ còn một biểu tượng. Việc này chỉ thực hiện khi bạn đồng ý và có thể khôi phục trong “{settings}”. Hãy khôi phục trước khi gỡ cài đặt: biểu tượng không tự quay lại.
+Thiết bị và pin
+Vì sao tôi không thể kết nối tay cầm, chuột hay bàn phím bằng một cú nhấp?
+Vì chính chúng bắt đầu kết nối chứ không phải máy tính. Hãy nhấn một nút hoặc di chuột, chúng sẽ tự kết nối.
+Vì sao một thiết bị không hiển thị pin?
+Một số nhà sản xuất không chia sẻ thông tin này. Khi đó bạn sẽ thấy “{no_battery}”.
+Tôi có thể thêm hoặc xóa thiết bị không?
+Có. Nút + tìm các thiết bị ở gần và ghép đôi. Để xóa một thiết bị, hãy nhấp vào tên của nó; bạn có 6 giây để hoàn tác.
+Thanh nhỏ và bảng
+Có che các cửa sổ khác không?
+Tiện ích nằm trên cùng để bạn luôn thấy, nhưng mờ đi khi bạn ngừng dùng. Bạn tự chọn độ mờ, và có thể di chuyển, khóa hoặc ẩn tiện ích.
+Có hiện trên trò chơi không?
+Với trò chơi toàn màn hình độc quyền thì không: Windows hiển thị chúng trên mọi thứ. Ở chế độ cửa sổ không viền thì có.
+Quyền riêng tư và giá
+Giá bao nhiêu?
+Miễn phí. Có đầy đủ tính năng, không tài khoản và không quảng cáo.
+Có thu thập dữ liệu không?
+Không. Tiện ích không kết nối internet và cài đặt của bạn chỉ được lưu trên máy tính của bạn.
+Sắp có trên Windows của bạn.
+Miễn phí trên Microsoft Store.
+Chính sách quyền riêng tư
+Cập nhật lần cuối
+Ứng dụng không thu thập, gửi hay chia sẻ bất kỳ dữ liệu nào. Ứng dụng không kết nối internet, không có tài khoản, quảng cáo hay thống kê sử dụng.
+Bên chịu trách nhiệm
+Ứng dụng đọc gì trên máy tính của bạn
+Tên, loại, địa chỉ Bluetooth, trạng thái và pin của các thiết bị đã ghép đôi, để hiển thị chúng.
+Mẫu máy và pin của các đầu thu USB và tay cầm tương thích. Ứng dụng không lưu cũng không xem những gì bạn gõ hay nhấn.
+Tín hiệu quảng bá Bluetooth của AirPods và Beats, trong vài giây mỗi năm phút và chỉ khi có thiết bị đang kết nối.
+Các thiết bị ở gần sẵn sàng ghép đôi, chỉ trong lúc bạn tìm thiết bị mới.
+Ứng dụng lưu gì
+Một tệp trên máy tính của bạn chứa các tùy chọn và, với mỗi thiết bị, danh mục cùng thông báo pin gần nhất. Tệp không rời khỏi máy tính của bạn.
+Ứng dụng thay đổi gì trong Windows
+Chỉ khi bạn đồng ý: mở khi khởi động Windows và ẩn biểu tượng Bluetooth của Windows cạnh đồng hồ. Cả hai đều có thể hoàn tác trong “{settings}”.
+Cách xóa dữ liệu
+Dữ liệu bị xóa khi bạn gỡ ứng dụng. Nếu đã ẩn biểu tượng Bluetooth của Windows, hãy khôi phục trước trong “{settings}”.
+Bên thứ ba
+Việc tải xuống và cập nhật do Microsoft Store đảm nhiệm, theo chính sách quyền riêng tư của Microsoft.
+Thay đổi đối với chính sách này
+Nếu có thay đổi, phiên bản mới sẽ được đăng trên trang này kèm ngày tháng.
+Đây là bản dịch. Nếu có khác biệt, bản tiếng Tây Ban Nha được ưu tiên áp dụng.

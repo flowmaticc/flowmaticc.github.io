@@ -1,0 +1,87 @@
+Tez orada
+Nomi keyinroq eʼlon qilinadi
+Batareya va boshqaruv
+Bluetooth qurilmalaringiz
+doim koʻz oldingizda.
+Windows uchun kichik suzuvchi vidjet: quloqchin, geympad, sichqoncha va klaviaturalar batareyasini koʻrsatadi, quloqchin va karnaylarni bir bosishda ulaydi.
+U boshqa oynalar ustida turadi va ishlatmaganingizda xiralashadi.
+Bir qarashda
+Barcha qurilmalar batareyasi bir joyda.
+Bir bosish
+Windows sozlamalarini ochmasdan ulang va uzing.
+Maxfiy
+Hisob, reklama va internet aloqasisiz.
+Nima qiladi
+Butun Bluetooth kichik bir panelda.
+Bir bosishda ulash
+Quloqchin va karnaylarni ulang yoki uzing, Bluetoothni yoqing yoki oʻchiring, Windows sozlamalariga kirmasdan.
+Rangli batareya
+Batareya kamayganda koʻrsatkich toʻq sariq, oz qolganda qizil boʻladi. Ranglar va chegaralarni oʻzingiz tanlaysiz.
+Oʻz vaqtida bildirishnomalar
+Qurilma siz tanlagan darajaga tushganda Windows xabar beradi: 50, 30, 20, 15, 10 yoki 5%.
+Doim koʻrinadigan tasma
+Uni batareya darajalari qator yoki ustunda turgan tasmaga kichraytiring. Panel uni toʻsmasdan yonida ochiladi.
+Didingizga mos
+Besh xil koʻrinish, olti xil rang, och yoki toʻq fon.
+Juda yengil
+Tizimga xos dastur: taxminan 3 MB xotira va deyarli nol protsessor yuki.
+Skrinshotlar
+U shunday koʻrinadi.
+Rasmlardagi qurilmalar namuna sifatida berilgan.
+Moslik
+Sizda bor qurilmalar bilan ishlaydi.
+Windows qurilma batareyasini bilsa, vidjet uni koʻrsatadi. U Windows koʻrsatmaydigan koʻp qurilmalarni ham oʻqiy oladi, masalan, USB qabul qilgichli qurilmalarni.
+Baʼzi ishlab chiqaruvchilar batareya darajasini bildirmaydi va biz hali barcha modellarni sinab koʻra olmadik.
+Koʻp soʻraladigan savollar
+Boshlashdan oldin.
+Yana savollar bormi? Toʻliq yordamni koʻring
+Birinchi qadamlar
+U qachon chiqadi va nomi nima boʻladi?
+Sinovning oxirgi bosqichida. Nomini hali tanlayapmiz, u Microsoft Storeʼda chiqadi.
+Windowsʼning qaysi versiyalarida ishlaydi?
+64 bitli Windows 10 va Windows 11 da. Boshqa hech narsa oʻrnatish shart emas.
+Qaysi tillarda mavjud?
+Jami 63 tilda. U Windows tilingizda ochiladi va tilni istalgan vaqtda “{settings}” boʻlimida qidiruv orqali oʻzgartira olasiz.
+Windows ishga tushganda ochiladimi?
+Faqat xohlasangiz. Birinchi ishga tushirish qoʻllanmasi buni soʻraydi, keyin “{settings}” boʻlimida oʻzgartirish mumkin.
+Windowsʼning Bluetooth belgisini olib tashlay olamanmi?
+Ha, soat yonida faqat bittasi qolishi uchun. Bu faqat roziligingiz bilan qilinadi va “{settings}” boʻlimida qaytariladi. Dasturni oʻchirishdan oldin uni tiklang: oʻzi qaytmaydi.
+Qurilmalar va batareya
+Nega geympad, sichqoncha yoki klaviaturani bir bosishda ulay olmayman?
+Chunki aloqani kompyuter emas, ular boshlaydi. Tugmani bosing yoki sichqonchani qimirlating, ular oʻzi ulanadi.
+Nega qurilma batareyasini koʻrsatmaydi?
+Baʼzi ishlab chiqaruvchilar bu maʼlumotni bermaydi. Bunda “{no_battery}” yozuvini koʻrasiz.
+Qurilma qoʻshish yoki olib tashlash mumkinmi?
+Ha. + tugmasi yaqin atrofdagi qurilmalarni qidiradi va juftlaydi. Olib tashlash uchun nomini bosing; bekor qilish uchun 6 soniya bor.
+Tasma va panel
+U boshqa oynalarni toʻsadimi?
+Doim koʻrinib turishi uchun u ustda qoladi, lekin ishlatmay qoʻysangiz xiralashadi. Qanchalik xiralashishini oʻzingiz tanlaysiz; uni koʻchirish, qulflash yoki yashirish mumkin.
+Oʻyinlar ustida koʻrinadimi?
+Eksklyuziv toʻliq ekranli oʻyinlarda yoʻq: Windows ularni hamma narsa ustida koʻrsatadi. Hoshiyasiz oynada ha.
+Maxfiylik va narx
+Narxi qancha?
+Bepul. Barcha funksiyalari bilan, hisobsiz va reklamasiz boʻladi.
+U maʼlumot yigʻadimi?
+Yoʻq. U internetga ulanmaydi, sozlamalaringiz faqat kompyuteringizda saqlanadi.
+Tez orada sizning Windowsʼingizda.
+Microsoft Storeʼda bepul boʻladi.
+Maxfiylik siyosati
+Oxirgi yangilanish
+Ilova hech qanday maʼlumot yigʻmaydi, yubormaydi va ulashmaydi. U internetga ulanmaydi, unda hisoblar, reklama va foydalanish statistikasi yoʻq.
+Masʼul
+Kompyuteringizda nimani oʻqiydi
+Juftlangan qurilmalarning nomi, turi, Bluetooth manzili, holati va batareyasini, ularni koʻrsatish uchun.
+Mos USB qabul qilgichlar va geympadlarning modeli va batareyasini. Nima yozganingiz yoki bosganingizni saqlamaydi va kuzatmaydi.
+AirPods va Beatsʼning Bluetooth xabarlarini, har besh daqiqada bir necha soniya va faqat ular ulangan boʻlsa.
+Juftlashga tayyor yaqin atrofdagi qurilmalarni, faqat yangisini qidirayotganingizda.
+Nimani saqlaydi
+Kompyuteringizdagi faylda sozlamalaringizni, har bir qurilmaning toifasini va oxirgi batareya xabarini. U kompyuteringizdan chiqmaydi.
+Windowsʼda nimani oʻzgartiradi
+Faqat rozi boʻlsangiz: Windows ishga tushganda ochilishni va soat yonidagi Windows Bluetooth belgisini yashirishni. Ikkalasi ham “{settings}” boʻlimida bekor qilinadi.
+Qanday oʻchiriladi
+Ilovani oʻchirganingizda maʼlumotlar ham oʻchadi. Windowsʼning Bluetooth belgisini yashirgan boʻlsangiz, avval uni “{settings}” boʻlimida tiklang.
+Uchinchi tomonlar
+Yuklab olish va yangilanishlarni Microsoft maxfiylik siyosatiga koʻra Microsoft Store bajaradi.
+Bu siyosatdagi oʻzgarishlar
+Oʻzgarsa, yangi versiya sanasi bilan shu sahifada eʼlon qilinadi.
+Bu tarjima. Farq boʻlsa, ispancha versiya amal qiladi.

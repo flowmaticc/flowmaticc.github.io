@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/fil.txt
+pronto: Malapit na
+sin_nombre: Iaanunsyo pa ang pangalan
+hero:
+  kicker: Baterya at kontrol
+  title_pre: Ang mga Bluetooth device mo,
+  title_highlight: laging kita.
+  copy_1: Maliit na lumulutang na widget para sa Windows na nagpapakita ng baterya ng mga headphone, controller, mouse at keyboard, at nagkokonekta ng headphone at speaker sa isang click.
+  copy_2: Nananatili ito sa ibabaw ng ibang window at kumukupas kapag hindi mo ginagamit.
+strip:
+- label: Isang sulyap
+  text: Baterya ng lahat ng device mo sa iisang lugar.
+- label: Isang click
+  text: Kumonekta at magdiskonekta nang hindi binubuksan ang Settings ng Windows.
+- label: Pribado
+  text: Walang account, walang ad at walang koneksyon sa internet.
+producto:
+  kicker: Ang nagagawa nito
+  title: Buong Bluetooth mo sa isang maliit na panel.
+  items:
+  - title: Kumonekta sa isang click
+    text: Ikonekta at idiskonekta ang mga headphone at speaker, o buksan at patayin ang Bluetooth, nang hindi dumadaan sa Settings ng Windows.
+  - title: May kulay ang baterya
+    text: Nagiging kahel ang indicator kapag bumababa ang baterya at pula kapag paubos na. Ikaw ang pipili ng mga kulay at limitasyon.
+  - title: Mga abiso sa tamang oras
+    text: 'Aabisuhan ka ng Windows kapag bumaba ang device sa antas na pinili mo: 50, 30, 20, 15, 10 o 5%.'
+  - title: Pill na laging kita
+    text: Paliitin ito sa isang pill na may antas ng mga baterya, pahalang o patayo. Bumubukas ang panel sa tabi nito nang hindi ito tinatakpan.
+  - title: Ayon sa gusto mo
+    text: Limang format, anim na kulay, at maliwanag o madilim na background.
+  - title: Napakagaan
+    text: 'Katutubong programa ng Windows: mga 3 MB ng memory at halos walang gamit na processor.'
+capturas:
+  kicker: Mga screenshot
+  title: Ganito ang hitsura.
+  nota: Mga halimbawa lang ang mga device sa larawan.
+compat:
+  kicker: Compatibility
+  title: Gumagana sa mga gamit mo na.
+  text: Kung alam ng Windows ang baterya ng isang device, ipapakita ito ng widget. Nababasa rin nito ang maraming hindi ipinapakita ng Windows, gaya ng mga may USB receiver.
+  nota: May mga manufacturer na hindi nagbabahagi ng antas ng baterya, at hindi pa namin nasusubukan ang lahat ng modelo.
+faq:
+  kicker: Mga madalas itanong
+  title: Bago ka magsimula.
+  mas: May iba pang tanong? Tingnan ang buong tulong
+  cats:
+  - label: Mga unang hakbang
+    items:
+    - q: Kailan ito lalabas at ano ang magiging pangalan?
+      a: Nasa huling yugto na ito ng pagsubok. Pinipili pa namin ang pangalan, at ilalabas ito sa Microsoft Store.
+    - q: Sa anong mga bersyon ng Windows ito gumagana?
+      a: Sa 64-bit na Windows 10 at Windows 11. Wala nang ibang kailangang i-install.
+    - q: Sa anong mga wika ito available?
+      a: Sa 63. Nagsisimula ito sa wika ng Windows mo, at mapapalitan mo anumang oras sa “Mga Setting”, na may paghahanap din.
+    - q: Bumubukas ba ito pagsisimula ng Windows?
+      a: Kung gusto mo lang. Itatanong ito ng gabay sa unang pagbukas, at mababago mo sa “Mga Setting” pagkatapos.
+    - q: Puwede ko bang alisin ang Bluetooth icon ng Windows?
+      a: 'Oo, para isa na lang ang matira sa tabi ng orasan. Ginagawa lang ito kung papayag ka at naibabalik sa “Mga Setting”. Ibalik ito bago mag-uninstall: hindi ito bumabalik nang kusa.'
+  - label: Mga device at baterya
+    items:
+    - q: Bakit hindi ko maikonekta ang controller, mouse o keyboard sa isang click?
+      a: Dahil sila ang nagsisimula ng koneksyon, hindi ang computer. Pumindot ng button o igalaw ang mouse at kusa silang kokonekta.
+    - q: Bakit hindi ipinapakita ng device ang baterya nito?
+      a: May mga manufacturer na hindi nagbabahagi ng impormasyong iyon. Makikita mo ang “Walang datos ng baterya”.
+    - q: Puwede ba akong magdagdag o mag-alis ng mga device?
+      a: Oo. Naghahanap ang button na + ng mga device sa malapit at ipinapares ang mga ito. Para mag-alis, i-click ang pangalan; may 6 na segundo ka para i-undo.
+  - label: Ang pill at ang panel
+    items:
+    - q: Tinatakpan ba nito ang ibang window?
+      a: Nasa ibabaw ito para lagi mong makita, pero kumukupas kapag tumigil ka sa paggamit. Ikaw ang pipili kung gaano, at puwede mo itong ilipat, i-lock o itago.
+    - q: Kita ba ito sa ibabaw ng mga laro?
+      a: 'Hindi sa mga larong exclusive fullscreen: ipinapakita ng Windows ang mga iyon sa ibabaw ng lahat. Sa window na walang gilid, oo.'
+  - label: Privacy at presyo
+    items:
+    - q: Magkano ito?
+      a: Wala. Magiging libre ito, kumpleto ang mga feature, walang account at walang ad.
+    - q: Nangongolekta ba ito ng data?
+      a: Hindi. Hindi ito kumokonekta sa internet, at sa computer mo lang naka-save ang mga setting mo.
+final:
+  title: Malapit na sa Windows mo.
+  text: Magiging libre ito sa Microsoft Store.
+priv:
+  title: Patakaran sa privacy
+  fecha: Huling na-update
+  resumen: Hindi nangongolekta, nagpapadala o nagbabahagi ng anumang data ang app. Hindi ito kumokonekta sa internet at walang account, ad o estadistika ng paggamit.
+  quien: May pananagutan
+  lee: Ang binabasa nito sa computer mo
+  lee_1: Ang pangalan, uri, Bluetooth address, status at baterya ng mga nakapares na device, para maipakita ang mga ito.
+  lee_2: Ang modelo at baterya ng mga compatible na USB receiver at controller. Hindi nito sine-save o tinitingnan ang tina-type o pinipindot mo.
+  lee_3: Ang mga Bluetooth broadcast ng AirPods at Beats, ilang segundo bawat limang minuto at kung may nakakonekta lang.
+  lee_4: Ang mga device sa malapit na handang ipares, habang naghahanap ka lang ng bago.
+  guarda: Ang sine-save nito
+  guarda_1: Isang file sa computer mo na may mga kagustuhan mo at, para sa bawat device, ang kategorya at huling abiso sa baterya. Hindi ito umaalis sa computer mo.
+  cambia: Ang binabago nito sa Windows
+  cambia_1: 'Kung papayag ka lang: ang pagbukas pagsisimula ng Windows at ang pagtago ng Bluetooth icon ng Windows sa tabi ng orasan. Parehong naibabalik sa “Mga Setting”.'
+  borrar: Paano ito burahin
+  borrar_1: Nabubura ang data kapag in-uninstall mo ang app. Kung itinago mo ang Bluetooth icon ng Windows, ibalik muna ito sa “Mga Setting”.
+  terceros: Mga third party
+  terceros_1: Ang Microsoft Store ang bahala sa pag-download at mga update, ayon sa patakaran sa privacy ng Microsoft.
+  cambios: Mga pagbabago sa patakarang ito
+  cambios_1: Kung magbago ito, ilalathala ang bagong bersyon sa page na ito kasama ang petsa.
+  prevalece: Isa itong salin. Kung may pagkakaiba, ang bersyong Espanyol ang masusunod.
+  dia: Disyembre 30, 2026
+tarjeta:
+  titulo: Ang mga Bluetooth device mo, laging kita
+  lema: Buong Bluetooth mo sa isang maliit na panel.
+  desc: Maliit na lumulutang na widget para sa Windows na nagpapakita ng baterya ng mga headphone, controller, mouse at keyboard, at nagkokonekta ng headphone at speaker sa isang click.
+  puntos:
+  - May kulay ang baterya
+  - Mga abiso sa tamang oras
+  - Ayon sa gusto mo
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 376
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311

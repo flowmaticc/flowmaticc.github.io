@@ -1,0 +1,119 @@
+# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/et.txt
+pronto: Peagi tulekul
+sin_nombre: Nimi avaldatakse hiljem
+hero:
+  kicker: Aku ja juhtimine
+  title_pre: Sinu Bluetooth-seadmed
+  title_highlight: alati silma all.
+  copy_1: Väike hõljuv vidin Windowsile, mis näitab kõrvaklappide, pultide, hiirte ja klaviatuuride akut ning ühendab kõrvaklapid ja kõlarid ühe klõpsuga.
+  copy_2: See püsib teiste akende peal ja tuhmub, kui sa seda ei kasuta.
+strip:
+- label: Ühe pilguga
+  text: Kõigi seadmete akud ühes kohas.
+- label: Üks klõps
+  text: Ühenda ja katkesta ühendus Windowsi sätteid avamata.
+- label: Privaatne
+  text: Ei kontot, reklaame ega internetiühendust.
+producto:
+  kicker: Mida see teeb
+  title: Kogu sinu Bluetooth ühes väikeses paneelis.
+  items:
+  - title: Ühenda ühe klõpsuga
+    text: Ühenda kõrvaklapid ja kõlarid või katkesta ühendus, lülita Bluetooth sisse ja välja, ilma et peaksid Windowsi sätetesse minema.
+  - title: Aku värvides
+    text: Näidik muutub oranžiks, kui aku tühjeneb, ja punaseks, kui seda on vähe. Värvid ja piirid valid ise.
+  - title: Teavitused õigel ajal
+    text: 'Windows annab teada, kui seade langeb valitud tasemeni: 50, 30, 20, 15, 10 või 5%.'
+  - title: Alati nähtav pill
+    text: Muuda see akutasemeid näitavaks pilliks, reas või veerus. Paneel avaneb selle kõrval ega kata seda.
+  - title: Sinu maitse järgi
+    text: Viis kujundust, kuus tooni ning hele või tume taust.
+  - title: Väga kerge
+    text: 'Windowsi oma programm: umbes 3 MB mälu ja peaaegu olematu protsessorikasutus.'
+capturas:
+  kicker: Kuvatõmmised
+  title: Selline see välja näeb.
+  nota: Piltidel olevad seadmed on näited.
+compat:
+  kicker: Ühilduvus
+  title: Töötab sellega, mis sul juba on.
+  text: Kui Windows teab seadme akutaset, näitab vidin seda. See oskab lugeda ka paljusid seadmeid, mida Windows ei näita, näiteks USB-vastuvõtjaga seadmeid.
+  nota: Mõned tootjad akutaset ei jaga ja me pole veel jõudnud kõiki mudeleid proovida.
+faq:
+  kicker: Korduvad küsimused
+  title: Enne alustamist.
+  mas: Veel küsimusi? Vaata kogu abi
+  cats:
+  - label: Esimesed sammud
+    items:
+    - q: Millal see ilmub ja mis selle nimeks saab?
+      a: See on viimases testimisjärgus. Nime alles valime ja see avaldatakse Microsoft Store'is.
+    - q: Millistes Windowsi versioonides see töötab?
+      a: 64-bitistes Windows 10-s ja Windows 11-s. Midagi muud pole vaja paigaldada.
+    - q: Mis keeltes see saadaval on?
+      a: Keeli on 63. See käivitub sinu Windowsi keeles ja saad seda igal ajal muuta jaotises „Seaded“, kus on ka otsing.
+    - q: Kas see avaneb Windowsi käivitumisel?
+      a: Ainult siis, kui soovid. Esmakäivituse juhend küsib seda ja hiljem saab seda muuta jaotises „Seaded“.
+    - q: Kas saan Windowsi enda Bluetoothi ikooni eemaldada?
+      a: 'Jah, nii et kella kõrvale jääb ainult üks. Seda tehakse vaid sinu nõusolekul ja selle saab taastada jaotises „Seaded“. Taasta see enne desinstallimist: ise see tagasi ei tule.'
+  - label: Seadmed ja aku
+    items:
+    - q: Miks ma ei saa pulti, hiirt või klaviatuuri ühe klõpsuga ühendada?
+      a: Sest ühendust alustavad nemad, mitte arvuti. Vajuta nuppu või liiguta hiirt ja need ühenduvad ise.
+    - q: Miks seade oma akut ei näita?
+      a: Mõned tootjad seda teavet ei jaga. Siis näed teksti „Aku tase pole saadaval“.
+    - q: Kas saan seadmeid lisada või eemaldada?
+      a: Jah. Nupp + otsib läheduses olevaid seadmeid ja seob need. Eemaldamiseks klõpsa seadme nimel; tagasivõtmiseks on sul 6 sekundit.
+  - label: Pill ja paneel
+    items:
+    - q: Kas see katab teisi aknaid?
+      a: See püsib kõige peal, et sa seda alati näeksid, kuid tuhmub, kui lõpetad selle kasutamise. Kui palju, valid ise, ning saad seda liigutada, lukustada või peita.
+    - q: Kas see on mängude peal näha?
+      a: 'Ainuõigusliku täisekraaniga mängudes mitte: Windows kuvab need kõige peal. Ääriseta aknas küll.'
+  - label: Privaatsus ja hind
+    items:
+    - q: Kui palju see maksab?
+      a: Mitte midagi. See on tasuta, kõigi funktsioonidega, ilma konto ja reklaamideta.
+    - q: Kas see kogub andmeid?
+      a: Ei. See ei loo internetiühendust ja sinu seaded salvestatakse ainult sinu arvutisse.
+final:
+  title: Üsna pea sinu Windowsis.
+  text: Tasuta Microsoft Store'is.
+priv:
+  title: Privaatsuspoliitika
+  fecha: Viimati uuendatud
+  resumen: Rakendus ei kogu, saada ega jaga mingeid andmeid. See ei loo internetiühendust ning sellel pole kontosid, reklaame ega kasutusstatistikat.
+  quien: Vastutaja
+  lee: Mida see sinu arvutist loeb
+  lee_1: Seotud seadmete nime, tüübi, Bluetoothi aadressi, oleku ja aku, et neid näidata.
+  lee_2: Ühilduvate USB-vastuvõtjate ja pultide mudeli ja aku. See ei salvesta ega vaata, mida sa kirjutad või vajutad.
+  lee_3: AirPodsi ja Beatsi Bluetoothi teadaandeid mõne sekundi jooksul iga viie minuti järel ja ainult siis, kui mõni on ühendatud.
+  lee_4: Läheduses olevaid sidumiseks valmis seadmeid ainult siis, kui otsid uut.
+  guarda: Mida see salvestab
+  guarda_1: Faili sinu arvutis sinu eelistustega ning iga seadme kategooria ja viimase akuteavitusega. See ei lahku sinu arvutist.
+  cambia: Mida see Windowsis muudab
+  cambia_1: 'Ainult sinu nõusolekul: avanemise Windowsi käivitumisel ja Windowsi Bluetoothi ikooni peitmise kella kõrval. Mõlemad saab tagasi võtta jaotises „Seaded“.'
+  borrar: Kuidas andmed kustutada
+  borrar_1: Andmed kustutatakse rakenduse desinstallimisel. Kui peitsid Windowsi Bluetoothi ikooni, taasta see enne jaotises „Seaded“.
+  terceros: Kolmandad osapooled
+  terceros_1: Allalaadimise ja uuenduste eest hoolitseb Microsoft Store Microsofti privaatsuspoliitika alusel.
+  cambios: Selle poliitika muudatused
+  cambios_1: Kui see muutub, avaldatakse uus versioon sellel lehel koos kuupäevaga.
+  prevalece: See on tõlge. Erinevuste korral kehtib hispaaniakeelne versioon.
+  dia: 30. detsember 2026
+tarjeta:
+  titulo: Sinu Bluetooth-seadmed alati silma all
+  lema: Kogu sinu Bluetooth ühes väikeses paneelis.
+  desc: Väike hõljuv vidin Windowsile, mis näitab kõrvaklappide, pultide, hiirte ja klaviatuuride akut ning ühendab kõrvaklapid ja kõlarid ühe klõpsuga.
+  puntos:
+  - Aku värvides
+  - Teavitused õigel ajal
+  - Sinu maitse järgi
+alto:
+  panel: 506
+  columna: 204
+  barra: 404
+  avisos: 358
+  aspecto: 582
+  pastilla: 92
+  pastilla_ancho: 311
