@@ -1,50 +1,54 @@
-# flowmaticc.github.io
+<p align="center">
+  <a href="https://flowmaticc.github.io/"><img src="img/marca/og-flowmaticc.png" alt="Flowmaticc: herramientas pequeñas para tareas concretas" width="720"></a>
+</p>
 
-Web de **Flowmaticc**: herramientas pequeñas y gratuitas para tareas concretas.
-Jekyll en GitHub Pages (rama `main` = lo publicado).
+<h1 align="center">Flowmaticc</h1>
 
-## Estructura
+<p align="center">
+  Herramientas pequeñas y gratuitas para tareas concretas.<br>
+  <a href="https://flowmaticc.github.io/"><b>Visita flowmaticc.github.io</b></a> · <a href="https://flowmaticc.github.io/en/">English</a>
+</p>
 
-| Dirección | Qué es |
-|---|---|
-| `/` (+ `/en/`, `/fr/`…) | Portada: una tarjeta por herramienta (sale de `_data/herramientas.yml`) |
-| `/vexo/` | Vexo, con su subsección: `extension/` (Position Caret), `novedades/` (`/xx/vexo/changelog/` en otros idiomas) y `ayuda/` |
-| `/garbillo/` | Garbillo (español e inglés), con `privacidad/` (`/en/garbillo/privacy/`) |
-| `/qr-flow/` | QR-Flow, lector QR seguro (español e inglés), con `privacidad/` (`/en/qr-flow/privacy/`). Misma estructura que Garbillo (`_includes/pages/qrflow-body.html`, textos en `qrflow:`) |
-| `/mobile-login/` | MobileLogin, huella del móvil para entrar en Linux (español e inglés), con `privacidad/` (`/en/mobile-login/privacy/`). Capturas pendientes: ver `_includes/pages/mobilelogin-body.html` y `visual:` en `_data/herramientas.yml` |
-| `/bluetooth/` | Widget de Bluetooth para Windows, **próximamente y sin nombre** (54 idiomas), con `ayuda/` y `privacidad/`. Las páginas y sus textos los genera `_herramientas/bluetooth.py` |
-| `/google-auth-extractor/` | Google Auth Extractor (8 idiomas) |
-| `/guias/` | Guías en español (`_layouts/guia.html`; la lista y los enlaces desde cada herramienta salen de `_data/guias.yml`) |
-| `/legal/…` | Textos legales comunes |
-| `/config/endpoints.json` | Direcciones que lee Vexo para actualizarse. **No mover nunca** |
+## Herramientas
 
-Las direcciones antiguas (`/utilities/extension/`, `/utilities/bloqueador-android/`, `/utilities/google-auth/`, `/novedades/`, `/xx/changelog/`, `/ayuda/`)
-redirigen a las nuevas (`_layouts/redirect.html`): Vexo instalado y la ficha de la Chrome Web Store las usan.
+### [Vexo](https://flowmaticc.github.io/vexo/) · Windows y Chrome
 
-Los vídeos de `/vexo/` (dos por idioma) están en su propio repositorio, `flowmaticc/vexo-videos` (también GitHub Pages, `links.videos` en `_config.yml`): pesan unos 230 MB. En `/vexo/` salen como dos tarjetas (`<tipo>-<idioma>.jpg`) que se amplían al pulsarlas; en la portada, la tarjeta de Vexo reproduce sola el de ejemplos mientras se ve en pantalla, sin controles, y se amplía al pulsarla (`visual-herramienta.html`). Duraciones: `_data/videos_vexo.json`, que genera `herramientas/videos_idiomas.py --web` del repositorio de Vexo.
+**Escribe / y tu plantilla aparece.** Pega tus Word, ODT, TXT y firmas con su formato en cualquier programa. Con su extensión, la ventana sale junto al cursor también en el navegador.
 
-## Añadir una herramienta
+[Microsoft Store](https://apps.microsoft.com/detail/9PM4WXKT35S1) · [Extensión](https://flowmaticc.github.io/vexo/extension/) · [Novedades](https://flowmaticc.github.io/vexo/novedades/) · [Ayuda](https://flowmaticc.github.io/vexo/ayuda/)
 
-1. Una entrada en `_data/herramientas.yml` (nombre, estado, plataformas, ruta, visual y textos por idioma).
-2. Su página (con `seccion: <id>` en la cabecera para que el menú la marque).
-3. La portada, el menú «Herramientas» y el pie la incluyen solos.
+### [QR-Flow](https://flowmaticc.github.io/qr-flow/) · Android
 
-## Piezas
+**Te avisa antes de abrir nada.** Lector de QR y códigos de barras que detecta webs falsas de bancos, enlaces disfrazados y códigos que desvían tus llamadas. Sin permiso de Internet.
 
-- `_includes/navbar-v2.html`, `footer-v2.html`: cabecera y pie de Flowmaticc. El selector de idioma lleva a la misma página en el otro idioma (`url-idioma.html`).
-- `_includes/vexo-subnav.html`: barra de Vexo (Extensión, Novedades, Ayuda, Descargar) en las páginas con `seccion: vexo`.
-- `_includes/demo-vexo.html` + `js/demo-vexo.js` + `_data/demo_vexo.yml`: demo interactiva de Vexo (escribir `/` en un correo y usar el popup, con el aspecto del popup real de `rust/vexo/src/popup.rs`). Plantillas de ejemplo en los 8 idiomas.
-- Aviso «ver en tu idioma» de las páginas en español: `js/lang-redirect.js` + `_data/aviso_idioma.yml` (un texto por idioma). No redirige.
-- Textos: `_data/i18n/<idioma>.yml` (`sitio:` para lo común, `vexo:` para la página de Vexo…).
-- Marca: `img/marca/` (icono y `og-flowmaticc.png`), `img/vexo/og-vexo.png`. Se generan con `_herramientas/crear_iconos.py` y `_herramientas/crear_og.py`.
+### [Garbillo](https://flowmaticc.github.io/garbillo/) · Android · Beta
 
-## Widget de Bluetooth
+**Menos publicidad y menos estafas en todo el móvil.** Bloquea anuncios, rastreadores y phishing, también dentro de las apps. Sin root y sin cuentas.
 
-- Textos: `_herramientas/bluetooth/<idioma>.txt`, una línea por texto en el orden de `_claves.txt`. Tras cambiarlos: `python _herramientas/bluetooth.py textos` (los comprueba y escribe `_data/bluetooth/` y las páginas; no editar esos a mano).
-- Capturas: `python _herramientas/bluetooth.py capturas <carpeta>` con las que dibuja el programa (`src/app/shots.rs` de su proyecto).
-- **Ponerle nombre**: en `_data/herramientas.yml`, `nombre:` y quitar `sin_nombre`; después, `python _herramientas/bluetooth.py textos` (lo pone en el título de las páginas). Las capturas no llevan nombre: no hay que rehacerlas.
-- **Publicarlo**: ahí mismo, el enlace en `store:` y `estado: estable`. Los botones «Próximamente» pasan a ser de descarga. Cambiar también la primera pregunta (cuándo sale y cómo se llamará) y la línea 67 de cada texto.
+### [MobileLogin](https://flowmaticc.github.io/mobile-login/) · Linux y Android · Beta
 
-## Probar en local
+**Entra en Linux con la huella de tu móvil.** Inicia sesión, desbloquea la pantalla o aprueba sudo por la red local. Sin nube, y la contraseña sigue funcionando.
 
-Ruby + `gem install jekyll -v "~>3.10"` y, en esta carpeta, `jekyll serve` → http://127.0.0.1:4000
+### [Google Auth Extractor](https://flowmaticc.github.io/google-auth-extractor/) · Windows, macOS y Linux
+
+**Saca tus códigos 2FA de Google Authenticator.** Lee sus QR de exportación y te da las claves para llevarlas a Aegis, 2FAS o a un archivo. Sin conexión.
+
+## Próximamente
+
+### [Widget de Bluetooth](https://flowmaticc.github.io/bluetooth/) · Windows
+
+La batería de tus auriculares, mandos y teclados siempre a la vista, y conectar o desconectar con un clic. Nombre por anunciar.
+
+<p align="center">
+  <a href="https://flowmaticc.github.io/bluetooth/"><img src="img/bluetooth/es/panel.webp" alt="Panel del widget de Bluetooth con la batería de cada dispositivo" width="380"></a>
+</p>
+
+## Guías
+
+- [Cómo pegar una plantilla de Word en Outlook](https://flowmaticc.github.io/guias/pegar-plantilla-word-outlook/)
+- [Vexo, Espanso o AutoHotkey: cuál elegir](https://flowmaticc.github.io/guias/vexo-espanso-autohotkey/)
+- [Cómo pasar Google Authenticator a Aegis o 2FAS](https://flowmaticc.github.io/guias/pasar-google-authenticator-aegis-2fas/)
+- [Estafas con códigos QR: cómo reconocerlas](https://flowmaticc.github.io/guias/estafas-codigos-qr/)
+- [Entrar en Linux con la huella del móvil Android](https://flowmaticc.github.io/guias/linux-huella-movil/)
+
+[Todas las guías](https://flowmaticc.github.io/guias/) · [Privacidad](https://flowmaticc.github.io/legal/privacidad/) · [Aviso legal](https://flowmaticc.github.io/legal/aviso-legal/)
