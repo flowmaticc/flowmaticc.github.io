@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/ka.txt
 pronto: მალე
-sin_nombre: სახელი მოგვიანებით გამოცხადდება
 hero:
   kicker: ბატარეა და მართვა
   title_pre: თქვენი Bluetooth მოწყობილობები
@@ -47,7 +46,7 @@ faq:
   - label: პირველი ნაბიჯები
     items:
     - q: როდის გამოვა და რა ერქმევა?
-      a: ტესტირების ბოლო ეტაპზეა. სახელს ჯერ ვარჩევთ და ის Microsoft Store-ში გამოქვეყნდება.
+      a: ტესტირების ბოლო ეტაპზეა და Microsoft Store-ში გამოქვეყნდება.
     - q: Windows-ის რომელ ვერსიებზე მუშაობს?
       a: 64-ბიტიან Windows 10-სა და Windows 11-ზე. სხვა არაფრის დაყენება არ არის საჭირო.
     - q: რომელ ენებზეა ხელმისაწვდომი?

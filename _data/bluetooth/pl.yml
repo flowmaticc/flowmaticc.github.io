@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/pl.txt
 pronto: Wkrótce
-sin_nombre: Nazwa zostanie ogłoszona
 hero:
   kicker: Bateria i sterowanie
   title_pre: Twoje urządzenia Bluetooth
@@ -47,7 +46,7 @@ faq:
   - label: Pierwsze kroki
     items:
     - q: Kiedy się ukaże i jak będzie się nazywać?
-      a: Jest w końcowej fazie testów. Nadal wybieramy nazwę, a widżet ukaże się w Microsoft Store.
+      a: Jest w końcowej fazie testów i ukaże się w Microsoft Store.
     - q: Na jakich wersjach Windows działa?
       a: Na 64-bitowych Windows 10 i Windows 11. Nie trzeba instalować niczego więcej.
     - q: W jakich językach jest dostępny?

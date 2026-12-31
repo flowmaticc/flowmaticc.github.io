@@ -35,15 +35,13 @@
     {%- include url-herramienta.html h=h %}
     {%- assign tx = h.textos[l] | default: h.textos.en %}
     {%- if h.textos_de %}{% assign tx = site.data[h.textos_de][l].tarjeta | default: site.data[h.textos_de].en.tarjeta %}{% endif %}
-    {%- comment -%} Sin nombre todavía: el título es la descripción {%- endcomment -%}
-    {%- assign titulo = h.nombre %}{% if h.sin_nombre %}{% assign titulo = tx.titulo %}{% endif %}
     <article class="herramienta{% if h.destacada %} herramienta--destacada{% endif %}" data-reveal>
       <div class="herramienta-info">
         <div class="herramienta-meta">
           <span class="estado estado--{{ h.estado }}">{% if h.estado == 'pronto' %}{{ site.data.bluetooth[l].pronto }}{% else %}{{ s.estados[h.estado] }}{% endif %}</span>
           {%- for p in h.plataformas %}<span class="plataforma">{{ p }}</span>{% endfor %}
         </div>
-        <h3><a href="{{ url_herramienta }}" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ titulo }}</a></h3>
+        <h3><a href="{{ url_herramienta }}" data-umami="enlace" data-umami-donde="hub-{{ h.id }}">{{ h.nombre }}</a></h3>
         <p class="herramienta-lema">{{ tx.lema }}</p>
         <p class="herramienta-desc">{{ tx.desc }}</p>
         <ul class="herramienta-puntos">{% for p in tx.puntos %}<li>{{ p }}</li>{% endfor %}</ul>

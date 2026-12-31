@@ -1,5 +1,4 @@
 Tezliklə
-Adı açıqlanacaq
 Batareya və idarəetmə
 Bluetooth cihazlarınız
 həmişə göz önündə.
@@ -37,7 +36,7 @@ Başlamazdan əvvəl.
 Başqa sualınız var? Tam yardıma baxın
 İlk addımlar
 Nə vaxt çıxacaq və adı nə olacaq?
-Son sınaq mərhələsindədir. Adını hələ seçirik, Microsoft Store-da dərc olunacaq.
+Son sınaq mərhələsindədir və Microsoft Store-da dərc olunacaq.
 Windows-un hansı versiyalarında işləyir?
 64 bitlik Windows 10 və Windows 11-də. Başqa heç nə quraşdırmaq lazım deyil.
 Hansı dillərdə mövcuddur?

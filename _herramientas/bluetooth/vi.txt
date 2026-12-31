@@ -1,5 +1,4 @@
 Sắp ra mắt
-Tên sẽ công bố sau
 Pin và điều khiển
 Các thiết bị Bluetooth của bạn,
 luôn trong tầm mắt.
@@ -37,7 +36,7 @@ Trước khi bắt đầu.
 Còn thắc mắc? Xem toàn bộ phần trợ giúp
 Những bước đầu tiên
 Khi nào ra mắt và sẽ có tên là gì?
-Tiện ích đang ở giai đoạn thử nghiệm cuối. Chúng tôi vẫn đang chọn tên và sẽ phát hành trên Microsoft Store.
+Tiện ích đang ở giai đoạn thử nghiệm cuối và sẽ phát hành trên Microsoft Store.
 Dùng được trên phiên bản Windows nào?
 Trên Windows 10 và Windows 11 bản 64 bit. Không cần cài thêm gì khác.
 Có những ngôn ngữ nào?

@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/vi.txt
 pronto: Sắp ra mắt
-sin_nombre: Tên sẽ công bố sau
 hero:
   kicker: Pin và điều khiển
   title_pre: Các thiết bị Bluetooth của bạn,
@@ -47,7 +46,7 @@ faq:
   - label: Những bước đầu tiên
     items:
     - q: Khi nào ra mắt và sẽ có tên là gì?
-      a: Tiện ích đang ở giai đoạn thử nghiệm cuối. Chúng tôi vẫn đang chọn tên và sẽ phát hành trên Microsoft Store.
+      a: Tiện ích đang ở giai đoạn thử nghiệm cuối và sẽ phát hành trên Microsoft Store.
     - q: Dùng được trên phiên bản Windows nào?
       a: Trên Windows 10 và Windows 11 bản 64 bit. Không cần cài thêm gì khác.
     - q: Có những ngôn ngữ nào?

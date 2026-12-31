@@ -1,5 +1,4 @@
 Wkrótce
-Nazwa zostanie ogłoszona
 Bateria i sterowanie
 Twoje urządzenia Bluetooth
 zawsze na widoku.
@@ -37,7 +36,7 @@ Zanim zaczniesz.
 Masz więcej pytań? Zobacz pełną pomoc
 Pierwsze kroki
 Kiedy się ukaże i jak będzie się nazywać?
-Jest w końcowej fazie testów. Nadal wybieramy nazwę, a widżet ukaże się w Microsoft Store.
+Jest w końcowej fazie testów i ukaże się w Microsoft Store.
 Na jakich wersjach Windows działa?
 Na 64-bitowych Windows 10 i Windows 11. Nie trzeba instalować niczego więcej.
 W jakich językach jest dostępny?

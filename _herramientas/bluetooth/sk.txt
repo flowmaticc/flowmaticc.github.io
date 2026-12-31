@@ -1,5 +1,4 @@
 Už čoskoro
-Názov bude oznámený
 Batéria a ovládanie
 Vaše zariadenia Bluetooth
 stále na očiach.
@@ -37,7 +36,7 @@ Skôr než začnete.
 Ďalšie otázky? Pozrite si úplného pomocníka
 Prvé kroky
 Kedy vyjde a ako sa bude volať?
-Je v záverečnej fáze testovania. Názov ešte vyberáme a vyjde v Microsoft Store.
+Je v záverečnej fáze testovania a vyjde v Microsoft Store.
 Na ktorých verziách Windows funguje?
 Na 64-bitových Windows 10 a Windows 11. Nič ďalšie netreba inštalovať.
 V akých jazykoch je k dispozícii?

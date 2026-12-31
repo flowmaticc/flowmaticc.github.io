@@ -1,4 +1,4 @@
-"""Sección del widget de Bluetooth: textos, páginas e imágenes en los 54 idiomas de Vexo.
+"""Sección de Ba-Thoot, el widget de Bluetooth (/ba-thoot/): textos, páginas e imágenes en los 54 idiomas de Vexo.
 
     python _herramientas/bluetooth.py textos              comprueba bluetooth/<código>.txt y genera
                                                           _data/bluetooth/<código>.yml y las 3 páginas de cada idioma
@@ -21,6 +21,7 @@ import yaml
 
 WEB = Path(__file__).resolve().parent.parent
 TXT = WEB / "_herramientas" / "bluetooth"
+RUTA = "ba-thoot"  # la dirección. /bluetooth/, la de antes de tener nombre, redirige aquí
 PROGRAMA = Path(sys.argv[sys.argv.index("--programa") + 1]) if "--programa" in sys.argv else WEB.parent
 FECHA = date(2026, 12, 30)  # de la política de privacidad: cambiarla con ella
 
@@ -94,7 +95,7 @@ def textos():
         sys.exit("\n".join(mal))
     (WEB / "_data" / "bluetooth").mkdir(exist_ok=True)
     ficha = next(h for h in yaml.safe_load((WEB / "_data" / "herramientas.yml").read_text(encoding="utf8")) if h["id"] == "bluetooth")
-    marca = "Bluetooth" if ficha.get("sin_nombre") else ficha["nombre"]
+    marca = ficha["nombre"]
     for c in hay:
         app = programa(c)
         t = [re.sub(r"\{(\w+)\}", lambda m: app[m[1]], x) for x in lineas(TXT / f"{c}.txt")]
@@ -109,14 +110,14 @@ def textos():
         (WEB / "_data" / "bluetooth" / f"{c}.yml").write_text(aviso + yaml.safe_dump(datos, allow_unicode=True, sort_keys=False, width=10**6), encoding="utf8", newline="\n")
         raiz = "" if c == "es" else f"{c}/"
         titulo = f"{d['hero.title_pre']} {d['hero.title_highlight']}".rstrip(".。।")
-        inicio = titulo if ficha.get("sin_nombre") else f"{marca} · {titulo}"
+        inicio = f"{marca} · {titulo}"
         for ruta, (sub, layout, cuerpo) in PAGINAS.items():
             nombre = {"": inicio, "ayuda/": f"{d['faq.kicker']} · {marca}", "privacidad/": f"{d['priv.title']} · {marca}"}[ruta]
             cab = {"layout": layout, "lang": c, "design": "v2", "seccion": "bluetooth", "subseccion": sub,
                    "title": f"{nombre} · Flowmaticc", "description": d["hero.copy_1"] if not ruta else d["priv.resumen"] if "priv" in ruta else d["producto.title"],
-                   "canonical": f"https://flowmaticc.github.io/{raiz}bluetooth/{ruta}", "og_image": "/img/bluetooth/og-bluetooth.png",
+                   "canonical": f"https://flowmaticc.github.io/{raiz}{RUTA}/{ruta}", "og_image": "/img/bluetooth/og-bluetooth.png",
                    "hreflang_langs": hay}
-            p = WEB / raiz / "bluetooth" / ruta / "index.html"
+            p = WEB / raiz / RUTA / ruta / "index.html"
             p.parent.mkdir(parents=True, exist_ok=True)
             y = yaml.safe_dump(cab, allow_unicode=True, sort_keys=False, width=10**6, default_flow_style=None)
             p.write_text(f"---\n{y}---\n{{% include pages/{cuerpo}.html %}}\n", encoding="utf8", newline="\n")

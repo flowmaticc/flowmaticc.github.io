@@ -1,5 +1,4 @@
 Jau greitai
-Pavadinimas bus paskelbtas
 Baterija ir valdymas
 Jūsų „Bluetooth“ įrenginiai
 visada matomi.
@@ -37,7 +36,7 @@ Prieš pradedant.
 Turite daugiau klausimų? Žiūrėkite visą žinyną
 Pirmieji žingsniai
 Kada jis pasirodys ir kaip vadinsis?
-Vyksta paskutinis bandymų etapas. Pavadinimą dar renkame, o išleistas jis bus „Microsoft Store“.
+Vyksta paskutinis bandymų etapas, o išleistas jis bus „Microsoft Store“.
 Kuriose „Windows“ versijose jis veikia?
 64 bitų „Windows 10“ ir „Windows 11“. Nieko daugiau diegti nereikia.
 Kokiomis kalbomis jis veikia?

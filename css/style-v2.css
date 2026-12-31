@@ -1754,7 +1754,6 @@ body.video-lightbox-open { overflow: hidden; }
 .subnav-bt ~ section :is(h1, h2):is(:lang(bn), :lang(hi), :lang(mr), :lang(my), :lang(km), :lang(lo), :lang(si), :lang(ta), :lang(te), :lang(th)) { line-height: 1.4; letter-spacing: -.01em; }
 .bt-h1 { text-wrap: balance; overflow-wrap: break-word; }
 .hero h1.bt-h1 { font-size: clamp(38px, 5vw, 66px); line-height: 1.1; }
-.bt-nombre { align-self: center; color: var(--muted); font-size: 12px; }
 .bt-hero { display: flex; justify-content: center; align-items: flex-end; min-width: 0; }
 .bt-hero img { display: block; height: auto; }
 .bt-hero .bt-panel { width: 75.2%; max-width: 416px; }

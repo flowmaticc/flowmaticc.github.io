@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/hy.txt
 pronto: Շուտով
-sin_nombre: Անունը կհայտարարվի
 hero:
   kicker: Մարտկոց և կառավարում
   title_pre: Ձեր Bluetooth սարքերը
@@ -47,7 +46,7 @@ faq:
   - label: Առաջին քայլերը
     items:
     - q: Ե՞րբ կթողարկվի և ինչպե՞ս կկոչվի։
-      a: Փորձարկման վերջին փուլում է։ Անունը դեռ ընտրում ենք, և այն կհրապարակվի Microsoft Store-ում։
+      a: Փորձարկման վերջին փուլում է և կհրապարակվի Microsoft Store-ում։
     - q: Windows-ի ո՞ր տարբերակներում է աշխատում։
       a: 64-բիթանոց Windows 10-ում և Windows 11-ում։ Այլ բան տեղադրել պետք չէ։
     - q: Ի՞նչ լեզուներով է հասանելի։

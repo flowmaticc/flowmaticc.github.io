@@ -1,5 +1,4 @@
 Em breve
-Nome a anunciar
 Bateria e controle
 Seus dispositivos Bluetooth,
 sempre à vista.
@@ -37,7 +36,7 @@ Antes de começar.
 Mais dúvidas? Veja a ajuda completa
 Primeiros passos
 Quando será lançado e como vai se chamar?
-Está na fase final de testes. Ainda estamos escolhendo o nome, e será publicado na Microsoft Store.
+Está na fase final de testes e será publicado na Microsoft Store.
 Em quais versões do Windows funciona?
 No Windows 10 e no Windows 11 de 64 bits. Não é preciso instalar mais nada.
 Em quais idiomas está disponível?

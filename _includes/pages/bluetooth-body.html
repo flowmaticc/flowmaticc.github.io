@@ -1,5 +1,5 @@
 {%- comment -%}
-  Widget de Bluetooth para Windows, sin nombre todavía. Textos: _data/bluetooth/<idioma>.yml, que genera
+  Ba-Thoot, el widget de Bluetooth para Windows. Textos: _data/bluetooth/<idioma>.yml, que genera
   _herramientas/bluetooth.py. El nombre y el enlace de la Store salen de _data/herramientas.yml.
 {%- endcomment -%}
 {%- assign l = page.lang | default: 'es' -%}
@@ -13,7 +13,7 @@
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": {% if h.sin_nombre %}{{ page.title | jsonify }}{% else %}{{ h.nombre | jsonify }}{% endif %},
+  "name": {{ h.nombre | jsonify }},
   "operatingSystem": "Windows",
   "applicationCategory": "UtilitiesApplication",
   "description": {{ page.description | jsonify }},
@@ -41,14 +41,11 @@
 <div class="hero-decor"></div>
 <div class="container hero-grid">
   <div>
-    <div class="hero-kicker">/ {{ t.hero.kicker }}</div>
+    <div class="hero-kicker">/ {{ h.nombre }} · {{ t.hero.kicker }}</div>
     <h1 class="bt-h1">{{ t.hero.title_pre }} <span>{{ t.hero.title_highlight }}</span></h1>
     <div class="hero-copy"><p>{{ t.hero.copy_1 }}</p><p>{{ t.hero.copy_2 }}</p></div>
     <div class="hero-actions">
       {% include bluetooth-store.html clase="button-secondary" donde="inicio" %}
-      {%- if h.sin_nombre %}
-      <span class="bt-nombre">{{ t.sin_nombre }}</span>
-      {%- endif %}
     </div>
   </div>
   <div class="bt-hero" aria-hidden="true">

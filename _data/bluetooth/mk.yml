@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/mk.txt
 pronto: Наскоро
-sin_nombre: Името допрва ќе се објави
 hero:
   kicker: Батерија и управување
   title_pre: Вашите Bluetooth уреди
@@ -47,7 +46,7 @@ faq:
   - label: Први чекори
     items:
     - q: Кога ќе излезе и како ќе се вика?
-      a: Во завршна фаза на тестирање е. Сѐ уште го избираме името, а ќе биде објавен во Microsoft Store.
+      a: Во завршна фаза на тестирање е и ќе биде објавен во Microsoft Store.
     - q: На кои верзии на Windows работи?
       a: На 64-битните Windows 10 и Windows 11. Не треба да инсталирате ништо друго.
     - q: На кои јазици е достапен?

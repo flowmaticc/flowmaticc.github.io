@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/de.txt
 pronto: Demnächst
-sin_nombre: Name folgt
 hero:
   kicker: Akku und Steuerung
   title_pre: Ihre Bluetooth-Geräte,
@@ -47,7 +46,7 @@ faq:
   - label: Erste Schritte
     items:
     - q: Wann erscheint es und wie wird es heißen?
-      a: Es ist in der letzten Testphase. Den Namen suchen wir noch aus, und erscheinen wird es im Microsoft Store.
+      a: Es ist in der letzten Testphase und wird im Microsoft Store erscheinen.
     - q: Mit welchen Windows-Versionen funktioniert es?
       a: Mit Windows 10 und Windows 11 in der 64-Bit-Version. Weiter muss nichts installiert werden.
     - q: In welchen Sprachen gibt es das Widget?

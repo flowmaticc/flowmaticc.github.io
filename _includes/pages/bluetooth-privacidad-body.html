@@ -1,13 +1,14 @@
 {%- assign s = site.data.i18n[page.lang].sitio | default: site.data.i18n.es.sitio -%}
 {%- assign t = site.data.bluetooth[page.lang] | default: site.data.bluetooth.es -%}
+{%- assign h = site.data.herramientas | where: 'id', 'bluetooth' | first -%}
 {%- assign p = t.priv -%}
 {%- if page.lang == 'es' or page.lang == nil -%}{%- assign lg = '/legal/' -%}{%- else -%}{%- assign lg = '/en/legal/' -%}{%- endif -%}
-<div class="doc-badge">{{ t.hero.kicker }}</div>
+<div class="doc-badge">{{ h.nombre }}</div>
 <h1>{{ p.title }}</h1>
 <p class="meta">{{ p.fecha }}: {{ p.dia }} · Flowmaticc</p>
 <div class="alert">{{ p.resumen }}</div>
 {%- if page.lang != 'es' %}
-<p>{{ p.prevalece }} <a href="/bluetooth/privacidad/" lang="es" hreflang="es">Español</a></p>
+<p>{{ p.prevalece }} <a href="/ba-thoot/privacidad/" lang="es" hreflang="es">Español</a></p>
 {%- endif %}
 <hr class="divider">
 <section><h2>{{ p.quien }}</h2>

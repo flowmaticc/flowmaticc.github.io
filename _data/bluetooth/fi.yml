@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/fi.txt
 pronto: Tulossa pian
-sin_nombre: Nimi julkistetaan myöhemmin
 hero:
   kicker: Akku ja ohjaus
   title_pre: Bluetooth-laitteesi
@@ -47,7 +46,7 @@ faq:
   - label: Alkuun
     items:
     - q: Milloin se julkaistaan ja mikä sen nimeksi tulee?
-      a: Se on viimeisessä testausvaiheessa. Valitsemme vielä nimeä, ja se julkaistaan Microsoft Storessa.
+      a: Se on viimeisessä testausvaiheessa, ja se julkaistaan Microsoft Storessa.
     - q: Missä Windows-versioissa se toimii?
       a: 64-bittisissä Windows 10:ssä ja Windows 11:ssä. Muuta ei tarvitse asentaa.
     - q: Millä kielillä se on saatavilla?

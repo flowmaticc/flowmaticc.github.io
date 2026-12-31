@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/id.txt
 pronto: Segera hadir
-sin_nombre: Nama akan diumumkan
 hero:
   kicker: Baterai dan kontrol
   title_pre: Perangkat Bluetooth Anda,
@@ -47,7 +46,7 @@ faq:
   - label: Langkah pertama
     items:
     - q: Kapan dirilis dan apa namanya?
-      a: Widget ini dalam tahap akhir pengujian. Kami masih memilih namanya, dan akan dirilis di Microsoft Store.
+      a: Widget ini dalam tahap akhir pengujian dan akan dirilis di Microsoft Store.
     - q: Di versi Windows apa saja widget ini berjalan?
       a: Di Windows 10 dan Windows 11 64-bit. Tidak perlu memasang apa pun lagi.
     - q: Tersedia dalam bahasa apa saja?

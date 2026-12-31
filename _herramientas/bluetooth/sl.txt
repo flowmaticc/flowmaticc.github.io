@@ -1,5 +1,4 @@
 Kmalu
-Ime bo znano pozneje
 Baterija in upravljanje
 Vaše naprave Bluetooth,
 vedno na očeh.
@@ -37,7 +36,7 @@ Preden začnete.
 Še kakšno vprašanje? Oglejte si celotno pomoč
 Prvi koraki
 Kdaj bo na voljo in kako se bo imenoval?
-Je v zadnji fazi preizkušanja. Ime še izbiramo, objavljen pa bo v trgovini Microsoft Store.
+Je v zadnji fazi preizkušanja, objavljen pa bo v trgovini Microsoft Store.
 V katerih različicah sistema Windows deluje?
 V 64-bitnih Windows 10 in Windows 11. Ničesar drugega ni treba namestiti.
 V katerih jezikih je na voljo?

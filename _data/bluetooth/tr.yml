@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/tr.txt
 pronto: Çok yakında
-sin_nombre: Adı açıklanacak
 hero:
   kicker: Pil ve denetim
   title_pre: Bluetooth aygıtlarınız
@@ -47,7 +46,7 @@ faq:
   - label: İlk adımlar
     items:
     - q: Ne zaman çıkacak ve adı ne olacak?
-      a: Son test aşamasında. Adını hâlâ seçiyoruz; Microsoft Store'da yayımlanacak.
+      a: Son test aşamasında ve Microsoft Store'da yayımlanacak.
     - q: Hangi Windows sürümlerinde çalışır?
       a: 64 bit Windows 10 ve Windows 11'de. Başka bir şey yüklemeniz gerekmez.
     - q: Hangi dillerde kullanılabilir?

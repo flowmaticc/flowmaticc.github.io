@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/ja.txt
 pronto: 近日公開
-sin_nombre: 名前は未定
 hero:
   kicker: バッテリーと操作
   title_pre: あなたの Bluetooth 機器を、
@@ -47,7 +46,7 @@ faq:
   - label: はじめに
     items:
     - q: いつ公開されますか? 名前は?
-      a: 現在は最終テストの段階です。名前は検討中で、Microsoft Store で公開します。
+      a: 現在は最終テストの段階で、Microsoft Store で公開します。
     - q: どのバージョンの Windows で動きますか?
       a: 64 ビット版の Windows 10 と Windows 11 です。ほかに何もインストールする必要はありません。
     - q: どの言語に対応していますか?

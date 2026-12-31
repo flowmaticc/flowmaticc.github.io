@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/bn.txt
 pronto: শীঘ্রই আসছে
-sin_nombre: নাম পরে জানানো হবে
 hero:
   kicker: ব্যাটারি ও নিয়ন্ত্রণ
   title_pre: আপনার Bluetooth ডিভাইস,
@@ -47,7 +46,7 @@ faq:
   - label: প্রথম ধাপ
     items:
     - q: এটি কবে আসবে এবং নাম কী হবে?
-      a: এটি পরীক্ষার শেষ পর্যায়ে আছে। নাম এখনও বাছাই চলছে, আর এটি Microsoft Store-এ প্রকাশিত হবে।
+      a: এটি পরীক্ষার শেষ পর্যায়ে আছে এবং Microsoft Store-এ প্রকাশিত হবে।
     - q: এটি Windows-এর কোন সংস্করণে চলে?
       a: 64-বিট Windows 10 ও Windows 11-এ। আর কিছু ইনস্টল করতে হয় না।
     - q: এটি কোন কোন ভাষায় পাওয়া যায়?

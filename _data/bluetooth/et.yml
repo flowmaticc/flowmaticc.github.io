@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/et.txt
 pronto: Peagi tulekul
-sin_nombre: Nimi avaldatakse hiljem
 hero:
   kicker: Aku ja juhtimine
   title_pre: Sinu Bluetooth-seadmed
@@ -47,7 +46,7 @@ faq:
   - label: Esimesed sammud
     items:
     - q: Millal see ilmub ja mis selle nimeks saab?
-      a: See on viimases testimisjärgus. Nime alles valime ja see avaldatakse Microsoft Store'is.
+      a: See on viimases testimisjärgus ja see avaldatakse Microsoft Store'is.
     - q: Millistes Windowsi versioonides see töötab?
       a: 64-bitistes Windows 10-s ja Windows 11-s. Midagi muud pole vaja paigaldada.
     - q: Mis keeltes see saadaval on?

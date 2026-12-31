@@ -1,5 +1,4 @@
 Së shpejti
-Emri do të njoftohet
 Bateria dhe kontrolli
 Pajisjet tuaja Bluetooth,
 gjithmonë para syve.
@@ -37,7 +36,7 @@ Para se të filloni.
 Keni pyetje të tjera? Shihni ndihmën e plotë
 Hapat e parë
 Kur del dhe si do të quhet?
-Është në fazën e fundit të testimit. Emrin po e zgjedhim ende dhe do të publikohet në Microsoft Store.
+Është në fazën e fundit të testimit dhe do të publikohet në Microsoft Store.
 Në cilat versione të Windows punon?
 Në Windows 10 dhe Windows 11 64-bit. Nuk duhet të instaloni asgjë tjetër.
 Në cilat gjuhë ofrohet?

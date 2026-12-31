@@ -1,5 +1,4 @@
 Demnächst
-Name folgt
 Akku und Steuerung
 Ihre Bluetooth-Geräte,
 immer im Blick.
@@ -37,7 +36,7 @@ Bevor Sie anfangen.
 Noch Fragen? Zur vollständigen Hilfe
 Erste Schritte
 Wann erscheint es und wie wird es heißen?
-Es ist in der letzten Testphase. Den Namen suchen wir noch aus, und erscheinen wird es im Microsoft Store.
+Es ist in der letzten Testphase und wird im Microsoft Store erscheinen.
 Mit welchen Windows-Versionen funktioniert es?
 Mit Windows 10 und Windows 11 in der 64-Bit-Version. Weiter muss nichts installiert werden.
 In welchen Sprachen gibt es das Widget?

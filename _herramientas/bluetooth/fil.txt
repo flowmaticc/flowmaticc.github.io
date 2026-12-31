@@ -1,5 +1,4 @@
 Malapit na
-Iaanunsyo pa ang pangalan
 Baterya at kontrol
 Ang mga Bluetooth device mo,
 laging kita.
@@ -37,7 +36,7 @@ Bago ka magsimula.
 May iba pang tanong? Tingnan ang buong tulong
 Mga unang hakbang
 Kailan ito lalabas at ano ang magiging pangalan?
-Nasa huling yugto na ito ng pagsubok. Pinipili pa namin ang pangalan, at ilalabas ito sa Microsoft Store.
+Nasa huling yugto na ito ng pagsubok at ilalabas ito sa Microsoft Store.
 Sa anong mga bersyon ng Windows ito gumagana?
 Sa 64-bit na Windows 10 at Windows 11. Wala nang ibang kailangang i-install.
 Sa anong mga wika ito available?

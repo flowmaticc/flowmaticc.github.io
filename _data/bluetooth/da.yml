@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/da.txt
 pronto: Kommer snart
-sin_nombre: Navnet følger
 hero:
   kicker: Batteri og styring
   title_pre: Dine Bluetooth-enheder,
@@ -47,7 +46,7 @@ faq:
   - label: Kom godt i gang
     items:
     - q: Hvornår udkommer den, og hvad kommer den til at hedde?
-      a: Den er i den sidste testfase. Vi er stadig ved at vælge navnet, og den udkommer i Microsoft Store.
+      a: Den er i den sidste testfase og udkommer i Microsoft Store.
     - q: Hvilke versioner af Windows virker den på?
       a: På Windows 10 og Windows 11 i 64-bit. Du behøver ikke installere andet.
     - q: Hvilke sprog findes den på?

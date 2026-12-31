@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/ta.txt
 pronto: விரைவில்
-sin_nombre: பெயர் பின்னர் அறிவிக்கப்படும்
 hero:
   kicker: பேட்டரி மற்றும் கட்டுப்பாடு
   title_pre: உங்கள் Bluetooth சாதனங்கள்,
@@ -47,7 +46,7 @@ faq:
   - label: முதல் படிகள்
     items:
     - q: இது எப்போது வரும், பெயர் என்ன?
-      a: இறுதிச் சோதனைக் கட்டத்தில் உள்ளது. பெயரை இன்னும் தேர்ந்தெடுத்து வருகிறோம்; Microsoft Store-இல் வெளியாகும்.
+      a: இறுதிச் சோதனைக் கட்டத்தில் உள்ளது; Microsoft Store-இல் வெளியாகும்.
     - q: எந்த Windows பதிப்புகளில் இயங்கும்?
       a: 64-பிட் Windows 10 மற்றும் Windows 11-இல். வேறு எதையும் நிறுவத் தேவையில்லை.
     - q: எந்த மொழிகளில் கிடைக்கும்?

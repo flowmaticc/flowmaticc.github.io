@@ -1,5 +1,4 @@
 Akan datang
-Nama akan diumumkan
 Bateri dan kawalan
 Peranti Bluetooth anda,
 sentiasa kelihatan.
@@ -37,7 +36,7 @@ Sebelum anda bermula.
 Ada soalan lain? Lihat bantuan penuh
 Langkah pertama
 Bilakah ia dikeluarkan dan apakah namanya?
-Ia dalam fasa akhir ujian. Kami masih memilih namanya, dan ia akan diterbitkan di Microsoft Store.
+Ia dalam fasa akhir ujian dan akan diterbitkan di Microsoft Store.
 Pada versi Windows manakah ia berfungsi?
 Pada Windows 10 dan Windows 11 64-bit. Anda tidak perlu memasang apa-apa lagi.
 Dalam bahasa apakah ia tersedia?

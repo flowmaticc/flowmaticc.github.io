@@ -1,5 +1,4 @@
 Hamarosan
-A név később derül ki
 Akkumulátor és vezérlés
 Bluetooth-eszközei
 mindig szem előtt.
@@ -37,7 +36,7 @@ Mielőtt elkezdi.
 További kérdései vannak? Nézze meg a teljes súgót
 Első lépések
 Mikor jelenik meg, és mi lesz a neve?
-A tesztelés utolsó szakaszában van. A nevet még válogatjuk, és a Microsoft Store-ban fog megjelenni.
+A tesztelés utolsó szakaszában van, és a Microsoft Store-ban fog megjelenni.
 A Windows mely verzióin működik?
 A 64 bites Windows 10 és Windows 11 rendszeren. Semmi mást nem kell telepíteni.
 Milyen nyelveken érhető el?

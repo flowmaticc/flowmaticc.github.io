@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/km.txt
 pronto: ឆាប់ៗនេះ
-sin_nombre: ឈ្មោះនឹងប្រកាសពេលក្រោយ
 hero:
   kicker: ថ្ម និងការគ្រប់គ្រង
   title_pre: ឧបករណ៍ Bluetooth របស់អ្នក
@@ -47,7 +46,7 @@ faq:
   - label: ជំហានដំបូង
     items:
     - q: តើវាចេញនៅពេលណា ហើយមានឈ្មោះអ្វី?
-      a: វាស្ថិតក្នុងវគ្គសាកល្បងចុងក្រោយ។ យើងកំពុងជ្រើសឈ្មោះនៅឡើយ ហើយវានឹងចេញផ្សាយនៅលើ Microsoft Store។
+      a: វាស្ថិតក្នុងវគ្គសាកល្បងចុងក្រោយ ហើយវានឹងចេញផ្សាយនៅលើ Microsoft Store។
     - q: តើវាដំណើរការលើ Windows កំណែណាខ្លះ?
       a: លើ Windows 10 និង Windows 11 ប្រភេទ 64 ប៊ីត។ មិនចាំបាច់ដំឡើងអ្វីផ្សេងទៀតទេ។
     - q: តើមានភាសាអ្វីខ្លះ?

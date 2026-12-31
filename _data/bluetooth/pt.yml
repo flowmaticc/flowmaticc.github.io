@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/pt.txt
 pronto: Em breve
-sin_nombre: Nome a anunciar
 hero:
   kicker: Bateria e controle
   title_pre: Seus dispositivos Bluetooth,
@@ -47,7 +46,7 @@ faq:
   - label: Primeiros passos
     items:
     - q: Quando será lançado e como vai se chamar?
-      a: Está na fase final de testes. Ainda estamos escolhendo o nome, e será publicado na Microsoft Store.
+      a: Está na fase final de testes e será publicado na Microsoft Store.
     - q: Em quais versões do Windows funciona?
       a: No Windows 10 e no Windows 11 de 64 bits. Não é preciso instalar mais nada.
     - q: Em quais idiomas está disponível?

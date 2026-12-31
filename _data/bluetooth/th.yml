@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/th.txt
 pronto: เร็ว ๆ นี้
-sin_nombre: รอประกาศชื่อ
 hero:
   kicker: แบตเตอรี่และการควบคุม
   title_pre: อุปกรณ์ Bluetooth ของคุณ
@@ -47,7 +46,7 @@ faq:
   - label: เริ่มต้นใช้งาน
     items:
     - q: จะออกเมื่อไรและชื่ออะไร
-      a: อยู่ในขั้นทดสอบสุดท้าย เรายังเลือกชื่ออยู่ และจะเผยแพร่ใน Microsoft Store
+      a: อยู่ในขั้นทดสอบสุดท้าย และจะเผยแพร่ใน Microsoft Store
     - q: ใช้กับ Windows รุ่นใดได้บ้าง
       a: Windows 10 และ Windows 11 แบบ 64 บิต ไม่ต้องติดตั้งอะไรเพิ่ม
     - q: มีภาษาอะไรบ้าง

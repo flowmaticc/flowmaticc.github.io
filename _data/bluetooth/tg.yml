@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/tg.txt
 pronto: Ба наздикӣ
-sin_nombre: Ном баъдтар эълон мешавад
 hero:
   kicker: Батарея ва идора
   title_pre: Дастгоҳҳои Bluetooth-и шумо
@@ -47,7 +46,7 @@ faq:
   - label: Қадамҳои аввал
     items:
     - q: Он кай мебарояд ва чӣ ном хоҳад дошт?
-      a: Дар марҳилаи охири санҷиш аст. Номро ҳанӯз интихоб мекунем ва он дар Microsoft Store нашр мешавад.
+      a: Дар марҳилаи охири санҷиш аст ва дар Microsoft Store нашр мешавад.
     - q: Дар кадом версияҳои Windows кор мекунад?
       a: Дар Windows 10 ва Windows 11-и 64-бита. Насби чизи дигар лозим нест.
     - q: Бо кадом забонҳо дастрас аст?

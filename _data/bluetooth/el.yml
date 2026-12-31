@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/el.txt
 pronto: Σύντομα
-sin_nombre: Το όνομα θα ανακοινωθεί
 hero:
   kicker: Μπαταρία και έλεγχος
   title_pre: Οι συσκευές Bluetooth σας,
@@ -47,7 +46,7 @@ faq:
   - label: Πρώτα βήματα
     items:
     - q: Πότε θα κυκλοφορήσει και πώς θα λέγεται;
-      a: Βρίσκεται στο τελικό στάδιο δοκιμών. Επιλέγουμε ακόμη το όνομα και θα δημοσιευτεί στο Microsoft Store.
+      a: Βρίσκεται στο τελικό στάδιο δοκιμών και θα δημοσιευτεί στο Microsoft Store.
     - q: Σε ποιες εκδόσεις των Windows λειτουργεί;
       a: Σε Windows 10 και Windows 11 των 64 bit. Δεν χρειάζεται να εγκαταστήσετε τίποτα άλλο.
     - q: Σε ποιες γλώσσες διατίθεται;

@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/cs.txt
 pronto: Již brzy
-sin_nombre: Název bude oznámen
 hero:
   kicker: Baterie a ovládání
   title_pre: Vaše zařízení Bluetooth
@@ -47,7 +46,7 @@ faq:
   - label: První kroky
     items:
     - q: Kdy vyjde a jak se bude jmenovat?
-      a: Je v závěrečné fázi testování. Název ještě vybíráme a vyjde v Microsoft Store.
+      a: Je v závěrečné fázi testování a vyjde v Microsoft Store.
     - q: Na kterých verzích Windows funguje?
       a: Na 64bitových Windows 10 a Windows 11. Nic dalšího není potřeba instalovat.
     - q: V jakých jazycích je k dispozici?

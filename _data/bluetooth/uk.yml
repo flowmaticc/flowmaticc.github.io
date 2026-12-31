@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/uk.txt
 pronto: Незабаром
-sin_nombre: Назву оголосимо згодом
 hero:
   kicker: Заряд і керування
   title_pre: Ваші пристрої Bluetooth
@@ -47,7 +46,7 @@ faq:
   - label: Перші кроки
     items:
     - q: Коли він вийде і як називатиметься?
-      a: Триває останній етап тестування. Назву ще обираємо, а вийде він у Microsoft Store.
+      a: Триває останній етап тестування, а вийде він у Microsoft Store.
     - q: На яких версіях Windows він працює?
       a: На 64-розрядних Windows 10 і Windows 11. Більше нічого встановлювати не потрібно.
     - q: Якими мовами він доступний?

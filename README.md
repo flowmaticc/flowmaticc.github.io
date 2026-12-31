@@ -35,12 +35,12 @@
 
 ## Próximamente
 
-### [Widget de Bluetooth](https://flowmaticc.github.io/bluetooth/) · Windows
+### [Ba-Thoot](https://flowmaticc.github.io/ba-thoot/) · Windows
 
-La batería de tus auriculares, mandos y teclados siempre a la vista, y conectar o desconectar con un clic. Nombre por anunciar.
+**Tus dispositivos Bluetooth, siempre a la vista.** La batería de tus auriculares, mandos y teclados en un pequeño widget, y conectar o desconectar con un clic.
 
 <p align="center">
-  <a href="https://flowmaticc.github.io/bluetooth/"><img src="img/bluetooth/es/panel.webp" alt="Panel del widget de Bluetooth con la batería de cada dispositivo" width="380"></a>
+  <a href="https://flowmaticc.github.io/ba-thoot/"><img src="img/bluetooth/es/panel.webp" alt="Panel de Ba-Thoot con la batería de cada dispositivo" width="380"></a>
 </p>
 
 ## Guías

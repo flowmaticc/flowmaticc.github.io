@@ -1,5 +1,4 @@
 În curând
-Numele va fi anunțat
 Baterie și control
 Dispozitivele tale Bluetooth,
 mereu la vedere.
@@ -37,7 +36,7 @@ Unii producători nu comunică nivelul bateriei, iar noi nu am putut testa înc�
 Mai ai întrebări? Vezi ajutorul complet
 Primii pași
 Când apare și cum se va numi?
-Este în faza finală de testare. Încă alegem numele și va fi publicat în Microsoft Store.
+Este în faza finală de testare și va fi publicat în Microsoft Store.
 Pe ce versiuni de Windows funcționează?
 Pe Windows 10 și Windows 11 pe 64 de biți. Nu trebuie să instalezi nimic altceva.
 În ce limbi este disponibil?

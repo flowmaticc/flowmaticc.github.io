@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/fil.txt
 pronto: Malapit na
-sin_nombre: Iaanunsyo pa ang pangalan
 hero:
   kicker: Baterya at kontrol
   title_pre: Ang mga Bluetooth device mo,
@@ -47,7 +46,7 @@ faq:
   - label: Mga unang hakbang
     items:
     - q: Kailan ito lalabas at ano ang magiging pangalan?
-      a: Nasa huling yugto na ito ng pagsubok. Pinipili pa namin ang pangalan, at ilalabas ito sa Microsoft Store.
+      a: Nasa huling yugto na ito ng pagsubok at ilalabas ito sa Microsoft Store.
     - q: Sa anong mga bersyon ng Windows ito gumagana?
       a: Sa 64-bit na Windows 10 at Windows 11. Wala nang ibang kailangang i-install.
     - q: Sa anong mga wika ito available?

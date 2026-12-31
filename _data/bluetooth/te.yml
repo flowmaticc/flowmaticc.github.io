@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/te.txt
 pronto: త్వరలో వస్తోంది
-sin_nombre: పేరు తర్వాత ప్రకటిస్తాం
 hero:
   kicker: బ్యాటరీ మరియు నియంత్రణ
   title_pre: మీ Bluetooth పరికరాలు,
@@ -47,7 +46,7 @@ faq:
   - label: మొదటి అడుగులు
     items:
     - q: ఇది ఎప్పుడు వస్తుంది, పేరు ఏమిటి?
-      a: ఇది చివరి పరీక్షా దశలో ఉంది. పేరును ఇంకా ఎంచుకుంటున్నాం, ఇది Microsoft Storeలో విడుదలవుతుంది.
+      a: ఇది చివరి పరీక్షా దశలో ఉంది, Microsoft Storeలో విడుదలవుతుంది.
     - q: ఇది ఏ Windows వెర్షన్‌లలో పనిచేస్తుంది?
       a: 64-బిట్ Windows 10 మరియు Windows 11లో. మరేదీ ఇన్‌స్టాల్ చేయాల్సిన అవసరం లేదు.
     - q: ఇది ఏ భాషల్లో అందుబాటులో ఉంది?

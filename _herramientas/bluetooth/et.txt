@@ -1,5 +1,4 @@
 Peagi tulekul
-Nimi avaldatakse hiljem
 Aku ja juhtimine
 Sinu Bluetooth-seadmed
 alati silma all.
@@ -37,7 +36,7 @@ Enne alustamist.
 Veel küsimusi? Vaata kogu abi
 Esimesed sammud
 Millal see ilmub ja mis selle nimeks saab?
-See on viimases testimisjärgus. Nime alles valime ja see avaldatakse Microsoft Store'is.
+See on viimases testimisjärgus ja see avaldatakse Microsoft Store'is.
 Millistes Windowsi versioonides see töötab?
 64-bitistes Windows 10-s ja Windows 11-s. Midagi muud pole vaja paigaldada.
 Mis keeltes see saadaval on?

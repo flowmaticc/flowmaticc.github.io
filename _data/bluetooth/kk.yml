@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/kk.txt
 pronto: Жақында
-sin_nombre: Атауы кейін жарияланады
 hero:
   kicker: Батарея және басқару
   title_pre: Bluetooth құрылғыларыңыз
@@ -47,7 +46,7 @@ faq:
   - label: Алғашқы қадамдар
     items:
     - q: Ол қашан шығады және қалай аталады?
-      a: Сынақтың соңғы кезеңінде. Атауын әлі таңдап жатырмыз, ол Microsoft Store дүкенінде жарияланады.
+      a: Сынақтың соңғы кезеңінде және Microsoft Store дүкенінде жарияланады.
     - q: Windows жүйесінің қай нұсқаларында жұмыс істейді?
       a: 64 биттік Windows 10 және Windows 11 жүйелерінде. Басқа ештеңе орнатудың қажеті жоқ.
     - q: Қандай тілдерде қолжетімді?

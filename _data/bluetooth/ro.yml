@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/ro.txt
 pronto: În curând
-sin_nombre: Numele va fi anunțat
 hero:
   kicker: Baterie și control
   title_pre: Dispozitivele tale Bluetooth,
@@ -47,7 +46,7 @@ faq:
   - label: Primii pași
     items:
     - q: Când apare și cum se va numi?
-      a: Este în faza finală de testare. Încă alegem numele și va fi publicat în Microsoft Store.
+      a: Este în faza finală de testare și va fi publicat în Microsoft Store.
     - q: Pe ce versiuni de Windows funcționează?
       a: Pe Windows 10 și Windows 11 pe 64 de biți. Nu trebuie să instalezi nimic altceva.
     - q: În ce limbi este disponibil?

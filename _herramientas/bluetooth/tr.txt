@@ -1,5 +1,4 @@
 Çok yakında
-Adı açıklanacak
 Pil ve denetim
 Bluetooth aygıtlarınız
 hep göz önünde.
@@ -37,7 +36,7 @@ Başlamadan önce.
 Başka sorunuz mu var? Tüm yardıma bakın
 İlk adımlar
 Ne zaman çıkacak ve adı ne olacak?
-Son test aşamasında. Adını hâlâ seçiyoruz; Microsoft Store'da yayımlanacak.
+Son test aşamasında ve Microsoft Store'da yayımlanacak.
 Hangi Windows sürümlerinde çalışır?
 64 bit Windows 10 ve Windows 11'de. Başka bir şey yüklemeniz gerekmez.
 Hangi dillerde kullanılabilir?

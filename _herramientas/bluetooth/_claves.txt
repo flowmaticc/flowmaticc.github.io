@@ -1,5 +1,4 @@
 pronto
-sin_nombre
 hero.kicker
 hero.title_pre
 hero.title_highlight

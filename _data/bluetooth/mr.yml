@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/mr.txt
 pronto: लवकरच येत आहे
-sin_nombre: नाव नंतर जाहीर होईल
 hero:
   kicker: बॅटरी आणि नियंत्रण
   title_pre: तुमची Bluetooth डिव्हाइस,
@@ -47,7 +46,7 @@ faq:
   - label: पहिली पावले
     items:
     - q: ते कधी येईल आणि त्याचे नाव काय असेल?
-      a: ते चाचणीच्या अंतिम टप्प्यात आहे. नाव अजून निवडत आहोत आणि ते Microsoft Store वर प्रकाशित होईल.
+      a: ते चाचणीच्या अंतिम टप्प्यात आहे आणि ते Microsoft Store वर प्रकाशित होईल.
     - q: ते Windows च्या कोणत्या आवृत्त्यांवर चालते?
       a: 64-बिट Windows 10 आणि Windows 11 वर. दुसरे काहीही इंस्टॉल करावे लागत नाही.
     - q: ते कोणत्या भाषांमध्ये उपलब्ध आहे?

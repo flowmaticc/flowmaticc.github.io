@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/si.txt
 pronto: ළඟදීම
-sin_nombre: නම පසුව දැනුම් දෙනු ලැබේ
 hero:
   kicker: බැටරිය සහ පාලනය
   title_pre: ඔබේ Bluetooth උපාංග,
@@ -47,7 +46,7 @@ faq:
   - label: පළමු පියවර
     items:
     - q: එය නිකුත් වන්නේ කවදාද, නම කුමක්ද?
-      a: එය අවසන් පරීක්ෂණ අදියරේ පවතී. අපි තවමත් නම තෝරමින් සිටින අතර එය Microsoft Store හි නිකුත් වේ.
+      a: එය අවසන් පරීක්ෂණ අදියරේ පවතින අතර එය Microsoft Store හි නිකුත් වේ.
     - q: එය ක්‍රියා කරන්නේ කුමන Windows අනුවාදවලද?
       a: 64-බිට් Windows 10 සහ Windows 11 හි. වෙනත් කිසිවක් ස්ථාපනය කිරීමට අවශ්‍ය නැත.
     - q: එය ලබා ගත හැක්කේ කුමන භාෂාවලින්ද?

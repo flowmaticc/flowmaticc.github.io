@@ -1,5 +1,4 @@
 Tez orada
-Nomi keyinroq eʼlon qilinadi
 Batareya va boshqaruv
 Bluetooth qurilmalaringiz
 doim koʻz oldingizda.
@@ -37,7 +36,7 @@ Boshlashdan oldin.
 Yana savollar bormi? Toʻliq yordamni koʻring
 Birinchi qadamlar
 U qachon chiqadi va nomi nima boʻladi?
-Sinovning oxirgi bosqichida. Nomini hali tanlayapmiz, u Microsoft Storeʼda chiqadi.
+Sinovning oxirgi bosqichida, u Microsoft Storeʼda chiqadi.
 Windowsʼning qaysi versiyalarida ishlaydi?
 64 bitli Windows 10 va Windows 11 da. Boshqa hech narsa oʻrnatish shart emas.
 Qaysi tillarda mavjud?

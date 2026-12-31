@@ -1,5 +1,4 @@
 Uskoro
-Naziv uskoro
 Baterija i upravljanje
 Vaši Bluetooth uređaji,
 uvek na vidiku.
@@ -37,7 +36,7 @@ Pre početka.
 Još pitanja? Pogledajte celu pomoć
 Prvi koraci
 Kada izlazi i kako će se zvati?
-U završnoj je fazi testiranja. Naziv još biramo, a biće objavljen u Microsoft Store-u.
+U završnoj je fazi testiranja i biće objavljen u Microsoft Store-u.
 Na kojim verzijama Windowsa radi?
 Na 64-bitnim Windows 10 i Windows 11. Ne treba instalirati ništa drugo.
 Na kojim jezicima je dostupan?

@@ -1,5 +1,4 @@
 Drīzumā
-Nosaukums tiks paziņots
 Baterija un vadība
 Jūsu Bluetooth ierīces
 vienmēr redzamas.
@@ -37,7 +36,7 @@ Pirms sākat.
 Vēl jautājumi? Skatiet pilno palīdzību
 Pirmie soļi
 Kad tas iznāks, un kā to sauks?
-Notiek pēdējais testēšanas posms. Nosaukumu vēl izvēlamies, un tas tiks publicēts Microsoft Store.
+Notiek pēdējais testēšanas posms, un tas tiks publicēts Microsoft Store.
 Kurās Windows versijās tas darbojas?
 64 bitu sistēmās Windows 10 un Windows 11. Nekas cits nav jāinstalē.
 Kādās valodās tas ir pieejams?

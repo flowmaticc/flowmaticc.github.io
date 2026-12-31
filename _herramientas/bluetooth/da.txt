@@ -1,5 +1,4 @@
 Kommer snart
-Navnet følger
 Batteri og styring
 Dine Bluetooth-enheder,
 altid i sigte.
@@ -37,7 +36,7 @@ Før du går i gang.
 Flere spørgsmål? Se hele hjælpen
 Kom godt i gang
 Hvornår udkommer den, og hvad kommer den til at hedde?
-Den er i den sidste testfase. Vi er stadig ved at vælge navnet, og den udkommer i Microsoft Store.
+Den er i den sidste testfase og udkommer i Microsoft Store.
 Hvilke versioner af Windows virker den på?
 På Windows 10 og Windows 11 i 64-bit. Du behøver ikke installere andet.
 Hvilke sprog findes den på?

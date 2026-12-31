@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/lv.txt
 pronto: Drīzumā
-sin_nombre: Nosaukums tiks paziņots
 hero:
   kicker: Baterija un vadība
   title_pre: Jūsu Bluetooth ierīces
@@ -47,7 +46,7 @@ faq:
   - label: Pirmie soļi
     items:
     - q: Kad tas iznāks, un kā to sauks?
-      a: Notiek pēdējais testēšanas posms. Nosaukumu vēl izvēlamies, un tas tiks publicēts Microsoft Store.
+      a: Notiek pēdējais testēšanas posms, un tas tiks publicēts Microsoft Store.
     - q: Kurās Windows versijās tas darbojas?
       a: 64 bitu sistēmās Windows 10 un Windows 11. Nekas cits nav jāinstalē.
     - q: Kādās valodās tas ir pieejams?

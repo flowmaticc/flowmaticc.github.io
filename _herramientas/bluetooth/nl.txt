@@ -1,5 +1,4 @@
 Binnenkort
-Naam volgt nog
 Batterij en bediening
 Je Bluetooth-apparaten,
 altijd in beeld.
@@ -37,7 +36,7 @@ Voordat je begint.
 Meer vragen? Bekijk de volledige hulp
 Aan de slag
 Wanneer komt hij uit en hoe gaat hij heten?
-Hij zit in de laatste testfase. We zijn de naam nog aan het kiezen, en hij verschijnt in de Microsoft Store.
+Hij zit in de laatste testfase en verschijnt in de Microsoft Store.
 Op welke versies van Windows werkt hij?
 Op Windows 10 en Windows 11, 64-bits. Je hoeft verder niets te installeren.
 In welke talen is hij beschikbaar?

@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/nl.txt
 pronto: Binnenkort
-sin_nombre: Naam volgt nog
 hero:
   kicker: Batterij en bediening
   title_pre: Je Bluetooth-apparaten,
@@ -47,7 +46,7 @@ faq:
   - label: Aan de slag
     items:
     - q: Wanneer komt hij uit en hoe gaat hij heten?
-      a: Hij zit in de laatste testfase. We zijn de naam nog aan het kiezen, en hij verschijnt in de Microsoft Store.
+      a: Hij zit in de laatste testfase en verschijnt in de Microsoft Store.
     - q: Op welke versies van Windows werkt hij?
       a: Op Windows 10 en Windows 11, 64-bits. Je hoeft verder niets te installeren.
     - q: In welke talen is hij beschikbaar?

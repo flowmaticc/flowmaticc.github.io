@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/ko.txt
 pronto: 곧 출시
-sin_nombre: 이름은 추후 공개
 hero:
   kicker: 배터리와 제어
   title_pre: 내 Bluetooth 기기를
@@ -47,7 +46,7 @@ faq:
   - label: 첫걸음
     items:
     - q: 언제 출시되고 이름은 무엇인가요?
-      a: 마지막 테스트 단계에 있습니다. 이름은 아직 고르는 중이며 Microsoft Store에서 출시될 예정입니다.
+      a: 마지막 테스트 단계에 있으며 Microsoft Store에서 출시될 예정입니다.
     - q: 어떤 Windows 버전에서 작동하나요?
       a: 64비트 Windows 10과 Windows 11에서 작동합니다. 다른 것은 설치할 필요가 없습니다.
     - q: 어떤 언어를 지원하나요?

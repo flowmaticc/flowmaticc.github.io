@@ -1,5 +1,4 @@
 Tulossa pian
-Nimi julkistetaan myöhemmin
 Akku ja ohjaus
 Bluetooth-laitteesi
 aina näkyvillä.
@@ -37,7 +36,7 @@ Ennen kuin aloitat.
 Lisää kysyttävää? Katso koko ohje
 Alkuun
 Milloin se julkaistaan ja mikä sen nimeksi tulee?
-Se on viimeisessä testausvaiheessa. Valitsemme vielä nimeä, ja se julkaistaan Microsoft Storessa.
+Se on viimeisessä testausvaiheessa, ja se julkaistaan Microsoft Storessa.
 Missä Windows-versioissa se toimii?
 64-bittisissä Windows 10:ssä ja Windows 11:ssä. Muuta ei tarvitse asentaa.
 Millä kielillä se on saatavilla?

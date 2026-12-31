@@ -1,6 +1,5 @@
 # Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/uz.txt
 pronto: Tez orada
-sin_nombre: Nomi keyinroq eʼlon qilinadi
 hero:
   kicker: Batareya va boshqaruv
   title_pre: Bluetooth qurilmalaringiz
@@ -47,7 +46,7 @@ faq:
   - label: Birinchi qadamlar
     items:
     - q: U qachon chiqadi va nomi nima boʻladi?
-      a: Sinovning oxirgi bosqichida. Nomini hali tanlayapmiz, u Microsoft Storeʼda chiqadi.
+      a: Sinovning oxirgi bosqichida, u Microsoft Storeʼda chiqadi.
     - q: Windowsʼning qaysi versiyalarida ishlaydi?
       a: 64 bitli Windows 10 va Windows 11 da. Boshqa hech narsa oʻrnatish shart emas.
     - q: Qaysi tillarda mavjud?
