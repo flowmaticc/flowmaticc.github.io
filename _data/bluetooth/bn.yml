@@ -110,9 +110,40 @@ tarjeta:
   - রঙে ব্যাটারি
   - সময়মতো বিজ্ঞপ্তি
   - আপনার পছন্দমতো
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: সংযোগ করুন
+  desconectar: বিচ্ছিন্ন করুন
+  conectado: সংযুক্ত
+  auriculares: হেডফোন
+  mandos: কন্ট্রোলার
+  raton: মাউস ও কিবোর্ড
+  bateria: ব্যাটারি
+  baja: ব্যাটারি কম
+  ultimo: শেষ মাত্রা
+  formato: ধরন
+  tono: আভা
+  fondo: পটভূমি
+  oscuro: গাঢ়
+  claro: হালকা
+  columna: পিল কলামে
+  nada: কিছুই সংযুক্ত নেই
+  formatos:
+  - ফ্রেম
+  - বার
+  - গ্রিড
+  - ভরাট
+  - কনসোল
+  tonos:
+  - লাইম
+  - সায়ান
+  - অ্যাম্বার
+  - বেগুনি
+  - সাদা
+  - সবুজ
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

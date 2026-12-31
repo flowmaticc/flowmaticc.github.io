@@ -110,9 +110,40 @@ tarjeta:
   - Rangli batareya
   - Oʻz vaqtida bildirishnomalar
   - Didingizga mos
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Ulash
+  desconectar: Uzish
+  conectado: Ulangan
+  auriculares: Quloqchinlar
+  mandos: Geympadlar
+  raton: Sichqoncha va klaviaturalar
+  bateria: Batareya
+  baja: Batareya kam
+  ultimo: Oxirgi daraja
+  formato: Shakl
+  tono: Ton
+  fondo: Fon
+  oscuro: Toʻq
+  claro: Och
+  columna: Tasma ustun shaklida
+  nada: Hech narsa ulanmagan
+  formatos:
+  - Ramka
+  - Chiziq
+  - Toʻr
+  - Toʻliq
+  - Konsol
+  tonos:
+  - Laym
+  - Havorang
+  - Qahrabo
+  - Binafsha
+  - Oq
+  - Yashil
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

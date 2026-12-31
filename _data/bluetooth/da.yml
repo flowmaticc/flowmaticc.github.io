@@ -110,9 +110,40 @@ tarjeta:
   - Batteriet i farver
   - Besked i tide
   - På din måde
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Tilslut
+  desconectar: Afbryd
+  conectado: Tilsluttet
+  auriculares: Hovedtelefoner
+  mandos: Controllere
+  raton: Mus og tastaturer
+  bateria: Batteri
+  baja: Lavt batteri
+  ultimo: Seneste niveau
+  formato: Format
+  tono: Tone
+  fondo: Baggrund
+  oscuro: Mørk
+  claro: Lys
+  columna: Pillen i kolonne
+  nada: Intet tilsluttet
+  formatos:
+  - Ramme
+  - Bjælke
+  - Gitter
+  - Fyldt
+  - Konsol
+  tonos:
+  - Lime
+  - Cyan
+  - Rav
+  - Violet
+  - Hvid
+  - Grøn
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

@@ -110,9 +110,40 @@ tarjeta:
   - Renkli pil göstergesi
   - Zamanında uyarılar
   - Size göre
+demo:
+  pct: '%#'
+  par: '$: #'
+  conectar: Bağlan
+  desconectar: Bağlantıyı kes
+  conectado: Bağlı
+  auriculares: Kulaklıklar
+  mandos: Oyun kumandaları
+  raton: Fareler ve klavyeler
+  bateria: Pil
+  baja: Pil zayıf
+  ultimo: Son düzey
+  formato: Biçim
+  tono: Ton
+  fondo: Zemin
+  oscuro: Koyu
+  claro: Açık
+  columna: Çubuk sütun hâlinde
+  nada: Bağlı cihaz yok
+  formatos:
+  - Çerçeve
+  - Çubuk
+  - Izgara
+  - Dolu
+  - Konsol
+  tonos:
+  - Misket limonu
+  - Camgöbeği
+  - Kehribar
+  - Menekşe
+  - Beyaz
+  - Yeşil
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

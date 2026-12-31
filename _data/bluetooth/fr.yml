@@ -110,9 +110,40 @@ tarjeta:
   - La batterie en couleur
   - Des alertes à temps
   - À votre façon
+demo:
+  pct: '# %'
+  par: '$ : #'
+  conectar: Connecter
+  desconectar: Déconnecter
+  conectado: Connecté
+  auriculares: Casques et écouteurs
+  mandos: Manettes
+  raton: Souris et claviers
+  bateria: Batterie
+  baja: Batterie faible
+  ultimo: Dernier niveau
+  formato: Format
+  tono: Teinte
+  fondo: Fond
+  oscuro: Sombre
+  claro: Clair
+  columna: Pastille en colonne
+  nada: Rien de connecté
+  formatos:
+  - Cadre
+  - Barre
+  - Grille
+  - Plein
+  - Console
+  tonos:
+  - Citron vert
+  - Cyan
+  - Ambre
+  - Violet
+  - Blanc
+  - Vert
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

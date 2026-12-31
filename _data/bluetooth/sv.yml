@@ -110,9 +110,40 @@ tarjeta:
   - Batteriet i färg
   - Aviseringar i tid
   - På ditt sätt
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Anslut
+  desconectar: Koppla från
+  conectado: Ansluten
+  auriculares: Hörlurar
+  mandos: Handkontroller
+  raton: Möss och tangentbord
+  bateria: Batteri
+  baja: Lågt batteri
+  ultimo: Senaste nivå
+  formato: Format
+  tono: Ton
+  fondo: Bakgrund
+  oscuro: Mörk
+  claro: Ljus
+  columna: Pillret i kolumn
+  nada: Inget anslutet
+  formatos:
+  - Ram
+  - Stapel
+  - Rutnät
+  - Fylld
+  - Konsol
+  tonos:
+  - Lime
+  - Cyan
+  - Bärnsten
+  - Violett
+  - Vit
+  - Grön
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

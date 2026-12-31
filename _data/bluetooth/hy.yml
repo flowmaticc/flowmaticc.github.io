@@ -110,9 +110,40 @@ tarjeta:
   - Մարտկոցը գույներով
   - Ժամանակին ծանուցումներ
   - Ձեր ճաշակով
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Միացնել
+  desconectar: Անջատել
+  conectado: Միացված է
+  auriculares: Ականջակալներ
+  mandos: Խաղային վահանակներ
+  raton: Մկնիկներ և ստեղնաշարեր
+  bateria: Մարտկոց
+  baja: Մարտկոցը թույլ է
+  ultimo: Վերջին մակարդակը
+  formato: Ձև
+  tono: Երանգ
+  fondo: Ֆոն
+  oscuro: Մուգ
+  claro: Բաց
+  columna: Գոտին սյունակով
+  nada: Ոչինչ միացված չէ
+  formatos:
+  - Շրջանակ
+  - Գոտի
+  - Ցանց
+  - Լիցք
+  - Վահանակ
+  tonos:
+  - Լայմ
+  - Երկնագույն
+  - Սաթ
+  - Մանուշակ
+  - Սպիտակ
+  - Կանաչ
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 376
   aspecto: 582

@@ -110,9 +110,40 @@ tarjeta:
   - Bateri berwarna
   - Pemberitahuan tepat pada masanya
   - Mengikut cita rasa anda
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Sambung
+  desconectar: Putuskan
+  conectado: Bersambung
+  auriculares: Fon kepala
+  mandos: Pengawal
+  raton: Tetikus dan papan kekunci
+  bateria: Bateri
+  baja: Bateri lemah
+  ultimo: Tahap terakhir
+  formato: Format
+  tono: Ton
+  fondo: Latar
+  oscuro: Gelap
+  claro: Cerah
+  columna: Pil dalam lajur
+  nada: Tiada yang bersambung
+  formatos:
+  - Bingkai
+  - Bar
+  - Grid
+  - Penuh
+  - Konsol
+  tonos:
+  - Limau
+  - Sian
+  - Ambar
+  - Ungu
+  - Putih
+  - Hijau
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

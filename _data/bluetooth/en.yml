@@ -110,9 +110,40 @@ tarjeta:
   - Battery in color
   - Alerts in time
   - Your way
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Connect
+  desconectar: Disconnect
+  conectado: Connected
+  auriculares: Headphones
+  mandos: Controllers
+  raton: Mice and keyboards
+  bateria: Battery
+  baja: Low battery
+  ultimo: Last level
+  formato: Format
+  tono: Tone
+  fondo: Background
+  oscuro: Dark
+  claro: Light
+  columna: Pill in a column
+  nada: Nothing connected
+  formatos:
+  - Frame
+  - Bar
+  - Grid
+  - Fill
+  - Console
+  tonos:
+  - Lime
+  - Cyan
+  - Amber
+  - Violet
+  - White
+  - Green
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

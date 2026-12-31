@@ -110,9 +110,40 @@ tarjeta:
   - වර්ණයෙන් බැටරිය
   - නියමිත වේලාවට දැනුම්දීම්
   - ඔබේ රුචියට
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: සම්බන්ධ කරන්න
+  desconectar: විසන්ධි කරන්න
+  conectado: සම්බන්ධයි
+  auriculares: හෙඩ්ෆෝන්
+  mandos: පාලක
+  raton: මූසික සහ යතුරුපුවරු
+  bateria: බැටරිය
+  baja: බැටරිය අඩුයි
+  ultimo: අවසන් මට්ටම
+  formato: ආකෘතිය
+  tono: පැහැය
+  fondo: පසුබිම
+  oscuro: අඳුරු
+  claro: ලා
+  columna: තීරුව සිරස් අතට
+  nada: කිසිවක් සම්බන්ධ නැත
+  formatos:
+  - රාමුව
+  - තීරුව
+  - ජාලය
+  - පිරවුම
+  - කොන්සෝලය
+  tonos:
+  - ලයිම්
+  - සයන්
+  - ඇම්බර්
+  - දම්
+  - සුදු
+  - කොළ
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

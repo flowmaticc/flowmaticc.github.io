@@ -110,9 +110,40 @@ tarjeta:
   - Батарея түспен
   - Уақтылы хабарландырулар
   - Өз талғамыңызша
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Қосу
+  desconectar: Ажырату
+  conectado: Қосылған
+  auriculares: Құлаққаптар
+  mandos: Геймпадтар
+  raton: Тінтуірлер мен пернетақталар
+  bateria: Батарея
+  baja: Батарея аз
+  ultimo: Соңғы деңгей
+  formato: Пішім
+  tono: Реңк
+  fondo: Фон
+  oscuro: Қараңғы
+  claro: Ашық
+  columna: Жолақ баған түрінде
+  nada: Ештеңе қосылмаған
+  formatos:
+  - Жақтау
+  - Жолақ
+  - Тор
+  - Толық
+  - Консоль
+  tonos:
+  - Лайм
+  - Көгілдір
+  - Кәріптас
+  - Күлгін
+  - Ақ
+  - Жасыл
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

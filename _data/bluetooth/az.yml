@@ -110,9 +110,40 @@ tarjeta:
   - Batareya rənglə
   - Vaxtında bildirişlər
   - Zövqünüzə görə
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Qoş
+  desconectar: Ayır
+  conectado: Qoşulub
+  auriculares: Qulaqlıqlar
+  mandos: Oyun pultları
+  raton: Siçanlar və klaviaturalar
+  bateria: Batareya
+  baja: Batareya zəifdir
+  ultimo: Son səviyyə
+  formato: Format
+  tono: Ton
+  fondo: Fon
+  oscuro: Tünd
+  claro: Açıq
+  columna: Zolaq sütun şəklində
+  nada: Heç nə qoşulmayıb
+  formatos:
+  - Çərçivə
+  - Zolaq
+  - Tor
+  - Dolu
+  - Konsol
+  tonos:
+  - Laym
+  - Mavi
+  - Kəhrəba
+  - Bənövşəyi
+  - Ağ
+  - Yaşıl
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

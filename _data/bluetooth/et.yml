@@ -110,9 +110,40 @@ tarjeta:
   - Aku värvides
   - Teavitused õigel ajal
   - Sinu maitse järgi
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Ühenda
+  desconectar: Katkesta
+  conectado: Ühendatud
+  auriculares: Kõrvaklapid
+  mandos: Puldid
+  raton: Hiired ja klaviatuurid
+  bateria: Aku
+  baja: Aku tühjeneb
+  ultimo: Viimane tase
+  formato: Vorm
+  tono: Toon
+  fondo: Taust
+  oscuro: Tume
+  claro: Hele
+  columna: Pill veeruna
+  nada: Midagi pole ühendatud
+  formatos:
+  - Raam
+  - Riba
+  - Ruudustik
+  - Täidis
+  - Konsool
+  tonos:
+  - Laim
+  - Tsüaan
+  - Merevaik
+  - Violetne
+  - Valge
+  - Roheline
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

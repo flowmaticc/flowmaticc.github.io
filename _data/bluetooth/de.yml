@@ -110,9 +110,40 @@ tarjeta:
   - Akkustand in Farbe
   - Rechtzeitig gewarnt
   - Ganz nach Ihrem Geschmack
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Verbinden
+  desconectar: Trennen
+  conectado: Verbunden
+  auriculares: Kopfhörer
+  mandos: Controller
+  raton: Mäuse und Tastaturen
+  bateria: Akku
+  baja: Akku schwach
+  ultimo: Letzter Stand
+  formato: Format
+  tono: Farbton
+  fondo: Grund
+  oscuro: Dunkel
+  claro: Hell
+  columna: Pille als Spalte
+  nada: Nichts verbunden
+  formatos:
+  - Rahmen
+  - Balken
+  - Raster
+  - Füllung
+  - Konsole
+  tonos:
+  - Limette
+  - Cyan
+  - Bernstein
+  - Violett
+  - Weiß
+  - Grün
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

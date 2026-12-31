@@ -110,9 +110,40 @@ tarjeta:
   - நிறங்களில் பேட்டரி
   - சரியான நேரத்தில் அறிவிப்பு
   - உங்கள் விருப்பப்படி
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: இணை
+  desconectar: துண்டி
+  conectado: இணைந்தது
+  auriculares: ஹெட்ஃபோன்கள்
+  mandos: கன்ட்ரோலர்கள்
+  raton: மவுஸ், விசைப்பலகைகள்
+  bateria: பேட்டரி
+  baja: பேட்டரி குறைவு
+  ultimo: கடைசி அளவு
+  formato: வடிவம்
+  tono: சாயல்
+  fondo: பின்னணி
+  oscuro: இருள்
+  claro: ஒளி
+  columna: பட்டை நெடுவரிசையில்
+  nada: எதுவும் இணையவில்லை
+  formatos:
+  - சட்டம்
+  - பட்டை
+  - கட்டம்
+  - நிரப்பு
+  - கன்சோல்
+  tonos:
+  - லைம்
+  - சியான்
+  - ஆம்பர்
+  - ஊதா
+  - வெள்ளை
+  - பச்சை
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 394
   aspecto: 582

@@ -50,9 +50,8 @@
     <div class="vis-ventana"><i></i><img src="{{ v.icono }}" alt="" width="64" height="64"><span>{% if page.lang == 'es' or page.lang == nil %}Imágenes próximamente{% else %}Images coming soon{% endif %}</span></div>
     <div class="vis-tel"><img src="{{ v.icono }}" alt="" width="34" height="34"></div>
   </div>
-{%- elsif v.tipo == 'captura-idioma' -%}
-  {%- assign _l = page.lang | default: 'es' -%}
-  <div class="vis-widget"><img src="{{ v.src | replace: 'LANG', _l }}" alt="" loading="lazy" width="416" height="506"></div>
+{%- elsif v.tipo == 'demo-ba-thoot' -%}
+  {% include demo-ba-thoot.html escala="0.86" %}
 {%- elsif v.tipo == 'captura' -%}
   <div class="vis-captura"><img src="{{ v.src }}" alt="{{ include.h.nombre }}" loading="lazy"></div>
 {%- endif -%}

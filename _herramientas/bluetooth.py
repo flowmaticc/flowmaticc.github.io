@@ -30,7 +30,7 @@ APP = dict(p.split(":") for p in """es:esES en:enEN fr:frFR de:deDE pt:ptBR it:i
 bn:bnBD bs:bsBA bg:bgBG my:myMM hr:hrHR cs:csCZ da:daDK nl:nlNL et:etEE fil:tlPH fi:fiFI ka:kaGE el:elGR hi:hiIN hu:huHU
 id:idID ja:jaJP kk:kkKZ km:kmKH ko:koKR ky:kyKG lo:loLA lv:lvLV lt:ltLT mk:mkMK ms:msMY mr:mrIN nb:nbNO pl:plPL ro:roRO
 sr:srLatn si:siLK sk:skSK sl:slSI sv:svSE tg:tgTJ ta:taIN te:teIN th:thTH tr:trTR uk:ukUA uz:uzUZ vi:viVN""".split())
-CAPTURAS = ["panel", "columna", "barra", "avisos", "aspecto", "pastilla"]
+CAPTURAS = ["panel", "barra", "avisos", "aspecto", "pastilla"]
 PAGINAS = {"": ("inicio", "default", "bluetooth-body"), "ayuda/": ("ayuda", "default", "bluetooth-ayuda-body"),
            "privacidad/": ("privacidad", "legal-v2", "bluetooth-privacidad-body")}
 
@@ -46,6 +46,18 @@ def marcas(s):
 def programa(codigo):
     t = dict(x.split("=", 1) for x in lineas(PROGRAMA / "idiomas" / f"{APP[codigo]}.txt") if "=" in x and x[0] != "#")
     return {k: t[k].replace("\u200b", "") for k in ("settings", "no_battery", "hold_sound", "offline")}
+
+
+def demo(codigo):
+    """Los textos del panel interactivo (js/demo-ba-thoot.js), todos del programa."""
+    t = {k: v.replace("\u200b", "") for k, v in (x.split("=", 1) for x in lineas(PROGRAMA / "idiomas" / f"{APP[codigo]}.txt") if "=" in x and x[0] != "#")}
+    modo = next(p[4].strip() for p in (x.split("|") for x in lineas(PROGRAMA / "idiomas" / "lista.txt")) if p[0].strip() == APP[codigo])
+    d = {"pct": {"s": "#\u00a0%", "p": "%#", "q": "%\u00a0#"}.get(modo, "#%"), "par": {"fr": "$\u00a0: #", "zh": "$：#", "ja": "$：#"}.get(codigo, "$: #")}
+    d.update((a, t[b]) for a, b in (p.split(":") for p in """conectar:connect desconectar:disconnect conectado:connected auriculares:headphones mandos:gamepads
+        raton:input bateria:battery baja:low_battery ultimo:last_level formato:format tono:tone fondo:ground oscuro:dark claro:light columna:column nada:nothing_on""".split()))
+    d["formatos"] = [t[k] for k in ("frame", "bar", "grid", "fill", "console")]
+    d["tonos"] = [t[k] for k in ("lime", "cyan", "amber", "violet", "white", "green")]
+    return d
 
 
 def arbol(plano):
@@ -104,6 +116,7 @@ def textos():
         datos = arbol(d)
         datos["tarjeta"] = {"titulo": f"{d['hero.title_pre']} {d['hero.title_highlight']}".rstrip(".。।"), "lema": d["producto.title"],
                             "desc": d["hero.copy_1"], "puntos": [d[f"producto.items.{i}.title"] for i in (1, 2, 4)]}
+        datos["demo"] = demo(c)
         alto = WEB / "_herramientas" / "bluetooth" / "_medidas.json"
         datos["alto"] = json.loads(alto.read_text())[c] if alto.exists() else {}
         aviso = f"# Generado por _herramientas/bluetooth.py: los cambios, en _herramientas/bluetooth/{c}.txt\n"

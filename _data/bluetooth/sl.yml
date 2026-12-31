@@ -110,9 +110,40 @@ tarjeta:
   - Baterija v barvah
   - Pravočasna obvestila
   - Po vašem okusu
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Poveži
+  desconectar: Prekini
+  conectado: Povezano
+  auriculares: Slušalke
+  mandos: Krmilniki
+  raton: Miške in tipkovnice
+  bateria: Baterija
+  baja: Šibka baterija
+  ultimo: Zadnja raven
+  formato: Oblika
+  tono: Ton
+  fondo: Ozadje
+  oscuro: Temno
+  claro: Svetlo
+  columna: Ploščica v stolpcu
+  nada: Nič ni povezano
+  formatos:
+  - Okvir
+  - Vrstica
+  - Mreža
+  - Polnilo
+  - Konzola
+  tonos:
+  - Limeta
+  - Cian
+  - Jantar
+  - Vijolična
+  - Bela
+  - Zelena
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

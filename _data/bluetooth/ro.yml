@@ -110,9 +110,40 @@ tarjeta:
   - Bateria în culori
   - Avertizări la timp
   - Pe gustul tău
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Conectează
+  desconectar: Deconectează
+  conectado: Conectat
+  auriculares: Căști
+  mandos: Controlere
+  raton: Mouse-uri și tastaturi
+  bateria: Baterie
+  baja: Baterie descărcată
+  ultimo: Ultimul nivel
+  formato: Format
+  tono: Ton
+  fondo: Fundal
+  oscuro: Întunecat
+  claro: Deschis
+  columna: Pastila pe coloană
+  nada: Nimic conectat
+  formatos:
+  - Cadru
+  - Bară
+  - Grilă
+  - Plin
+  - Consolă
+  tonos:
+  - Lime
+  - Cyan
+  - Chihlimbar
+  - Violet
+  - Alb
+  - Verde
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

@@ -110,9 +110,40 @@ tarjeta:
   - De batterij in kleur
   - Op tijd gewaarschuwd
   - Zoals jij het wilt
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Verbinden
+  desconectar: Verbreken
+  conectado: Verbonden
+  auriculares: Koptelefoons
+  mandos: Controllers
+  raton: Muizen en toetsenborden
+  bateria: Batterij
+  baja: Batterij bijna leeg
+  ultimo: Laatste niveau
+  formato: Vorm
+  tono: Tint
+  fondo: Achtergrond
+  oscuro: Donker
+  claro: Licht
+  columna: Pil in een kolom
+  nada: Niets verbonden
+  formatos:
+  - Kader
+  - Balk
+  - Raster
+  - Vulling
+  - Console
+  tonos:
+  - Limoen
+  - Cyaan
+  - Amber
+  - Violet
+  - Wit
+  - Groen
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

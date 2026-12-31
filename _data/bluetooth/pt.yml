@@ -110,9 +110,40 @@ tarjeta:
   - A bateria em cores
   - Avisos a tempo
   - Do seu jeito
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Conectar
+  desconectar: Desconectar
+  conectado: Conectado
+  auriculares: Fones de ouvido
+  mandos: Controles
+  raton: Mouses e teclados
+  bateria: Bateria
+  baja: Bateria fraca
+  ultimo: Último nível
+  formato: Formato
+  tono: Tom
+  fondo: Fundo
+  oscuro: Escuro
+  claro: Claro
+  columna: Pílula em coluna
+  nada: Nada conectado
+  formatos:
+  - Moldura
+  - Barra
+  - Grade
+  - Cheio
+  - Console
+  tonos:
+  - Lima
+  - Ciano
+  - Âmbar
+  - Violeta
+  - Branco
+  - Verde
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

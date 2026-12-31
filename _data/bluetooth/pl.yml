@@ -110,9 +110,40 @@ tarjeta:
   - Bateria w kolorze
   - Powiadomienia na czas
   - Po swojemu
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Połącz
+  desconectar: Rozłącz
+  conectado: Połączono
+  auriculares: Słuchawki
+  mandos: Pady
+  raton: Myszy i klawiatury
+  bateria: Bateria
+  baja: Słaba bateria
+  ultimo: Ostatni poziom
+  formato: Format
+  tono: Odcień
+  fondo: Tło
+  oscuro: Ciemne
+  claro: Jasne
+  columna: Pastylka w kolumnie
+  nada: Nic nie jest połączone
+  formatos:
+  - Ramka
+  - Pasek
+  - Siatka
+  - Pełny
+  - Konsola
+  tonos:
+  - Limonka
+  - Cyjan
+  - Bursztyn
+  - Fiolet
+  - Biały
+  - Zielony
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

@@ -110,9 +110,40 @@ tarjeta:
   - Батарея бо ранг
   - Огоҳиҳои саривақтӣ
   - Мувофиқи завқи шумо
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Пайваст кардан
+  desconectar: Ҷудо кардан
+  conectado: Пайваст
+  auriculares: Гӯшмонакҳо
+  mandos: Геймпадҳо
+  raton: Мушҳо ва клавиатураҳо
+  bateria: Батарея
+  baja: Батарея кам аст
+  ultimo: Сатҳи охирин
+  formato: Шакл
+  tono: Тобиш
+  fondo: Замина
+  oscuro: Торик
+  claro: Равшан
+  columna: Навор дар сутун
+  nada: Ҳеҷ чиз пайваст нест
+  formatos:
+  - Чорчӯба
+  - Навор
+  - Тӯр
+  - Пур
+  - Консол
+  tonos:
+  - Лайм
+  - Фирӯзаӣ
+  - Қаҳрабо
+  - Бунафш
+  - Сафед
+  - Сабз
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 376
   aspecto: 582

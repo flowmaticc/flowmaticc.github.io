@@ -110,9 +110,40 @@ tarjeta:
   - La batteria a colori
   - Avvisi in tempo
   - A modo tuo
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Connetti
+  desconectar: Disconnetti
+  conectado: Connesso
+  auriculares: Cuffie
+  mandos: Controller
+  raton: Mouse e tastiere
+  bateria: Batteria
+  baja: Batteria scarica
+  ultimo: Ultimo livello
+  formato: Formato
+  tono: Tono
+  fondo: Sfondo
+  oscuro: Scuro
+  claro: Chiaro
+  columna: Pillola in colonna
+  nada: Niente di connesso
+  formatos:
+  - Cornice
+  - Barra
+  - Griglia
+  - Pieno
+  - Console
+  tonos:
+  - Lime
+  - Ciano
+  - Ambra
+  - Viola
+  - Bianco
+  - Verde
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

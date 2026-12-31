@@ -110,9 +110,40 @@ tarjeta:
   - Baterija spalvomis
   - Pranešimai laiku
   - Pagal jūsų skonį
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Prijungti
+  desconectar: Atjungti
+  conectado: Prijungta
+  auriculares: Ausinės
+  mandos: Pulteliai
+  raton: Pelės ir klaviatūros
+  bateria: Baterija
+  baja: Senka baterija
+  ultimo: Paskutinis lygis
+  formato: Formatas
+  tono: Tonas
+  fondo: Fonas
+  oscuro: Tamsus
+  claro: Šviesus
+  columna: Juostelė stulpeliu
+  nada: Nieko neprijungta
+  formatos:
+  - Rėmelis
+  - Juosta
+  - Tinklelis
+  - Pilnas
+  - Konsolė
+  tonos:
+  - Žalsvai geltona
+  - Žydra
+  - Gintarinė
+  - Violetinė
+  - Balta
+  - Žalia
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

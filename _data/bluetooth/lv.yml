@@ -110,9 +110,40 @@ tarjeta:
   - Baterija krāsās
   - Savlaicīgi paziņojumi
   - Pēc jūsu gaumes
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Savienot
+  desconectar: Atvienot
+  conectado: Savienots
+  auriculares: Austiņas
+  mandos: Kontrolleri
+  raton: Peles un tastatūras
+  bateria: Akumulators
+  baja: Zems akumulators
+  ultimo: Pēdējais līmenis
+  formato: Formāts
+  tono: Tonis
+  fondo: Fons
+  oscuro: Tumšs
+  claro: Gaišs
+  columna: Tablete kolonnā
+  nada: Nekas nav savienots
+  formatos:
+  - Rāmis
+  - Josla
+  - Režģis
+  - Pildīts
+  - Konsole
+  tonos:
+  - Laims
+  - Ciāns
+  - Dzintars
+  - Violets
+  - Balts
+  - Zaļš
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

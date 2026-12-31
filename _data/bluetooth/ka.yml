@@ -110,9 +110,40 @@ tarjeta:
   - ბატარეა ფერებით
   - დროული შეტყობინებები
   - თქვენი გემოვნებით
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: დაკავშირება
+  desconectar: გათიშვა
+  conectado: დაკავშირებულია
+  auriculares: ყურსასმენები
+  mandos: გეიმპადები
+  raton: მაუსები და კლავიატურები
+  bateria: ბატარეა
+  baja: ბატარეა სუსტია
+  ultimo: ბოლო დონე
+  formato: ფორმა
+  tono: ტონი
+  fondo: ფონი
+  oscuro: მუქი
+  claro: ღია
+  columna: ზოლი სვეტად
+  nada: არაფერია დაკავშირებული
+  formatos:
+  - ჩარჩო
+  - ზოლი
+  - ბადე
+  - სავსე
+  - კონსოლი
+  tonos:
+  - ლაიმი
+  - ცისფერი
+  - ქარვა
+  - იისფერი
+  - თეთრი
+  - მწვანე
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 394
   aspecto: 582

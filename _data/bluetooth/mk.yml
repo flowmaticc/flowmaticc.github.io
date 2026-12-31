@@ -110,9 +110,40 @@ tarjeta:
   - Батеријата во боја
   - Навремени известувања
   - По ваш вкус
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Поврзи
+  desconectar: Прекини
+  conectado: Поврзано
+  auriculares: Слушалки
+  mandos: Контролери
+  raton: Глувчиња и тастатури
+  bateria: Батерија
+  baja: Слаба батерија
+  ultimo: Последно ниво
+  formato: Формат
+  tono: Тон
+  fondo: Позадина
+  oscuro: Темна
+  claro: Светла
+  columna: Лентата во колона
+  nada: Ништо не е поврзано
+  formatos:
+  - Рамка
+  - Лента
+  - Мрежа
+  - Полно
+  - Конзола
+  tonos:
+  - Лимета
+  - Цијан
+  - Килибар
+  - Виолетова
+  - Бела
+  - Зелена
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

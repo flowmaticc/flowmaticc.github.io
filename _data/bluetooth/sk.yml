@@ -110,9 +110,40 @@ tarjeta:
   - Batéria vo farbách
   - Upozornenia včas
   - Podľa vás
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Pripojiť
+  desconectar: Odpojiť
+  conectado: Pripojené
+  auriculares: Slúchadlá
+  mandos: Ovládače
+  raton: Myši a klávesnice
+  bateria: Batéria
+  baja: Slabá batéria
+  ultimo: Posledný stav
+  formato: Formát
+  tono: Tón
+  fondo: Pozadie
+  oscuro: Tmavé
+  claro: Svetlé
+  columna: Lišta v stĺpci
+  nada: Nič nie je pripojené
+  formatos:
+  - Rámik
+  - Pruh
+  - Mriežka
+  - Výplň
+  - Konzola
+  tonos:
+  - Limetka
+  - Azúrová
+  - Jantárová
+  - Fialová
+  - Biela
+  - Zelená
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

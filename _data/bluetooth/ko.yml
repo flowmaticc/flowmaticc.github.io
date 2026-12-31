@@ -110,9 +110,40 @@ tarjeta:
   - 색으로 보는 배터리
   - 제때 오는 알림
   - 취향대로
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: 연결
+  desconectar: 연결 끊기
+  conectado: 연결됨
+  auriculares: 헤드폰
+  mandos: 컨트롤러
+  raton: 마우스 및 키보드
+  bateria: 배터리
+  baja: 배터리 부족
+  ultimo: 마지막 잔량
+  formato: 형식
+  tono: 색조
+  fondo: 배경
+  oscuro: 어둡게
+  claro: 밝게
+  columna: 알약 막대 세로로
+  nada: 연결된 장치 없음
+  formatos:
+  - 프레임
+  - 막대
+  - 격자
+  - 채움
+  - 콘솔
+  tonos:
+  - 라임
+  - 청록
+  - 호박색
+  - 보라
+  - 흰색
+  - 초록
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

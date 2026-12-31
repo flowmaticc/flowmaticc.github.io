@@ -110,9 +110,40 @@ tarjeta:
   - May kulay ang baterya
   - Mga abiso sa tamang oras
   - Ayon sa gusto mo
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Ikonekta
+  desconectar: Idiskonekta
+  conectado: Nakakonekta
+  auriculares: Mga headphone
+  mandos: Mga controller
+  raton: Mga mouse at keyboard
+  bateria: Baterya
+  baja: Mahina ang baterya
+  ultimo: Huling antas
+  formato: Format
+  tono: Tono
+  fondo: Background
+  oscuro: Madilim
+  claro: Maliwanag
+  columna: Pill na pahalayhay
+  nada: Walang nakakonekta
+  formatos:
+  - Frame
+  - Bar
+  - Grid
+  - Puno
+  - Console
+  tonos:
+  - Lime
+  - Cyan
+  - Amber
+  - Lila
+  - Puti
+  - Berde
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 376
   aspecto: 582

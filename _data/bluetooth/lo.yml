@@ -110,9 +110,40 @@ tarjeta:
   - ແບັດເຕີຣີເປັນສີ
   - ແຈ້ງເຕືອນທັນເວລາ
   - ຕາມໃຈທ່ານ
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: ເຊື່ອມຕໍ່
+  desconectar: ຕັດການເຊື່ອມຕໍ່
+  conectado: ເຊື່ອມຕໍ່ແລ້ວ
+  auriculares: ຫູຟັງ
+  mandos: ຈອຍເກມ
+  raton: ເມົາສ໌ ແລະ ແປ້ນພິມ
+  bateria: ແບັດເຕີຣີ
+  baja: ແບັດເຕີຣີຕ່ຳ
+  ultimo: ລະດັບຫຼ້າສຸດ
+  formato: ຮູບແບບ
+  tono: ໂທນສີ
+  fondo: ພື້ນຫຼັງ
+  oscuro: ມືດ
+  claro: ແຈ້ງ
+  columna: ແຖບນ້ອຍແນວຕັ້ງ
+  nada: ບໍ່ມີຫຍັງເຊື່ອມຕໍ່
+  formatos:
+  - ກອບ
+  - ແຖບ
+  - ຕາຕະລາງ
+  - ເຕັມ
+  - ຄອນໂຊນ
+  tonos:
+  - ຂຽວໝາກນາວ
+  - ຟ້າຂຽວ
+  - ອຳພັນ
+  - ມ່ວງ
+  - ຂາວ
+  - ຂຽວ
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

@@ -110,9 +110,40 @@ tarjeta:
   - Заряд у кольорі
   - Вчасні сповіщення
   - На ваш смак
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Підключити
+  desconectar: Відключити
+  conectado: Підключено
+  auriculares: Навушники
+  mandos: Геймпади
+  raton: Миші та клавіатури
+  bateria: Батарея
+  baja: Низький заряд
+  ultimo: Останній рівень
+  formato: Формат
+  tono: Тон
+  fondo: Тло
+  oscuro: Темне
+  claro: Світле
+  columna: Плашка стовпцем
+  nada: Нічого не підключено
+  formatos:
+  - Рамка
+  - Смуга
+  - Сітка
+  - Заливка
+  - Консоль
+  tonos:
+  - Лайм
+  - Блакитний
+  - Бурштиновий
+  - Фіолетовий
+  - Білий
+  - Зелений
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

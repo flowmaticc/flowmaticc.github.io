@@ -1,0 +1,8 @@
+{%- comment -%} El widget de Ba-Thoot para tocarlo (include.controles: true; include.escala). Sin JavaScript queda la captura. {%- endcomment -%}
+{%- assign _l = page.lang | default: 'es' -%}{%- assign _t = site.data.bluetooth[_l] -%}
+<link rel="stylesheet" href="/css/demo-ba-thoot.css?v=1">
+<div class="btd" {% if include.controles %}data-controles {% endif %}data-escala="{{ include.escala | default: 1 }}">
+  <script type="application/json">{{ _t.demo | jsonify }}</script>
+  <img class="btd-foto" src="/img/bluetooth/{{ _l }}/panel.webp" width="416" height="{{ _t.alto.panel }}" alt="">
+</div>
+<script src="/js/demo-ba-thoot.js?v=1"></script>

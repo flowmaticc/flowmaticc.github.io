@@ -110,9 +110,40 @@ tarjeta:
   - Akku väreinä
   - Ilmoitukset ajoissa
   - Omaan makuusi
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Yhdistä
+  desconectar: Katkaise
+  conectado: Yhdistetty
+  auriculares: Kuulokkeet
+  mandos: Ohjaimet
+  raton: Hiiret ja näppäimistöt
+  bateria: Akku
+  baja: Akku vähissä
+  ultimo: Viimeisin taso
+  formato: Muoto
+  tono: Sävy
+  fondo: Tausta
+  oscuro: Tumma
+  claro: Vaalea
+  columna: Pilleri sarakkeena
+  nada: Mitään ei ole yhdistetty
+  formatos:
+  - Kehys
+  - Palkki
+  - Ruudukko
+  - Täyttö
+  - Konsoli
+  tonos:
+  - Limetti
+  - Syaani
+  - Meripihka
+  - Violetti
+  - Valkoinen
+  - Vihreä
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

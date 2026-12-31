@@ -1,0 +1,79 @@
+/* Panel interactivo de Ba-Thoot (js/demo-ba-thoot.js). Colores: src/theme.rs del programa. */
+.btd { --a: #caff33; --p: #1e1e1e; --ink: #f4f4ef; --gris: #a3a39b; --lin: #383835; --borde: #5a5a54; --marca: var(--a); --rim: var(--a); --som: rgba(0, 0, 0, .5); width: 100%; }
+.btd[data-t="1"], .btd [data-t="1"] { --a: #3fe0ff; } .btd[data-t="2"], .btd [data-t="2"] { --a: #ffb92e; } .btd[data-t="3"], .btd [data-t="3"] { --a: #c0a6ff; }
+.btd[data-t="4"], .btd [data-t="4"] { --a: #f4f4ef; } .btd[data-t="5"], .btd [data-t="5"] { --a: #45d483; } .btd [data-t="0"] { --a: #caff33; }
+.btd-escena { position: relative; }
+.btd-w { box-sizing: border-box; background: var(--p); color: var(--ink); border: 1px solid var(--lin); box-shadow: 0 6px 22px var(--som); font: 15px/19px "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; letter-spacing: 0; text-align: left; }
+.btd-panel, .btd-past { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.btd-panel { width: 368px; }
+.btd-w *, .btd-barra * { box-sizing: border-box; }
+.btd-w { --marca: var(--a); --rim: var(--a); }
+.btd[data-l="1"] .btd-w { --p: #dcdcd2; --ink: #101010; --gris: #50504a; --lin: #bfbfb4; --borde: #9d9d92; --marca: #101010; --rim: color-mix(in srgb, var(--a) 72%, #000); --som: rgba(0, 0, 0, .3); }
+.btd-w [data-n] { --c: var(--a); --cm: var(--marca); }
+.btd-w [data-n="media"] { --c: #ff8f3d; --cm: var(--c); } .btd-w [data-n="baja"] { --c: #ff6b57; --cm: var(--c); }
+.btd[data-l="1"] .btd-w [data-n="media"], .btd[data-l="1"] .btd-w [data-n="baja"] { --cm: color-mix(in srgb, var(--c) 52%, #000); }
+.btd-i { display: block; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: square; stroke-miterlimit: 4; }
+.btd b, .btd strong { font-weight: 700; } .btd small { font-size: 13px; line-height: 17.5px; } .btd small.gris { color: var(--gris); } .btd small.fuerte { font-weight: 700; }
+.btd button { margin: 0; font-family: inherit; letter-spacing: inherit; cursor: pointer; border-radius: 0; }
+.btd button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+.btd-cab { display: flex; align-items: center; height: 56px; padding: 0 14px 0 13px; border-bottom: 1px solid var(--lin); font-size: 16px; }
+.btd-cab b { flex: 1; padding-left: 12px; }
+.btd-cab.consola { height: 44px; } .btd-cab.consola b { font: 700 14px/19px Consolas, "Cascadia Mono", "DM Mono", monospace; letter-spacing: .06em; }
+.btd-ico { display: block; width: 44px; height: 44px; padding: 12px; margin-left: 2px; border: 0; background: none; color: var(--gris); }
+.btd-cab .btd-ico:last-child { margin-right: -6px; }
+.btd-llave { position: relative; display: block; flex: none; width: 42px; height: 24px; border: 1px solid var(--rim); background: var(--a); }
+.btd-llave::after { content: ""; position: absolute; left: 21px; top: 3px; width: 16px; height: 16px; background: #101010; }
+
+.btd-grupo { padding: 10px 15px 0; font: 700 11.5px/18px Consolas, "Cascadia Mono", "DM Mono", monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--marca); }
+.btd-fila + .btd-grupo { border-top: 1px solid var(--lin); margin-top: 8px; }
+.btd-lista.f0 { padding-bottom: 8px; } .btd-lista.f0 .btd-grupo { height: 32px; }
+.btd-fila { display: flex; align-items: center; gap: 11px; min-height: 56px; padding: 7px 13px; }
+.btd-txt { flex: 1; min-width: 0; } .btd-txt b, .btd-txt small { display: block; }
+.btd-marco { position: relative; display: grid; place-items: center; flex: none; } .btd-marco > svg:first-child { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; } .btd-marco.apagado { color: var(--gris); }
+.btd-marco .via { stroke: var(--lin); } .btd-marco .nivel { stroke: var(--c); } .btd-marco .filo { stroke: none; } .btd[data-l="1"] .btd-marco .filo { stroke: color-mix(in srgb, var(--c) 72%, #000); } .btd[data-l="1"] .btd-marco .nivel { stroke-width: 2; }
+.btd-boton { flex: none; width: 106px; min-height: 34px; padding: 0 5px; border: 1px solid var(--borde); background: none; color: var(--ink); font-size: 13px; line-height: 16px; font-weight: 700; }
+.btd-boton.tinte { border-color: var(--rim); color: var(--marca); } .btd-boton:hover { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+
+.btd-ancha { height: 60px; padding: 12px 15px 0; border-bottom: 1px solid var(--lin); } .btd-ancha:last-child { border: 0; }
+.btd-ancha > div, .btd-llena { display: flex; align-items: center; gap: 10px; } .btd-ancha > div { height: 20px; } .btd-ancha.gris > div { height: 35px; } .btd-ancha > div > b { flex: 1; }
+.btd-ancha strong, .btd-llena strong { font-size: 20px; letter-spacing: -.01em; } .btd-ancha .btd-i:last-child, .btd-llena .btd-i:last-child { color: var(--gris); margin-left: -4px; } .btd-lista .gris > div > .btd-i, .btd-llena.gris > .btd-i { color: var(--gris); }
+.btd-tramos { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; height: 9px; margin-top: 9px; } .btd-tramos u { background: var(--lin); } .btd-tramos u.si { background: var(--c); } .btd[data-l="1"] .btd-ancha .btd-tramos u.si { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c) 72%, #000); }
+
+.btd-lista.f2 { display: grid; grid-template-columns: 1fr 1fr; }
+.btd-casilla { position: relative; height: 136px; padding: 14px; border-bottom: 1px solid var(--lin); } .btd-casilla:nth-child(odd):not(:last-child) { border-right: 1px solid var(--lin); } .btd-casilla:last-child { grid-column: 1 / -1; border-bottom: 0; }
+.btd-casilla > .btd-i { position: absolute; right: 12px; top: 12px; color: var(--gris); } .btd-casilla > strong { position: absolute; left: 13px; top: 64px; font-size: 34px; line-height: 40px; letter-spacing: -.02em; } .btd-casilla > b { position: absolute; left: 14px; right: 14px; bottom: 9px; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.btd-casilla .btd-boton { position: absolute; left: 14px; right: 14px; top: 64px; width: auto; }
+
+.btd-llena { position: relative; height: 64px; padding: 0 15px; border-bottom: 1px solid var(--lin); } .btd-llena:last-child { border: 0; } .btd-llena > * { position: relative; }
+.btd-llena > em { position: absolute; left: 0; top: 0; bottom: 0; background: color-mix(in srgb, var(--c) 24%, var(--p)); border-bottom: 3px solid var(--c); } .btd[data-l="1"] .btd-llena > em { background: color-mix(in srgb, var(--c) 38%, var(--p)); }
+
+.btd-lista.f4 { padding-bottom: 8px; } .btd-linea { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 15px; } .btd-linea, .btd-past.f4, .btd-enlace { font: 700 13px/19px Consolas, "Cascadia Mono", "DM Mono", monospace !important; letter-spacing: .06em !important; }
+.btd-linea.gris > span { color: var(--gris); } .btd-linea s { flex: 1; height: 1px; margin-top: 8px; background: repeating-linear-gradient(90deg, var(--borde) 0 1px, transparent 1px 4px); } .btd-w .marca { color: var(--cm); }
+.btd-enlace { padding: 0; border: 0; background: none; color: var(--marca); } .btd-enlace:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.btd-past { display: flex; height: 46px; font-size: 13px; line-height: 18px; white-space: nowrap; }
+.btd-pieza { position: relative; display: flex; align-items: center; height: 44px; } .btd-mas { display: grid; place-items: center; padding: 0 9px 0 6px; font-weight: 700; }
+.btd-nada { display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px 0 12px; } .btd-nada svg { color: var(--gris); }
+.btd-past.f0 { padding-left: 5px; } .btd-past.f0 .btd-pieza { gap: 7px; padding-right: 10px; }
+.btd-past.f1 { padding-left: 5px; } .btd-past.f1 .btd-pieza { padding: 0 6px 0 5px; } .btd-past.f1 .btd-tramos { width: 58px; height: 10px; margin: 0 8px 0 9px; }
+.btd-past.f2 .btd-pieza { width: 43px; justify-content: center; background: var(--c); color: #101010; border-right: 1px solid var(--lin); font-size: 20px; } .btd-past.f2 .tres { font-size: 17px; }
+.btd-past.f3 .btd-pieza { gap: 8px; padding: 0 10px 0 11px; background: color-mix(in srgb, var(--c) 42%, #fff); color: #101010; border-right: 1px solid var(--lin); } .btd-past.f3 .btd-pieza > * { position: relative; } .btd-past.f3 .btd-pieza > em { position: absolute; left: 0; top: 0; bottom: 0; background: var(--c); }
+.btd-past.f4 { padding-left: 5px; } .btd-past.f4 .btd-pieza { padding: 0 6px 0 8px; }
+.btd-past.en-columna { flex-direction: column; height: auto; } .en-columna .btd-pieza + .btd-pieza, .en-columna .btd-mas { border-top: 1px solid var(--lin); } .en-columna .btd-mas { height: 24px; padding: 0; }
+.btd-past.en-columna:is(.f0, .f1, .f4) { padding: 0; } .en-columna:is(.f0, .f1, .f4) .btd-pieza { padding-left: 5px; } .en-columna.f1 .btd-pieza { padding-left: 10px; } .en-columna.f4 .btd-pieza { padding: 0 12px; }
+.en-columna:is(.f2, .f3) .btd-pieza { border-right: 0; } .en-columna.f2 .btd-pieza { width: 42px; }
+
+/* Los controles de la web: el color, solo en las muestras y en la raya de lo elegido */
+.btd-barra { max-width: 470px; margin: 26px auto 0; color: var(--text, #f4f4ef); }
+.btd-formatos { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line, #30302d); } .btd-formatos button { white-space: nowrap; line-height: 18px; padding: 12px 4px; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; background: none; color: var(--muted, #a0a09a); font-size: 13px; font-weight: 600; transition: color .2s, border-color .2s; } .btd-formatos button:hover { color: var(--text, #f4f4ef); } .btd-formatos [aria-pressed="true"] { color: var(--text, #f4f4ef); border-color: var(--a); }
+.btd-resto { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 14px; }
+.btd-tonos { display: flex; min-width: 0; } .btd-tonos button { flex: 0 1 auto; width: 34px; min-width: 24px; height: 36px; padding: 0; border: 0; background: none; display: grid; place-items: center; } .btd-tonos i { width: 20px; height: 20px; background: var(--a); transition: width .2s, height .2s; } .btd-tonos button:hover i { width: 24px; height: 24px; } .btd-tonos [aria-pressed="true"] i { width: 24px; height: 24px; box-shadow: 0 0 0 3px var(--bg, #101010), 0 0 0 4px var(--text, #f4f4ef); }
+.btd-pares, .btd-sentido { display: flex; border: 1px solid var(--line, #30302d); } .btd-pares button, .btd-sentido svg { display: grid; place-items: center; width: 36px; height: 34px; padding: 8px; border: 0; background: none; color: var(--muted-2, #6a6a62); } .btd-sentido { padding: 0; background: none; }
+.btd-pares button:hover, .btd-sentido:hover svg { color: var(--muted, #a0a09a); } .btd-pares [aria-pressed="true"], .btd-sentido[aria-pressed="false"] svg:first-child, .btd-sentido[aria-pressed="true"] svg:last-child { color: var(--text, #f4f4ef); box-shadow: inset 0 -2px 0 var(--a); }
+
+/* Movimiento */
+.btd.viva .btd-panel, .btd.viva .btd-past { transition: transform .45s cubic-bezier(.2, .8, .2, 1), background-color .35s, border-color .35s, color .35s; }
+.btd.viva .btd-lista, .btd.viva .btd-pieza { animation: btd-entra .35s ease; } @keyframes btd-entra { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .btd * { transition: none !important; animation: none !important; } }
+@media (max-width: 420px) { .btd .btd-resto { gap: 8px; } .btd-formatos button { font-size: 12px; padding-inline: 2px; } .btd-pares button, .btd-sentido svg { width: 32px; padding: 7px; } }

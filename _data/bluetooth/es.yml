@@ -110,9 +110,40 @@ tarjeta:
   - La batería, en color
   - Avisos a tiempo
   - A tu manera
+demo:
+  pct: '# %'
+  par: '$: #'
+  conectar: Conectar
+  desconectar: Desconectar
+  conectado: Conectado
+  auriculares: Auriculares
+  mandos: Mandos
+  raton: Ratones y teclados
+  bateria: Batería
+  baja: Batería baja
+  ultimo: Último nivel
+  formato: Formato
+  tono: Tono
+  fondo: Fondo
+  oscuro: Oscuro
+  claro: Claro
+  columna: Pastilla en columna
+  nada: Nada conectado
+  formatos:
+  - Marco
+  - Barra
+  - Cuadrícula
+  - Relleno
+  - Consola
+  tonos:
+  - Lima
+  - Cian
+  - Ámbar
+  - Violeta
+  - Blanco
+  - Verde
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

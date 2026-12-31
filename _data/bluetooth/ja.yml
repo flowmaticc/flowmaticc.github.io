@@ -110,9 +110,40 @@ tarjeta:
   - 色でわかるバッテリー
   - ちょうどよい通知
   - お好みの見た目に
+demo:
+  pct: '#%'
+  par: $：#
+  conectar: 接続
+  desconectar: 切断
+  conectado: 接続済み
+  auriculares: ヘッドホン
+  mandos: コントローラー
+  raton: マウスとキーボード
+  bateria: バッテリー
+  baja: バッテリー残量低下
+  ultimo: 前回の残量
+  formato: 形式
+  tono: 色合い
+  fondo: 背景
+  oscuro: ダーク
+  claro: ライト
+  columna: ピルを縦に並べる
+  nada: 接続中のデバイスはありません
+  formatos:
+  - フレーム
+  - バー
+  - グリッド
+  - 塗り
+  - コンソール
+  tonos:
+  - ライム
+  - シアン
+  - アンバー
+  - バイオレット
+  - 白
+  - 緑
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 340
   aspecto: 582

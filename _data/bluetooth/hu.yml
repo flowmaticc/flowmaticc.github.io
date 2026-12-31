@@ -110,9 +110,40 @@ tarjeta:
   - Töltöttség színekkel
   - Időben érkező értesítések
   - Ahogy Önnek tetszik
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Csatlakozás
+  desconectar: Leválasztás
+  conectado: Csatlakoztatva
+  auriculares: Fejhallgatók
+  mandos: Kontrollerek
+  raton: Egerek és billentyűzetek
+  bateria: Akkumulátor
+  baja: Gyenge akkumulátor
+  ultimo: Utolsó szint
+  formato: Forma
+  tono: Árnyalat
+  fondo: Háttér
+  oscuro: Sötét
+  claro: Világos
+  columna: Sáv oszlopban
+  nada: Nincs csatlakoztatva semmi
+  formatos:
+  - Keret
+  - Sáv
+  - Rács
+  - Kitöltés
+  - Konzol
+  tonos:
+  - Lime
+  - Ciánkék
+  - Borostyán
+  - Ibolya
+  - Fehér
+  - Zöld
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

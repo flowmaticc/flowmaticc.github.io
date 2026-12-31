@@ -110,9 +110,40 @@ tarjeta:
   - Bateria me ngjyra
   - Njoftime në kohë
   - Sipas shijes suaj
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Lidh
+  desconectar: Shkëput
+  conectado: Lidhur
+  auriculares: Kufje
+  mandos: Kontrollues
+  raton: Mausë dhe tastiera
+  bateria: Bateria
+  baja: Bateri e ulët
+  ultimo: Niveli i fundit
+  formato: Formati
+  tono: Toni
+  fondo: Sfondi
+  oscuro: I errët
+  claro: I çelët
+  columna: Shiriti në kolonë
+  nada: Asgjë e lidhur
+  formatos:
+  - Kornizë
+  - Shirit
+  - Rrjetë
+  - Plot
+  - Konsolë
+  tonos:
+  - Limon
+  - Cian
+  - Qelibar
+  - Vjollcë
+  - E bardhë
+  - E gjelbër
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

@@ -1,7 +1,6 @@
 {
 "es": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -10,7 +9,6 @@
 },
 "en": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -19,7 +17,6 @@
 },
 "fr": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -28,7 +25,6 @@
 },
 "de": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -37,7 +33,6 @@
 },
 "pt": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -46,7 +41,6 @@
 },
 "it": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -55,7 +49,6 @@
 },
 "zh": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 340,
 "aspecto": 582,
@@ -64,7 +57,6 @@
 },
 "ru": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -73,7 +65,6 @@
 },
 "sq": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -82,7 +73,6 @@
 },
 "hy": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 376,
 "aspecto": 582,
@@ -91,7 +81,6 @@
 },
 "az": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -100,7 +89,6 @@
 },
 "bn": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -109,7 +97,6 @@
 },
 "bs": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -118,7 +105,6 @@
 },
 "bg": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -127,7 +113,6 @@
 },
 "my": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -136,7 +121,6 @@
 },
 "hr": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -145,7 +129,6 @@
 },
 "cs": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -154,7 +137,6 @@
 },
 "da": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -163,7 +145,6 @@
 },
 "nl": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -172,7 +153,6 @@
 },
 "et": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -181,7 +161,6 @@
 },
 "fil": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 376,
 "aspecto": 582,
@@ -190,7 +169,6 @@
 },
 "fi": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -199,7 +177,6 @@
 },
 "ka": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 394,
 "aspecto": 582,
@@ -208,7 +185,6 @@
 },
 "el": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -217,7 +193,6 @@
 },
 "hi": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -226,7 +201,6 @@
 },
 "hu": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -235,7 +209,6 @@
 },
 "id": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -244,7 +217,6 @@
 },
 "ja": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 340,
 "aspecto": 582,
@@ -253,7 +225,6 @@
 },
 "kk": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -262,7 +233,6 @@
 },
 "km": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -271,7 +241,6 @@
 },
 "ko": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -280,7 +249,6 @@
 },
 "ky": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -289,7 +257,6 @@
 },
 "lo": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -298,7 +265,6 @@
 },
 "lv": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -307,7 +273,6 @@
 },
 "lt": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -316,7 +281,6 @@
 },
 "mk": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -325,7 +289,6 @@
 },
 "ms": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -334,7 +297,6 @@
 },
 "mr": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -343,7 +305,6 @@
 },
 "nb": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -352,7 +313,6 @@
 },
 "pl": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -361,7 +321,6 @@
 },
 "ro": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -370,7 +329,6 @@
 },
 "sr": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -379,7 +337,6 @@
 },
 "si": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -388,7 +345,6 @@
 },
 "sk": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -397,7 +353,6 @@
 },
 "sl": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -406,7 +361,6 @@
 },
 "sv": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -415,7 +369,6 @@
 },
 "tg": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 376,
 "aspecto": 582,
@@ -424,7 +377,6 @@
 },
 "ta": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 394,
 "aspecto": 582,
@@ -433,7 +385,6 @@
 },
 "te": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -442,7 +393,6 @@
 },
 "th": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 340,
 "aspecto": 582,
@@ -451,7 +401,6 @@
 },
 "tr": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -460,7 +409,6 @@
 },
 "uk": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -469,7 +417,6 @@
 },
 "uz": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,
@@ -478,7 +425,6 @@
 },
 "vi": {
 "panel": 506,
-"columna": 204,
 "barra": 404,
 "avisos": 358,
 "aspecto": 582,

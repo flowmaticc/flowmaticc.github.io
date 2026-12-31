@@ -110,9 +110,40 @@ tarjeta:
   - Pin theo màu
   - Thông báo kịp thời
   - Theo ý bạn
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: Kết nối
+  desconectar: Ngắt kết nối
+  conectado: Đã kết nối
+  auriculares: Tai nghe
+  mandos: Tay cầm
+  raton: Chuột và bàn phím
+  bateria: Pin
+  baja: Pin yếu
+  ultimo: Mức gần nhất
+  formato: Kiểu
+  tono: Tông
+  fondo: Nền
+  oscuro: Tối
+  claro: Sáng
+  columna: Thanh nhỏ theo cột
+  nada: Chưa kết nối gì
+  formatos:
+  - Khung
+  - Thanh
+  - Lưới
+  - Đầy
+  - Bảng lệnh
+  tonos:
+  - Xanh chanh
+  - Lục lam
+  - Hổ phách
+  - Tím
+  - Trắng
+  - Xanh lá
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

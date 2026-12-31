@@ -110,9 +110,40 @@ tarjeta:
   - 彩色电量
   - 及时提醒
   - 随你喜好
+demo:
+  pct: '#%'
+  par: $：#
+  conectar: 连接
+  desconectar: 断开
+  conectado: 已连接
+  auriculares: 耳机
+  mandos: 手柄
+  raton: 鼠标和键盘
+  bateria: 电量
+  baja: 电量低
+  ultimo: 上次电量
+  formato: 样式
+  tono: 色调
+  fondo: 背景
+  oscuro: 深色
+  claro: 浅色
+  columna: 胶囊条竖排
+  nada: 没有已连接的设备
+  formatos:
+  - 边框
+  - 条形
+  - 网格
+  - 填充
+  - 控制台
+  tonos:
+  - 青柠
+  - 青色
+  - 琥珀
+  - 紫色
+  - 白色
+  - 绿色
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 340
   aspecto: 582

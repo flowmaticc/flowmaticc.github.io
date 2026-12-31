@@ -110,9 +110,40 @@ tarjeta:
   - แบตเตอรี่บอกด้วยสี
   - แจ้งเตือนทันเวลา
   - ปรับได้ตามใจ
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: เชื่อมต่อ
+  desconectar: ยกเลิกการเชื่อมต่อ
+  conectado: เชื่อมต่อแล้ว
+  auriculares: หูฟัง
+  mandos: จอยเกม
+  raton: เมาส์และคีย์บอร์ด
+  bateria: แบตเตอรี่
+  baja: แบตเตอรี่ต่ำ
+  ultimo: ระดับล่าสุด
+  formato: รูปแบบ
+  tono: โทนสี
+  fondo: พื้นหลัง
+  oscuro: มืด
+  claro: สว่าง
+  columna: แถบเล็กแนวตั้ง
+  nada: ไม่มีอุปกรณ์ที่เชื่อมต่อ
+  formatos:
+  - กรอบ
+  - แถบ
+  - ตาราง
+  - เติมเต็ม
+  - คอนโซล
+  tonos:
+  - เขียวมะนาว
+  - ฟ้าอมเขียว
+  - อำพัน
+  - ม่วง
+  - ขาว
+  - เขียว
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 340
   aspecto: 582

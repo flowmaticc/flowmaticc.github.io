@@ -110,9 +110,40 @@ tarjeta:
   - रंगांमधून बॅटरी
   - वेळेवर सूचना
   - तुमच्या आवडीनुसार
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: कनेक्ट करा
+  desconectar: डिस्कनेक्ट करा
+  conectado: कनेक्ट केलेले
+  auriculares: हेडफोन
+  mandos: कंट्रोलर
+  raton: माउस आणि कीबोर्ड
+  bateria: बॅटरी
+  baja: बॅटरी कमी आहे
+  ultimo: मागील पातळी
+  formato: प्रकार
+  tono: छटा
+  fondo: पार्श्वभूमी
+  oscuro: गडद
+  claro: फिकट
+  columna: पट्टी स्तंभात
+  nada: काहीही कनेक्ट नाही
+  formatos:
+  - फ्रेम
+  - पट्टी
+  - ग्रिड
+  - भरलेले
+  - कन्सोल
+  tonos:
+  - लाइम
+  - निळसर
+  - अंबर
+  - जांभळा
+  - पांढरा
+  - हिरवा
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582

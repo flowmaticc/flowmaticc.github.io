@@ -110,9 +110,40 @@ tarjeta:
   - ថ្មតាមពណ៌
   - ការជូនដំណឹងទាន់ពេល
   - តាមចិត្តអ្នក
+demo:
+  pct: '#%'
+  par: '$: #'
+  conectar: ភ្ជាប់
+  desconectar: ផ្ដាច់
+  conectado: បានភ្ជាប់
+  auriculares: កាស
+  mandos: ដៃហ្គេម
+  raton: ម៉ៅស៍ និងក្ដារចុច
+  bateria: ថ្ម
+  baja: ថ្មខ្សោយ
+  ultimo: កម្រិតចុងក្រោយ
+  formato: ទម្រង់
+  tono: ពណ៌លាំ
+  fondo: ផ្ទៃខាងក្រោយ
+  oscuro: ងងឹត
+  claro: ភ្លឺ
+  columna: របារតូចជាជួរឈរ
+  nada: គ្មានអ្វីភ្ជាប់ទេ
+  formatos:
+  - ស៊ុម
+  - របារ
+  - ក្រឡា
+  - ពេញ
+  - កុងសូល
+  tonos:
+  - បៃតងខ្ចី
+  - ខៀវបៃតង
+  - លឿងទុំ
+  - ស្វាយ
+  - ស
+  - បៃតង
 alto:
   panel: 506
-  columna: 204
   barra: 404
   avisos: 358
   aspecto: 582
