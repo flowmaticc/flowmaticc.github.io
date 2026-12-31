@@ -12,7 +12,7 @@ strip:
 - label: Vienu spustelėjimu
   text: Prijunkite ir atjunkite neatidarydami „Windows“ parametrų.
 - label: Privatu
-  text: Be paskyros, be reklamų ir be interneto ryšio.
+  text: Be paskyros ir sekimo.
 producto:
   kicker: Ką jis moka
   title: Visas jūsų „Bluetooth“ mažame skydelyje.
@@ -74,32 +74,34 @@ faq:
     - q: Kiek jis kainuoja?
       a: Nieko. Jis bus nemokamas, su visomis funkcijomis, be paskyros ir be reklamų.
     - q: Ar jis renka duomenis?
-      a: Ne. Jis nesijungia prie interneto, o jūsų nustatymai saugomi tik jūsų kompiuteryje.
+      a: Ne. Jūsų nustatymai saugomi tik jūsų kompiuteryje.
 final:
   title: Labai greitai jūsų „Windows“.
   text: Nemokamai iš „Microsoft Store“.
 priv:
   title: Privatumo politika
   fecha: Paskutinį kartą atnaujinta
-  resumen: Programa nerenka, nesiunčia ir nesidalija jokiais duomenimis. Ji nesijungia prie interneto ir neturi paskyrų, reklamų ar naudojimo statistikos.
+  resumen: Programa nerenka, nesiunčia ir nesidalija jokiais duomenimis. Ji neturi paskyrų, reklamų ar naudojimo statistikos.
   quien: Atsakingas asmuo
   lee: Ką ji skaito jūsų kompiuteryje
   lee_1: Susietų įrenginių pavadinimą, tipą, „Bluetooth“ adresą, būseną ir bateriją, kad galėtų juos parodyti.
   lee_2: Suderinamų USB imtuvų ir pultelių modelį ir bateriją. Ji neįrašo ir nežiūri, ką rašote ar spaudžiate.
   lee_3: „AirPods“ ir „Beats“ „Bluetooth“ pranešimus, kelias sekundes kas penkias minutes ir tik jei jie prijungti.
   lee_4: Netoliese esančius susieti paruoštus įrenginius, tik kol ieškote naujo.
+  lee_5: USB įrenginių pavadinimą ir serijos numerį, kad atpažintų, ar kuris nors iš jų yra jūsų „Bluetooth“ įrenginys. Jie nesaugomi.
+  lee_6: Ar kuri nors programa skleidžia garsą „Bluetooth“ ausinėse ar garsiakalbyje, tik kai tam įrenginiui įjungiate „Neleisti dingti garsui“. Niekas neklausoma, neįrašoma ir nesaugoma.
   guarda: Ką ji įrašo
-  guarda_1: Failą jūsų kompiuteryje su jūsų nuostatomis ir kiekvieno įrenginio kategorija bei paskutiniu baterijos pranešimu. Jis nepalieka jūsų kompiuterio.
+  guarda_1: Failą jūsų kompiuteryje su jūsų nuostatomis ir kiekvieno įrenginio kategorija, piktograma, spalvomis, atitinkamu USB pulteliu bei paskutiniu baterijos pranešimu. Jis nepalieka jūsų kompiuterio.
   cambia: Ką ji keičia sistemoje „Windows“
   cambia_1: 'Tik jums sutikus: atsidarymą paleidžiant „Windows“ ir „Windows“ „Bluetooth“ piktogramos prie laikrodžio paslėpimą. Abu dalykus galima atšaukti skiltyje „Nustatymai“.'
   borrar: Kaip viską ištrinti
   borrar_1: Duomenys ištrinami pašalinus programą. Jei paslėpėte „Windows“ „Bluetooth“ piktogramą, pirmiausia atkurkite ją skiltyje „Nustatymai“.
   terceros: Trečiosios šalys
-  terceros_1: Atsisiuntimu ir naujinimais rūpinasi „Microsoft Store“ pagal „Microsoft“ privatumo politiką.
+  terceros_1: Atsisiuntimu ir naujinimais rūpinasi „Microsoft Store“ pagal „Microsoft“ privatumo politiką. Kartą per dieną programa jos paklausia, ar yra nauja versija, nesiųsdama nieko apie jūsų įrenginius.
   cambios: Šios politikos pakeitimai
   cambios_1: Jei ji pasikeis, nauja versija su data bus paskelbta šiame puslapyje.
   prevalece: Tai vertimas. Jei yra skirtumų, galioja versija ispanų kalba.
-  dia: 2026 m. gruodžio 30 d.
+  dia: 2026 m. gruodžio 31 d.
 tarjeta:
   titulo: Jūsų „Bluetooth“ įrenginiai visada matomi
   lema: Visas jūsų „Bluetooth“ mažame skydelyje.

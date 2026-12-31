@@ -12,7 +12,7 @@ strip:
 - label: En un clic
   text: Connectez et déconnectez sans ouvrir les Paramètres de Windows.
 - label: Privé
-  text: Sans compte, sans publicité et sans connexion à Internet.
+  text: Sans compte ni suivi.
 producto:
   kicker: Ce qu'il fait
   title: Tout votre Bluetooth dans un petit panneau.
@@ -74,32 +74,34 @@ faq:
     - q: Combien coûte-t-il ?
       a: Rien. Il sera gratuit, avec toutes les fonctions, sans compte ni publicité.
     - q: Collecte-t-il des données ?
-      a: Non. Il ne se connecte pas à Internet, et vos réglages sont enregistrés uniquement sur votre ordinateur.
+      a: Non. Vos réglages sont enregistrés uniquement sur votre ordinateur.
 final:
   title: Très bientôt sur votre Windows.
   text: Il sera gratuit, sur le Microsoft Store.
 priv:
   title: Politique de confidentialité
   fecha: Dernière mise à jour
-  resumen: L'application ne collecte, n'envoie et ne partage aucune donnée. Elle ne se connecte pas à Internet et n'a ni comptes, ni publicité, ni statistiques d'utilisation.
+  resumen: L'application ne collecte, n'envoie et ne partage aucune donnée. Elle n'a ni comptes, ni publicité, ni statistiques d'utilisation.
   quien: Responsable
   lee: Ce qu'elle lit sur votre ordinateur
   lee_1: Le nom, le type, l'adresse Bluetooth, l'état et la batterie des appareils associés, pour les afficher.
   lee_2: Le modèle et la batterie des récepteurs USB et manettes compatibles. Elle n'enregistre pas et ne regarde pas ce que vous tapez.
   lee_3: Les annonces Bluetooth des AirPods et Beats, quelques secondes toutes les cinq minutes et seulement si vous en avez de connectés.
   lee_4: Les appareils proches prêts à être associés, uniquement pendant que vous en cherchez un nouveau.
+  lee_5: Le nom et le numéro de série des appareils USB, pour reconnaître si l'un d'eux est un de vos appareils Bluetooth. Ils ne sont pas enregistrés.
+  lee_6: Si un programme émet du son dans un casque ou une enceinte Bluetooth, uniquement quand vous activez « Éviter les pertes de son » pour cet appareil. Rien n'est écouté, enregistré ni conservé.
   guarda: Ce qu'elle enregistre
-  guarda_1: Un fichier sur votre ordinateur avec vos préférences et, pour chaque appareil, sa catégorie et la dernière alerte de batterie. Il ne quitte pas votre ordinateur.
+  guarda_1: Un fichier sur votre ordinateur avec vos préférences et, pour chaque appareil, sa catégorie, son icône, ses couleurs, la manette USB correspondante et la dernière alerte de batterie. Il ne quitte pas votre ordinateur.
   cambia: Ce qu'elle change dans Windows
   cambia_1: 'Seulement si vous l''acceptez : l''ouverture au démarrage de Windows et le masquage de l''icône Bluetooth de Windows près de l''horloge. Les deux s''annulent dans « Paramètres ».'
   borrar: Comment tout effacer
   borrar_1: Les données sont supprimées quand vous désinstallez l'application. Si vous avez masqué l'icône Bluetooth de Windows, rétablissez-la d'abord dans « Paramètres ».
   terceros: Tiers
-  terceros_1: Le téléchargement et les mises à jour sont assurés par le Microsoft Store, selon la politique de confidentialité de Microsoft.
+  terceros_1: Le téléchargement et les mises à jour sont assurés par le Microsoft Store, selon la politique de confidentialité de Microsoft. Une fois par jour, l'application lui demande s'il existe une nouvelle version, sans rien envoyer sur vos appareils.
   cambios: Modifications de cette politique
   cambios_1: Si elle change, la nouvelle version sera publiée sur cette page avec sa date.
   prevalece: Ceci est une traduction. En cas de différence, la version espagnole prévaut.
-  dia: 30 décembre 2026
+  dia: 31 décembre 2026
 tarjeta:
   titulo: Vos appareils Bluetooth, toujours sous vos yeux
   lema: Tout votre Bluetooth dans un petit panneau.

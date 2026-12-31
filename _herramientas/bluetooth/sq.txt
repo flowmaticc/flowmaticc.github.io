@@ -9,7 +9,7 @@ Bateria e të gjitha pajisjeve në një vend.
 Një klik
 Lidhni dhe shkëputni pa hapur Cilësimet e Windows.
 Privat
-Pa llogari, pa reklama dhe pa lidhje interneti.
+{offline}.
 Çfarë bën
 I gjithë Bluetooth-i juaj në një panel të vogël.
 Lidhje me një klik
@@ -61,26 +61,28 @@ Privatësia dhe çmimi
 Sa kushton?
 Asgjë. Do të jetë falas, me të gjitha funksionet, pa llogari dhe pa reklama.
 A mbledh të dhëna?
-Jo. Nuk lidhet me internetin dhe cilësimet tuaja ruhen vetëm në kompjuterin tuaj.
+Jo. Cilësimet tuaja ruhen vetëm në kompjuterin tuaj.
 Shumë shpejt në Windows-in tuaj.
 Do të jetë falas, në Microsoft Store.
 Politika e privatësisë
 Përditësimi i fundit
-Aplikacioni nuk mbledh, nuk dërgon dhe nuk ndan asnjë të dhënë. Nuk lidhet me internetin dhe nuk ka llogari, reklama apo statistika përdorimi.
+Aplikacioni nuk mbledh, nuk dërgon dhe nuk ndan asnjë të dhënë. Nuk ka llogari, reklama apo statistika përdorimi.
 Përgjegjësi
 Çfarë lexon në kompjuterin tuaj
 Emrin, llojin, adresën Bluetooth, gjendjen dhe baterinë e pajisjeve të çiftuara, për t'i treguar.
 Modelin dhe baterinë e marrësve USB dhe kontrollueseve të përputhshëm. Nuk ruan dhe nuk shikon çfarë shkruani ose shtypni.
 Sinjalet Bluetooth të AirPods dhe Beats, për disa sekonda çdo pesë minuta dhe vetëm nëse janë të lidhura.
 Pajisjet pranë jush gati për çiftim, vetëm ndërsa kërkoni një të re.
+Emrin dhe numrin serial të pajisjeve USB, për të dalluar nëse ndonjëra është pajisja juaj Bluetooth. Nuk ruhen.
+Nëse ndonjë program po luan zë në kufje ose altoparlant Bluetooth, vetëm kur aktivizoni “{hold_sound}” për atë pajisje. Asgjë nuk dëgjohet, nuk regjistrohet dhe nuk ruhet.
 Çfarë ruan
-Një skedar në kompjuterin tuaj me parapëlqimet dhe, për çdo pajisje, kategorinë dhe njoftimin e fundit të baterisë. Nuk del nga kompjuteri juaj.
+Një skedar në kompjuterin tuaj me parapëlqimet dhe, për çdo pajisje, kategorinë, ikonën, ngjyrat, kontrolluesin përkatës me USB dhe njoftimin e fundit të baterisë. Nuk del nga kompjuteri juaj.
 Çfarë ndryshon në Windows
 Vetëm nëse pranoni: hapjen kur niset Windows dhe fshehjen e ikonës Bluetooth të Windows pranë orës. Të dyja zhbëhen te “{settings}”.
 Si t'i fshini të dhënat
 Të dhënat fshihen kur çinstaloni aplikacionin. Nëse keni fshehur ikonën Bluetooth të Windows, rikthejeni më parë te “{settings}”.
 Palë të treta
-Për shkarkimin dhe përditësimet kujdeset Microsoft Store, sipas politikës së privatësisë së Microsoft.
+Për shkarkimin dhe përditësimet kujdeset Microsoft Store, sipas politikës së privatësisë së Microsoft. Një herë në ditë, aplikacioni e pyet nëse ka një version të ri, pa dërguar asgjë për pajisjet tuaja.
 Ndryshime në këtë politikë
 Nëse ndryshon, versioni i ri do të publikohet në këtë faqe me datën e tij.
 Ky është një përkthim. Nëse ka dallime, vlen versioni në spanjisht.

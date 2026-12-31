@@ -9,7 +9,7 @@ Batéria všetkých zariadení na jednom mieste.
 Jedno kliknutie
 Pripájajte a odpájajte bez otvárania Nastavení Windows.
 Súkromné
-Bez účtu, bez reklám a bez pripojenia na internet.
+{offline}.
 Čo dokáže
 Celý váš Bluetooth v jednom malom paneli.
 Pripojenie jedným kliknutím
@@ -61,26 +61,28 @@ Súkromie a cena
 Koľko stojí?
 Nič. Bude zadarmo, so všetkými funkciami, bez účtu a bez reklám.
 Zbiera nejaké údaje?
-Nie. Nepripája sa na internet a vaše nastavenia sa ukladajú len vo vašom počítači.
+Nie. Vaše nastavenia sa ukladajú len vo vašom počítači.
 Už čoskoro vo vašich Windows.
 Bude zadarmo v Microsoft Store.
 Zásady ochrany súkromia
 Posledná aktualizácia
-Aplikácia nezhromažďuje, neodosiela ani nezdieľa žiadne údaje. Nepripája sa na internet a nemá účty, reklamy ani štatistiky používania.
+Aplikácia nezhromažďuje, neodosiela ani nezdieľa žiadne údaje. Nemá účty, reklamy ani štatistiky používania.
 Zodpovedná osoba
 Čo vo vašom počítači číta
 Názov, typ, adresu Bluetooth, stav a batériu spárovaných zariadení, aby ich mohla zobraziť.
 Model a batériu kompatibilných USB prijímačov a ovládačov. Neukladá ani nesleduje, čo píšete alebo stláčate.
 Vysielanie Bluetooth z AirPods a Beats, na niekoľko sekúnd každých päť minút a len keď sú pripojené.
 Zariadenia v okolí pripravené na spárovanie, len keď hľadáte nové.
+Názov a sériové číslo USB zariadení, aby rozpoznala, či je niektoré z nich vaším Bluetooth zariadením. Neukladajú sa.
+Či niektorý program prehráva zvuk v Bluetooth slúchadlách alebo reproduktore, len keď pri danom zariadení zapnete „{hold_sound}“. Nič sa nepočúva, nenahráva ani neukladá.
 Čo ukladá
-Súbor vo vašom počítači s vašimi predvoľbami a pri každom zariadení s kategóriou a posledným upozornením na batériu. Váš počítač neopúšťa.
+Súbor vo vašom počítači s vašimi predvoľbami a pri každom zariadení s kategóriou, ikonou, farbami, príslušným ovládačom na USB a posledným upozornením na batériu. Váš počítač neopúšťa.
 Čo mení vo Windows
 Len ak súhlasíte: otváranie pri spustení Windows a skrytie ikony Bluetooth systému Windows vedľa hodín. Oboje sa dá vrátiť v časti „{settings}“.
 Ako údaje vymazať
 Údaje sa odstránia pri odinštalovaní aplikácie. Ak ste skryli ikonu Bluetooth systému Windows, najprv ju obnovte v časti „{settings}“.
 Tretie strany
-O sťahovanie a aktualizácie sa stará Microsoft Store podľa zásad ochrany súkromia spoločnosti Microsoft.
+O sťahovanie a aktualizácie sa stará Microsoft Store podľa zásad ochrany súkromia spoločnosti Microsoft. Raz denne sa ho aplikácia opýta, či existuje nová verzia, a neposiela pritom nič o vašich zariadeniach.
 Zmeny týchto zásad
 Ak sa zmenia, nová verzia bude s dátumom zverejnená na tejto stránke.
 Toto je preklad. V prípade rozdielov platí španielska verzia.

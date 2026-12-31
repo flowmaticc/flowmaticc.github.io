@@ -9,7 +9,7 @@ Der Akkustand aller Geräte an einem Ort.
 Ein Klick
 Verbinden und trennen, ohne die Windows-Einstellungen zu öffnen.
 Privat
-Kein Konto, keine Werbung und keine Internetverbindung.
+{offline}.
 Was es kann
 Ihr ganzes Bluetooth in einem kleinen Fenster.
 Mit einem Klick verbinden
@@ -61,26 +61,28 @@ Datenschutz und Preis
 Was kostet es?
 Nichts. Es wird kostenlos sein, mit allen Funktionen, ohne Konto und ohne Werbung.
 Werden Daten gesammelt?
-Nein. Es verbindet sich nicht mit dem Internet, und Ihre Einstellungen werden nur auf Ihrem Computer gespeichert.
+Nein. Ihre Einstellungen werden nur auf Ihrem Computer gespeichert.
 Bald auf Ihrem Windows.
 Kostenlos im Microsoft Store.
 Datenschutzerklärung
 Letzte Aktualisierung
-Die App sammelt, sendet und teilt keine Daten. Sie verbindet sich nicht mit dem Internet und hat weder Konten noch Werbung noch Nutzungsstatistiken.
+Die App sammelt, sendet und teilt keine Daten. Sie hat weder Konten noch Werbung noch Nutzungsstatistiken.
 Verantwortlich
 Was sie auf Ihrem Computer liest
 Name, Typ, Bluetooth-Adresse, Status und Akkustand der gekoppelten Geräte, um sie anzuzeigen.
 Modell und Akkustand kompatibler USB-Empfänger und Controller. Was Sie tippen oder drücken, wird weder gespeichert noch ausgewertet.
 Die Bluetooth-Signale von AirPods und Beats, alle fünf Minuten für einige Sekunden und nur, wenn welche verbunden sind.
 Geräte in der Nähe, die zum Koppeln bereit sind, nur während Sie ein neues suchen.
+Name und Seriennummer von USB-Geräten, um zu erkennen, ob eines davon eines Ihrer Bluetooth-Geräte ist. Sie werden nicht gespeichert.
+Ob ein Programm über Bluetooth-Kopfhörer oder einen Lautsprecher Ton ausgibt, nur wenn Sie „{hold_sound}“ für dieses Gerät einschalten. Es wird nichts mitgehört, aufgenommen oder gespeichert.
 Was sie speichert
-Eine Datei auf Ihrem Computer mit Ihren Einstellungen und, für jedes Gerät, Kategorie und letzter Akkuwarnung. Sie verlässt Ihren Computer nicht.
+Eine Datei auf Ihrem Computer mit Ihren Einstellungen und, für jedes Gerät, Kategorie, Symbol, Farben, zugehörigem USB-Controller und letzter Akkuwarnung. Sie verlässt Ihren Computer nicht.
 Was sie in Windows ändert
 Nur wenn Sie zustimmen: den automatischen Start mit Windows und das Ausblenden des Bluetooth-Symbols neben der Uhr. Beides lässt sich unter „{settings}“ rückgängig machen.
 So löschen Sie alles
 Die Daten werden beim Deinstallieren der App gelöscht. Falls Sie das Bluetooth-Symbol von Windows ausgeblendet haben, stellen Sie es vorher unter „{settings}“ wieder her.
 Dritte
-Download und Updates übernimmt der Microsoft Store gemäß der Datenschutzerklärung von Microsoft.
+Download und Updates übernimmt der Microsoft Store gemäß der Datenschutzerklärung von Microsoft. Einmal am Tag fragt die App dort nach, ob es eine neue Version gibt, ohne etwas über Ihre Geräte zu senden.
 Änderungen dieser Erklärung
 Bei Änderungen wird die neue Fassung mit Datum auf dieser Seite veröffentlicht.
 Dies ist eine Übersetzung. Bei Abweichungen gilt die spanische Fassung.

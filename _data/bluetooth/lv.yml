@@ -12,7 +12,7 @@ strip:
 - label: Viens klikšķis
   text: Savienojiet un atvienojiet, neatverot Windows iestatījumus.
 - label: Privāti
-  text: Bez konta, bez reklāmām un bez interneta savienojuma.
+  text: Bez konta un izsekošanas.
 producto:
   kicker: Ko tas dara
   title: Viss jūsu Bluetooth vienā mazā panelī.
@@ -74,32 +74,34 @@ faq:
     - q: Cik tas maksā?
       a: Neko. Tas būs bez maksas, ar visām funkcijām, bez konta un bez reklāmām.
     - q: Vai tas vāc datus?
-      a: Nē. Tas neveido savienojumu ar internetu, un jūsu iestatījumi tiek glabāti tikai jūsu datorā.
+      a: Nē. Jūsu iestatījumi tiek glabāti tikai jūsu datorā.
 final:
   title: Pavisam drīz jūsu Windows.
   text: Bez maksas no Microsoft Store.
 priv:
   title: Privātuma politika
   fecha: Pēdējoreiz atjaunināts
-  resumen: Lietotne nevāc, nesūta un nekopīgo nekādus datus. Tā neveido savienojumu ar internetu, un tai nav kontu, reklāmu vai lietošanas statistikas.
+  resumen: Lietotne nevāc, nesūta un nekopīgo nekādus datus. Tai nav kontu, reklāmu vai lietošanas statistikas.
   quien: Atbildīgais
   lee: Ko tā nolasa jūsu datorā
   lee_1: Pārī savienoto ierīču nosaukumu, veidu, Bluetooth adresi, stāvokli un bateriju, lai tās parādītu.
   lee_2: Saderīgu USB uztvērēju un kontrolleru modeli un bateriju. Tā nesaglabā un neskatās, ko rakstāt vai nospiežat.
   lee_3: AirPods un Beats Bluetooth paziņojumus, dažas sekundes ik pēc piecām minūtēm un tikai tad, ja kādi ir savienoti.
   lee_4: Tuvumā esošās ierīces, kas gatavas savienošanai pārī, tikai kamēr meklējat jaunu.
+  lee_5: USB ierīču nosaukumu un sērijas numuru, lai atpazītu, vai kāda no tām ir jūsu Bluetooth ierīce. Tie netiek saglabāti.
+  lee_6: Vai kāda programma atskaņo skaņu Bluetooth austiņās vai skaļrunī, tikai tad, ja šai ierīcei ieslēdzat “Novērst skaņas pazušanu”. Nekas netiek noklausīts, ierakstīts vai saglabāts.
   guarda: Ko tā saglabā
-  guarda_1: Failu jūsu datorā ar jūsu izvēlēm un katras ierīces kategoriju un pēdējo baterijas paziņojumu. Tas neatstāj jūsu datoru.
+  guarda_1: Failu jūsu datorā ar jūsu izvēlēm un katras ierīces kategoriju, ikonu, krāsām, atbilstošo USB kontrolleri un pēdējo baterijas paziņojumu. Tas neatstāj jūsu datoru.
   cambia: Ko tā maina sistēmā Windows
   cambia_1: 'Tikai ar jūsu piekrišanu: atvēršanu, startējot Windows, un Windows Bluetooth ikonas paslēpšanu pie pulksteņa. Abas darbības var atsaukt sadaļā “Iestatījumi”.'
   borrar: Kā visu izdzēst
   borrar_1: Dati tiek izdzēsti, atinstalējot lietotni. Ja paslēpāt Windows Bluetooth ikonu, vispirms atjaunojiet to sadaļā “Iestatījumi”.
   terceros: Trešās puses
-  terceros_1: Lejupielādi un atjauninājumus nodrošina Microsoft Store saskaņā ar Microsoft privātuma politiku.
+  terceros_1: Lejupielādi un atjauninājumus nodrošina Microsoft Store saskaņā ar Microsoft privātuma politiku. Reizi dienā lietotne tam jautā, vai ir jauna versija, nenosūtot neko par jūsu ierīcēm.
   cambios: Izmaiņas šajā politikā
   cambios_1: Ja tā mainīsies, jaunā versija ar datumu tiks publicēta šajā lapā.
   prevalece: Šis ir tulkojums. Atšķirību gadījumā spēkā ir versija spāņu valodā.
-  dia: 2026. gada 30. decembris
+  dia: 2026. gada 31. decembris
 tarjeta:
   titulo: Jūsu Bluetooth ierīces vienmēr redzamas
   lema: Viss jūsu Bluetooth vienā mazā panelī.

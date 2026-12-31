@@ -12,7 +12,7 @@ strip:
 - label: Një klik
   text: Lidhni dhe shkëputni pa hapur Cilësimet e Windows.
 - label: Privat
-  text: Pa llogari, pa reklama dhe pa lidhje interneti.
+  text: Pa llogari dhe pa gjurmim.
 producto:
   kicker: Çfarë bën
   title: I gjithë Bluetooth-i juaj në një panel të vogël.
@@ -74,32 +74,34 @@ faq:
     - q: Sa kushton?
       a: Asgjë. Do të jetë falas, me të gjitha funksionet, pa llogari dhe pa reklama.
     - q: A mbledh të dhëna?
-      a: Jo. Nuk lidhet me internetin dhe cilësimet tuaja ruhen vetëm në kompjuterin tuaj.
+      a: Jo. Cilësimet tuaja ruhen vetëm në kompjuterin tuaj.
 final:
   title: Shumë shpejt në Windows-in tuaj.
   text: Do të jetë falas, në Microsoft Store.
 priv:
   title: Politika e privatësisë
   fecha: Përditësimi i fundit
-  resumen: Aplikacioni nuk mbledh, nuk dërgon dhe nuk ndan asnjë të dhënë. Nuk lidhet me internetin dhe nuk ka llogari, reklama apo statistika përdorimi.
+  resumen: Aplikacioni nuk mbledh, nuk dërgon dhe nuk ndan asnjë të dhënë. Nuk ka llogari, reklama apo statistika përdorimi.
   quien: Përgjegjësi
   lee: Çfarë lexon në kompjuterin tuaj
   lee_1: Emrin, llojin, adresën Bluetooth, gjendjen dhe baterinë e pajisjeve të çiftuara, për t'i treguar.
   lee_2: Modelin dhe baterinë e marrësve USB dhe kontrollueseve të përputhshëm. Nuk ruan dhe nuk shikon çfarë shkruani ose shtypni.
   lee_3: Sinjalet Bluetooth të AirPods dhe Beats, për disa sekonda çdo pesë minuta dhe vetëm nëse janë të lidhura.
   lee_4: Pajisjet pranë jush gati për çiftim, vetëm ndërsa kërkoni një të re.
+  lee_5: Emrin dhe numrin serial të pajisjeve USB, për të dalluar nëse ndonjëra është pajisja juaj Bluetooth. Nuk ruhen.
+  lee_6: Nëse ndonjë program po luan zë në kufje ose altoparlant Bluetooth, vetëm kur aktivizoni “Shmang humbjen e zërit” për atë pajisje. Asgjë nuk dëgjohet, nuk regjistrohet dhe nuk ruhet.
   guarda: Çfarë ruan
-  guarda_1: Një skedar në kompjuterin tuaj me parapëlqimet dhe, për çdo pajisje, kategorinë dhe njoftimin e fundit të baterisë. Nuk del nga kompjuteri juaj.
+  guarda_1: Një skedar në kompjuterin tuaj me parapëlqimet dhe, për çdo pajisje, kategorinë, ikonën, ngjyrat, kontrolluesin përkatës me USB dhe njoftimin e fundit të baterisë. Nuk del nga kompjuteri juaj.
   cambia: Çfarë ndryshon në Windows
   cambia_1: 'Vetëm nëse pranoni: hapjen kur niset Windows dhe fshehjen e ikonës Bluetooth të Windows pranë orës. Të dyja zhbëhen te “Cilësimet”.'
   borrar: Si t'i fshini të dhënat
   borrar_1: Të dhënat fshihen kur çinstaloni aplikacionin. Nëse keni fshehur ikonën Bluetooth të Windows, rikthejeni më parë te “Cilësimet”.
   terceros: Palë të treta
-  terceros_1: Për shkarkimin dhe përditësimet kujdeset Microsoft Store, sipas politikës së privatësisë së Microsoft.
+  terceros_1: Për shkarkimin dhe përditësimet kujdeset Microsoft Store, sipas politikës së privatësisë së Microsoft. Një herë në ditë, aplikacioni e pyet nëse ka një version të ri, pa dërguar asgjë për pajisjet tuaja.
   cambios: Ndryshime në këtë politikë
   cambios_1: Nëse ndryshon, versioni i ri do të publikohet në këtë faqe me datën e tij.
   prevalece: Ky është një përkthim. Nëse ka dallime, vlen versioni në spanjisht.
-  dia: 30 dhjetor 2026
+  dia: 31 dhjetor 2026
 tarjeta:
   titulo: Pajisjet tuaja Bluetooth, gjithmonë para syve
   lema: I gjithë Bluetooth-i juaj në një panel të vogël.

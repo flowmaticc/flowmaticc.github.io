@@ -9,7 +9,7 @@ De batterij van al je apparaten op één plek.
 Eén klik
 Verbind en verbreek zonder de Windows-instellingen te openen.
 Privé
-Geen account, geen reclame en geen internetverbinding.
+{offline}.
 Wat hij doet
 Al je Bluetooth in één klein paneel.
 Verbinden met één klik
@@ -61,26 +61,28 @@ Privacy en prijs
 Wat kost hij?
 Niets. Hij wordt gratis, met alle functies, zonder account en zonder reclame.
 Verzamelt hij gegevens?
-Nee. Hij maakt geen verbinding met internet, en je instellingen worden alleen op je computer bewaard.
+Nee. Je instellingen worden alleen op je computer bewaard.
 Heel binnenkort op je Windows.
 Gratis in de Microsoft Store.
 Privacybeleid
 Laatst bijgewerkt
-De app verzamelt, verstuurt en deelt geen gegevens. Hij maakt geen verbinding met internet en heeft geen accounts, reclame of gebruiksstatistieken.
+De app verzamelt, verstuurt en deelt geen gegevens. Hij heeft geen accounts, reclame of gebruiksstatistieken.
 Verantwoordelijke
 Wat hij op je computer leest
 De naam, het type, het Bluetooth-adres, de status en de batterij van gekoppelde apparaten, om ze te tonen.
 Het model en de batterij van compatibele USB-ontvangers en controllers. Hij bewaart of bekijkt niet wat je typt of indrukt.
 De Bluetooth-signalen van AirPods en Beats, elke vijf minuten een paar seconden en alleen als er een verbonden is.
 Apparaten in de buurt die klaar zijn om te koppelen, alleen terwijl je een nieuw apparaat zoekt.
+De naam en het serienummer van USB-apparaten, om te herkennen of een ervan een van je Bluetooth-apparaten is. Ze worden niet bewaard.
+Of een programma geluid afspeelt via een Bluetooth-koptelefoon of -luidspreker, alleen als je ‘{hold_sound}’ voor dat apparaat inschakelt. Er wordt niets afgeluisterd, opgenomen of bewaard.
 Wat hij bewaart
-Een bestand op je computer met je voorkeuren en, per apparaat, de categorie en de laatste batterijmelding. Het verlaat je computer niet.
+Een bestand op je computer met je voorkeuren en, per apparaat, de categorie, het pictogram, de kleuren, de bijbehorende USB-controller en de laatste batterijmelding. Het verlaat je computer niet.
 Wat hij in Windows verandert
 Alleen als je akkoord gaat: openen als Windows start en het Bluetooth-pictogram van Windows naast de klok verbergen. Beide zijn ongedaan te maken onder ‘{settings}’.
 Zo wis je alles
 De gegevens worden gewist als je de app verwijdert. Heb je het Bluetooth-pictogram van Windows verborgen, herstel het dan eerst onder ‘{settings}’.
 Derden
-Downloads en updates lopen via de Microsoft Store, volgens het privacybeleid van Microsoft.
+Downloads en updates lopen via de Microsoft Store, volgens het privacybeleid van Microsoft. Eén keer per dag vraagt de app daar of er een nieuwe versie is, zonder iets over je apparaten te versturen.
 Wijzigingen in dit beleid
 Als het verandert, verschijnt de nieuwe versie met datum op deze pagina.
 Dit is een vertaling. Bij verschillen geldt de Spaanse versie.

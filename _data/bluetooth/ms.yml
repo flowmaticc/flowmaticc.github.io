@@ -12,7 +12,7 @@ strip:
 - label: Satu klik
   text: Sambung dan putuskan sambungan tanpa membuka Tetapan Windows.
 - label: Peribadi
-  text: Tanpa akaun, tanpa iklan dan tanpa sambungan internet.
+  text: Tanpa akaun atau penjejakan.
 producto:
   kicker: Fungsinya
   title: Semua Bluetooth anda dalam satu panel kecil.
@@ -74,32 +74,34 @@ faq:
     - q: Berapakah harganya?
       a: Percuma. Dengan semua fungsi, tanpa akaun dan tanpa iklan.
     - q: Adakah ia mengumpul data?
-      a: Tidak. Ia tidak bersambung ke internet, dan tetapan anda hanya disimpan pada komputer anda.
+      a: Tidak. Tetapan anda hanya disimpan pada komputer anda.
 final:
   title: Tidak lama lagi di Windows anda.
   text: Percuma di Microsoft Store.
 priv:
   title: Dasar privasi
   fecha: Kemas kini terakhir
-  resumen: Aplikasi ini tidak mengumpul, menghantar atau berkongsi sebarang data. Ia tidak bersambung ke internet dan tidak mempunyai akaun, iklan atau statistik penggunaan.
+  resumen: Aplikasi ini tidak mengumpul, menghantar atau berkongsi sebarang data. Ia tidak mempunyai akaun, iklan atau statistik penggunaan.
   quien: Pihak bertanggungjawab
   lee: Apa yang dibaca pada komputer anda
   lee_1: Nama, jenis, alamat Bluetooth, status dan bateri peranti yang dipasangkan, untuk memaparkannya.
   lee_2: Model dan bateri penerima USB serta pengawal yang serasi. Ia tidak menyimpan atau melihat apa yang anda taip atau tekan.
   lee_3: Siaran Bluetooth daripada AirPods dan Beats, selama beberapa saat setiap lima minit dan hanya jika ada yang bersambung.
   lee_4: Peranti berdekatan yang sedia dipasangkan, hanya semasa anda mencari yang baharu.
+  lee_5: Nama dan nombor siri peranti USB, untuk mengenal pasti sama ada salah satunya ialah peranti Bluetooth anda. Ia tidak disimpan.
+  lee_6: Sama ada program sedang memainkan bunyi pada fon kepala atau pembesar suara Bluetooth, hanya apabila anda mengaktifkan “Elakkan bunyi terputus” untuk peranti itu. Tiada apa-apa didengar, dirakam atau disimpan.
   guarda: Apa yang disimpan
-  guarda_1: Sebuah fail pada komputer anda dengan pilihan anda dan, bagi setiap peranti, kategori serta pemberitahuan bateri terakhir. Ia tidak meninggalkan komputer anda.
+  guarda_1: Sebuah fail pada komputer anda dengan pilihan anda dan, bagi setiap peranti, kategori, ikon, warna, pengawal USB yang sepadan serta pemberitahuan bateri terakhir. Ia tidak meninggalkan komputer anda.
   cambia: Apa yang diubah dalam Windows
   cambia_1: 'Hanya jika anda bersetuju: dibuka apabila Windows bermula dan menyembunyikan ikon Bluetooth Windows di sebelah jam. Kedua-duanya boleh dibatalkan di “Tetapan”.'
   borrar: Cara memadamnya
   borrar_1: Data dipadam apabila anda menyahpasang aplikasi. Jika anda menyembunyikan ikon Bluetooth Windows, pulihkannya dahulu di “Tetapan”.
   terceros: Pihak ketiga
-  terceros_1: Muat turun dan kemas kini dikendalikan oleh Microsoft Store, mengikut dasar privasi Microsoft.
+  terceros_1: Muat turun dan kemas kini dikendalikan oleh Microsoft Store, mengikut dasar privasi Microsoft. Sekali sehari, aplikasi bertanya sama ada terdapat versi baharu, tanpa menghantar apa-apa tentang peranti anda.
   cambios: Perubahan pada dasar ini
   cambios_1: Jika ia berubah, versi baharu akan diterbitkan di halaman ini bersama tarikhnya.
   prevalece: Ini ialah terjemahan. Jika terdapat perbezaan, versi bahasa Sepanyol diguna pakai.
-  dia: 30 Disember 2026
+  dia: 31 Disember 2026
 tarjeta:
   titulo: Peranti Bluetooth anda, sentiasa kelihatan
   lema: Semua Bluetooth anda dalam satu panel kecil.

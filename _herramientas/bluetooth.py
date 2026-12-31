@@ -5,8 +5,8 @@
     python _herramientas/bluetooth.py capturas <carpeta>  convierte las capturas del programa a img/bluetooth/<código>/
                                                           (las guarda «cargo test shots», ver src/app/shots.rs)
 
-Los textos van uno por línea, en el orden de bluetooth/_claves.txt, y sin el nombre de la aplicación. {settings} y
-{no_battery} son textos del programa: se copian de sus idiomas (--programa, por defecto la carpeta de encima de la web).
+Los textos van uno por línea, en el orden de bluetooth/_claves.txt, y sin el nombre de la aplicación. {settings},
+{no_battery}, {hold_sound} y {offline} son textos del programa: se copian de sus idiomas (--programa, por defecto la carpeta de encima de la web).
 El nombre y el enlace de la Store se ponen en _data/herramientas.yml.
 """
 import json
@@ -23,7 +23,7 @@ WEB = Path(__file__).resolve().parent.parent
 TXT = WEB / "_herramientas" / "bluetooth"
 RUTA = "ba-thoot"  # la dirección. /bluetooth/, la de antes de tener nombre, redirige aquí
 PROGRAMA = Path(sys.argv[sys.argv.index("--programa") + 1]) if "--programa" in sys.argv else WEB.parent
-FECHA = date(2026, 12, 30)  # de la política de privacidad: cambiarla con ella
+FECHA = date(2026, 12, 31)  # de la política de privacidad: cambiarla con ella
 
 # Código de la web → idioma del programa
 APP = dict(p.split(":") for p in """es:esES en:enEN fr:frFR de:deDE pt:ptBR it:itIT zh:zhCN ru:ruRU sq:sqAL hy:hyAM az:azAZ
@@ -45,7 +45,7 @@ def marcas(s):
 
 def programa(codigo):
     t = dict(x.split("=", 1) for x in lineas(PROGRAMA / "idiomas" / f"{APP[codigo]}.txt") if "=" in x and x[0] != "#")
-    return {k: t[k].replace("\u200b", "") for k in ("settings", "no_battery")}
+    return {k: t[k].replace("\u200b", "") for k in ("settings", "no_battery", "hold_sound", "offline")}
 
 
 def arbol(plano):

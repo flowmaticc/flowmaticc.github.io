@@ -12,7 +12,7 @@ strip:
 - label: Ein Klick
   text: Verbinden und trennen, ohne die Windows-Einstellungen zu öffnen.
 - label: Privat
-  text: Kein Konto, keine Werbung und keine Internetverbindung.
+  text: Ohne Konto und Tracking.
 producto:
   kicker: Was es kann
   title: Ihr ganzes Bluetooth in einem kleinen Fenster.
@@ -74,32 +74,34 @@ faq:
     - q: Was kostet es?
       a: Nichts. Es wird kostenlos sein, mit allen Funktionen, ohne Konto und ohne Werbung.
     - q: Werden Daten gesammelt?
-      a: Nein. Es verbindet sich nicht mit dem Internet, und Ihre Einstellungen werden nur auf Ihrem Computer gespeichert.
+      a: Nein. Ihre Einstellungen werden nur auf Ihrem Computer gespeichert.
 final:
   title: Bald auf Ihrem Windows.
   text: Kostenlos im Microsoft Store.
 priv:
   title: Datenschutzerklärung
   fecha: Letzte Aktualisierung
-  resumen: Die App sammelt, sendet und teilt keine Daten. Sie verbindet sich nicht mit dem Internet und hat weder Konten noch Werbung noch Nutzungsstatistiken.
+  resumen: Die App sammelt, sendet und teilt keine Daten. Sie hat weder Konten noch Werbung noch Nutzungsstatistiken.
   quien: Verantwortlich
   lee: Was sie auf Ihrem Computer liest
   lee_1: Name, Typ, Bluetooth-Adresse, Status und Akkustand der gekoppelten Geräte, um sie anzuzeigen.
   lee_2: Modell und Akkustand kompatibler USB-Empfänger und Controller. Was Sie tippen oder drücken, wird weder gespeichert noch ausgewertet.
   lee_3: Die Bluetooth-Signale von AirPods und Beats, alle fünf Minuten für einige Sekunden und nur, wenn welche verbunden sind.
   lee_4: Geräte in der Nähe, die zum Koppeln bereit sind, nur während Sie ein neues suchen.
+  lee_5: Name und Seriennummer von USB-Geräten, um zu erkennen, ob eines davon eines Ihrer Bluetooth-Geräte ist. Sie werden nicht gespeichert.
+  lee_6: Ob ein Programm über Bluetooth-Kopfhörer oder einen Lautsprecher Ton ausgibt, nur wenn Sie „Tonausfälle verhindern“ für dieses Gerät einschalten. Es wird nichts mitgehört, aufgenommen oder gespeichert.
   guarda: Was sie speichert
-  guarda_1: Eine Datei auf Ihrem Computer mit Ihren Einstellungen und, für jedes Gerät, Kategorie und letzter Akkuwarnung. Sie verlässt Ihren Computer nicht.
+  guarda_1: Eine Datei auf Ihrem Computer mit Ihren Einstellungen und, für jedes Gerät, Kategorie, Symbol, Farben, zugehörigem USB-Controller und letzter Akkuwarnung. Sie verlässt Ihren Computer nicht.
   cambia: Was sie in Windows ändert
   cambia_1: 'Nur wenn Sie zustimmen: den automatischen Start mit Windows und das Ausblenden des Bluetooth-Symbols neben der Uhr. Beides lässt sich unter „Einstellungen“ rückgängig machen.'
   borrar: So löschen Sie alles
   borrar_1: Die Daten werden beim Deinstallieren der App gelöscht. Falls Sie das Bluetooth-Symbol von Windows ausgeblendet haben, stellen Sie es vorher unter „Einstellungen“ wieder her.
   terceros: Dritte
-  terceros_1: Download und Updates übernimmt der Microsoft Store gemäß der Datenschutzerklärung von Microsoft.
+  terceros_1: Download und Updates übernimmt der Microsoft Store gemäß der Datenschutzerklärung von Microsoft. Einmal am Tag fragt die App dort nach, ob es eine neue Version gibt, ohne etwas über Ihre Geräte zu senden.
   cambios: Änderungen dieser Erklärung
   cambios_1: Bei Änderungen wird die neue Fassung mit Datum auf dieser Seite veröffentlicht.
   prevalece: Dies ist eine Übersetzung. Bei Abweichungen gilt die spanische Fassung.
-  dia: 30. Dezember 2026
+  dia: 31. Dezember 2026
 tarjeta:
   titulo: Ihre Bluetooth-Geräte, immer im Blick
   lema: Ihr ganzes Bluetooth in einem kleinen Fenster.

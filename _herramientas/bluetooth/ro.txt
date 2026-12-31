@@ -9,7 +9,7 @@ Bateria tuturor dispozitivelor, într-un singur loc.
 Un singur clic
 Conectează și deconectează fără să deschizi Setările Windows.
 Privat
-Fără cont, fără reclame și fără conexiune la internet.
+{offline}.
 Ce face
 Tot Bluetooth-ul tău, într-un panou mic.
 Conectare cu un clic
@@ -61,26 +61,28 @@ Confidențialitate și preț
 Cât costă?
 Nimic. Va fi gratuit, cu toate funcțiile, fără cont și fără reclame.
 Colectează date?
-Nu. Nu se conectează la internet, iar setările tale se salvează doar pe calculatorul tău.
+Nu. Setările tale se salvează doar pe calculatorul tău.
 Foarte curând în Windows.
 Va fi gratuit, în Microsoft Store.
 Politica de confidențialitate
 Ultima actualizare
-Aplicația nu colectează, nu trimite și nu partajează nicio dată. Nu se conectează la internet și nu are conturi, reclame sau statistici de utilizare.
+Aplicația nu colectează, nu trimite și nu partajează nicio dată. Nu are conturi, reclame sau statistici de utilizare.
 Responsabil
 Ce citește pe calculatorul tău
 Numele, tipul, adresa Bluetooth, starea și bateria dispozitivelor asociate, ca să le afișeze.
 Modelul și bateria receptoarelor USB și controlerelor compatibile. Nu salvează și nu urmărește ce scrii sau apeși.
 Anunțurile Bluetooth ale AirPods și Beats, câteva secunde la fiecare cinci minute și doar dacă ai unele conectate.
 Dispozitivele din apropiere pregătite pentru asociere, doar cât timp cauți unul nou.
+Numele și numărul de serie ale dispozitivelor USB, pentru a recunoaște dacă vreunul este un dispozitiv Bluetooth de-al tău. Nu se salvează.
+Dacă un program redă sunet în căști sau într-un difuzor Bluetooth, doar când activezi „{hold_sound}” pentru acel dispozitiv. Nu se ascultă, nu se înregistrează și nu se salvează nimic.
 Ce salvează
-Un fișier pe calculatorul tău cu preferințele și, pentru fiecare dispozitiv, categoria și ultima avertizare de baterie. Nu părăsește calculatorul.
+Un fișier pe calculatorul tău cu preferințele și, pentru fiecare dispozitiv, categoria, pictograma, culorile, controlerul USB corespunzător și ultima avertizare de baterie. Nu părăsește calculatorul.
 Ce modifică în Windows
 Doar dacă accepți: deschiderea la pornirea Windows și ascunderea pictogramei Bluetooth de lângă ceas. Ambele se anulează din „{settings}”.
 Cum ștergi datele
 Datele se șterg la dezinstalarea aplicației. Dacă ai ascuns pictograma Bluetooth din Windows, restabilește-o mai întâi din „{settings}”.
 Terți
-De descărcare și actualizări se ocupă Microsoft Store, conform politicii de confidențialitate Microsoft.
+De descărcare și actualizări se ocupă Microsoft Store, conform politicii de confidențialitate Microsoft. O dată pe zi, aplicația îl întreabă dacă există o versiune nouă, fără să trimită nimic despre dispozitivele tale.
 Modificări ale acestei politici
 Dacă se schimbă, noua versiune va fi publicată pe această pagină, cu data ei.
 Aceasta este o traducere. Dacă există diferențe, prevalează versiunea în spaniolă.

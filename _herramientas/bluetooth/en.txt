@@ -9,7 +9,7 @@ The battery of all your devices, in one place.
 One click
 Connect and disconnect without opening Windows Settings.
 Private
-No account, no ads and no internet connection.
+{offline}.
 What it does
 All your Bluetooth, in one small panel.
 Connect with one click
@@ -61,26 +61,28 @@ Privacy and price
 How much does it cost?
 Nothing. It will be free, with every feature, no account and no ads.
 Does it collect any data?
-No. It does not connect to the internet, and your settings are stored only on your computer.
+No. Your settings are stored only on your computer.
 Very soon on your Windows.
 It will be free, from the Microsoft Store.
 Privacy policy
 Last updated
-The app does not collect, send or share any data. It does not connect to the internet and has no accounts, ads or usage statistics.
+The app does not collect, send or share any data. It has no accounts, ads or usage statistics.
 Who is responsible
 What it reads on your computer
 The name, type, Bluetooth address, status and battery of paired devices, in order to show them.
 The model and battery of compatible USB receivers and controllers. It does not store or look at what you type or press.
 The Bluetooth announcements of AirPods and Beats, for a few seconds every five minutes and only if you have some connected.
 Nearby devices ready to pair, only while you are searching for a new one.
+The name and serial number of USB devices, to recognize whether one of them is one of your Bluetooth devices. They are not saved.
+Whether a program is playing sound on Bluetooth headphones or a speaker, only when you turn on “{hold_sound}” for that device. Nothing is listened to, recorded or saved.
 What it stores
-A file on your computer with your preferences and, for each device, its category and last battery alert. It never leaves your computer.
+A file on your computer with your preferences and, for each device, its category, icon, colors, matching USB controller and last battery alert. It never leaves your computer.
 What it changes in Windows
 Only if you accept: opening when Windows starts and hiding the Windows Bluetooth icon next to the clock. Both can be undone in “{settings}”.
 How to delete it
 The data is removed when you uninstall the app. If you hid the Windows Bluetooth icon, restore it first in “{settings}”.
 Third parties
-Downloads and updates are handled by the Microsoft Store, under Microsoft's privacy policy.
+Downloads and updates are handled by the Microsoft Store, under Microsoft's privacy policy. Once a day, the app asks it whether there is a new version, without sending anything about your devices.
 Changes to this policy
 If it changes, the new version will be published on this page with its date.
 This is a translation. If there are any differences, the Spanish version prevails.

@@ -12,7 +12,7 @@ strip:
 - label: Con un clic
   text: Connetti e disconnetti senza aprire le Impostazioni di Windows.
 - label: Privato
-  text: Senza account, senza pubblicità e senza connessione a Internet.
+  text: Senza account né tracciamento.
 producto:
   kicker: Cosa fa
   title: Tutto il tuo Bluetooth in un piccolo pannello.
@@ -74,32 +74,34 @@ faq:
     - q: Quanto costa?
       a: Niente. Sarà gratuito, con tutte le funzioni, senza account e senza pubblicità.
     - q: Raccoglie dati?
-      a: No. Non si connette a Internet, e le tue impostazioni restano salvate solo sul tuo computer.
+      a: No. Le tue impostazioni restano salvate solo sul tuo computer.
 final:
   title: Molto presto sul tuo Windows.
   text: Sarà gratuito, dal Microsoft Store.
 priv:
   title: Informativa sulla privacy
   fecha: Ultimo aggiornamento
-  resumen: L'app non raccoglie, invia né condivide alcun dato. Non si connette a Internet e non ha account, pubblicità né statistiche d'uso.
+  resumen: L'app non raccoglie, invia né condivide alcun dato. Non ha account, pubblicità né statistiche d'uso.
   quien: Responsabile
   lee: Cosa legge sul tuo computer
   lee_1: Nome, tipo, indirizzo Bluetooth, stato e batteria dei dispositivi associati, per mostrarli.
   lee_2: Modello e batteria di ricevitori USB e controller compatibili. Non salva né guarda ciò che digiti o premi.
   lee_3: Gli annunci Bluetooth di AirPods e Beats, per qualche secondo ogni cinque minuti e solo se ne hai di connessi.
   lee_4: I dispositivi vicini pronti per l'associazione, solo mentre ne cerchi uno nuovo.
+  lee_5: Il nome e il numero di serie dei dispositivi USB, per riconoscere se uno di essi è un tuo dispositivo Bluetooth. Non vengono salvati.
+  lee_6: Se un programma sta riproducendo audio su cuffie o casse Bluetooth, solo quando attivi “Evita che resti senza audio” per quel dispositivo. Non viene ascoltato, registrato né salvato nulla.
   guarda: Cosa salva
-  guarda_1: Un file sul tuo computer con le tue preferenze e, per ogni dispositivo, la categoria e l'ultimo avviso di batteria. Non lascia il tuo computer.
+  guarda_1: Un file sul tuo computer con le tue preferenze e, per ogni dispositivo, la categoria, l'icona, i colori, il controller USB corrispondente e l'ultimo avviso di batteria. Non lascia il tuo computer.
   cambia: Cosa cambia in Windows
   cambia_1: 'Solo se accetti: l''apertura all''avvio di Windows e l''icona Bluetooth di Windows nascosta accanto all''orologio. Entrambe si annullano in «Impostazioni».'
   borrar: Come cancellare tutto
   borrar_1: I dati vengono eliminati disinstallando l'app. Se hai nascosto l'icona Bluetooth di Windows, ripristinala prima in «Impostazioni».
   terceros: Terze parti
-  terceros_1: Download e aggiornamenti sono gestiti dal Microsoft Store, secondo l'informativa sulla privacy di Microsoft.
+  terceros_1: Download e aggiornamenti sono gestiti dal Microsoft Store, secondo l'informativa sulla privacy di Microsoft. Una volta al giorno l'app gli chiede se c'è una nuova versione, senza inviare nulla sui tuoi dispositivi.
   cambios: Modifiche a questa informativa
   cambios_1: Se cambia, la nuova versione sarà pubblicata in questa pagina con la data.
   prevalece: Questa è una traduzione. In caso di differenze vale la versione spagnola.
-  dia: 30 dicembre 2026
+  dia: 31 dicembre 2026
 tarjeta:
   titulo: I tuoi dispositivi Bluetooth, sempre in vista
   lema: Tutto il tuo Bluetooth in un piccolo pannello.

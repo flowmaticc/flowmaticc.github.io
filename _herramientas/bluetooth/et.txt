@@ -9,7 +9,7 @@ Kõigi seadmete akud ühes kohas.
 Üks klõps
 Ühenda ja katkesta ühendus Windowsi sätteid avamata.
 Privaatne
-Ei kontot, reklaame ega internetiühendust.
+{offline}.
 Mida see teeb
 Kogu sinu Bluetooth ühes väikeses paneelis.
 Ühenda ühe klõpsuga
@@ -61,26 +61,28 @@ Privaatsus ja hind
 Kui palju see maksab?
 Mitte midagi. See on tasuta, kõigi funktsioonidega, ilma konto ja reklaamideta.
 Kas see kogub andmeid?
-Ei. See ei loo internetiühendust ja sinu seaded salvestatakse ainult sinu arvutisse.
+Ei. Sinu seaded salvestatakse ainult sinu arvutisse.
 Üsna pea sinu Windowsis.
 Tasuta Microsoft Store'is.
 Privaatsuspoliitika
 Viimati uuendatud
-Rakendus ei kogu, saada ega jaga mingeid andmeid. See ei loo internetiühendust ning sellel pole kontosid, reklaame ega kasutusstatistikat.
+Rakendus ei kogu, saada ega jaga mingeid andmeid. Sellel pole kontosid, reklaame ega kasutusstatistikat.
 Vastutaja
 Mida see sinu arvutist loeb
 Seotud seadmete nime, tüübi, Bluetoothi aadressi, oleku ja aku, et neid näidata.
 Ühilduvate USB-vastuvõtjate ja pultide mudeli ja aku. See ei salvesta ega vaata, mida sa kirjutad või vajutad.
 AirPodsi ja Beatsi Bluetoothi teadaandeid mõne sekundi jooksul iga viie minuti järel ja ainult siis, kui mõni on ühendatud.
 Läheduses olevaid sidumiseks valmis seadmeid ainult siis, kui otsid uut.
+USB-seadmete nime ja seerianumbrit, et ära tunda, kas mõni neist on sinu Bluetooth-seade. Neid ei salvestata.
+Kas mõni programm mängib heli Bluetooth-kõrvaklappides või kõlaris, ainult siis, kui lülitad selle seadme puhul sisse „{hold_sound}“. Midagi ei kuulata pealt, salvestata ega jäädvustata.
 Mida see salvestab
-Faili sinu arvutis sinu eelistustega ning iga seadme kategooria ja viimase akuteavitusega. See ei lahku sinu arvutist.
+Faili sinu arvutis sinu eelistustega ning iga seadme kategooria, ikooni, värvide, vastava USB-puldi ja viimase akuteavitusega. See ei lahku sinu arvutist.
 Mida see Windowsis muudab
 Ainult sinu nõusolekul: avanemise Windowsi käivitumisel ja Windowsi Bluetoothi ikooni peitmise kella kõrval. Mõlemad saab tagasi võtta jaotises „{settings}“.
 Kuidas andmed kustutada
 Andmed kustutatakse rakenduse desinstallimisel. Kui peitsid Windowsi Bluetoothi ikooni, taasta see enne jaotises „{settings}“.
 Kolmandad osapooled
-Allalaadimise ja uuenduste eest hoolitseb Microsoft Store Microsofti privaatsuspoliitika alusel.
+Allalaadimise ja uuenduste eest hoolitseb Microsoft Store Microsofti privaatsuspoliitika alusel. Kord päevas küsib rakendus sealt, kas on uus versioon, saatmata midagi sinu seadmete kohta.
 Selle poliitika muudatused
 Kui see muutub, avaldatakse uus versioon sellel lehel koos kuupäevaga.
 See on tõlge. Erinevuste korral kehtib hispaaniakeelne versioon.

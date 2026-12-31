@@ -12,7 +12,7 @@ strip:
 - label: Üks klõps
   text: Ühenda ja katkesta ühendus Windowsi sätteid avamata.
 - label: Privaatne
-  text: Ei kontot, reklaame ega internetiühendust.
+  text: Ilma konto ja jälgimiseta.
 producto:
   kicker: Mida see teeb
   title: Kogu sinu Bluetooth ühes väikeses paneelis.
@@ -74,32 +74,34 @@ faq:
     - q: Kui palju see maksab?
       a: Mitte midagi. See on tasuta, kõigi funktsioonidega, ilma konto ja reklaamideta.
     - q: Kas see kogub andmeid?
-      a: Ei. See ei loo internetiühendust ja sinu seaded salvestatakse ainult sinu arvutisse.
+      a: Ei. Sinu seaded salvestatakse ainult sinu arvutisse.
 final:
   title: Üsna pea sinu Windowsis.
   text: Tasuta Microsoft Store'is.
 priv:
   title: Privaatsuspoliitika
   fecha: Viimati uuendatud
-  resumen: Rakendus ei kogu, saada ega jaga mingeid andmeid. See ei loo internetiühendust ning sellel pole kontosid, reklaame ega kasutusstatistikat.
+  resumen: Rakendus ei kogu, saada ega jaga mingeid andmeid. Sellel pole kontosid, reklaame ega kasutusstatistikat.
   quien: Vastutaja
   lee: Mida see sinu arvutist loeb
   lee_1: Seotud seadmete nime, tüübi, Bluetoothi aadressi, oleku ja aku, et neid näidata.
   lee_2: Ühilduvate USB-vastuvõtjate ja pultide mudeli ja aku. See ei salvesta ega vaata, mida sa kirjutad või vajutad.
   lee_3: AirPodsi ja Beatsi Bluetoothi teadaandeid mõne sekundi jooksul iga viie minuti järel ja ainult siis, kui mõni on ühendatud.
   lee_4: Läheduses olevaid sidumiseks valmis seadmeid ainult siis, kui otsid uut.
+  lee_5: USB-seadmete nime ja seerianumbrit, et ära tunda, kas mõni neist on sinu Bluetooth-seade. Neid ei salvestata.
+  lee_6: Kas mõni programm mängib heli Bluetooth-kõrvaklappides või kõlaris, ainult siis, kui lülitad selle seadme puhul sisse „Väldi heli kadumist“. Midagi ei kuulata pealt, salvestata ega jäädvustata.
   guarda: Mida see salvestab
-  guarda_1: Faili sinu arvutis sinu eelistustega ning iga seadme kategooria ja viimase akuteavitusega. See ei lahku sinu arvutist.
+  guarda_1: Faili sinu arvutis sinu eelistustega ning iga seadme kategooria, ikooni, värvide, vastava USB-puldi ja viimase akuteavitusega. See ei lahku sinu arvutist.
   cambia: Mida see Windowsis muudab
   cambia_1: 'Ainult sinu nõusolekul: avanemise Windowsi käivitumisel ja Windowsi Bluetoothi ikooni peitmise kella kõrval. Mõlemad saab tagasi võtta jaotises „Seaded“.'
   borrar: Kuidas andmed kustutada
   borrar_1: Andmed kustutatakse rakenduse desinstallimisel. Kui peitsid Windowsi Bluetoothi ikooni, taasta see enne jaotises „Seaded“.
   terceros: Kolmandad osapooled
-  terceros_1: Allalaadimise ja uuenduste eest hoolitseb Microsoft Store Microsofti privaatsuspoliitika alusel.
+  terceros_1: Allalaadimise ja uuenduste eest hoolitseb Microsoft Store Microsofti privaatsuspoliitika alusel. Kord päevas küsib rakendus sealt, kas on uus versioon, saatmata midagi sinu seadmete kohta.
   cambios: Selle poliitika muudatused
   cambios_1: Kui see muutub, avaldatakse uus versioon sellel lehel koos kuupäevaga.
   prevalece: See on tõlge. Erinevuste korral kehtib hispaaniakeelne versioon.
-  dia: 30. detsember 2026
+  dia: 31. detsember 2026
 tarjeta:
   titulo: Sinu Bluetooth-seadmed alati silma all
   lema: Kogu sinu Bluetooth ühes väikeses paneelis.

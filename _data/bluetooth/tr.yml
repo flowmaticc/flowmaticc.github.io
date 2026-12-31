@@ -12,7 +12,7 @@ strip:
 - label: Tek tıklama
   text: Windows Ayarları'nı açmadan bağlayın ve bağlantıyı kesin.
 - label: Özel
-  text: Hesap yok, reklam yok, internet bağlantısı yok.
+  text: Hesap yok, izleme yok.
 producto:
   kicker: Ne yapar
   title: Bluetooth'unuzun tamamı küçük bir panelde.
@@ -74,32 +74,34 @@ faq:
     - q: Ne kadar?
       a: Ücretsiz. Tüm özellikleriyle, hesapsız ve reklamsız olacak.
     - q: Veri toplar mı?
-      a: Hayır. İnternete bağlanmaz ve ayarlarınız yalnızca bilgisayarınızda saklanır.
+      a: Hayır. Ayarlarınız yalnızca bilgisayarınızda saklanır.
 final:
   title: Çok yakında Windows'unuzda.
   text: Microsoft Store'da ücretsiz olacak.
 priv:
   title: Gizlilik politikası
   fecha: Son güncelleme
-  resumen: Uygulama hiçbir veri toplamaz, göndermez veya paylaşmaz. İnternete bağlanmaz; hesap, reklam veya kullanım istatistiği içermez.
+  resumen: Uygulama hiçbir veri toplamaz, göndermez veya paylaşmaz. Hesap, reklam veya kullanım istatistiği içermez.
   quien: Sorumlu
   lee: Bilgisayarınızda ne okur
   lee_1: Eşleştirilmiş aygıtların adını, türünü, Bluetooth adresini, durumunu ve pilini, bunları göstermek için.
   lee_2: Uyumlu USB alıcılarının ve oyun kumandalarının modelini ve pilini. Yazdıklarınızı veya bastığınız tuşları kaydetmez ve bunlara bakmaz.
   lee_3: AirPods ve Beats'in Bluetooth duyurularını, her beş dakikada birkaç saniye ve yalnızca bağlıysalar.
   lee_4: Eşleştirmeye hazır yakındaki aygıtları, yalnızca yeni bir aygıt ararken.
+  lee_5: USB aygıtlarının adını ve seri numarasını, birinin Bluetooth aygıtınız olup olmadığını anlamak için. Bunlar kaydedilmez.
+  lee_6: Bir programın Bluetooth kulaklıkta veya hoparlörde ses çalıp çalmadığını, yalnızca o aygıt için “Sesin kesilmesini önle” seçeneğini açtığınızda. Hiçbir şey dinlenmez, kaydedilmez veya saklanmaz.
   guarda: Ne saklar
-  guarda_1: Bilgisayarınızda tercihlerinizi ve her aygıtın kategorisi ile son pil uyarısını içeren bir dosya. Bilgisayarınızdan çıkmaz.
+  guarda_1: Bilgisayarınızda tercihlerinizi ve her aygıtın kategorisi, simgesi, renkleri, karşılık gelen USB kumandası ile son pil uyarısını içeren bir dosya. Bilgisayarınızdan çıkmaz.
   cambia: Windows'ta ne değiştirir
   cambia_1: 'Yalnızca kabul ederseniz: Windows başlarken açılma ve saatin yanındaki Windows Bluetooth simgesinin gizlenmesi. İkisi de “Ayarlar” bölümünden geri alınabilir.'
   borrar: Nasıl silinir
   borrar_1: Uygulamayı kaldırdığınızda veriler silinir. Windows'un Bluetooth simgesini gizlediyseniz önce “Ayarlar” bölümünden geri getirin.
   terceros: Üçüncü taraflar
-  terceros_1: İndirme ve güncellemeleri, Microsoft'un gizlilik politikası kapsamında Microsoft Store yürütür.
+  terceros_1: İndirme ve güncellemeleri, Microsoft'un gizlilik politikası kapsamında Microsoft Store yürütür. Uygulama günde bir kez ona yeni sürüm olup olmadığını sorar ve aygıtlarınız hakkında hiçbir şey göndermez.
   cambios: Bu politikadaki değişiklikler
   cambios_1: Değişirse yeni sürüm tarihiyle birlikte bu sayfada yayımlanır.
   prevalece: Bu bir çeviridir. Farklılık olması durumunda İspanyolca sürüm geçerlidir.
-  dia: 30 Aralık 2026
+  dia: 31 Aralık 2026
 tarjeta:
   titulo: Bluetooth aygıtlarınız hep göz önünde
   lema: Bluetooth'unuzun tamamı küçük bir panelde.

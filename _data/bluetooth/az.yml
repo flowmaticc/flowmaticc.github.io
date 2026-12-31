@@ -12,7 +12,7 @@ strip:
 - label: Bir klik
   text: Windows ayarlarını açmadan qoşun və ayırın.
 - label: Məxfi
-  text: Hesab, reklam və internet bağlantısı yoxdur.
+  text: Hesab və izləmə olmadan.
 producto:
   kicker: Nə edir
   title: Bütün Bluetooth cihazlarınız kiçik bir paneldə.
@@ -74,32 +74,34 @@ faq:
     - q: Qiyməti nə qədərdir?
       a: Pulsuz. Bütün funksiyalarla, hesabsız və reklamsız olacaq.
     - q: Məlumat toplayır?
-      a: Xeyr. İnternetə qoşulmur və ayarlarınız yalnız kompüterinizdə saxlanılır.
+      a: Xeyr. Ayarlarınız yalnız kompüterinizdə saxlanılır.
 final:
   title: Çox tezliklə Windows-unuzda.
   text: Microsoft Store-da pulsuz olacaq.
 priv:
   title: Məxfilik siyasəti
   fecha: Son yenilənmə
-  resumen: Tətbiq heç bir məlumat toplamır, göndərmir və paylaşmır. İnternetə qoşulmur, hesabları, reklamı və istifadə statistikası yoxdur.
+  resumen: Tətbiq heç bir məlumat toplamır, göndərmir və paylaşmır. Hesabları, reklamı və istifadə statistikası yoxdur.
   quien: Məsul tərəf
   lee: Kompüterinizdə nə oxuyur
   lee_1: Cütləşdirilmiş cihazların adını, növünü, Bluetooth ünvanını, vəziyyətini və batareyasını, onları göstərmək üçün.
   lee_2: Uyğun USB qəbuledicilərin və oyun pultlarının modelini və batareyasını. Yazdıqlarınızı və basdıqlarınızı saxlamır və onlara baxmır.
   lee_3: AirPods və Beats cihazlarının Bluetooth elanlarını, hər beş dəqiqədə bir neçə saniyə və yalnız qoşulubsa.
   lee_4: Cütləşdirməyə hazır yaxınlıqdakı cihazları, yalnız yenisini axtararkən.
+  lee_5: 'USB cihazlarının adı və seriya nömrəsi: onlardan birinin Bluetooth cihazınız olub-olmadığını tanımaq üçün. Saxlanılmır.'
+  lee_6: Hansısa proqramın Bluetooth qulaqlığında və ya dinamikində səsləndiyi, yalnız həmin cihazda “Səsin kəsilməsinin qarşısını al” funksiyasını yandırdıqda. Heç nə dinlənilmir, yazılmır və saxlanılmır.
   guarda: Nə saxlayır
-  guarda_1: Kompüterinizdə seçimlərinizi, hər cihazın kateqoriyasını və son batareya bildirişini saxlayan fayl. Kompüterinizdən kənara çıxmır.
+  guarda_1: Kompüterinizdə seçimlərinizi, hər cihazın kateqoriyasını, nişanını, rənglərini, ona uyğun USB pultunu və son batareya bildirişini saxlayan fayl. Kompüterinizdən kənara çıxmır.
   cambia: Windows-da nəyi dəyişir
   cambia_1: 'Yalnız razılaşsanız: Windows başlayanda açılmanı və saatın yanındakı Windows Bluetooth ikonunun gizlədilməsini. Hər ikisi “Ayarlar” bölməsində geri qaytarılır.'
   borrar: Necə silmək olar
   borrar_1: Tətbiqi sildikdə məlumatlar da silinir. Windows-un Bluetooth ikonunu gizlətmisinizsə, əvvəlcə onu “Ayarlar” bölməsində bərpa edin.
   terceros: Üçüncü tərəflər
-  terceros_1: Yükləmə və yeniləmələri Microsoft-un məxfilik siyasətinə uyğun olaraq Microsoft Store həyata keçirir.
+  terceros_1: Yükləmə və yeniləmələri Microsoft-un məxfilik siyasətinə uyğun olaraq Microsoft Store həyata keçirir. Tətbiq gündə bir dəfə ondan yeni versiyanın olub-olmadığını soruşur və cihazlarınız haqqında heç nə göndərmir.
   cambios: Bu siyasətdə dəyişikliklər
   cambios_1: Dəyişərsə, yeni versiya tarixi ilə birlikdə bu səhifədə dərc olunacaq.
   prevalece: Bu, tərcümədir. Fərq olarsa, ispan dilindəki versiya əsas götürülür.
-  dia: 30 dekabr 2026
+  dia: 31 dekabr 2026
 tarjeta:
   titulo: Bluetooth cihazlarınız həmişə göz önündə
   lema: Bütün Bluetooth cihazlarınız kiçik bir paneldə.

@@ -9,7 +9,7 @@ Baterija vseh naprav na enem mestu.
 En klik
 Povežite in prekinite povezavo brez odpiranja nastavitev sistema Windows.
 Zasebno
-Brez računa, brez oglasov in brez internetne povezave.
+{offline}.
 Kaj zmore
 Ves vaš Bluetooth v eni majhni plošči.
 Povezava z enim klikom
@@ -61,26 +61,28 @@ Zasebnost in cena
 Koliko stane?
 Nič. Brezplačen bo, z vsemi funkcijami, brez računa in brez oglasov.
 Ali zbira podatke?
-Ne. Ne povezuje se z internetom, vaše nastavitve pa se shranijo samo v vašem računalniku.
+Ne. Vaše nastavitve se shranijo samo v vašem računalniku.
 Kmalu v vašem sistemu Windows.
 Brezplačno v trgovini Microsoft Store.
 Pravilnik o zasebnosti
 Zadnja posodobitev
-Aplikacija ne zbira, ne pošilja in ne deli nobenih podatkov. Ne povezuje se z internetom in nima računov, oglasov ali statistike uporabe.
+Aplikacija ne zbira, ne pošilja in ne deli nobenih podatkov. Nima računov, oglasov ali statistike uporabe.
 Odgovorna oseba
 Kaj bere v vašem računalniku
 Ime, vrsto, naslov Bluetooth, stanje in baterijo seznanjenih naprav, da jih prikaže.
 Model in baterijo združljivih sprejemnikov USB in krmilnikov. Ne shranjuje in ne gleda, kaj tipkate ali pritiskate.
 Oglaševanje Bluetooth naprav AirPods in Beats, nekaj sekund vsakih pet minut in samo, če so povezane.
 Bližnje naprave, pripravljene na seznanitev, samo medtem ko iščete novo.
+Ime in serijsko številko naprav USB, da prepozna, ali je katera od njih vaša naprava Bluetooth. Ne shranita se.
+Ali kateri program predvaja zvok v slušalkah ali zvočniku Bluetooth, samo ko za to napravo vklopite »{hold_sound}«. Nič se ne posluša, snema ali shranjuje.
 Kaj shrani
-Datoteko v vašem računalniku z vašimi nastavitvami ter, za vsako napravo, kategorijo in zadnjim obvestilom o bateriji. Računalnika ne zapusti.
+Datoteko v vašem računalniku z vašimi nastavitvami ter, za vsako napravo, kategorijo, ikono, barvami, ustreznim krmilnikom USB in zadnjim obvestilom o bateriji. Računalnika ne zapusti.
 Kaj spremeni v sistemu Windows
 Samo če se strinjate: odpiranje ob zagonu sistema Windows in skritje Windowsove ikone za Bluetooth ob uri. Oboje se razveljavi v razdelku »{settings}«.
 Kako izbrisati podatke
 Podatki se izbrišejo ob odstranitvi aplikacije. Če ste skrili Windowsovo ikono za Bluetooth, jo prej obnovite v razdelku »{settings}«.
 Tretje osebe
-Za prenos in posodobitve skrbi Microsoft Store v skladu z Microsoftovim pravilnikom o zasebnosti.
+Za prenos in posodobitve skrbi Microsoft Store v skladu z Microsoftovim pravilnikom o zasebnosti. Enkrat na dan jo aplikacija vpraša, ali je na voljo nova različica, in pri tem ne pošlje ničesar o vaših napravah.
 Spremembe tega pravilnika
 Če se spremeni, bo nova različica z datumom objavljena na tej strani.
 To je prevod. Ob razlikah velja španska različica.

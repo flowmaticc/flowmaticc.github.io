@@ -9,7 +9,7 @@ Minden eszköz töltöttsége egy helyen.
 Egy kattintás
 Csatlakoztatás és leválasztás a Windows beállításainak megnyitása nélkül.
 Privát
-Fiók, hirdetés és internetkapcsolat nélkül.
+{offline}.
 Mit tud
 Az összes Bluetooth-eszköz egy kis panelen.
 Csatlakoztatás egy kattintással
@@ -61,26 +61,28 @@ Adatvédelem és ár
 Mennyibe kerül?
 Semmibe. Ingyenes lesz, minden funkcióval, fiók és hirdetés nélkül.
 Gyűjt adatokat?
-Nem. Nem csatlakozik az internethez, és a beállításai csak a saját számítógépén tárolódnak.
+Nem. A beállításai csak a saját számítógépén tárolódnak.
 Nagyon hamar az Ön Windowsán.
 Ingyenes lesz a Microsoft Store-ban.
 Adatvédelmi szabályzat
 Utolsó frissítés
-Az alkalmazás nem gyűjt, nem küld és nem oszt meg adatokat. Nem csatlakozik az internethez, és nincsenek benne fiókok, hirdetések vagy használati statisztikák.
+Az alkalmazás nem gyűjt, nem küld és nem oszt meg adatokat. Nincsenek benne fiókok, hirdetések vagy használati statisztikák.
 Felelős
 Mit olvas a számítógépén
 A párosított eszközök nevét, típusát, Bluetooth-címét, állapotát és töltöttségét, hogy megjelenítse őket.
 A kompatibilis USB-vevők és kontrollerek modelljét és töltöttségét. Nem menti és nem nézi, mit ír vagy nyom meg.
 Az AirPods és Beats eszközök Bluetooth-jelzéseit, ötpercenként néhány másodpercig, és csak ha van csatlakoztatva ilyen.
 A közeli, párosításra kész eszközöket, csak amíg újat keres.
+Az USB-s eszközök nevét és sorozatszámát, hogy felismerje, ha valamelyik az Ön egyik Bluetooth-eszköze. Ezeket nem menti.
+Azt, hogy szól-e valamilyen program egy Bluetooth-fejhallgatón vagy -hangszórón, csak ha az adott eszköznél bekapcsolja ezt: „{hold_sound}”. Semmit sem hallgat le, nem rögzít és nem ment.
 Mit tárol
-Egy fájlt a számítógépén a beállításaival, valamint eszközönként a kategóriával és az utolsó akkumulátor-értesítéssel. Nem hagyja el a számítógépét.
+Egy fájlt a számítógépén a beállításaival, valamint eszközönként a kategóriával, az ikonnal, a színekkel, a hozzá tartozó USB-s kontrollerrel és az utolsó akkumulátor-értesítéssel. Nem hagyja el a számítógépét.
 Mit módosít a Windowsban
 Csak ha elfogadja: a megnyitást a Windows indításakor és a Windows Bluetooth-ikonjának elrejtését az óra mellett. Mindkettő visszavonható a „{settings}” részben.
 Hogyan törölhető
 Az adatok az alkalmazás eltávolításakor törlődnek. Ha elrejtette a Windows Bluetooth-ikonját, előbb állítsa vissza a „{settings}” részben.
 Harmadik felek
-A letöltésről és a frissítésekről a Microsoft Store gondoskodik, a Microsoft adatvédelmi szabályzata szerint.
+A letöltésről és a frissítésekről a Microsoft Store gondoskodik, a Microsoft adatvédelmi szabályzata szerint. Az alkalmazás naponta egyszer megkérdezi tőle, van-e új verzió, és közben semmit sem küld az eszközeiről.
 A szabályzat változásai
 Ha megváltozik, az új verzió dátummal együtt ezen az oldalon jelenik meg.
 Ez egy fordítás. Eltérés esetén a spanyol változat az irányadó.

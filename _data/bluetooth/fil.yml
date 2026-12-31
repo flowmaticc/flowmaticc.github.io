@@ -12,7 +12,7 @@ strip:
 - label: Isang click
   text: Kumonekta at magdiskonekta nang hindi binubuksan ang Settings ng Windows.
 - label: Pribado
-  text: Walang account, walang ad at walang koneksyon sa internet.
+  text: Walang account, walang pagsubaybay.
 producto:
   kicker: Ang nagagawa nito
   title: Buong Bluetooth mo sa isang maliit na panel.
@@ -74,32 +74,34 @@ faq:
     - q: Magkano ito?
       a: Wala. Magiging libre ito, kumpleto ang mga feature, walang account at walang ad.
     - q: Nangongolekta ba ito ng data?
-      a: Hindi. Hindi ito kumokonekta sa internet, at sa computer mo lang naka-save ang mga setting mo.
+      a: Hindi. Sa computer mo lang naka-save ang mga setting mo.
 final:
   title: Malapit na sa Windows mo.
   text: Magiging libre ito sa Microsoft Store.
 priv:
   title: Patakaran sa privacy
   fecha: Huling na-update
-  resumen: Hindi nangongolekta, nagpapadala o nagbabahagi ng anumang data ang app. Hindi ito kumokonekta sa internet at walang account, ad o estadistika ng paggamit.
+  resumen: Hindi nangongolekta, nagpapadala o nagbabahagi ng anumang data ang app. Wala itong account, ad o estadistika ng paggamit.
   quien: May pananagutan
   lee: Ang binabasa nito sa computer mo
   lee_1: Ang pangalan, uri, Bluetooth address, status at baterya ng mga nakapares na device, para maipakita ang mga ito.
   lee_2: Ang modelo at baterya ng mga compatible na USB receiver at controller. Hindi nito sine-save o tinitingnan ang tina-type o pinipindot mo.
   lee_3: Ang mga Bluetooth broadcast ng AirPods at Beats, ilang segundo bawat limang minuto at kung may nakakonekta lang.
   lee_4: Ang mga device sa malapit na handang ipares, habang naghahanap ka lang ng bago.
+  lee_5: Ang pangalan at serial number ng mga USB device, para makilala kung ang isa sa mga ito ay Bluetooth device mo. Hindi ito sine-save.
+  lee_6: Kung may program na tumutunog sa Bluetooth headphones o speaker, kapag in-on mo lang ang “Iwasang mawala ang tunog” sa device na iyon. Walang pinakikinggan, nire-record o sine-save.
   guarda: Ang sine-save nito
-  guarda_1: Isang file sa computer mo na may mga kagustuhan mo at, para sa bawat device, ang kategorya at huling abiso sa baterya. Hindi ito umaalis sa computer mo.
+  guarda_1: Isang file sa computer mo na may mga kagustuhan mo at, para sa bawat device, ang kategorya, icon, mga kulay, katugmang USB controller at huling abiso sa baterya. Hindi ito umaalis sa computer mo.
   cambia: Ang binabago nito sa Windows
   cambia_1: 'Kung papayag ka lang: ang pagbukas pagsisimula ng Windows at ang pagtago ng Bluetooth icon ng Windows sa tabi ng orasan. Parehong naibabalik sa “Mga Setting”.'
   borrar: Paano ito burahin
   borrar_1: Nabubura ang data kapag in-uninstall mo ang app. Kung itinago mo ang Bluetooth icon ng Windows, ibalik muna ito sa “Mga Setting”.
   terceros: Mga third party
-  terceros_1: Ang Microsoft Store ang bahala sa pag-download at mga update, ayon sa patakaran sa privacy ng Microsoft.
+  terceros_1: Ang Microsoft Store ang bahala sa pag-download at mga update, ayon sa patakaran sa privacy ng Microsoft. Isang beses sa isang araw, tinatanong ito ng app kung may bagong bersyon, nang walang ipinapadalang anuman tungkol sa mga device mo.
   cambios: Mga pagbabago sa patakarang ito
   cambios_1: Kung magbago ito, ilalathala ang bagong bersyon sa page na ito kasama ang petsa.
   prevalece: Isa itong salin. Kung may pagkakaiba, ang bersyong Espanyol ang masusunod.
-  dia: Disyembre 30, 2026
+  dia: Disyembre 31, 2026
 tarjeta:
   titulo: Ang mga Bluetooth device mo, laging kita
   lema: Buong Bluetooth mo sa isang maliit na panel.

@@ -12,7 +12,7 @@ strip:
 - label: One click
   text: Connect and disconnect without opening Windows Settings.
 - label: Private
-  text: No account, no ads and no internet connection.
+  text: No account, no tracking.
 producto:
   kicker: What it does
   title: All your Bluetooth, in one small panel.
@@ -74,32 +74,34 @@ faq:
     - q: How much does it cost?
       a: Nothing. It will be free, with every feature, no account and no ads.
     - q: Does it collect any data?
-      a: No. It does not connect to the internet, and your settings are stored only on your computer.
+      a: No. Your settings are stored only on your computer.
 final:
   title: Very soon on your Windows.
   text: It will be free, from the Microsoft Store.
 priv:
   title: Privacy policy
   fecha: Last updated
-  resumen: The app does not collect, send or share any data. It does not connect to the internet and has no accounts, ads or usage statistics.
+  resumen: The app does not collect, send or share any data. It has no accounts, ads or usage statistics.
   quien: Who is responsible
   lee: What it reads on your computer
   lee_1: The name, type, Bluetooth address, status and battery of paired devices, in order to show them.
   lee_2: The model and battery of compatible USB receivers and controllers. It does not store or look at what you type or press.
   lee_3: The Bluetooth announcements of AirPods and Beats, for a few seconds every five minutes and only if you have some connected.
   lee_4: Nearby devices ready to pair, only while you are searching for a new one.
+  lee_5: The name and serial number of USB devices, to recognize whether one of them is one of your Bluetooth devices. They are not saved.
+  lee_6: Whether a program is playing sound on Bluetooth headphones or a speaker, only when you turn on “Keep the sound from dropping out” for that device. Nothing is listened to, recorded or saved.
   guarda: What it stores
-  guarda_1: A file on your computer with your preferences and, for each device, its category and last battery alert. It never leaves your computer.
+  guarda_1: A file on your computer with your preferences and, for each device, its category, icon, colors, matching USB controller and last battery alert. It never leaves your computer.
   cambia: What it changes in Windows
   cambia_1: 'Only if you accept: opening when Windows starts and hiding the Windows Bluetooth icon next to the clock. Both can be undone in “Settings”.'
   borrar: How to delete it
   borrar_1: The data is removed when you uninstall the app. If you hid the Windows Bluetooth icon, restore it first in “Settings”.
   terceros: Third parties
-  terceros_1: Downloads and updates are handled by the Microsoft Store, under Microsoft's privacy policy.
+  terceros_1: Downloads and updates are handled by the Microsoft Store, under Microsoft's privacy policy. Once a day, the app asks it whether there is a new version, without sending anything about your devices.
   cambios: Changes to this policy
   cambios_1: If it changes, the new version will be published on this page with its date.
   prevalece: This is a translation. If there are any differences, the Spanish version prevails.
-  dia: December 30, 2026
+  dia: December 31, 2026
 tarjeta:
   titulo: Your Bluetooth devices, always in view
   lema: All your Bluetooth, in one small panel.

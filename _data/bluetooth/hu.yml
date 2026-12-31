@@ -12,7 +12,7 @@ strip:
 - label: Egy kattintás
   text: Csatlakoztatás és leválasztás a Windows beállításainak megnyitása nélkül.
 - label: Privát
-  text: Fiók, hirdetés és internetkapcsolat nélkül.
+  text: Fiók és követés nélkül.
 producto:
   kicker: Mit tud
   title: Az összes Bluetooth-eszköz egy kis panelen.
@@ -74,32 +74,34 @@ faq:
     - q: Mennyibe kerül?
       a: Semmibe. Ingyenes lesz, minden funkcióval, fiók és hirdetés nélkül.
     - q: Gyűjt adatokat?
-      a: Nem. Nem csatlakozik az internethez, és a beállításai csak a saját számítógépén tárolódnak.
+      a: Nem. A beállításai csak a saját számítógépén tárolódnak.
 final:
   title: Nagyon hamar az Ön Windowsán.
   text: Ingyenes lesz a Microsoft Store-ban.
 priv:
   title: Adatvédelmi szabályzat
   fecha: Utolsó frissítés
-  resumen: Az alkalmazás nem gyűjt, nem küld és nem oszt meg adatokat. Nem csatlakozik az internethez, és nincsenek benne fiókok, hirdetések vagy használati statisztikák.
+  resumen: Az alkalmazás nem gyűjt, nem küld és nem oszt meg adatokat. Nincsenek benne fiókok, hirdetések vagy használati statisztikák.
   quien: Felelős
   lee: Mit olvas a számítógépén
   lee_1: A párosított eszközök nevét, típusát, Bluetooth-címét, állapotát és töltöttségét, hogy megjelenítse őket.
   lee_2: A kompatibilis USB-vevők és kontrollerek modelljét és töltöttségét. Nem menti és nem nézi, mit ír vagy nyom meg.
   lee_3: Az AirPods és Beats eszközök Bluetooth-jelzéseit, ötpercenként néhány másodpercig, és csak ha van csatlakoztatva ilyen.
   lee_4: A közeli, párosításra kész eszközöket, csak amíg újat keres.
+  lee_5: Az USB-s eszközök nevét és sorozatszámát, hogy felismerje, ha valamelyik az Ön egyik Bluetooth-eszköze. Ezeket nem menti.
+  lee_6: 'Azt, hogy szól-e valamilyen program egy Bluetooth-fejhallgatón vagy -hangszórón, csak ha az adott eszköznél bekapcsolja ezt: „A hang elnémulásának megelőzése”. Semmit sem hallgat le, nem rögzít és nem ment.'
   guarda: Mit tárol
-  guarda_1: Egy fájlt a számítógépén a beállításaival, valamint eszközönként a kategóriával és az utolsó akkumulátor-értesítéssel. Nem hagyja el a számítógépét.
+  guarda_1: Egy fájlt a számítógépén a beállításaival, valamint eszközönként a kategóriával, az ikonnal, a színekkel, a hozzá tartozó USB-s kontrollerrel és az utolsó akkumulátor-értesítéssel. Nem hagyja el a számítógépét.
   cambia: Mit módosít a Windowsban
   cambia_1: 'Csak ha elfogadja: a megnyitást a Windows indításakor és a Windows Bluetooth-ikonjának elrejtését az óra mellett. Mindkettő visszavonható a „Beállítások” részben.'
   borrar: Hogyan törölhető
   borrar_1: Az adatok az alkalmazás eltávolításakor törlődnek. Ha elrejtette a Windows Bluetooth-ikonját, előbb állítsa vissza a „Beállítások” részben.
   terceros: Harmadik felek
-  terceros_1: A letöltésről és a frissítésekről a Microsoft Store gondoskodik, a Microsoft adatvédelmi szabályzata szerint.
+  terceros_1: A letöltésről és a frissítésekről a Microsoft Store gondoskodik, a Microsoft adatvédelmi szabályzata szerint. Az alkalmazás naponta egyszer megkérdezi tőle, van-e új verzió, és közben semmit sem küld az eszközeiről.
   cambios: A szabályzat változásai
   cambios_1: Ha megváltozik, az új verzió dátummal együtt ezen az oldalon jelenik meg.
   prevalece: Ez egy fordítás. Eltérés esetén a spanyol változat az irányadó.
-  dia: 2026. december 30.
+  dia: 2026. december 31.
 tarjeta:
   titulo: Bluetooth-eszközei mindig szem előtt
   lema: Az összes Bluetooth-eszköz egy kis panelen.

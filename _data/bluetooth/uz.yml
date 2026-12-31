@@ -12,7 +12,7 @@ strip:
 - label: Bir bosish
   text: Windows sozlamalarini ochmasdan ulang va uzing.
 - label: Maxfiy
-  text: Hisob, reklama va internet aloqasisiz.
+  text: Hisobsiz va kuzatuvsiz.
 producto:
   kicker: Nima qiladi
   title: Butun Bluetooth kichik bir panelda.
@@ -74,32 +74,34 @@ faq:
     - q: Narxi qancha?
       a: Bepul. Barcha funksiyalari bilan, hisobsiz va reklamasiz boʻladi.
     - q: U maʼlumot yigʻadimi?
-      a: Yoʻq. U internetga ulanmaydi, sozlamalaringiz faqat kompyuteringizda saqlanadi.
+      a: Yoʻq. Sozlamalaringiz faqat kompyuteringizda saqlanadi.
 final:
   title: Tez orada sizning Windowsʼingizda.
   text: Microsoft Storeʼda bepul boʻladi.
 priv:
   title: Maxfiylik siyosati
   fecha: Oxirgi yangilanish
-  resumen: Ilova hech qanday maʼlumot yigʻmaydi, yubormaydi va ulashmaydi. U internetga ulanmaydi, unda hisoblar, reklama va foydalanish statistikasi yoʻq.
+  resumen: Ilova hech qanday maʼlumot yigʻmaydi, yubormaydi va ulashmaydi. Unda hisoblar, reklama va foydalanish statistikasi yoʻq.
   quien: Masʼul
   lee: Kompyuteringizda nimani oʻqiydi
   lee_1: Juftlangan qurilmalarning nomi, turi, Bluetooth manzili, holati va batareyasini, ularni koʻrsatish uchun.
   lee_2: Mos USB qabul qilgichlar va geympadlarning modeli va batareyasini. Nima yozganingiz yoki bosganingizni saqlamaydi va kuzatmaydi.
   lee_3: AirPods va Beatsʼning Bluetooth xabarlarini, har besh daqiqada bir necha soniya va faqat ular ulangan boʻlsa.
   lee_4: Juftlashga tayyor yaqin atrofdagi qurilmalarni, faqat yangisini qidirayotganingizda.
+  lee_5: 'USB qurilmalarning nomi va seriya raqamini: ulardan biri sizning Bluetooth qurilmangiz ekanini aniqlash uchun. Ular saqlanmaydi.'
+  lee_6: Bluetooth quloqchin yoki karnayda biror dastur ovoz chiqarayotganini, faqat oʻsha qurilmada “Ovoz yoʻqolishining oldini olish” yoqilganda. Hech narsa tinglanmaydi, yozib olinmaydi va saqlanmaydi.
   guarda: Nimani saqlaydi
-  guarda_1: Kompyuteringizdagi faylda sozlamalaringizni, har bir qurilmaning toifasini va oxirgi batareya xabarini. U kompyuteringizdan chiqmaydi.
+  guarda_1: Kompyuteringizdagi faylda sozlamalaringizni, har bir qurilmaning toifasi, belgisi, ranglari, unga mos USB geympadi va oxirgi batareya xabarini. U kompyuteringizdan chiqmaydi.
   cambia: Windowsʼda nimani oʻzgartiradi
   cambia_1: 'Faqat rozi boʻlsangiz: Windows ishga tushganda ochilishni va soat yonidagi Windows Bluetooth belgisini yashirishni. Ikkalasi ham “Sozlamalar” boʻlimida bekor qilinadi.'
   borrar: Qanday oʻchiriladi
   borrar_1: Ilovani oʻchirganingizda maʼlumotlar ham oʻchadi. Windowsʼning Bluetooth belgisini yashirgan boʻlsangiz, avval uni “Sozlamalar” boʻlimida tiklang.
   terceros: Uchinchi tomonlar
-  terceros_1: Yuklab olish va yangilanishlarni Microsoft maxfiylik siyosatiga koʻra Microsoft Store bajaradi.
+  terceros_1: Yuklab olish va yangilanishlarni Microsoft maxfiylik siyosatiga koʻra Microsoft Store bajaradi. Ilova kuniga bir marta undan yangi versiya bor-yoʻqligini soʻraydi va qurilmalaringiz haqida hech narsa yubormaydi.
   cambios: Bu siyosatdagi oʻzgarishlar
   cambios_1: Oʻzgarsa, yangi versiya sanasi bilan shu sahifada eʼlon qilinadi.
   prevalece: Bu tarjima. Farq boʻlsa, ispancha versiya amal qiladi.
-  dia: 30-dekabr, 2026
+  dia: 31-dekabr, 2026
 tarjeta:
   titulo: Bluetooth qurilmalaringiz doim koʻz oldingizda
   lema: Butun Bluetooth kichik bir panelda.

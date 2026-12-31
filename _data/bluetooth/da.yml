@@ -12,7 +12,7 @@ strip:
 - label: Ét klik
   text: Forbind og afbryd uden at åbne Windows' indstillinger.
 - label: Privat
-  text: Ingen konto, ingen reklamer og ingen internetforbindelse.
+  text: Uden konto og sporing.
 producto:
   kicker: Hvad den kan
   title: Al din Bluetooth i ét lille panel.
@@ -74,32 +74,34 @@ faq:
     - q: Hvad koster den?
       a: Ingenting. Den bliver gratis med alle funktioner, uden konto og uden reklamer.
     - q: Indsamler den data?
-      a: Nej. Den går ikke på internettet, og dine indstillinger gemmes kun på din computer.
+      a: Nej. Dine indstillinger gemmes kun på din computer.
 final:
   title: Meget snart på din Windows.
   text: Den bliver gratis i Microsoft Store.
 priv:
   title: Privatlivspolitik
   fecha: Senest opdateret
-  resumen: Appen indsamler, sender og deler ingen data. Den går ikke på internettet og har hverken konti, reklamer eller brugsstatistik.
+  resumen: Appen indsamler, sender og deler ingen data. Den har hverken konti, reklamer eller brugsstatistik.
   quien: Ansvarlig
   lee: Hvad den læser på din computer
   lee_1: Navn, type, Bluetooth-adresse, status og batteri for parrede enheder for at kunne vise dem.
   lee_2: Model og batteri for kompatible USB-modtagere og controllere. Den hverken gemmer eller ser på, hvad du skriver eller trykker på.
   lee_3: Bluetooth-signaler fra AirPods og Beats, nogle sekunder hvert femte minut og kun hvis nogle er forbundet.
   lee_4: Enheder i nærheden, der er klar til parring, kun mens du søger efter en ny.
+  lee_5: Navn og serienummer på USB-enheder for at se, om en af dem er en af dine Bluetooth-enheder. De gemmes ikke.
+  lee_6: Om et program afspiller lyd i Bluetooth-hovedtelefoner eller en højttaler, kun når du slår “Undgå, at lyden forsvinder” til for den enhed. Intet aflyttes, optages eller gemmes.
   guarda: Hvad den gemmer
-  guarda_1: En fil på din computer med dine indstillinger og, for hver enhed, kategorien og den seneste batteribesked. Den forlader ikke din computer.
+  guarda_1: En fil på din computer med dine indstillinger og, for hver enhed, kategorien, ikonet, farverne, den tilhørende USB-controller og den seneste batteribesked. Den forlader ikke din computer.
   cambia: Hvad den ændrer i Windows
   cambia_1: 'Kun hvis du siger ja: at åbne, når Windows starter, og at skjule Windows'' Bluetooth-ikon ved uret. Begge dele kan fortrydes under »Indstillinger«.'
   borrar: Sådan sletter du det
   borrar_1: Data slettes, når du afinstallerer appen. Hvis du har skjult Windows' Bluetooth-ikon, skal du først gendanne det under »Indstillinger«.
   terceros: Tredjeparter
-  terceros_1: Download og opdateringer håndteres af Microsoft Store efter Microsofts privatlivspolitik.
+  terceros_1: Download og opdateringer håndteres af Microsoft Store efter Microsofts privatlivspolitik. En gang om dagen spørger appen den, om der er en ny version, uden at sende noget om dine enheder.
   cambios: Ændringer i denne politik
   cambios_1: Hvis den ændres, offentliggøres den nye version på denne side med dato.
   prevalece: Dette er en oversættelse. Ved forskelle gælder den spanske version.
-  dia: 30. december 2026
+  dia: 31. december 2026
 tarjeta:
   titulo: Dine Bluetooth-enheder, altid i sigte
   lema: Al din Bluetooth i ét lille panel.

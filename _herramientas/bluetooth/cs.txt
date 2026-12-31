@@ -9,7 +9,7 @@ Baterie všech zařízení na jednom místě.
 Jedno kliknutí
 Připojujte a odpojujte bez otevírání Nastavení Windows.
 Soukromé
-Bez účtu, bez reklam a bez připojení k internetu.
+{offline}.
 Co umí
 Celý váš Bluetooth v jednom malém panelu.
 Připojení jedním kliknutím
@@ -61,26 +61,28 @@ Soukromí a cena
 Kolik stojí?
 Nic. Bude zdarma, se všemi funkcemi, bez účtu a bez reklam.
 Sbírá nějaké údaje?
-Ne. Nepřipojuje se k internetu a vaše nastavení se ukládá jen ve vašem počítači.
+Ne. Vaše nastavení se ukládá jen ve vašem počítači.
 Už brzy ve vašich Windows.
 Bude zdarma v Microsoft Store.
 Zásady ochrany soukromí
 Poslední aktualizace
-Aplikace neshromažďuje, neodesílá ani nesdílí žádné údaje. Nepřipojuje se k internetu a nemá účty, reklamy ani statistiky používání.
+Aplikace neshromažďuje, neodesílá ani nesdílí žádné údaje. Nemá účty, reklamy ani statistiky používání.
 Odpovědná osoba
 Co ve vašem počítači čte
 Název, typ, adresu Bluetooth, stav a baterii spárovaných zařízení, aby je mohla zobrazit.
 Model a baterii kompatibilních USB přijímačů a ovladačů. Neukládá ani nesleduje, co píšete nebo mačkáte.
 Vysílání Bluetooth z AirPods a Beats, na několik sekund každých pět minut a jen když jsou připojené.
 Zařízení v okolí připravená ke spárování, jen když hledáte nové.
+Název a sériové číslo USB zařízení, aby poznala, zda je některé z nich vaším Bluetooth zařízením. Neukládají se.
+Zda některý program hraje do Bluetooth sluchátek nebo reproduktoru, jen když u daného zařízení zapnete „{hold_sound}“. Nic se neposlouchá, nenahrává ani neukládá.
 Co ukládá
-Soubor ve vašem počítači s vašimi předvolbami a u každého zařízení s kategorií a posledním upozorněním na baterii. Váš počítač neopouští.
+Soubor ve vašem počítači s vašimi předvolbami a u každého zařízení s kategorií, ikonou, barvami, odpovídajícím ovladačem na USB a posledním upozorněním na baterii. Váš počítač neopouští.
 Co mění ve Windows
 Jen pokud souhlasíte: otevírání při spuštění Windows a skrytí ikony Bluetooth systému Windows vedle hodin. Obojí lze vrátit v části „{settings}“.
 Jak data smazat
 Data se odstraní při odinstalaci aplikace. Pokud jste skryli ikonu Bluetooth systému Windows, nejdřív ji obnovte v části „{settings}“.
 Třetí strany
-O stažení a aktualizace se stará Microsoft Store podle zásad ochrany soukromí společnosti Microsoft.
+O stažení a aktualizace se stará Microsoft Store podle zásad ochrany soukromí společnosti Microsoft. Jednou denně se ho aplikace zeptá, zda je k dispozici nová verze, a neposílá přitom nic o vašich zařízeních.
 Změny těchto zásad
 Pokud se změní, nová verze bude s datem zveřejněna na této stránce.
 Toto je překlad. V případě rozdílů platí španělská verze.

@@ -9,7 +9,7 @@ Visu ierīču baterija vienuviet.
 Viens klikšķis
 Savienojiet un atvienojiet, neatverot Windows iestatījumus.
 Privāti
-Bez konta, bez reklāmām un bez interneta savienojuma.
+{offline}.
 Ko tas dara
 Viss jūsu Bluetooth vienā mazā panelī.
 Savienošana ar vienu klikšķi
@@ -61,26 +61,28 @@ Privātums un cena
 Cik tas maksā?
 Neko. Tas būs bez maksas, ar visām funkcijām, bez konta un bez reklāmām.
 Vai tas vāc datus?
-Nē. Tas neveido savienojumu ar internetu, un jūsu iestatījumi tiek glabāti tikai jūsu datorā.
+Nē. Jūsu iestatījumi tiek glabāti tikai jūsu datorā.
 Pavisam drīz jūsu Windows.
 Bez maksas no Microsoft Store.
 Privātuma politika
 Pēdējoreiz atjaunināts
-Lietotne nevāc, nesūta un nekopīgo nekādus datus. Tā neveido savienojumu ar internetu, un tai nav kontu, reklāmu vai lietošanas statistikas.
+Lietotne nevāc, nesūta un nekopīgo nekādus datus. Tai nav kontu, reklāmu vai lietošanas statistikas.
 Atbildīgais
 Ko tā nolasa jūsu datorā
 Pārī savienoto ierīču nosaukumu, veidu, Bluetooth adresi, stāvokli un bateriju, lai tās parādītu.
 Saderīgu USB uztvērēju un kontrolleru modeli un bateriju. Tā nesaglabā un neskatās, ko rakstāt vai nospiežat.
 AirPods un Beats Bluetooth paziņojumus, dažas sekundes ik pēc piecām minūtēm un tikai tad, ja kādi ir savienoti.
 Tuvumā esošās ierīces, kas gatavas savienošanai pārī, tikai kamēr meklējat jaunu.
+USB ierīču nosaukumu un sērijas numuru, lai atpazītu, vai kāda no tām ir jūsu Bluetooth ierīce. Tie netiek saglabāti.
+Vai kāda programma atskaņo skaņu Bluetooth austiņās vai skaļrunī, tikai tad, ja šai ierīcei ieslēdzat “{hold_sound}”. Nekas netiek noklausīts, ierakstīts vai saglabāts.
 Ko tā saglabā
-Failu jūsu datorā ar jūsu izvēlēm un katras ierīces kategoriju un pēdējo baterijas paziņojumu. Tas neatstāj jūsu datoru.
+Failu jūsu datorā ar jūsu izvēlēm un katras ierīces kategoriju, ikonu, krāsām, atbilstošo USB kontrolleri un pēdējo baterijas paziņojumu. Tas neatstāj jūsu datoru.
 Ko tā maina sistēmā Windows
 Tikai ar jūsu piekrišanu: atvēršanu, startējot Windows, un Windows Bluetooth ikonas paslēpšanu pie pulksteņa. Abas darbības var atsaukt sadaļā “{settings}”.
 Kā visu izdzēst
 Dati tiek izdzēsti, atinstalējot lietotni. Ja paslēpāt Windows Bluetooth ikonu, vispirms atjaunojiet to sadaļā “{settings}”.
 Trešās puses
-Lejupielādi un atjauninājumus nodrošina Microsoft Store saskaņā ar Microsoft privātuma politiku.
+Lejupielādi un atjauninājumus nodrošina Microsoft Store saskaņā ar Microsoft privātuma politiku. Reizi dienā lietotne tam jautā, vai ir jauna versija, nenosūtot neko par jūsu ierīcēm.
 Izmaiņas šajā politikā
 Ja tā mainīsies, jaunā versija ar datumu tiks publicēta šajā lapā.
 Šis ir tulkojums. Atšķirību gadījumā spēkā ir versija spāņu valodā.

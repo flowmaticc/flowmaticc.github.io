@@ -12,7 +12,7 @@ strip:
 - label: Jedno kliknięcie
   text: Łącz i rozłączaj bez otwierania Ustawień Windows.
 - label: Prywatnie
-  text: Bez konta, bez reklam i bez połączenia z internetem.
+  text: Bez konta i śledzenia.
 producto:
   kicker: Co potrafi
   title: Cały Twój Bluetooth w małym panelu.
@@ -74,32 +74,34 @@ faq:
     - q: Ile kosztuje?
       a: Nic. Będzie bezpłatny, ze wszystkimi funkcjami, bez konta i bez reklam.
     - q: Czy zbiera jakieś dane?
-      a: Nie. Nie łączy się z internetem, a Twoje ustawienia są zapisywane tylko na Twoim komputerze.
+      a: Nie. Twoje ustawienia są zapisywane tylko na Twoim komputerze.
 final:
   title: Już wkrótce w Twoim Windows.
   text: Będzie bezpłatny, w Microsoft Store.
 priv:
   title: Polityka prywatności
   fecha: Ostatnia aktualizacja
-  resumen: Aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych. Nie łączy się z internetem i nie ma kont, reklam ani statystyk użycia.
+  resumen: Aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych. Nie ma kont, reklam ani statystyk użycia.
   quien: Podmiot odpowiedzialny
   lee: Co odczytuje na Twoim komputerze
   lee_1: Nazwę, typ, adres Bluetooth, stan i baterię sparowanych urządzeń, aby je pokazać.
   lee_2: Model i baterię zgodnych odbiorników USB i padów. Nie zapisuje ani nie sprawdza, co piszesz lub naciskasz.
   lee_3: Rozgłaszanie Bluetooth słuchawek AirPods i Beats, przez kilka sekund co pięć minut i tylko gdy są połączone.
   lee_4: Pobliskie urządzenia gotowe do sparowania, tylko gdy szukasz nowego.
+  lee_5: Nazwę i numer seryjny urządzeń USB, aby rozpoznać, czy któreś z nich jest Twoim urządzeniem Bluetooth. Nie są zapisywane.
+  lee_6: Czy jakiś program odtwarza dźwięk na słuchawkach lub głośniku Bluetooth, tylko gdy włączysz „Zapobiegaj zanikaniu dźwięku” dla tego urządzenia. Nic nie jest podsłuchiwane, nagrywane ani zapisywane.
   guarda: Co zapisuje
-  guarda_1: Plik na Twoim komputerze z preferencjami oraz, dla każdego urządzenia, kategorią i ostatnim powiadomieniem o baterii. Nie opuszcza on Twojego komputera.
+  guarda_1: Plik na Twoim komputerze z preferencjami oraz, dla każdego urządzenia, kategorią, ikoną, kolorami, odpowiadającym mu padem na USB i ostatnim powiadomieniem o baterii. Nie opuszcza on Twojego komputera.
   cambia: Co zmienia w Windows
   cambia_1: 'Tylko za Twoją zgodą: otwieranie przy starcie Windows i ukrycie ikony Bluetooth systemu Windows obok zegara. Jedno i drugie cofniesz w sekcji „Ustawienia”.'
   borrar: Jak usunąć dane
   borrar_1: Dane są usuwane przy odinstalowaniu aplikacji. Jeśli ukryto ikonę Bluetooth systemu Windows, najpierw przywróć ją w sekcji „Ustawienia”.
   terceros: Podmioty trzecie
-  terceros_1: Pobieranie i aktualizacje obsługuje Microsoft Store, zgodnie z polityką prywatności firmy Microsoft.
+  terceros_1: Pobieranie i aktualizacje obsługuje Microsoft Store, zgodnie z polityką prywatności firmy Microsoft. Raz dziennie aplikacja pyta go, czy jest nowa wersja, nie wysyłając niczego o Twoich urządzeniach.
   cambios: Zmiany tej polityki
   cambios_1: Jeśli się zmieni, nowa wersja pojawi się na tej stronie wraz z datą.
   prevalece: To jest tłumaczenie. W razie różnic obowiązuje wersja hiszpańska.
-  dia: 30 grudnia 2026
+  dia: 31 grudnia 2026
 tarjeta:
   titulo: Twoje urządzenia Bluetooth zawsze na widoku
   lema: Cały Twój Bluetooth w małym panelu.

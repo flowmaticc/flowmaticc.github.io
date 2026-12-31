@@ -9,7 +9,7 @@ Visų įrenginių baterija vienoje vietoje.
 Vienu spustelėjimu
 Prijunkite ir atjunkite neatidarydami „Windows“ parametrų.
 Privatu
-Be paskyros, be reklamų ir be interneto ryšio.
+{offline}.
 Ką jis moka
 Visas jūsų „Bluetooth“ mažame skydelyje.
 Prijungimas vienu spustelėjimu
@@ -61,26 +61,28 @@ Privatumas ir kaina
 Kiek jis kainuoja?
 Nieko. Jis bus nemokamas, su visomis funkcijomis, be paskyros ir be reklamų.
 Ar jis renka duomenis?
-Ne. Jis nesijungia prie interneto, o jūsų nustatymai saugomi tik jūsų kompiuteryje.
+Ne. Jūsų nustatymai saugomi tik jūsų kompiuteryje.
 Labai greitai jūsų „Windows“.
 Nemokamai iš „Microsoft Store“.
 Privatumo politika
 Paskutinį kartą atnaujinta
-Programa nerenka, nesiunčia ir nesidalija jokiais duomenimis. Ji nesijungia prie interneto ir neturi paskyrų, reklamų ar naudojimo statistikos.
+Programa nerenka, nesiunčia ir nesidalija jokiais duomenimis. Ji neturi paskyrų, reklamų ar naudojimo statistikos.
 Atsakingas asmuo
 Ką ji skaito jūsų kompiuteryje
 Susietų įrenginių pavadinimą, tipą, „Bluetooth“ adresą, būseną ir bateriją, kad galėtų juos parodyti.
 Suderinamų USB imtuvų ir pultelių modelį ir bateriją. Ji neįrašo ir nežiūri, ką rašote ar spaudžiate.
 „AirPods“ ir „Beats“ „Bluetooth“ pranešimus, kelias sekundes kas penkias minutes ir tik jei jie prijungti.
 Netoliese esančius susieti paruoštus įrenginius, tik kol ieškote naujo.
+USB įrenginių pavadinimą ir serijos numerį, kad atpažintų, ar kuris nors iš jų yra jūsų „Bluetooth“ įrenginys. Jie nesaugomi.
+Ar kuri nors programa skleidžia garsą „Bluetooth“ ausinėse ar garsiakalbyje, tik kai tam įrenginiui įjungiate „{hold_sound}“. Niekas neklausoma, neįrašoma ir nesaugoma.
 Ką ji įrašo
-Failą jūsų kompiuteryje su jūsų nuostatomis ir kiekvieno įrenginio kategorija bei paskutiniu baterijos pranešimu. Jis nepalieka jūsų kompiuterio.
+Failą jūsų kompiuteryje su jūsų nuostatomis ir kiekvieno įrenginio kategorija, piktograma, spalvomis, atitinkamu USB pulteliu bei paskutiniu baterijos pranešimu. Jis nepalieka jūsų kompiuterio.
 Ką ji keičia sistemoje „Windows“
 Tik jums sutikus: atsidarymą paleidžiant „Windows“ ir „Windows“ „Bluetooth“ piktogramos prie laikrodžio paslėpimą. Abu dalykus galima atšaukti skiltyje „{settings}“.
 Kaip viską ištrinti
 Duomenys ištrinami pašalinus programą. Jei paslėpėte „Windows“ „Bluetooth“ piktogramą, pirmiausia atkurkite ją skiltyje „{settings}“.
 Trečiosios šalys
-Atsisiuntimu ir naujinimais rūpinasi „Microsoft Store“ pagal „Microsoft“ privatumo politiką.
+Atsisiuntimu ir naujinimais rūpinasi „Microsoft Store“ pagal „Microsoft“ privatumo politiką. Kartą per dieną programa jos paklausia, ar yra nauja versija, nesiųsdama nieko apie jūsų įrenginius.
 Šios politikos pakeitimai
 Jei ji pasikeis, nauja versija su data bus paskelbta šiame puslapyje.
 Tai vertimas. Jei yra skirtumų, galioja versija ispanų kalba.

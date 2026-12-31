@@ -12,7 +12,7 @@ strip:
 - label: Un singur clic
   text: Conectează și deconectează fără să deschizi Setările Windows.
 - label: Privat
-  text: Fără cont, fără reclame și fără conexiune la internet.
+  text: Fără cont și urmărire.
 producto:
   kicker: Ce face
   title: Tot Bluetooth-ul tău, într-un panou mic.
@@ -74,32 +74,34 @@ faq:
     - q: Cât costă?
       a: Nimic. Va fi gratuit, cu toate funcțiile, fără cont și fără reclame.
     - q: Colectează date?
-      a: Nu. Nu se conectează la internet, iar setările tale se salvează doar pe calculatorul tău.
+      a: Nu. Setările tale se salvează doar pe calculatorul tău.
 final:
   title: Foarte curând în Windows.
   text: Va fi gratuit, în Microsoft Store.
 priv:
   title: Politica de confidențialitate
   fecha: Ultima actualizare
-  resumen: Aplicația nu colectează, nu trimite și nu partajează nicio dată. Nu se conectează la internet și nu are conturi, reclame sau statistici de utilizare.
+  resumen: Aplicația nu colectează, nu trimite și nu partajează nicio dată. Nu are conturi, reclame sau statistici de utilizare.
   quien: Responsabil
   lee: Ce citește pe calculatorul tău
   lee_1: Numele, tipul, adresa Bluetooth, starea și bateria dispozitivelor asociate, ca să le afișeze.
   lee_2: Modelul și bateria receptoarelor USB și controlerelor compatibile. Nu salvează și nu urmărește ce scrii sau apeși.
   lee_3: Anunțurile Bluetooth ale AirPods și Beats, câteva secunde la fiecare cinci minute și doar dacă ai unele conectate.
   lee_4: Dispozitivele din apropiere pregătite pentru asociere, doar cât timp cauți unul nou.
+  lee_5: Numele și numărul de serie ale dispozitivelor USB, pentru a recunoaște dacă vreunul este un dispozitiv Bluetooth de-al tău. Nu se salvează.
+  lee_6: Dacă un program redă sunet în căști sau într-un difuzor Bluetooth, doar când activezi „Evită pierderea sunetului” pentru acel dispozitiv. Nu se ascultă, nu se înregistrează și nu se salvează nimic.
   guarda: Ce salvează
-  guarda_1: Un fișier pe calculatorul tău cu preferințele și, pentru fiecare dispozitiv, categoria și ultima avertizare de baterie. Nu părăsește calculatorul.
+  guarda_1: Un fișier pe calculatorul tău cu preferințele și, pentru fiecare dispozitiv, categoria, pictograma, culorile, controlerul USB corespunzător și ultima avertizare de baterie. Nu părăsește calculatorul.
   cambia: Ce modifică în Windows
   cambia_1: 'Doar dacă accepți: deschiderea la pornirea Windows și ascunderea pictogramei Bluetooth de lângă ceas. Ambele se anulează din „Setări”.'
   borrar: Cum ștergi datele
   borrar_1: Datele se șterg la dezinstalarea aplicației. Dacă ai ascuns pictograma Bluetooth din Windows, restabilește-o mai întâi din „Setări”.
   terceros: Terți
-  terceros_1: De descărcare și actualizări se ocupă Microsoft Store, conform politicii de confidențialitate Microsoft.
+  terceros_1: De descărcare și actualizări se ocupă Microsoft Store, conform politicii de confidențialitate Microsoft. O dată pe zi, aplicația îl întreabă dacă există o versiune nouă, fără să trimită nimic despre dispozitivele tale.
   cambios: Modificări ale acestei politici
   cambios_1: Dacă se schimbă, noua versiune va fi publicată pe această pagină, cu data ei.
   prevalece: Aceasta este o traducere. Dacă există diferențe, prevalează versiunea în spaniolă.
-  dia: 30 decembrie 2026
+  dia: 31 decembrie 2026
 tarjeta:
   titulo: Dispozitivele tale Bluetooth, mereu la vedere
   lema: Tot Bluetooth-ul tău, într-un panou mic.

@@ -12,7 +12,7 @@ strip:
 - label: Com um clique
   text: Conecte e desconecte sem abrir as Configurações do Windows.
 - label: Privado
-  text: Sem conta, sem anúncios e sem conexão com a internet.
+  text: Sem conta nem rastreamento.
 producto:
   kicker: O que faz
   title: Todo o seu Bluetooth em um painel pequeno.
@@ -74,32 +74,34 @@ faq:
     - q: Quanto custa?
       a: Nada. Será gratuito, com todas as funções, sem conta e sem anúncios.
     - q: Coleta algum dado?
-      a: Não. Não se conecta à internet, e suas configurações ficam salvas só no seu computador.
+      a: Não. Suas configurações ficam salvas só no seu computador.
 final:
   title: Muito em breve no seu Windows.
   text: Será gratuito, na Microsoft Store.
 priv:
   title: Política de privacidade
   fecha: Última atualização
-  resumen: O aplicativo não coleta, envia nem compartilha nenhum dado. Não se conecta à internet e não tem contas, publicidade nem estatísticas de uso.
+  resumen: O aplicativo não coleta, envia nem compartilha nenhum dado. Não tem contas, publicidade nem estatísticas de uso.
   quien: Responsável
   lee: O que lê no seu computador
   lee_1: O nome, o tipo, o endereço Bluetooth, o estado e a bateria dos dispositivos pareados, para mostrá-los.
   lee_2: O modelo e a bateria de receptores USB e controles compatíveis. Não guarda nem observa o que você digita ou aperta.
   lee_3: Os anúncios Bluetooth de AirPods e Beats, por alguns segundos a cada cinco minutos e só se houver algum conectado.
   lee_4: Os dispositivos próximos prontos para parear, só enquanto você procura um novo.
+  lee_5: O nome e o número de série dos aparelhos USB, para reconhecer se algum é um dos seus dispositivos Bluetooth. Não são salvos.
+  lee_6: Se algum programa está tocando som em um fone ou alto-falante Bluetooth, só quando você ativa “Evitar que fique sem som” nesse dispositivo. Nada é ouvido, gravado nem salvo.
   guarda: O que guarda
-  guarda_1: Um arquivo no seu computador com suas preferências e, de cada dispositivo, a categoria e o último aviso de bateria. Ele não sai do seu computador.
+  guarda_1: Um arquivo no seu computador com suas preferências e, de cada dispositivo, a categoria, o ícone, as cores, o controle USB correspondente e o último aviso de bateria. Ele não sai do seu computador.
   cambia: O que muda no Windows
   cambia_1: 'Só se você aceitar: abrir ao iniciar o Windows e ocultar o ícone de Bluetooth do Windows ao lado do relógio. As duas coisas podem ser desfeitas em “Configurações”.'
   borrar: Como apagar tudo
   borrar_1: Os dados são excluídos ao desinstalar o aplicativo. Se você ocultou o ícone de Bluetooth do Windows, recupere-o antes em “Configurações”.
   terceros: Terceiros
-  terceros_1: O download e as atualizações ficam a cargo da Microsoft Store, conforme a política de privacidade da Microsoft.
+  terceros_1: O download e as atualizações ficam a cargo da Microsoft Store, conforme a política de privacidade da Microsoft. Uma vez por dia, o aplicativo pergunta a ela se há uma versão nova, sem enviar nada sobre os seus dispositivos.
   cambios: Mudanças nesta política
   cambios_1: Se ela mudar, a nova versão será publicada nesta página com a data.
   prevalece: Esta é uma tradução. Em caso de diferenças, vale a versão em espanhol.
-  dia: 30 de dezembro de 2026
+  dia: 31 de dezembro de 2026
 tarjeta:
   titulo: Seus dispositivos Bluetooth, sempre à vista
   lema: Todo o seu Bluetooth em um painel pequeno.

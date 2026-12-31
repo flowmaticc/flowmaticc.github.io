@@ -12,7 +12,7 @@ strip:
 - label: Jedno kliknutí
   text: Připojujte a odpojujte bez otevírání Nastavení Windows.
 - label: Soukromé
-  text: Bez účtu, bez reklam a bez připojení k internetu.
+  text: Bez účtu a sledování.
 producto:
   kicker: Co umí
   title: Celý váš Bluetooth v jednom malém panelu.
@@ -74,32 +74,34 @@ faq:
     - q: Kolik stojí?
       a: Nic. Bude zdarma, se všemi funkcemi, bez účtu a bez reklam.
     - q: Sbírá nějaké údaje?
-      a: Ne. Nepřipojuje se k internetu a vaše nastavení se ukládá jen ve vašem počítači.
+      a: Ne. Vaše nastavení se ukládá jen ve vašem počítači.
 final:
   title: Už brzy ve vašich Windows.
   text: Bude zdarma v Microsoft Store.
 priv:
   title: Zásady ochrany soukromí
   fecha: Poslední aktualizace
-  resumen: Aplikace neshromažďuje, neodesílá ani nesdílí žádné údaje. Nepřipojuje se k internetu a nemá účty, reklamy ani statistiky používání.
+  resumen: Aplikace neshromažďuje, neodesílá ani nesdílí žádné údaje. Nemá účty, reklamy ani statistiky používání.
   quien: Odpovědná osoba
   lee: Co ve vašem počítači čte
   lee_1: Název, typ, adresu Bluetooth, stav a baterii spárovaných zařízení, aby je mohla zobrazit.
   lee_2: Model a baterii kompatibilních USB přijímačů a ovladačů. Neukládá ani nesleduje, co píšete nebo mačkáte.
   lee_3: Vysílání Bluetooth z AirPods a Beats, na několik sekund každých pět minut a jen když jsou připojené.
   lee_4: Zařízení v okolí připravená ke spárování, jen když hledáte nové.
+  lee_5: Název a sériové číslo USB zařízení, aby poznala, zda je některé z nich vaším Bluetooth zařízením. Neukládají se.
+  lee_6: Zda některý program hraje do Bluetooth sluchátek nebo reproduktoru, jen když u daného zařízení zapnete „Zabránit výpadkům zvuku“. Nic se neposlouchá, nenahrává ani neukládá.
   guarda: Co ukládá
-  guarda_1: Soubor ve vašem počítači s vašimi předvolbami a u každého zařízení s kategorií a posledním upozorněním na baterii. Váš počítač neopouští.
+  guarda_1: Soubor ve vašem počítači s vašimi předvolbami a u každého zařízení s kategorií, ikonou, barvami, odpovídajícím ovladačem na USB a posledním upozorněním na baterii. Váš počítač neopouští.
   cambia: Co mění ve Windows
   cambia_1: 'Jen pokud souhlasíte: otevírání při spuštění Windows a skrytí ikony Bluetooth systému Windows vedle hodin. Obojí lze vrátit v části „Nastavení“.'
   borrar: Jak data smazat
   borrar_1: Data se odstraní při odinstalaci aplikace. Pokud jste skryli ikonu Bluetooth systému Windows, nejdřív ji obnovte v části „Nastavení“.
   terceros: Třetí strany
-  terceros_1: O stažení a aktualizace se stará Microsoft Store podle zásad ochrany soukromí společnosti Microsoft.
+  terceros_1: O stažení a aktualizace se stará Microsoft Store podle zásad ochrany soukromí společnosti Microsoft. Jednou denně se ho aplikace zeptá, zda je k dispozici nová verze, a neposílá přitom nic o vašich zařízeních.
   cambios: Změny těchto zásad
   cambios_1: Pokud se změní, nová verze bude s datem zveřejněna na této stránce.
   prevalece: Toto je překlad. V případě rozdílů platí španělská verze.
-  dia: 30. prosince 2026
+  dia: 31. prosince 2026
 tarjeta:
   titulo: Vaše zařízení Bluetooth stále na očích
   lema: Celý váš Bluetooth v jednom malém panelu.

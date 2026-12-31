@@ -9,7 +9,7 @@ La batterie de tous vos appareils, au même endroit.
 En un clic
 Connectez et déconnectez sans ouvrir les Paramètres de Windows.
 Privé
-Sans compte, sans publicité et sans connexion à Internet.
+{offline}.
 Ce qu'il fait
 Tout votre Bluetooth dans un petit panneau.
 Connexion en un clic
@@ -61,26 +61,28 @@ Confidentialité et prix
 Combien coûte-t-il ?
 Rien. Il sera gratuit, avec toutes les fonctions, sans compte ni publicité.
 Collecte-t-il des données ?
-Non. Il ne se connecte pas à Internet, et vos réglages sont enregistrés uniquement sur votre ordinateur.
+Non. Vos réglages sont enregistrés uniquement sur votre ordinateur.
 Très bientôt sur votre Windows.
 Il sera gratuit, sur le Microsoft Store.
 Politique de confidentialité
 Dernière mise à jour
-L'application ne collecte, n'envoie et ne partage aucune donnée. Elle ne se connecte pas à Internet et n'a ni comptes, ni publicité, ni statistiques d'utilisation.
+L'application ne collecte, n'envoie et ne partage aucune donnée. Elle n'a ni comptes, ni publicité, ni statistiques d'utilisation.
 Responsable
 Ce qu'elle lit sur votre ordinateur
 Le nom, le type, l'adresse Bluetooth, l'état et la batterie des appareils associés, pour les afficher.
 Le modèle et la batterie des récepteurs USB et manettes compatibles. Elle n'enregistre pas et ne regarde pas ce que vous tapez.
 Les annonces Bluetooth des AirPods et Beats, quelques secondes toutes les cinq minutes et seulement si vous en avez de connectés.
 Les appareils proches prêts à être associés, uniquement pendant que vous en cherchez un nouveau.
+Le nom et le numéro de série des appareils USB, pour reconnaître si l'un d'eux est un de vos appareils Bluetooth. Ils ne sont pas enregistrés.
+Si un programme émet du son dans un casque ou une enceinte Bluetooth, uniquement quand vous activez « {hold_sound} » pour cet appareil. Rien n'est écouté, enregistré ni conservé.
 Ce qu'elle enregistre
-Un fichier sur votre ordinateur avec vos préférences et, pour chaque appareil, sa catégorie et la dernière alerte de batterie. Il ne quitte pas votre ordinateur.
+Un fichier sur votre ordinateur avec vos préférences et, pour chaque appareil, sa catégorie, son icône, ses couleurs, la manette USB correspondante et la dernière alerte de batterie. Il ne quitte pas votre ordinateur.
 Ce qu'elle change dans Windows
 Seulement si vous l'acceptez : l'ouverture au démarrage de Windows et le masquage de l'icône Bluetooth de Windows près de l'horloge. Les deux s'annulent dans « {settings} ».
 Comment tout effacer
 Les données sont supprimées quand vous désinstallez l'application. Si vous avez masqué l'icône Bluetooth de Windows, rétablissez-la d'abord dans « {settings} ».
 Tiers
-Le téléchargement et les mises à jour sont assurés par le Microsoft Store, selon la politique de confidentialité de Microsoft.
+Le téléchargement et les mises à jour sont assurés par le Microsoft Store, selon la politique de confidentialité de Microsoft. Une fois par jour, l'application lui demande s'il existe une nouvelle version, sans rien envoyer sur vos appareils.
 Modifications de cette politique
 Si elle change, la nouvelle version sera publiée sur cette page avec sa date.
 Ceci est une traduction. En cas de différence, la version espagnole prévaut.

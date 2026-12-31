@@ -9,7 +9,7 @@ Batteriet i alla dina enheter på ett ställe.
 Ett klick
 Anslut och koppla från utan att öppna Windows inställningar.
 Privat
-Inget konto, ingen reklam och ingen internetanslutning.
+{offline}.
 Vad den gör
 All din Bluetooth i en liten panel.
 Anslut med ett klick
@@ -61,26 +61,28 @@ Integritet och pris
 Vad kostar den?
 Ingenting. Den blir gratis, med alla funktioner, utan konto och utan reklam.
 Samlar den in data?
-Nej. Den ansluter inte till internet, och dina inställningar sparas bara på din dator.
+Nej. Dina inställningar sparas bara på din dator.
 Mycket snart i ditt Windows.
 Den blir gratis i Microsoft Store.
 Integritetspolicy
 Senast uppdaterad
-Appen samlar inte in, skickar inte och delar inte några data. Den ansluter inte till internet och har varken konton, reklam eller användningsstatistik.
+Appen samlar inte in, skickar inte och delar inte några data. Den har varken konton, reklam eller användningsstatistik.
 Ansvarig
 Vad den läser på din dator
 Namn, typ, Bluetooth-adress, status och batteri för parkopplade enheter, för att visa dem.
 Modell och batteri för kompatibla USB-mottagare och handkontroller. Den varken sparar eller tittar på vad du skriver eller trycker på.
 Bluetooth-signaler från AirPods och Beats, några sekunder var femte minut och bara om några är anslutna.
 Enheter i närheten som är redo att parkopplas, bara medan du söker efter en ny.
+Namn och serienummer på USB-enheter, för att känna igen om någon av dem är en av dina Bluetooth-enheter. De sparas inte.
+Om ett program spelar upp ljud i Bluetooth-hörlurar eller en högtalare, bara när du slår på ”{hold_sound}” för den enheten. Inget avlyssnas, spelas in eller sparas.
 Vad den sparar
-En fil på din dator med dina inställningar och, för varje enhet, kategorin och den senaste batteriaviseringen. Den lämnar inte din dator.
+En fil på din dator med dina inställningar och, för varje enhet, kategorin, ikonen, färgerna, den tillhörande USB-handkontrollen och den senaste batteriaviseringen. Den lämnar inte din dator.
 Vad den ändrar i Windows
 Bara om du godkänner det: att öppnas när Windows startar och att dölja Windows Bluetooth-ikon vid klockan. Båda kan ångras under ”{settings}”.
 Så raderar du allt
 Data raderas när du avinstallerar appen. Om du har dolt Windows Bluetooth-ikon ska du först återställa den under ”{settings}”.
 Tredje part
-Nedladdning och uppdateringar sköts av Microsoft Store enligt Microsofts integritetspolicy.
+Nedladdning och uppdateringar sköts av Microsoft Store enligt Microsofts integritetspolicy. En gång om dagen frågar appen den om det finns en ny version, utan att skicka något om dina enheter.
 Ändringar i policyn
 Om den ändras publiceras den nya versionen på den här sidan med datum.
 Detta är en översättning. Vid skillnader gäller den spanska versionen.

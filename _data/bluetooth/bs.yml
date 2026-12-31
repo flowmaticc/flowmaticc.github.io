@@ -12,7 +12,7 @@ strip:
 - label: Jedan klik
   text: Povežite i prekinite vezu bez otvaranja postavki Windowsa.
 - label: Privatno
-  text: Bez računa, bez reklama i bez internetske veze.
+  text: Bez računa i praćenja.
 producto:
   kicker: Šta radi
   title: Sav vaš Bluetooth u jednom malom panelu.
@@ -74,32 +74,34 @@ faq:
     - q: Koliko košta?
       a: Ništa. Bit će besplatan, sa svim funkcijama, bez računa i bez reklama.
     - q: Prikuplja li podatke?
-      a: Ne. Ne povezuje se s internetom, a vaše se postavke čuvaju samo na vašem računaru.
+      a: Ne. Vaše se postavke čuvaju samo na vašem računaru.
 final:
   title: Vrlo skoro na vašem Windowsu.
   text: Bit će besplatan, u Microsoft Storeu.
 priv:
   title: Politika privatnosti
   fecha: Posljednje ažuriranje
-  resumen: Aplikacija ne prikuplja, ne šalje i ne dijeli nikakve podatke. Ne povezuje se s internetom i nema račune, reklame ni statistiku korištenja.
+  resumen: Aplikacija ne prikuplja, ne šalje i ne dijeli nikakve podatke. Nema račune, reklame ni statistiku korištenja.
   quien: Odgovorna strana
   lee: Šta čita na vašem računaru
   lee_1: Naziv, vrstu, Bluetooth adresu, stanje i bateriju uparenih uređaja, kako bi ih prikazala.
   lee_2: Model i bateriju kompatibilnih USB prijemnika i kontrolera. Ne čuva i ne gleda šta kucate ili pritišćete.
   lee_3: Bluetooth oglašavanje uređaja AirPods i Beats, nekoliko sekundi svakih pet minuta i samo ako su povezani.
   lee_4: Uređaje u blizini spremne za uparivanje, samo dok tražite novi.
+  lee_5: Naziv i serijski broj USB uređaja, da prepozna je li neki od njih vaš Bluetooth uređaj. Ne čuvaju se.
+  lee_6: Svira li neki program na Bluetooth slušalicama ili zvučniku, samo kad na tom uređaju uključite „Spriječi gubitak zvuka”. Ništa se ne sluša, ne snima i ne čuva.
   guarda: Šta čuva
-  guarda_1: Datoteku na vašem računaru s vašim postavkama te, za svaki uređaj, kategorijom i posljednjim obavještenjem o bateriji. Ne napušta vaš računar.
+  guarda_1: Datoteku na vašem računaru s vašim postavkama te, za svaki uređaj, kategorijom, ikonom, bojama, odgovarajućim USB kontrolerom i posljednjim obavještenjem o bateriji. Ne napušta vaš računar.
   cambia: Šta mijenja u Windowsu
   cambia_1: 'Samo ako prihvatite: otvaranje pri pokretanju Windowsa i skrivanje Windowsove ikone za Bluetooth pored sata. Oboje se može poništiti u odjeljku „Postavke”.'
   borrar: Kako izbrisati podatke
   borrar_1: Podaci se brišu deinstalacijom aplikacije. Ako ste sakrili Windowsovu ikonu za Bluetooth, najprije je vratite u odjeljku „Postavke”.
   terceros: Treće strane
-  terceros_1: Za preuzimanje i ažuriranja brine se Microsoft Store, prema Microsoftovoj politici privatnosti.
+  terceros_1: Za preuzimanje i ažuriranja brine se Microsoft Store, prema Microsoftovoj politici privatnosti. Jednom dnevno aplikacija ga pita ima li nove verzije, ne šaljući ništa o vašim uređajima.
   cambios: Promjene ove politike
   cambios_1: Ako se promijeni, nova verzija bit će objavljena na ovoj stranici s datumom.
   prevalece: Ovo je prijevod. U slučaju razlika važi španska verzija.
-  dia: 30. decembar 2026.
+  dia: 31. decembar 2026.
 tarjeta:
   titulo: Vaši Bluetooth uređaji, uvijek na vidiku
   lema: Sav vaš Bluetooth u jednom malom panelu.

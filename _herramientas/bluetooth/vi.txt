@@ -9,7 +9,7 @@ Pin của mọi thiết bị ở cùng một chỗ.
 Một cú nhấp
 Kết nối và ngắt kết nối mà không cần mở Cài đặt Windows.
 Riêng tư
-Không tài khoản, không quảng cáo, không kết nối internet.
+{offline}.
 Làm được gì
 Toàn bộ Bluetooth của bạn trong một bảng nhỏ.
 Kết nối bằng một cú nhấp
@@ -61,26 +61,28 @@ Quyền riêng tư và giá
 Giá bao nhiêu?
 Miễn phí. Có đầy đủ tính năng, không tài khoản và không quảng cáo.
 Có thu thập dữ liệu không?
-Không. Tiện ích không kết nối internet và cài đặt của bạn chỉ được lưu trên máy tính của bạn.
+Không. Cài đặt của bạn chỉ được lưu trên máy tính của bạn.
 Sắp có trên Windows của bạn.
 Miễn phí trên Microsoft Store.
 Chính sách quyền riêng tư
 Cập nhật lần cuối
-Ứng dụng không thu thập, gửi hay chia sẻ bất kỳ dữ liệu nào. Ứng dụng không kết nối internet, không có tài khoản, quảng cáo hay thống kê sử dụng.
+Ứng dụng không thu thập, gửi hay chia sẻ bất kỳ dữ liệu nào. Ứng dụng không có tài khoản, quảng cáo hay thống kê sử dụng.
 Bên chịu trách nhiệm
 Ứng dụng đọc gì trên máy tính của bạn
 Tên, loại, địa chỉ Bluetooth, trạng thái và pin của các thiết bị đã ghép đôi, để hiển thị chúng.
 Mẫu máy và pin của các đầu thu USB và tay cầm tương thích. Ứng dụng không lưu cũng không xem những gì bạn gõ hay nhấn.
 Tín hiệu quảng bá Bluetooth của AirPods và Beats, trong vài giây mỗi năm phút và chỉ khi có thiết bị đang kết nối.
 Các thiết bị ở gần sẵn sàng ghép đôi, chỉ trong lúc bạn tìm thiết bị mới.
+Tên và số sê-ri của các thiết bị USB, để nhận ra thiết bị nào là thiết bị Bluetooth của bạn. Các thông tin này không được lưu.
+Có chương trình nào đang phát tiếng trên tai nghe hoặc loa Bluetooth hay không, chỉ khi bạn bật “{hold_sound}” cho thiết bị đó. Không có gì bị nghe, ghi âm hay lưu lại.
 Ứng dụng lưu gì
-Một tệp trên máy tính của bạn chứa các tùy chọn và, với mỗi thiết bị, danh mục cùng thông báo pin gần nhất. Tệp không rời khỏi máy tính của bạn.
+Một tệp trên máy tính của bạn chứa các tùy chọn và, với mỗi thiết bị, danh mục, biểu tượng, màu sắc, tay cầm USB tương ứng cùng thông báo pin gần nhất. Tệp không rời khỏi máy tính của bạn.
 Ứng dụng thay đổi gì trong Windows
 Chỉ khi bạn đồng ý: mở khi khởi động Windows và ẩn biểu tượng Bluetooth của Windows cạnh đồng hồ. Cả hai đều có thể hoàn tác trong “{settings}”.
 Cách xóa dữ liệu
 Dữ liệu bị xóa khi bạn gỡ ứng dụng. Nếu đã ẩn biểu tượng Bluetooth của Windows, hãy khôi phục trước trong “{settings}”.
 Bên thứ ba
-Việc tải xuống và cập nhật do Microsoft Store đảm nhiệm, theo chính sách quyền riêng tư của Microsoft.
+Việc tải xuống và cập nhật do Microsoft Store đảm nhiệm, theo chính sách quyền riêng tư của Microsoft. Mỗi ngày một lần, ứng dụng hỏi cửa hàng này xem có phiên bản mới không và không gửi gì về thiết bị của bạn.
 Thay đổi đối với chính sách này
 Nếu có thay đổi, phiên bản mới sẽ được đăng trên trang này kèm ngày tháng.
 Đây là bản dịch. Nếu có khác biệt, bản tiếng Tây Ban Nha được ưu tiên áp dụng.

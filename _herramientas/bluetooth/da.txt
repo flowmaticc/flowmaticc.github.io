@@ -9,7 +9,7 @@ Batteriet på alle dine enheder samlet ét sted.
 Ét klik
 Forbind og afbryd uden at åbne Windows' indstillinger.
 Privat
-Ingen konto, ingen reklamer og ingen internetforbindelse.
+{offline}.
 Hvad den kan
 Al din Bluetooth i ét lille panel.
 Forbind med ét klik
@@ -61,26 +61,28 @@ Privatliv og pris
 Hvad koster den?
 Ingenting. Den bliver gratis med alle funktioner, uden konto og uden reklamer.
 Indsamler den data?
-Nej. Den går ikke på internettet, og dine indstillinger gemmes kun på din computer.
+Nej. Dine indstillinger gemmes kun på din computer.
 Meget snart på din Windows.
 Den bliver gratis i Microsoft Store.
 Privatlivspolitik
 Senest opdateret
-Appen indsamler, sender og deler ingen data. Den går ikke på internettet og har hverken konti, reklamer eller brugsstatistik.
+Appen indsamler, sender og deler ingen data. Den har hverken konti, reklamer eller brugsstatistik.
 Ansvarlig
 Hvad den læser på din computer
 Navn, type, Bluetooth-adresse, status og batteri for parrede enheder for at kunne vise dem.
 Model og batteri for kompatible USB-modtagere og controllere. Den hverken gemmer eller ser på, hvad du skriver eller trykker på.
 Bluetooth-signaler fra AirPods og Beats, nogle sekunder hvert femte minut og kun hvis nogle er forbundet.
 Enheder i nærheden, der er klar til parring, kun mens du søger efter en ny.
+Navn og serienummer på USB-enheder for at se, om en af dem er en af dine Bluetooth-enheder. De gemmes ikke.
+Om et program afspiller lyd i Bluetooth-hovedtelefoner eller en højttaler, kun når du slår “{hold_sound}” til for den enhed. Intet aflyttes, optages eller gemmes.
 Hvad den gemmer
-En fil på din computer med dine indstillinger og, for hver enhed, kategorien og den seneste batteribesked. Den forlader ikke din computer.
+En fil på din computer med dine indstillinger og, for hver enhed, kategorien, ikonet, farverne, den tilhørende USB-controller og den seneste batteribesked. Den forlader ikke din computer.
 Hvad den ændrer i Windows
 Kun hvis du siger ja: at åbne, når Windows starter, og at skjule Windows' Bluetooth-ikon ved uret. Begge dele kan fortrydes under »{settings}«.
 Sådan sletter du det
 Data slettes, når du afinstallerer appen. Hvis du har skjult Windows' Bluetooth-ikon, skal du først gendanne det under »{settings}«.
 Tredjeparter
-Download og opdateringer håndteres af Microsoft Store efter Microsofts privatlivspolitik.
+Download og opdateringer håndteres af Microsoft Store efter Microsofts privatlivspolitik. En gang om dagen spørger appen den, om der er en ny version, uden at sende noget om dine enheder.
 Ændringer i denne politik
 Hvis den ændres, offentliggøres den nye version på denne side med dato.
 Dette er en oversættelse. Ved forskelle gælder den spanske version.

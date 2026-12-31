@@ -73,6 +73,8 @@ priv.lee_1
 priv.lee_2
 priv.lee_3
 priv.lee_4
+priv.lee_5
+priv.lee_6
 priv.guarda
 priv.guarda_1
 priv.cambia

@@ -9,7 +9,7 @@ Kaikkien laitteiden akut yhdessä paikassa.
 Yksi napsautus
 Yhdistä ja katkaise avaamatta Windowsin asetuksia.
 Yksityinen
-Ei tiliä, ei mainoksia eikä internetyhteyttä.
+{offline}.
 Mitä se tekee
 Kaikki Bluetooth-laitteet yhdessä pienessä paneelissa.
 Yhdistä yhdellä napsautuksella
@@ -61,26 +61,28 @@ Tietosuoja ja hinta
 Mitä se maksaa?
 Ei mitään. Se on ilmainen, kaikilla toiminnoilla, ilman tiliä ja mainoksia.
 Kerääkö se tietoja?
-Ei. Se ei yhdistä internetiin, ja asetuksesi tallennetaan vain omalle tietokoneellesi.
+Ei. Asetuksesi tallennetaan vain omalle tietokoneellesi.
 Pian sinun Windowsissasi.
 Ilmaiseksi Microsoft Storesta.
 Tietosuojakäytäntö
 Päivitetty viimeksi
-Sovellus ei kerää, lähetä eikä jaa mitään tietoja. Se ei yhdistä internetiin, eikä siinä ole tilejä, mainoksia tai käyttötilastoja.
+Sovellus ei kerää, lähetä eikä jaa mitään tietoja. Siinä ei ole tilejä, mainoksia tai käyttötilastoja.
 Vastuutaho
 Mitä se lukee tietokoneestasi
 Pariksi liitettyjen laitteiden nimen, tyypin, Bluetooth-osoitteen, tilan ja akun, jotta se voi näyttää ne.
 Yhteensopivien USB-vastaanottimien ja ohjainten mallin ja akun. Se ei tallenna eikä katso, mitä kirjoitat tai painat.
 AirPodien ja Beatsien Bluetooth-lähetykset muutaman sekunnin ajan viiden minuutin välein ja vain, jos sellaisia on yhdistettynä.
 Lähellä olevat laitteet, jotka ovat valmiita pariliitokseen, vain kun etsit uutta.
+USB-laitteiden nimen ja sarjanumeron, jotta se tunnistaa, onko jokin niistä Bluetooth-laitteesi. Niitä ei tallenneta.
+Soiko jokin ohjelma Bluetooth-kuulokkeissa tai -kaiuttimessa, vain kun otat käyttöön toiminnon ”{hold_sound}” kyseiselle laitteelle. Mitään ei kuunnella, nauhoiteta tai tallenneta.
 Mitä se tallentaa
-Tietokoneellesi tiedoston, jossa ovat valintasi sekä kunkin laitteen luokka ja viimeisin akkuilmoitus. Se ei poistu tietokoneeltasi.
+Tietokoneellesi tiedoston, jossa ovat valintasi sekä kunkin laitteen luokka, kuvake, värit, vastaava USB-ohjain ja viimeisin akkuilmoitus. Se ei poistu tietokoneeltasi.
 Mitä se muuttaa Windowsissa
 Vain jos hyväksyt: avautumisen Windowsin käynnistyessä ja Windowsin Bluetooth-kuvakkeen piilottamisen kellon vierestä. Molemmat voi kumota kohdassa ”{settings}”.
 Tietojen poistaminen
 Tiedot poistetaan, kun poistat sovelluksen. Jos piilotit Windowsin Bluetooth-kuvakkeen, palauta se ensin kohdassa ”{settings}”.
 Kolmannet osapuolet
-Latauksesta ja päivityksistä vastaa Microsoft Store Microsoftin tietosuojakäytännön mukaisesti.
+Latauksesta ja päivityksistä vastaa Microsoft Store Microsoftin tietosuojakäytännön mukaisesti. Kerran päivässä sovellus kysyy siltä, onko uutta versiota, lähettämättä mitään laitteistasi.
 Muutokset tähän käytäntöön
 Jos se muuttuu, uusi versio julkaistaan tällä sivulla päivämäärineen.
 Tämä on käännös. Jos eroja on, espanjankielinen versio on voimassa.

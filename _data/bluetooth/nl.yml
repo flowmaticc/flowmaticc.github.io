@@ -12,7 +12,7 @@ strip:
 - label: Eén klik
   text: Verbind en verbreek zonder de Windows-instellingen te openen.
 - label: Privé
-  text: Geen account, geen reclame en geen internetverbinding.
+  text: Zonder account of tracking.
 producto:
   kicker: Wat hij doet
   title: Al je Bluetooth in één klein paneel.
@@ -74,32 +74,34 @@ faq:
     - q: Wat kost hij?
       a: Niets. Hij wordt gratis, met alle functies, zonder account en zonder reclame.
     - q: Verzamelt hij gegevens?
-      a: Nee. Hij maakt geen verbinding met internet, en je instellingen worden alleen op je computer bewaard.
+      a: Nee. Je instellingen worden alleen op je computer bewaard.
 final:
   title: Heel binnenkort op je Windows.
   text: Gratis in de Microsoft Store.
 priv:
   title: Privacybeleid
   fecha: Laatst bijgewerkt
-  resumen: De app verzamelt, verstuurt en deelt geen gegevens. Hij maakt geen verbinding met internet en heeft geen accounts, reclame of gebruiksstatistieken.
+  resumen: De app verzamelt, verstuurt en deelt geen gegevens. Hij heeft geen accounts, reclame of gebruiksstatistieken.
   quien: Verantwoordelijke
   lee: Wat hij op je computer leest
   lee_1: De naam, het type, het Bluetooth-adres, de status en de batterij van gekoppelde apparaten, om ze te tonen.
   lee_2: Het model en de batterij van compatibele USB-ontvangers en controllers. Hij bewaart of bekijkt niet wat je typt of indrukt.
   lee_3: De Bluetooth-signalen van AirPods en Beats, elke vijf minuten een paar seconden en alleen als er een verbonden is.
   lee_4: Apparaten in de buurt die klaar zijn om te koppelen, alleen terwijl je een nieuw apparaat zoekt.
+  lee_5: De naam en het serienummer van USB-apparaten, om te herkennen of een ervan een van je Bluetooth-apparaten is. Ze worden niet bewaard.
+  lee_6: Of een programma geluid afspeelt via een Bluetooth-koptelefoon of -luidspreker, alleen als je ‘Voorkom dat het geluid wegvalt’ voor dat apparaat inschakelt. Er wordt niets afgeluisterd, opgenomen of bewaard.
   guarda: Wat hij bewaart
-  guarda_1: Een bestand op je computer met je voorkeuren en, per apparaat, de categorie en de laatste batterijmelding. Het verlaat je computer niet.
+  guarda_1: Een bestand op je computer met je voorkeuren en, per apparaat, de categorie, het pictogram, de kleuren, de bijbehorende USB-controller en de laatste batterijmelding. Het verlaat je computer niet.
   cambia: Wat hij in Windows verandert
   cambia_1: 'Alleen als je akkoord gaat: openen als Windows start en het Bluetooth-pictogram van Windows naast de klok verbergen. Beide zijn ongedaan te maken onder ‘Instellingen’.'
   borrar: Zo wis je alles
   borrar_1: De gegevens worden gewist als je de app verwijdert. Heb je het Bluetooth-pictogram van Windows verborgen, herstel het dan eerst onder ‘Instellingen’.
   terceros: Derden
-  terceros_1: Downloads en updates lopen via de Microsoft Store, volgens het privacybeleid van Microsoft.
+  terceros_1: Downloads en updates lopen via de Microsoft Store, volgens het privacybeleid van Microsoft. Eén keer per dag vraagt de app daar of er een nieuwe versie is, zonder iets over je apparaten te versturen.
   cambios: Wijzigingen in dit beleid
   cambios_1: Als het verandert, verschijnt de nieuwe versie met datum op deze pagina.
   prevalece: Dit is een vertaling. Bij verschillen geldt de Spaanse versie.
-  dia: 30 december 2026
+  dia: 31 december 2026
 tarjeta:
   titulo: Je Bluetooth-apparaten, altijd in beeld
   lema: Al je Bluetooth in één klein paneel.

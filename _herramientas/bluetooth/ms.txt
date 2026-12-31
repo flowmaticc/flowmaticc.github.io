@@ -9,7 +9,7 @@ Bateri semua peranti anda di satu tempat.
 Satu klik
 Sambung dan putuskan sambungan tanpa membuka Tetapan Windows.
 Peribadi
-Tanpa akaun, tanpa iklan dan tanpa sambungan internet.
+{offline}.
 Fungsinya
 Semua Bluetooth anda dalam satu panel kecil.
 Sambung dengan satu klik
@@ -61,26 +61,28 @@ Privasi dan harga
 Berapakah harganya?
 Percuma. Dengan semua fungsi, tanpa akaun dan tanpa iklan.
 Adakah ia mengumpul data?
-Tidak. Ia tidak bersambung ke internet, dan tetapan anda hanya disimpan pada komputer anda.
+Tidak. Tetapan anda hanya disimpan pada komputer anda.
 Tidak lama lagi di Windows anda.
 Percuma di Microsoft Store.
 Dasar privasi
 Kemas kini terakhir
-Aplikasi ini tidak mengumpul, menghantar atau berkongsi sebarang data. Ia tidak bersambung ke internet dan tidak mempunyai akaun, iklan atau statistik penggunaan.
+Aplikasi ini tidak mengumpul, menghantar atau berkongsi sebarang data. Ia tidak mempunyai akaun, iklan atau statistik penggunaan.
 Pihak bertanggungjawab
 Apa yang dibaca pada komputer anda
 Nama, jenis, alamat Bluetooth, status dan bateri peranti yang dipasangkan, untuk memaparkannya.
 Model dan bateri penerima USB serta pengawal yang serasi. Ia tidak menyimpan atau melihat apa yang anda taip atau tekan.
 Siaran Bluetooth daripada AirPods dan Beats, selama beberapa saat setiap lima minit dan hanya jika ada yang bersambung.
 Peranti berdekatan yang sedia dipasangkan, hanya semasa anda mencari yang baharu.
+Nama dan nombor siri peranti USB, untuk mengenal pasti sama ada salah satunya ialah peranti Bluetooth anda. Ia tidak disimpan.
+Sama ada program sedang memainkan bunyi pada fon kepala atau pembesar suara Bluetooth, hanya apabila anda mengaktifkan “{hold_sound}” untuk peranti itu. Tiada apa-apa didengar, dirakam atau disimpan.
 Apa yang disimpan
-Sebuah fail pada komputer anda dengan pilihan anda dan, bagi setiap peranti, kategori serta pemberitahuan bateri terakhir. Ia tidak meninggalkan komputer anda.
+Sebuah fail pada komputer anda dengan pilihan anda dan, bagi setiap peranti, kategori, ikon, warna, pengawal USB yang sepadan serta pemberitahuan bateri terakhir. Ia tidak meninggalkan komputer anda.
 Apa yang diubah dalam Windows
 Hanya jika anda bersetuju: dibuka apabila Windows bermula dan menyembunyikan ikon Bluetooth Windows di sebelah jam. Kedua-duanya boleh dibatalkan di “{settings}”.
 Cara memadamnya
 Data dipadam apabila anda menyahpasang aplikasi. Jika anda menyembunyikan ikon Bluetooth Windows, pulihkannya dahulu di “{settings}”.
 Pihak ketiga
-Muat turun dan kemas kini dikendalikan oleh Microsoft Store, mengikut dasar privasi Microsoft.
+Muat turun dan kemas kini dikendalikan oleh Microsoft Store, mengikut dasar privasi Microsoft. Sekali sehari, aplikasi bertanya sama ada terdapat versi baharu, tanpa menghantar apa-apa tentang peranti anda.
 Perubahan pada dasar ini
 Jika ia berubah, versi baharu akan diterbitkan di halaman ini bersama tarikhnya.
 Ini ialah terjemahan. Jika terdapat perbezaan, versi bahasa Sepanyol diguna pakai.

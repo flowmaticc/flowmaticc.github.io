@@ -12,7 +12,7 @@ strip:
 - label: Một cú nhấp
   text: Kết nối và ngắt kết nối mà không cần mở Cài đặt Windows.
 - label: Riêng tư
-  text: Không tài khoản, không quảng cáo, không kết nối internet.
+  text: Không tài khoản, không theo dõi.
 producto:
   kicker: Làm được gì
   title: Toàn bộ Bluetooth của bạn trong một bảng nhỏ.
@@ -74,32 +74,34 @@ faq:
     - q: Giá bao nhiêu?
       a: Miễn phí. Có đầy đủ tính năng, không tài khoản và không quảng cáo.
     - q: Có thu thập dữ liệu không?
-      a: Không. Tiện ích không kết nối internet và cài đặt của bạn chỉ được lưu trên máy tính của bạn.
+      a: Không. Cài đặt của bạn chỉ được lưu trên máy tính của bạn.
 final:
   title: Sắp có trên Windows của bạn.
   text: Miễn phí trên Microsoft Store.
 priv:
   title: Chính sách quyền riêng tư
   fecha: Cập nhật lần cuối
-  resumen: Ứng dụng không thu thập, gửi hay chia sẻ bất kỳ dữ liệu nào. Ứng dụng không kết nối internet, không có tài khoản, quảng cáo hay thống kê sử dụng.
+  resumen: Ứng dụng không thu thập, gửi hay chia sẻ bất kỳ dữ liệu nào. Ứng dụng không có tài khoản, quảng cáo hay thống kê sử dụng.
   quien: Bên chịu trách nhiệm
   lee: Ứng dụng đọc gì trên máy tính của bạn
   lee_1: Tên, loại, địa chỉ Bluetooth, trạng thái và pin của các thiết bị đã ghép đôi, để hiển thị chúng.
   lee_2: Mẫu máy và pin của các đầu thu USB và tay cầm tương thích. Ứng dụng không lưu cũng không xem những gì bạn gõ hay nhấn.
   lee_3: Tín hiệu quảng bá Bluetooth của AirPods và Beats, trong vài giây mỗi năm phút và chỉ khi có thiết bị đang kết nối.
   lee_4: Các thiết bị ở gần sẵn sàng ghép đôi, chỉ trong lúc bạn tìm thiết bị mới.
+  lee_5: Tên và số sê-ri của các thiết bị USB, để nhận ra thiết bị nào là thiết bị Bluetooth của bạn. Các thông tin này không được lưu.
+  lee_6: Có chương trình nào đang phát tiếng trên tai nghe hoặc loa Bluetooth hay không, chỉ khi bạn bật “Tránh bị mất tiếng” cho thiết bị đó. Không có gì bị nghe, ghi âm hay lưu lại.
   guarda: Ứng dụng lưu gì
-  guarda_1: Một tệp trên máy tính của bạn chứa các tùy chọn và, với mỗi thiết bị, danh mục cùng thông báo pin gần nhất. Tệp không rời khỏi máy tính của bạn.
+  guarda_1: Một tệp trên máy tính của bạn chứa các tùy chọn và, với mỗi thiết bị, danh mục, biểu tượng, màu sắc, tay cầm USB tương ứng cùng thông báo pin gần nhất. Tệp không rời khỏi máy tính của bạn.
   cambia: Ứng dụng thay đổi gì trong Windows
   cambia_1: 'Chỉ khi bạn đồng ý: mở khi khởi động Windows và ẩn biểu tượng Bluetooth của Windows cạnh đồng hồ. Cả hai đều có thể hoàn tác trong “Cài đặt”.'
   borrar: Cách xóa dữ liệu
   borrar_1: Dữ liệu bị xóa khi bạn gỡ ứng dụng. Nếu đã ẩn biểu tượng Bluetooth của Windows, hãy khôi phục trước trong “Cài đặt”.
   terceros: Bên thứ ba
-  terceros_1: Việc tải xuống và cập nhật do Microsoft Store đảm nhiệm, theo chính sách quyền riêng tư của Microsoft.
+  terceros_1: Việc tải xuống và cập nhật do Microsoft Store đảm nhiệm, theo chính sách quyền riêng tư của Microsoft. Mỗi ngày một lần, ứng dụng hỏi cửa hàng này xem có phiên bản mới không và không gửi gì về thiết bị của bạn.
   cambios: Thay đổi đối với chính sách này
   cambios_1: Nếu có thay đổi, phiên bản mới sẽ được đăng trên trang này kèm ngày tháng.
   prevalece: Đây là bản dịch. Nếu có khác biệt, bản tiếng Tây Ban Nha được ưu tiên áp dụng.
-  dia: 30 tháng 12, 2026
+  dia: 31 tháng 12, 2026
 tarjeta:
   titulo: Các thiết bị Bluetooth của bạn, luôn trong tầm mắt
   lema: Toàn bộ Bluetooth của bạn trong một bảng nhỏ.

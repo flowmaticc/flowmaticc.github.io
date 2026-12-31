@@ -12,7 +12,7 @@ strip:
 - label: Yksi napsautus
   text: Yhdistä ja katkaise avaamatta Windowsin asetuksia.
 - label: Yksityinen
-  text: Ei tiliä, ei mainoksia eikä internetyhteyttä.
+  text: Ei tiliä eikä seurantaa.
 producto:
   kicker: Mitä se tekee
   title: Kaikki Bluetooth-laitteet yhdessä pienessä paneelissa.
@@ -74,32 +74,34 @@ faq:
     - q: Mitä se maksaa?
       a: Ei mitään. Se on ilmainen, kaikilla toiminnoilla, ilman tiliä ja mainoksia.
     - q: Kerääkö se tietoja?
-      a: Ei. Se ei yhdistä internetiin, ja asetuksesi tallennetaan vain omalle tietokoneellesi.
+      a: Ei. Asetuksesi tallennetaan vain omalle tietokoneellesi.
 final:
   title: Pian sinun Windowsissasi.
   text: Ilmaiseksi Microsoft Storesta.
 priv:
   title: Tietosuojakäytäntö
   fecha: Päivitetty viimeksi
-  resumen: Sovellus ei kerää, lähetä eikä jaa mitään tietoja. Se ei yhdistä internetiin, eikä siinä ole tilejä, mainoksia tai käyttötilastoja.
+  resumen: Sovellus ei kerää, lähetä eikä jaa mitään tietoja. Siinä ei ole tilejä, mainoksia tai käyttötilastoja.
   quien: Vastuutaho
   lee: Mitä se lukee tietokoneestasi
   lee_1: Pariksi liitettyjen laitteiden nimen, tyypin, Bluetooth-osoitteen, tilan ja akun, jotta se voi näyttää ne.
   lee_2: Yhteensopivien USB-vastaanottimien ja ohjainten mallin ja akun. Se ei tallenna eikä katso, mitä kirjoitat tai painat.
   lee_3: AirPodien ja Beatsien Bluetooth-lähetykset muutaman sekunnin ajan viiden minuutin välein ja vain, jos sellaisia on yhdistettynä.
   lee_4: Lähellä olevat laitteet, jotka ovat valmiita pariliitokseen, vain kun etsit uutta.
+  lee_5: USB-laitteiden nimen ja sarjanumeron, jotta se tunnistaa, onko jokin niistä Bluetooth-laitteesi. Niitä ei tallenneta.
+  lee_6: Soiko jokin ohjelma Bluetooth-kuulokkeissa tai -kaiuttimessa, vain kun otat käyttöön toiminnon ”Estä äänen katoaminen” kyseiselle laitteelle. Mitään ei kuunnella, nauhoiteta tai tallenneta.
   guarda: Mitä se tallentaa
-  guarda_1: Tietokoneellesi tiedoston, jossa ovat valintasi sekä kunkin laitteen luokka ja viimeisin akkuilmoitus. Se ei poistu tietokoneeltasi.
+  guarda_1: Tietokoneellesi tiedoston, jossa ovat valintasi sekä kunkin laitteen luokka, kuvake, värit, vastaava USB-ohjain ja viimeisin akkuilmoitus. Se ei poistu tietokoneeltasi.
   cambia: Mitä se muuttaa Windowsissa
   cambia_1: 'Vain jos hyväksyt: avautumisen Windowsin käynnistyessä ja Windowsin Bluetooth-kuvakkeen piilottamisen kellon vierestä. Molemmat voi kumota kohdassa ”Asetukset”.'
   borrar: Tietojen poistaminen
   borrar_1: Tiedot poistetaan, kun poistat sovelluksen. Jos piilotit Windowsin Bluetooth-kuvakkeen, palauta se ensin kohdassa ”Asetukset”.
   terceros: Kolmannet osapuolet
-  terceros_1: Latauksesta ja päivityksistä vastaa Microsoft Store Microsoftin tietosuojakäytännön mukaisesti.
+  terceros_1: Latauksesta ja päivityksistä vastaa Microsoft Store Microsoftin tietosuojakäytännön mukaisesti. Kerran päivässä sovellus kysyy siltä, onko uutta versiota, lähettämättä mitään laitteistasi.
   cambios: Muutokset tähän käytäntöön
   cambios_1: Jos se muuttuu, uusi versio julkaistaan tällä sivulla päivämäärineen.
   prevalece: Tämä on käännös. Jos eroja on, espanjankielinen versio on voimassa.
-  dia: 30. joulukuuta 2026
+  dia: 31. joulukuuta 2026
 tarjeta:
   titulo: Bluetooth-laitteesi aina näkyvillä
   lema: Kaikki Bluetooth-laitteet yhdessä pienessä paneelissa.

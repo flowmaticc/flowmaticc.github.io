@@ -9,7 +9,7 @@ Bateria wszystkich urządzeń w jednym miejscu.
 Jedno kliknięcie
 Łącz i rozłączaj bez otwierania Ustawień Windows.
 Prywatnie
-Bez konta, bez reklam i bez połączenia z internetem.
+{offline}.
 Co potrafi
 Cały Twój Bluetooth w małym panelu.
 Łączenie jednym kliknięciem
@@ -61,26 +61,28 @@ Prywatność i cena
 Ile kosztuje?
 Nic. Będzie bezpłatny, ze wszystkimi funkcjami, bez konta i bez reklam.
 Czy zbiera jakieś dane?
-Nie. Nie łączy się z internetem, a Twoje ustawienia są zapisywane tylko na Twoim komputerze.
+Nie. Twoje ustawienia są zapisywane tylko na Twoim komputerze.
 Już wkrótce w Twoim Windows.
 Będzie bezpłatny, w Microsoft Store.
 Polityka prywatności
 Ostatnia aktualizacja
-Aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych. Nie łączy się z internetem i nie ma kont, reklam ani statystyk użycia.
+Aplikacja nie zbiera, nie wysyła i nie udostępnia żadnych danych. Nie ma kont, reklam ani statystyk użycia.
 Podmiot odpowiedzialny
 Co odczytuje na Twoim komputerze
 Nazwę, typ, adres Bluetooth, stan i baterię sparowanych urządzeń, aby je pokazać.
 Model i baterię zgodnych odbiorników USB i padów. Nie zapisuje ani nie sprawdza, co piszesz lub naciskasz.
 Rozgłaszanie Bluetooth słuchawek AirPods i Beats, przez kilka sekund co pięć minut i tylko gdy są połączone.
 Pobliskie urządzenia gotowe do sparowania, tylko gdy szukasz nowego.
+Nazwę i numer seryjny urządzeń USB, aby rozpoznać, czy któreś z nich jest Twoim urządzeniem Bluetooth. Nie są zapisywane.
+Czy jakiś program odtwarza dźwięk na słuchawkach lub głośniku Bluetooth, tylko gdy włączysz „{hold_sound}” dla tego urządzenia. Nic nie jest podsłuchiwane, nagrywane ani zapisywane.
 Co zapisuje
-Plik na Twoim komputerze z preferencjami oraz, dla każdego urządzenia, kategorią i ostatnim powiadomieniem o baterii. Nie opuszcza on Twojego komputera.
+Plik na Twoim komputerze z preferencjami oraz, dla każdego urządzenia, kategorią, ikoną, kolorami, odpowiadającym mu padem na USB i ostatnim powiadomieniem o baterii. Nie opuszcza on Twojego komputera.
 Co zmienia w Windows
 Tylko za Twoją zgodą: otwieranie przy starcie Windows i ukrycie ikony Bluetooth systemu Windows obok zegara. Jedno i drugie cofniesz w sekcji „{settings}”.
 Jak usunąć dane
 Dane są usuwane przy odinstalowaniu aplikacji. Jeśli ukryto ikonę Bluetooth systemu Windows, najpierw przywróć ją w sekcji „{settings}”.
 Podmioty trzecie
-Pobieranie i aktualizacje obsługuje Microsoft Store, zgodnie z polityką prywatności firmy Microsoft.
+Pobieranie i aktualizacje obsługuje Microsoft Store, zgodnie z polityką prywatności firmy Microsoft. Raz dziennie aplikacja pyta go, czy jest nowa wersja, nie wysyłając niczego o Twoich urządzeniach.
 Zmiany tej polityki
 Jeśli się zmieni, nowa wersja pojawi się na tej stronie wraz z datą.
 To jest tłumaczenie. W razie różnic obowiązuje wersja hiszpańska.

@@ -9,7 +9,7 @@ La batería de todos tus dispositivos, en un solo sitio.
 Con un clic
 Conecta y desconecta sin abrir la Configuración de Windows.
 Privado
-Sin cuenta, sin anuncios y sin conexión a internet.
+{offline}.
 Qué hace
 Todo tu Bluetooth, en un panel pequeño.
 Conecta con un clic
@@ -61,26 +61,28 @@ Privacidad y precio
 ¿Cuánto cuesta?
 Nada. Será gratis, con todas las funciones, sin cuenta y sin anuncios.
 ¿Recoge algún dato?
-No. No se conecta a internet, y tus ajustes se guardan solo en tu equipo.
+No. Tus ajustes se guardan solo en tu equipo.
 Muy pronto en tu Windows.
 Será gratis, desde la Microsoft Store.
 Política de privacidad
 Última actualización
-La aplicación no recoge, envía ni comparte ningún dato. No se conecta a internet y no tiene cuentas, publicidad ni estadísticas de uso.
+La aplicación no recoge, envía ni comparte ningún dato. No tiene cuentas, publicidad ni estadísticas de uso.
 Responsable
 Qué lee en tu equipo
 El nombre, el tipo, la dirección Bluetooth, el estado y la batería de los dispositivos vinculados, para mostrarlos.
 El modelo y la batería de receptores USB y mandos compatibles. No guarda ni mira lo que escribes o pulsas.
 Los anuncios Bluetooth de AirPods y Beats, unos segundos cada cinco minutos y solo si tienes unos conectados.
 Los dispositivos cercanos listos para vincularse, solo mientras buscas uno nuevo.
+El nombre y el número de serie de los aparatos USB, para reconocer si alguno es uno de tus dispositivos Bluetooth. No se guardan.
+Si algún programa suena en unos auriculares o un altavoz Bluetooth, solo cuando activas «{hold_sound}» en ese dispositivo. No se escucha, graba ni guarda nada.
 Qué guarda
-Un archivo en tu equipo con tus preferencias y, de cada dispositivo, su categoría y el último aviso de batería. No sale de tu ordenador.
+Un archivo en tu equipo con tus preferencias y, de cada dispositivo, su categoría, su icono, sus colores, el mando por USB que le corresponde y el último aviso de batería. No sale de tu ordenador.
 Qué cambia en Windows
 Solo si lo aceptas: que se abra al iniciar Windows y que se oculte el icono de Bluetooth de Windows junto al reloj. Las dos cosas se deshacen en «{settings}».
 Cómo borrarlo
 Los datos se eliminan al desinstalar la aplicación. Si quitaste el icono de Bluetooth de Windows, recupéralo antes en «{settings}».
 Terceros
-De la descarga y las actualizaciones se encarga la Microsoft Store, con la política de privacidad de Microsoft.
+De la descarga y las actualizaciones se encarga la Microsoft Store, con la política de privacidad de Microsoft. Una vez al día, la aplicación le pregunta si hay una versión nueva, sin enviar nada de tus dispositivos.
 Cambios en esta política
 Si cambia, la nueva versión se publicará en esta página con su fecha.
 Esta es una traducción. Si hay diferencias, vale la versión en español.

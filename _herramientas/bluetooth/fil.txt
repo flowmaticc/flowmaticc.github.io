@@ -9,7 +9,7 @@ Baterya ng lahat ng device mo sa iisang lugar.
 Isang click
 Kumonekta at magdiskonekta nang hindi binubuksan ang Settings ng Windows.
 Pribado
-Walang account, walang ad at walang koneksyon sa internet.
+{offline}.
 Ang nagagawa nito
 Buong Bluetooth mo sa isang maliit na panel.
 Kumonekta sa isang click
@@ -61,26 +61,28 @@ Privacy at presyo
 Magkano ito?
 Wala. Magiging libre ito, kumpleto ang mga feature, walang account at walang ad.
 Nangongolekta ba ito ng data?
-Hindi. Hindi ito kumokonekta sa internet, at sa computer mo lang naka-save ang mga setting mo.
+Hindi. Sa computer mo lang naka-save ang mga setting mo.
 Malapit na sa Windows mo.
 Magiging libre ito sa Microsoft Store.
 Patakaran sa privacy
 Huling na-update
-Hindi nangongolekta, nagpapadala o nagbabahagi ng anumang data ang app. Hindi ito kumokonekta sa internet at walang account, ad o estadistika ng paggamit.
+Hindi nangongolekta, nagpapadala o nagbabahagi ng anumang data ang app. Wala itong account, ad o estadistika ng paggamit.
 May pananagutan
 Ang binabasa nito sa computer mo
 Ang pangalan, uri, Bluetooth address, status at baterya ng mga nakapares na device, para maipakita ang mga ito.
 Ang modelo at baterya ng mga compatible na USB receiver at controller. Hindi nito sine-save o tinitingnan ang tina-type o pinipindot mo.
 Ang mga Bluetooth broadcast ng AirPods at Beats, ilang segundo bawat limang minuto at kung may nakakonekta lang.
 Ang mga device sa malapit na handang ipares, habang naghahanap ka lang ng bago.
+Ang pangalan at serial number ng mga USB device, para makilala kung ang isa sa mga ito ay Bluetooth device mo. Hindi ito sine-save.
+Kung may program na tumutunog sa Bluetooth headphones o speaker, kapag in-on mo lang ang “{hold_sound}” sa device na iyon. Walang pinakikinggan, nire-record o sine-save.
 Ang sine-save nito
-Isang file sa computer mo na may mga kagustuhan mo at, para sa bawat device, ang kategorya at huling abiso sa baterya. Hindi ito umaalis sa computer mo.
+Isang file sa computer mo na may mga kagustuhan mo at, para sa bawat device, ang kategorya, icon, mga kulay, katugmang USB controller at huling abiso sa baterya. Hindi ito umaalis sa computer mo.
 Ang binabago nito sa Windows
 Kung papayag ka lang: ang pagbukas pagsisimula ng Windows at ang pagtago ng Bluetooth icon ng Windows sa tabi ng orasan. Parehong naibabalik sa “{settings}”.
 Paano ito burahin
 Nabubura ang data kapag in-uninstall mo ang app. Kung itinago mo ang Bluetooth icon ng Windows, ibalik muna ito sa “{settings}”.
 Mga third party
-Ang Microsoft Store ang bahala sa pag-download at mga update, ayon sa patakaran sa privacy ng Microsoft.
+Ang Microsoft Store ang bahala sa pag-download at mga update, ayon sa patakaran sa privacy ng Microsoft. Isang beses sa isang araw, tinatanong ito ng app kung may bagong bersyon, nang walang ipinapadalang anuman tungkol sa mga device mo.
 Mga pagbabago sa patakarang ito
 Kung magbago ito, ilalathala ang bagong bersyon sa page na ito kasama ang petsa.
 Isa itong salin. Kung may pagkakaiba, ang bersyong Espanyol ang masusunod.
