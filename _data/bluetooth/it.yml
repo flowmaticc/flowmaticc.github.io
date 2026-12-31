@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Primi passi
     items:
-    - q: Quando uscirà e come si chiamerà?
+    - q: Quando uscirà?
       a: È nella fase finale dei test e sarà pubblicato nel Microsoft Store.
     - q: Con quali versioni di Windows funziona?
       a: Con Windows 10 e Windows 11 a 64 bit. Non serve installare altro.

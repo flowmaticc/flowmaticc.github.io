@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Pirmie soļi
     items:
-    - q: Kad tas iznāks, un kā to sauks?
+    - q: Kad tas iznāks?
       a: Notiek pēdējais testēšanas posms, un tas tiks publicēts Microsoft Store.
     - q: Kurās Windows versijās tas darbojas?
       a: 64 bitu sistēmās Windows 10 un Windows 11. Nekas cits nav jāinstalē.

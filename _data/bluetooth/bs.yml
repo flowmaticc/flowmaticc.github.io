@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Prvi koraci
     items:
-    - q: Kada izlazi i kako će se zvati?
+    - q: Kada izlazi?
       a: U završnoj je fazi testiranja i bit će objavljen u Microsoft Storeu.
     - q: Na kojim verzijama Windowsa radi?
       a: Na 64-bitnim Windows 10 i Windows 11. Ne treba instalirati ništa drugo.

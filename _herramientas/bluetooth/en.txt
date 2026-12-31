@@ -35,7 +35,7 @@ Frequently asked questions
 Before you start.
 More questions? See the full help
 Getting started
-When will it be available, and what will it be called?
+When will it be available?
 It is in the final stage of testing and will be published in the Microsoft Store.
 Which versions of Windows does it work on?
 Windows 10 and Windows 11, 64-bit. You do not need to install anything else.

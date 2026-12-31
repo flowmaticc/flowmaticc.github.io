@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Esimesed sammud
     items:
-    - q: Millal see ilmub ja mis selle nimeks saab?
+    - q: Millal see ilmub?
       a: See on viimases testimisjärgus ja see avaldatakse Microsoft Store'is.
     - q: Millistes Windowsi versioonides see töötab?
       a: 64-bitistes Windows 10-s ja Windows 11-s. Midagi muud pole vaja paigaldada.

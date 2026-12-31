@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Birinchi qadamlar
     items:
-    - q: U qachon chiqadi va nomi nima boʻladi?
+    - q: U qachon chiqadi?
       a: Sinovning oxirgi bosqichida, u Microsoft Storeʼda chiqadi.
     - q: Windowsʼning qaysi versiyalarida ishlaydi?
       a: 64 bitli Windows 10 va Windows 11 da. Boshqa hech narsa oʻrnatish shart emas.

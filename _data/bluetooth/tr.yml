@@ -45,7 +45,7 @@ faq:
   cats:
   - label: İlk adımlar
     items:
-    - q: Ne zaman çıkacak ve adı ne olacak?
+    - q: Ne zaman çıkacak?
       a: Son test aşamasında ve Microsoft Store'da yayımlanacak.
     - q: Hangi Windows sürümlerinde çalışır?
       a: 64 bit Windows 10 ve Windows 11'de. Başka bir şey yüklemeniz gerekmez.

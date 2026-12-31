@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Primii pași
     items:
-    - q: Când apare și cum se va numi?
+    - q: Când apare?
       a: Este în faza finală de testare și va fi publicat în Microsoft Store.
     - q: Pe ce versiuni de Windows funcționează?
       a: Pe Windows 10 și Windows 11 pe 64 de biți. Nu trebuie să instalezi nimic altceva.

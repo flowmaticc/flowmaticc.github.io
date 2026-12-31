@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Langkah pertama
     items:
-    - q: Kapan dirilis dan apa namanya?
+    - q: Kapan dirilis?
       a: Widget ini dalam tahap akhir pengujian dan akan dirilis di Microsoft Store.
     - q: Di versi Windows apa saja widget ini berjalan?
       a: Di Windows 10 dan Windows 11 64-bit. Tidak perlu memasang apa pun lagi.

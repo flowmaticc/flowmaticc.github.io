@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Prvé kroky
     items:
-    - q: Kedy vyjde a ako sa bude volať?
+    - q: Kedy vyjde?
       a: Je v záverečnej fáze testovania a vyjde v Microsoft Store.
     - q: Na ktorých verziách Windows funguje?
       a: Na 64-bitových Windows 10 a Windows 11. Nič ďalšie netreba inštalovať.

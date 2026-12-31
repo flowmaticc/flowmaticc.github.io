@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Pirmieji žingsniai
     items:
-    - q: Kada jis pasirodys ir kaip vadinsis?
+    - q: Kada jis pasirodys?
       a: Vyksta paskutinis bandymų etapas, o išleistas jis bus „Microsoft Store“.
     - q: Kuriose „Windows“ versijose jis veikia?
       a: 64 bitų „Windows 10“ ir „Windows 11“. Nieko daugiau diegti nereikia.

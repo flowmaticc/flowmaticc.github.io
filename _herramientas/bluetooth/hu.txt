@@ -35,7 +35,7 @@ Gyakori kérdések
 Mielőtt elkezdi.
 További kérdései vannak? Nézze meg a teljes súgót
 Első lépések
-Mikor jelenik meg, és mi lesz a neve?
+Mikor jelenik meg?
 A tesztelés utolsó szakaszában van, és a Microsoft Store-ban fog megjelenni.
 A Windows mely verzióin működik?
 A 64 bites Windows 10 és Windows 11 rendszeren. Semmi mást nem kell telepíteni.

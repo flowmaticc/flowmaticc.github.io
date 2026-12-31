@@ -35,7 +35,7 @@ Pyetje të shpeshta
 Para se të filloni.
 Keni pyetje të tjera? Shihni ndihmën e plotë
 Hapat e parë
-Kur del dhe si do të quhet?
+Kur del?
 Është në fazën e fundit të testimit dhe do të publikohet në Microsoft Store.
 Në cilat versione të Windows punon?
 Në Windows 10 dhe Windows 11 64-bit. Nuk duhet të instaloni asgjë tjetër.

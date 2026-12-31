@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Mga unang hakbang
     items:
-    - q: Kailan ito lalabas at ano ang magiging pangalan?
+    - q: Kailan ito lalabas?
       a: Nasa huling yugto na ito ng pagsubok at ilalabas ito sa Microsoft Store.
     - q: Sa anong mga bersyon ng Windows ito gumagana?
       a: Sa 64-bit na Windows 10 at Windows 11. Wala nang ibang kailangang i-install.

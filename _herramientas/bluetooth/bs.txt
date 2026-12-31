@@ -35,7 +35,7 @@ Neki proizvođači ne dijele nivo baterije, a još nismo uspjeli isprobati sve m
 Prije početka.
 Još pitanja? Pogledajte cijelu pomoć
 Prvi koraci
-Kada izlazi i kako će se zvati?
+Kada izlazi?
 U završnoj je fazi testiranja i bit će objavljen u Microsoft Storeu.
 Na kojim verzijama Windowsa radi?
 Na 64-bitnim Windows 10 i Windows 11. Ne treba instalirati ništa drugo.

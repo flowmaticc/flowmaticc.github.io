@@ -35,7 +35,7 @@ Korduvad küsimused
 Enne alustamist.
 Veel küsimusi? Vaata kogu abi
 Esimesed sammud
-Millal see ilmub ja mis selle nimeks saab?
+Millal see ilmub?
 See on viimases testimisjärgus ja see avaldatakse Microsoft Store'is.
 Millistes Windowsi versioonides see töötab?
 64-bitistes Windows 10-s ja Windows 11-s. Midagi muud pole vaja paigaldada.

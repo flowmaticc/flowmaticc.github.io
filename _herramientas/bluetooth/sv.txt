@@ -35,7 +35,7 @@ Vanliga frågor
 Innan du börjar.
 Fler frågor? Se hela hjälpen
 Kom igång
-När kommer den och vad ska den heta?
+När kommer den?
 Den är i den sista testfasen och kommer att ges ut i Microsoft Store.
 Vilka versioner av Windows fungerar den på?
 På Windows 10 och Windows 11 i 64-bitarsversion. Du behöver inte installera något annat.

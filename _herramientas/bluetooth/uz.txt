@@ -35,7 +35,7 @@ Koʻp soʻraladigan savollar
 Boshlashdan oldin.
 Yana savollar bormi? Toʻliq yordamni koʻring
 Birinchi qadamlar
-U qachon chiqadi va nomi nima boʻladi?
+U qachon chiqadi?
 Sinovning oxirgi bosqichida, u Microsoft Storeʼda chiqadi.
 Windowsʼning qaysi versiyalarida ishlaydi?
 64 bitli Windows 10 va Windows 11 da. Boshqa hech narsa oʻrnatish shart emas.

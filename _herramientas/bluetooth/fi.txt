@@ -35,7 +35,7 @@ Usein kysyttyä
 Ennen kuin aloitat.
 Lisää kysyttävää? Katso koko ohje
 Alkuun
-Milloin se julkaistaan ja mikä sen nimeksi tulee?
+Milloin se julkaistaan?
 Se on viimeisessä testausvaiheessa, ja se julkaistaan Microsoft Storessa.
 Missä Windows-versioissa se toimii?
 64-bittisissä Windows 10:ssä ja Windows 11:ssä. Muuta ei tarvitse asentaa.

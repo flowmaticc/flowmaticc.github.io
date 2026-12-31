@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Első lépések
     items:
-    - q: Mikor jelenik meg, és mi lesz a neve?
+    - q: Mikor jelenik meg?
       a: A tesztelés utolsó szakaszában van, és a Microsoft Store-ban fog megjelenni.
     - q: A Windows mely verzióin működik?
       a: A 64 bites Windows 10 és Windows 11 rendszeren. Semmi mást nem kell telepíteni.

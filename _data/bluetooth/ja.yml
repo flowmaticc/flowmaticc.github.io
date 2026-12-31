@@ -45,7 +45,7 @@ faq:
   cats:
   - label: はじめに
     items:
-    - q: いつ公開されますか? 名前は?
+    - q: いつ公開されますか?
       a: 現在は最終テストの段階で、Microsoft Store で公開します。
     - q: どのバージョンの Windows で動きますか?
       a: 64 ビット版の Windows 10 と Windows 11 です。ほかに何もインストールする必要はありません。

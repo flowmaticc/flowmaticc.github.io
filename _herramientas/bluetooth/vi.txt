@@ -35,7 +35,7 @@ Câu hỏi thường gặp
 Trước khi bắt đầu.
 Còn thắc mắc? Xem toàn bộ phần trợ giúp
 Những bước đầu tiên
-Khi nào ra mắt và sẽ có tên là gì?
+Khi nào ra mắt?
 Tiện ích đang ở giai đoạn thử nghiệm cuối và sẽ phát hành trên Microsoft Store.
 Dùng được trên phiên bản Windows nào?
 Trên Windows 10 và Windows 11 bản 64 bit. Không cần cài thêm gì khác.

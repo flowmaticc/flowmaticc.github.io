@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Những bước đầu tiên
     items:
-    - q: Khi nào ra mắt và sẽ có tên là gì?
+    - q: Khi nào ra mắt?
       a: Tiện ích đang ở giai đoạn thử nghiệm cuối và sẽ phát hành trên Microsoft Store.
     - q: Dùng được trên phiên bản Windows nào?
       a: Trên Windows 10 và Windows 11 bản 64 bit. Không cần cài thêm gì khác.

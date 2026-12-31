@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Kom i gang
     items:
-    - q: Når kommer den, og hva skal den hete?
+    - q: Når kommer den?
       a: Den er i siste testfase og blir utgitt i Microsoft Store.
     - q: Hvilke versjoner av Windows virker den på?
       a: På Windows 10 og Windows 11 i 64-bit. Du trenger ikke å installere noe annet.

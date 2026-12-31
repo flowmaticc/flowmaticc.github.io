@@ -35,7 +35,7 @@ Preguntas frecuentes
 Antes de empezar.
 ¿Más dudas? Consulta la ayuda completa
 Primeros pasos
-¿Cuándo saldrá y cómo se llamará?
+¿Cuándo saldrá?
 Está en la fase final de pruebas y se publicará en la Microsoft Store.
 ¿En qué versiones de Windows funciona?
 En Windows 10 y Windows 11 de 64 bits. No hace falta instalar nada más.

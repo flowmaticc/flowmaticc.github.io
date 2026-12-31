@@ -35,7 +35,7 @@ Ofte stillede spørgsmål
 Før du går i gang.
 Flere spørgsmål? Se hele hjælpen
 Kom godt i gang
-Hvornår udkommer den, og hvad kommer den til at hedde?
+Hvornår udkommer den?
 Den er i den sidste testfase og udkommer i Microsoft Store.
 Hvilke versioner af Windows virker den på?
 På Windows 10 og Windows 11 i 64-bit. Du behøver ikke installere andet.

@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Pierwsze kroki
     items:
-    - q: Kiedy się ukaże i jak będzie się nazywać?
+    - q: Kiedy się ukaże?
       a: Jest w końcowej fazie testów i ukaże się w Microsoft Store.
     - q: Na jakich wersjach Windows działa?
       a: Na 64-bitowych Windows 10 i Windows 11. Nie trzeba instalować niczego więcej.

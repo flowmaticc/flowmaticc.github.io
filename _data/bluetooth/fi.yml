@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Alkuun
     items:
-    - q: Milloin se julkaistaan ja mikä sen nimeksi tulee?
+    - q: Milloin se julkaistaan?
       a: Se on viimeisessä testausvaiheessa, ja se julkaistaan Microsoft Storessa.
     - q: Missä Windows-versioissa se toimii?
       a: 64-bittisissä Windows 10:ssä ja Windows 11:ssä. Muuta ei tarvitse asentaa.

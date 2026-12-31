@@ -35,7 +35,7 @@ Někteří výrobci stav baterie nesdílejí a zatím jsme nemohli vyzkoušet v�
 Než začnete.
 Další otázky? Podívejte se do úplné nápovědy
 První kroky
-Kdy vyjde a jak se bude jmenovat?
+Kdy vyjde?
 Je v závěrečné fázi testování a vyjde v Microsoft Store.
 Na kterých verzích Windows funguje?
 Na 64bitových Windows 10 a Windows 11. Nic dalšího není potřeba instalovat.

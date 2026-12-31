@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Kom igång
     items:
-    - q: När kommer den och vad ska den heta?
+    - q: När kommer den?
       a: Den är i den sista testfasen och kommer att ges ut i Microsoft Store.
     - q: Vilka versioner av Windows fungerar den på?
       a: På Windows 10 och Windows 11 i 64-bitarsversion. Du behöver inte installera något annat.

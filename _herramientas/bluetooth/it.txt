@@ -35,7 +35,7 @@ Domande frequenti
 Prima di iniziare.
 Altre domande? Consulta la guida completa
 Primi passi
-Quando uscirà e come si chiamerà?
+Quando uscirà?
 È nella fase finale dei test e sarà pubblicato nel Microsoft Store.
 Con quali versioni di Windows funziona?
 Con Windows 10 e Windows 11 a 64 bit. Non serve installare altro.

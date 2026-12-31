@@ -35,7 +35,7 @@ Häufige Fragen
 Bevor Sie anfangen.
 Noch Fragen? Zur vollständigen Hilfe
 Erste Schritte
-Wann erscheint es und wie wird es heißen?
+Wann erscheint es?
 Es ist in der letzten Testphase und wird im Microsoft Store erscheinen.
 Mit welchen Windows-Versionen funktioniert es?
 Mit Windows 10 und Windows 11 in der 64-Bit-Version. Weiter muss nichts installiert werden.

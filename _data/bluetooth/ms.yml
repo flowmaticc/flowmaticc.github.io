@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Langkah pertama
     items:
-    - q: Bilakah ia dikeluarkan dan apakah namanya?
+    - q: Bilakah ia dikeluarkan?
       a: Ia dalam fasa akhir ujian dan akan diterbitkan di Microsoft Store.
     - q: Pada versi Windows manakah ia berfungsi?
       a: Pada Windows 10 dan Windows 11 64-bit. Anda tidak perlu memasang apa-apa lagi.

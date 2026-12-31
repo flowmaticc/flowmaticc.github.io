@@ -35,7 +35,7 @@ Unii producători nu comunică nivelul bateriei, iar noi nu am putut testa înc�
 Înainte de a începe.
 Mai ai întrebări? Vezi ajutorul complet
 Primii pași
-Când apare și cum se va numi?
+Când apare?
 Este în faza finală de testare și va fi publicat în Microsoft Store.
 Pe ce versiuni de Windows funcționează?
 Pe Windows 10 și Windows 11 pe 64 de biți. Nu trebuie să instalezi nimic altceva.

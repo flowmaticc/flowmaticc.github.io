@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Getting started
     items:
-    - q: When will it be available, and what will it be called?
+    - q: When will it be available?
       a: It is in the final stage of testing and will be published in the Microsoft Store.
     - q: Which versions of Windows does it work on?
       a: Windows 10 and Windows 11, 64-bit. You do not need to install anything else.

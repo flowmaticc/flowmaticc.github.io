@@ -35,7 +35,7 @@ Soalan lazim
 Sebelum anda bermula.
 Ada soalan lain? Lihat bantuan penuh
 Langkah pertama
-Bilakah ia dikeluarkan dan apakah namanya?
+Bilakah ia dikeluarkan?
 Ia dalam fasa akhir ujian dan akan diterbitkan di Microsoft Store.
 Pada versi Windows manakah ia berfungsi?
 Pada Windows 10 dan Windows 11 64-bit. Anda tidak perlu memasang apa-apa lagi.

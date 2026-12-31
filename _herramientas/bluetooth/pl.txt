@@ -35,7 +35,7 @@ Częste pytania
 Zanim zaczniesz.
 Masz więcej pytań? Zobacz pełną pomoc
 Pierwsze kroki
-Kiedy się ukaże i jak będzie się nazywać?
+Kiedy się ukaże?
 Jest w końcowej fazie testów i ukaże się w Microsoft Store.
 Na jakich wersjach Windows działa?
 Na 64-bitowych Windows 10 i Windows 11. Nie trzeba instalować niczego więcej.

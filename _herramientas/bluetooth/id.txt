@@ -35,7 +35,7 @@ Pertanyaan umum
 Sebelum mulai.
 Masih ada pertanyaan? Lihat bantuan lengkap
 Langkah pertama
-Kapan dirilis dan apa namanya?
+Kapan dirilis?
 Widget ini dalam tahap akhir pengujian dan akan dirilis di Microsoft Store.
 Di versi Windows apa saja widget ini berjalan?
 Di Windows 10 dan Windows 11 64-bit. Tidak perlu memasang apa pun lagi.

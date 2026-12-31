@@ -45,7 +45,7 @@ faq:
   cats:
   - label: 첫걸음
     items:
-    - q: 언제 출시되고 이름은 무엇인가요?
+    - q: 언제 출시되나요?
       a: 마지막 테스트 단계에 있으며 Microsoft Store에서 출시될 예정입니다.
     - q: 어떤 Windows 버전에서 작동하나요?
       a: 64비트 Windows 10과 Windows 11에서 작동합니다. 다른 것은 설치할 필요가 없습니다.

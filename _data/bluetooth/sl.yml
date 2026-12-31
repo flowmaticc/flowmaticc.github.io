@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Prvi koraki
     items:
-    - q: Kdaj bo na voljo in kako se bo imenoval?
+    - q: Kdaj bo na voljo?
       a: Je v zadnji fazi preizkušanja, objavljen pa bo v trgovini Microsoft Store.
     - q: V katerih različicah sistema Windows deluje?
       a: V 64-bitnih Windows 10 in Windows 11. Ničesar drugega ni treba namestiti.

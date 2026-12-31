@@ -35,7 +35,7 @@ Dažni klausimai
 Prieš pradedant.
 Turite daugiau klausimų? Žiūrėkite visą žinyną
 Pirmieji žingsniai
-Kada jis pasirodys ir kaip vadinsis?
+Kada jis pasirodys?
 Vyksta paskutinis bandymų etapas, o išleistas jis bus „Microsoft Store“.
 Kuriose „Windows“ versijose jis veikia?
 64 bitų „Windows 10“ ir „Windows 11“. Nieko daugiau diegti nereikia.

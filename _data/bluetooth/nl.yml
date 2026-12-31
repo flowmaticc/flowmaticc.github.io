@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Aan de slag
     items:
-    - q: Wanneer komt hij uit en hoe gaat hij heten?
+    - q: Wanneer komt hij uit?
       a: Hij zit in de laatste testfase en verschijnt in de Microsoft Store.
     - q: Op welke versies van Windows werkt hij?
       a: Op Windows 10 en Windows 11, 64-bits. Je hoeft verder niets te installeren.

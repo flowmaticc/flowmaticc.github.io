@@ -45,7 +45,7 @@ faq:
   cats:
   - label: Hapat e parë
     items:
-    - q: Kur del dhe si do të quhet?
+    - q: Kur del?
       a: Është në fazën e fundit të testimit dhe do të publikohet në Microsoft Store.
     - q: Në cilat versione të Windows punon?
       a: Në Windows 10 dhe Windows 11 64-bit. Nuk duhet të instaloni asgjë tjetër.

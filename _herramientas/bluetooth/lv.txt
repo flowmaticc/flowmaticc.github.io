@@ -35,7 +35,7 @@ Biežāk uzdotie jautājumi
 Pirms sākat.
 Vēl jautājumi? Skatiet pilno palīdzību
 Pirmie soļi
-Kad tas iznāks, un kā to sauks?
+Kad tas iznāks?
 Notiek pēdējais testēšanas posms, un tas tiks publicēts Microsoft Store.
 Kurās Windows versijās tas darbojas?
 64 bitu sistēmās Windows 10 un Windows 11. Nekas cits nav jāinstalē.

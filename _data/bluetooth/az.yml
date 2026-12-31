@@ -45,7 +45,7 @@ faq:
   cats:
   - label: İlk addımlar
     items:
-    - q: Nə vaxt çıxacaq və adı nə olacaq?
+    - q: Nə vaxt çıxacaq?
       a: Son sınaq mərhələsindədir və Microsoft Store-da dərc olunacaq.
     - q: Windows-un hansı versiyalarında işləyir?
       a: 64 bitlik Windows 10 və Windows 11-də. Başqa heç nə quraşdırmaq lazım deyil.

@@ -35,7 +35,7 @@ Tez-tez verilən suallar
 Başlamazdan əvvəl.
 Başqa sualınız var? Tam yardıma baxın
 İlk addımlar
-Nə vaxt çıxacaq və adı nə olacaq?
+Nə vaxt çıxacaq?
 Son sınaq mərhələsindədir və Microsoft Store-da dərc olunacaq.
 Windows-un hansı versiyalarında işləyir?
 64 bitlik Windows 10 və Windows 11-də. Başqa heç nə quraşdırmaq lazım deyil.
